@@ -1153,155 +1153,155 @@ html[data-tab="home"] .ptools,html[data-tab="home"] .ptop,html[data-tab="home"] 
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added skills from MCP servers (beta). They show as <code>server:skill</code> in the <code>/</code> menu; other skills keep their names</span>
+      <span class="e-desc" data-en="Added skills from MCP servers (beta). They show as <code>server:skill</code> in the <code>/</code> menu; other skills keep their names">MCP 서버 스킬 추가(베타). <code>/</code> 메뉴에 <code>server:skill</code> 형식으로 표시, 기타 스킬은 이름 유지</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added a <code>PreSkillShellCommand</code> hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start</span>
+      <span class="e-desc" data-en="Added a <code>PreSkillShellCommand</code> hook event that can refuse a skill or command&apos;s inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start"><code>PreSkillShellCommand</code> 훅 이벤트 추가 — 로드 시 스킬·명령어 인라인 셸 명령 거부 가능; 2.1.331 이하에서는 이를 명시한 설정 파일이 시작 시 대화상자를 열 수 있음</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added "Always deliver" to the prompt for held messages from other sessions</span>
+      <span class="e-desc" data-en="Added &quot;Always deliver&quot; to the prompt for held messages from other sessions">다른 세션 보류 메시지 프롬프트에 "항상 전달" 옵션 추가</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added a footer line that stays while a flagged message has your session on a different model, until you pick one with <code>/model</code></span>
+      <span class="e-desc" data-en="Added a footer line that stays while a flagged message has your session on a different model, until you pick one with <code>/model</code>">플래그된 메시지로 세션이 다른 모델에 있는 동안 <code>/model</code>로 선택하기 전까지 푸터 줄 표시 추가</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added an OpenTelemetry <code>assistant_response</code> event for text Claude sends through SendUserMessage or Cowork's message tool, when response logging is on</span>
+      <span class="e-desc" data-en="Added an OpenTelemetry <code>assistant_response</code> event for text Claude sends through SendUserMessage or Cowork&apos;s message tool, when response logging is on">응답 로깅 켜짐 시 SendUserMessage·Cowork 메시지 도구로 전송하는 텍스트에 OpenTelemetry <code>assistant_response</code> 이벤트 추가</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added a warning in VS Code and Desktop's Code tab when part of a session couldn't be saved, saying how to save it with <code>/compact</code></span>
+      <span class="e-desc" data-en="Added a warning in VS Code and Desktop&apos;s Code tab when part of a session couldn&apos;t be saved, saying how to save it with <code>/compact</code>">VS Code·데스크톱 코드 탭에서 세션 일부 저장 불가 시 <code>/compact</code>로 저장 방법 경고 추가</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added a notice in VS Code and Desktop's Code tab when a resumed session's earlier messages weren't loaded, as the terminal already shows</span>
+      <span class="e-desc" data-en="Added a notice in VS Code and Desktop&apos;s Code tab when a resumed session&apos;s earlier messages weren&apos;t loaded, as the terminal already shows">VS Code·데스크톱 코드 탭에서 재개 세션의 이전 메시지 미로드 시 공지 추가(터미널과 동일)</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Added your Cyber Verification Program access tier to the startup header, beside the model name when your tier applies to that model and you're signed in with a claude.ai account</span>
+      <span class="e-desc" data-en="Added your Cyber Verification Program access tier to the startup header, beside the model name when your tier applies to that model and you&apos;re signed in with a claude.ai account">claude.ai 계정 로그인 시 Cyber Verification Program 등급이 해당 모델에 적용되면 시작 헤더 모델명 옆에 등급 표시</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Linux: Fixed the Bash edit diff showing an unchanged symlink as edited after Claude had read the file through it</span>
+      <span class="e-desc" data-en="Linux: Fixed the Bash edit diff showing an unchanged symlink as edited after Claude had read the file through it">Linux: Claude가 심볼릭 링크를 통해 파일 읽기 후 변경 없는 심볼릭 링크가 Bash 편집 diff에 수정됨으로 표시되는 버그 수정</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Self-hosted runner: Fixed <code>--configure-git</code> sometimes reporting a hung <code>git --version</code> as a git that isn't on PATH</span>
+      <span class="e-desc" data-en="Self-hosted runner: Fixed <code>--configure-git</code> sometimes reporting a hung <code>git --version</code> as a git that isn&apos;t on PATH">자체 호스팅 러너: <code>--configure-git</code>이 행 걸린 <code>git --version</code>을 PATH에 없는 git으로 잘못 보고하는 버그 수정</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Remote Control: Fixed sessions hosted by the desktop app or VS Code showing as idle while /compact runs</span>
+      <span class="e-desc" data-en="Remote Control: Fixed sessions hosted by the desktop app or VS Code showing as idle while /compact runs">Remote Control: /compact 실행 중 데스크톱 앱·VS Code 호스팅 세션이 유휴로 표시되는 버그 수정</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Updated computer use on macOS to newer safety rules, so some actions are refused and typing can be slower</span>
+      <span class="e-desc" data-en="Updated computer use on macOS to newer safety rules, so some actions are refused and typing can be slower">macOS 컴퓨터 사용을 최신 안전 규칙으로 업데이트 — 일부 동작 거부 및 타이핑 속도 저하 가능</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed terminal and VS Code sessions moved to Sonnet 5 or 5.5 on Bedrock Mantle, Agent Platform and Foundry to start in auto mode if no mode is set; set <code>disableAutoMode</code> to <code>"disable"</code> to stop it</span>
+      <span class="e-desc" data-en="Changed terminal and VS Code sessions moved to Sonnet 5 or 5.5 on Bedrock Mantle, Agent Platform and Foundry to start in auto mode if no mode is set; set <code>disableAutoMode</code> to <code>&quot;disable&quot;</code> to stop it">Bedrock Mantle·Agent Platform·Foundry에서 Sonnet 5·5.5로 전환된 터미널·VS Code 세션이 모드 미설정 시 자동 모드로 시작; 중단하려면 <code>disableAutoMode</code>를 <code>"disable"</code>로 설정</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed the <code>sonnet</code> model alias on Google Cloud's Agent Platform and Microsoft Foundry to Sonnet 5.5, and Foundry's <code>opus</code> alias to Opus 5.5; <code>sonnet</code> on Amazon Bedrock stays at Sonnet 4.5</span>
+      <span class="e-desc" data-en="Changed the <code>sonnet</code> model alias on Google Cloud&apos;s Agent Platform and Microsoft Foundry to Sonnet 5.5, and Foundry&apos;s <code>opus</code> alias to Opus 5.5; <code>sonnet</code> on Amazon Bedrock stays at Sonnet 4.5">Google Cloud Agent Platform·Microsoft Foundry의 <code>sonnet</code> 별칭을 Sonnet 5.5로, Foundry의 <code>opus</code> 별칭을 Opus 5.5로 변경; Amazon Bedrock의 <code>sonnet</code>은 Sonnet 4.5 유지</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed the default model on Microsoft Foundry to Sonnet 5.5: deploy <code>claude-sonnet-5-5</code>, or set <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> to a model you have deployed</span>
+      <span class="e-desc" data-en="Changed the default model on Microsoft Foundry to Sonnet 5.5: deploy <code>claude-sonnet-5-5</code>, or set <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> to a model you have deployed">Microsoft Foundry 기본 모델을 Sonnet 5.5로 변경: <code>claude-sonnet-5-5</code> 배포 또는 <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code>에 배포한 모델 설정</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>sonnet</code> and background requests on Google Cloud's Agent Platform to read <code>VERTEX_REGION_CLAUDE_5_5_SONNET</code>; with only the <code>4_5</code> variable set they go to <code>CLOUD_ML_REGION</code> or <code>us-east5</code></span>
+      <span class="e-desc" data-en="Changed <code>sonnet</code> and background requests on Google Cloud&apos;s Agent Platform to read <code>VERTEX_REGION_CLAUDE_5_5_SONNET</code>; with only the <code>4_5</code> variable set they go to <code>CLOUD_ML_REGION</code> or <code>us-east5</code>">Google Cloud Agent Platform의 <code>sonnet</code>·백그라운드 요청이 <code>VERTEX_REGION_CLAUDE_5_5_SONNET</code>을 읽도록 변경; <code>4_5</code> 변수만 설정 시 <code>CLOUD_ML_REGION</code> 또는 <code>us-east5</code>로 이동</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>--model default</code> and a Default pick to move to an older model when that model isn't available, instead of stopping with an error; in auto mode, only to a model auto mode accepts</span>
+      <span class="e-desc" data-en="Changed <code>--model default</code> and a Default pick to move to an older model when that model isn&apos;t available, instead of stopping with an error; in auto mode, only to a model auto mode accepts"><code>--model default</code>·기본값 선택 시 해당 모델 미사용 가능이면 오류 대신 이전 모델로 전환; 자동 모드에서는 자동 모드가 허용하는 모델로만</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed Microsoft Foundry: Claude Sonnet 4, Opus 4 and Opus 4.1 now count as retired, so step-downs stop above them and a pin to one warns that it was retired</span>
+      <span class="e-desc" data-en="Changed Microsoft Foundry: Claude Sonnet 4, Opus 4 and Opus 4.1 now count as retired, so step-downs stop above them and a pin to one warns that it was retired">Microsoft Foundry: Claude Sonnet 4·Opus 4·Opus 4.1을 퇴역 모델로 처리 — 단계 전환이 해당 모델 이상에서 멈추고 고정 시 퇴역 경고</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed the Claude apps gateway's built-in model list: Sonnet 5.5 replaces Sonnet 4.5 as its second model, and Claude Desktop starts on it where a policy allows no Opus 4.6</span>
+      <span class="e-desc" data-en="Changed the Claude apps gateway&apos;s built-in model list: Sonnet 5.5 replaces Sonnet 4.5 as its second model, and Claude Desktop starts on it where a policy allows no Opus 4.6">Claude 앱 게이트웨이 내장 모델 목록 변경: Sonnet 5.5가 두 번째 모델로 Sonnet 4.5 대체, Opus 4.6 미허용 정책에서 Claude Desktop이 Sonnet 5.5로 시작</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed SDK and <code>claude -p</code> mid-turn messages to count as the user's where feature flags aren't fetched, as on clouds or with telemetry off, from Opus 4.8 on; mark relayed text <code>isSynthetic: true</code></span>
+      <span class="e-desc" data-en="Changed SDK and <code>claude -p</code> mid-turn messages to count as the user&apos;s where feature flags aren&apos;t fetched, as on clouds or with telemetry off, from Opus 4.8 on; mark relayed text <code>isSynthetic: true</code>">Opus 4.8 이상에서 클라우드·텔레메트리 비활성화 등 기능 플래그 미수신 시 SDK·<code>claude -p</code> 턴 중 메시지를 사용자 메시지로 처리; 중계된 텍스트에 <code>isSynthetic: true</code> 표시</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>computer-use</code> to a reserved skill name on Macs with computer use on: your own skill or command of that name stops loading, and a start-up notice says to rename it</span>
+      <span class="e-desc" data-en="Changed <code>computer-use</code> to a reserved skill name on Macs with computer use on: your own skill or command of that name stops loading, and a start-up notice says to rename it">컴퓨터 사용 켜진 Mac에서 <code>computer-use</code>를 예약 스킬 이름으로 변경 — 같은 이름 스킬·명령어 로드 중단, 시작 시 이름 변경 공지</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed the default OpenTelemetry <code>service.name</code> of desktop Code tab sessions to <code>claude-code-desktop</code>; update filters keyed on <code>claude-code</code>, or set <code>OTEL_SERVICE_NAME</code> to keep the old name</span>
+      <span class="e-desc" data-en="Changed the default OpenTelemetry <code>service.name</code> of desktop Code tab sessions to <code>claude-code-desktop</code>; update filters keyed on <code>claude-code</code>, or set <code>OTEL_SERVICE_NAME</code> to keep the old name">데스크톱 코드 탭 세션 OpenTelemetry <code>service.name</code> 기본값을 <code>claude-code-desktop</code>으로 변경; <code>claude-code</code>로 키된 필터 업데이트 또는 <code>OTEL_SERVICE_NAME</code>으로 이전 이름 유지</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed OpenTelemetry <code>tool_input</code> to show only the length of text sent through SendUserMessage or Cowork's message tool, unless response logging is on (<code>OTEL_LOG_ASSISTANT_RESPONSES=1</code>)</span>
+      <span class="e-desc" data-en="Changed OpenTelemetry <code>tool_input</code> to show only the length of text sent through SendUserMessage or Cowork&apos;s message tool, unless response logging is on (<code>OTEL_LOG_ASSISTANT_RESPONSES=1</code>)">응답 로깅 비활성화 시 SendUserMessage·Cowork 메시지 도구로 전송하는 텍스트 길이만 OpenTelemetry <code>tool_input</code>에 표시; 활성화는 <code>OTEL_LOG_ASSISTANT_RESPONSES=1</code></span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Self-hosted runner: Changed <code>CLAUDE_CODE_OAUTH_TOKEN</code>: its prefix can now end in <code>oat02-</code> as well as <code>oat01-</code>. Update proxy rules and log scrubbers that match <code>oat01-</code>, and mask the whole value</span>
+      <span class="e-desc" data-en="Self-hosted runner: Changed <code>CLAUDE_CODE_OAUTH_TOKEN</code>: its prefix can now end in <code>oat02-</code> as well as <code>oat01-</code>. Update proxy rules and log scrubbers that match <code>oat01-</code>, and mask the whole value">자체 호스팅 러너: <code>CLAUDE_CODE_OAUTH_TOKEN</code> 접두사가 <code>oat01-</code> 외 <code>oat02-</code>로도 끝날 수 있도록 변경; <code>oat01-</code> 매칭 프록시 규칙·로그 스크러버 업데이트 및 전체 값 마스킹 필요</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>claude self-hosted-runner setup</code> with no arguments on macOS and Linux to ask for the environment key in the terminal before Claude starts, and to hide it as you paste</span>
+      <span class="e-desc" data-en="Changed <code>claude self-hosted-runner setup</code> with no arguments on macOS and Linux to ask for the environment key in the terminal before Claude starts, and to hide it as you paste">macOS·Linux에서 인수 없이 <code>claude self-hosted-runner setup</code> 실행 시 Claude 시작 전 터미널에서 환경 키를 입력받고 붙여넣기 시 숨기도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed Claude Desktop's Code tab on Anthropic's API to ignore default, side-request, alias and subagent model ids not starting with <code>claude</code> in your own settings beside a gateway address</span>
+      <span class="e-desc" data-en="Changed Claude Desktop&apos;s Code tab on Anthropic&apos;s API to ignore default, side-request, alias and subagent model ids not starting with <code>claude</code> in your own settings beside a gateway address">게이트웨이 주소 옆 자체 설정에서 <code>claude</code>로 시작하지 않는 기본·사이드·별칭·서브에이전트 모델 ID를 Anthropic API Claude Desktop 코드 탭에서 무시</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed Claude Desktop's Code tab on Anthropic's API to ignore a <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> under 200K in your own settings beside a gateway address; use <code>/autocompact</code> instead</span>
+      <span class="e-desc" data-en="Changed Claude Desktop&apos;s Code tab on Anthropic&apos;s API to ignore a <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> under 200K in your own settings beside a gateway address; use <code>/autocompact</code> instead">게이트웨이 주소 옆 자체 설정에서 200K 미만의 <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code>를 Anthropic API Claude Desktop 코드 탭에서 무시; 대신 <code>/autocompact</code> 사용</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed plan mode in the desktop app's Code tab and VS Code to ask for approval instead of refusing when no auto mode safety check can judge a command, for plans entered from Manual or Accept edits</span>
+      <span class="e-desc" data-en="Changed plan mode in the desktop app&apos;s Code tab and VS Code to ask for approval instead of refusing when no auto mode safety check can judge a command, for plans entered from Manual or Accept edits">데스크톱 코드 탭·VS Code 플랜 모드에서 Manual·Accept edits로 입력한 플랜에 자동 모드 안전 검사가 명령 판단 불가 시 거부 대신 승인 요청하도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed PgUp and Home to go to No on destructive questions, such as <code>/clear</code> from an agent's view</span>
+      <span class="e-desc" data-en="Changed PgUp and Home to go to No on destructive questions, such as <code>/clear</code> from an agent&apos;s view">에이전트 뷰의 <code>/clear</code> 같은 파괴적 질문에서 PgUp·Home 키가 No로 이동하도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>/feedback</code> drafts in the terminal to open on Not now, above separate rows to send the report alone or with the transcript</span>
+      <span class="e-desc" data-en="Changed <code>/feedback</code> drafts in the terminal to open on Not now, above separate rows to send the report alone or with the transcript">터미널의 <code>/feedback</code> 초안이 "지금은 아님"으로 열리고, 보고서만 또는 기록과 함께 전송하는 별도 행이 위에 표시되도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed tap-mode voice dictation to keep the microphone on until 60 seconds without new words or 10 minutes, up from 15 seconds and 2 minutes, then keep the text unsent; the next tap adds to it</span>
+      <span class="e-desc" data-en="Changed tap-mode voice dictation to keep the microphone on until 60 seconds without new words or 10 minutes, up from 15 seconds and 2 minutes, then keep the text unsent; the next tap adds to it">탭 모드 음성 받아쓰기: 마이크 유지 시간을 새 단어 없이 15초·2분에서 60초·10분으로 연장, 미전송 텍스트 보존(다음 탭 시 추가)</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed tap-mode voice dictation to stop when you send the prompt, and to stop and say why when you edit it, a panel covers it, or the connection or a separate recorder program is lost</span>
+      <span class="e-desc" data-en="Changed tap-mode voice dictation to stop when you send the prompt, and to stop and say why when you edit it, a panel covers it, or the connection or a separate recorder program is lost">탭 모드 음성 받아쓰기: 프롬프트 전송 시 중단, 편집·패널 가림·연결 끊김·녹음 프로그램 종료 시 중단 및 이유 표시하도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>/schedule</code>, permission prompts and <code>/loop</code>'s cloud offer to say "cloud scheduled task" instead of "routine" or "cloud schedule"; <code>/routines</code> still works</span>
+      <span class="e-desc" data-en="Changed <code>/schedule</code>, permission prompts and <code>/loop</code>&apos;s cloud offer to say &quot;cloud scheduled task&quot; instead of &quot;routine&quot; or &quot;cloud schedule&quot;; <code>/routines</code> still works"><code>/schedule</code>·권한 프롬프트·<code>/loop</code> 클라우드 제안에서 "루틴"·"클라우드 스케줄" 대신 "클라우드 예약 작업"으로 표현 변경; <code>/routines</code>는 계속 작동</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed model switches from the Claude mobile app or claude.ai to keep the effort level you saved for the previous model when none is saved for the new one</span>
+      <span class="e-desc" data-en="Changed model switches from the Claude mobile app or claude.ai to keep the effort level you saved for the previous model when none is saved for the new one">Claude 모바일 앱·claude.ai에서 모델 전환 시 새 모델에 저장된 노력 수준 없으면 이전 모델 저장 수준 유지</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed the <code>hint</code> a mod's <code>PromptHint</code> hook receives to leave out the hint for selected text when the fullscreen footer has a label on its right</span>
+      <span class="e-desc" data-en="Changed the <code>hint</code> a mod&apos;s <code>PromptHint</code> hook receives to leave out the hint for selected text when the fullscreen footer has a label on its right">전체 화면 푸터 오른쪽에 레이블 있을 때 선택 텍스트 힌트를 제외하도록 모드의 <code>PromptHint</code> 훅이 받는 <code>hint</code> 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">Changed <code>awsCredentialExport</code> to time out after 10 minutes instead of waiting forever</span>
+      <span class="e-desc" data-en="Changed <code>awsCredentialExport</code> to time out after 10 minutes instead of waiting forever"><code>awsCredentialExport</code>가 무한 대기 대신 10분 후 타임아웃하도록 변경</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">[VSCode] Added a notification in more cases when closing a proposed diff leaves the edit unapplied, and stopped the diff notifications on a split copy of an answered diff</span>
+      <span class="e-desc" data-en="[VSCode] Added a notification in more cases when closing a proposed diff leaves the edit unapplied, and stopped the diff notifications on a split copy of an answered diff">[VSCode] 제안 diff 닫기로 편집 미적용 시 더 많은 경우에 알림 추가, 답변된 diff의 분할 복사본에서 diff 알림 중단</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
-      <span class="e-desc">[VSCode] Added a warning when restoring a conversation with <code>/rewind</code> in the side bar stops a self-paced <code>/loop</code></span>
+      <span class="e-desc" data-en="[VSCode] Added a warning when restoring a conversation with <code>/rewind</code> in the side bar stops a self-paced <code>/loop</code>">[VSCode] 사이드바에서 <code>/rewind</code>로 대화 복원 시 자동 페이스 <code>/loop</code>가 중단될 때 경고 추가</span>
     </div>
     <div class="entry row-divider" data-type="feature">
       <span class="pill feature">기능</span>
