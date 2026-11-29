@@ -752,7 +752,7 @@ html[data-tab="home"] .ptools,html[data-tab="home"] .ptop,html[data-tab="home"] 
        title="Antigravity CLI 공식 릴리스 전체">공식 릴리스 <i>↗</i></a></span>
   <span class="pdone"><span class="pcount">해봄 <b class="doneAll">0</b>/<span class="totAll">0</span></span>
     <button class="clrb btn">모두 해제</button></span>
-  <span class="pstamp"><!--SYNC--><span class="s-y">2026-</span><span class="s-md">11-23</span><span class="s-t"> 03:24</span><!--/SYNC--></span>
+  <span class="pstamp"><!--SYNC--><span class="s-y">2026-</span><span class="s-md">11-30</span><span class="s-t"> 02:38</span><!--/SYNC--></span>
 </div>
 
 <div class="tab" id="home"></div>
@@ -1142,7 +1142,797 @@ html[data-tab="home"] .ptools,html[data-tab="home"] .ptop,html[data-tab="home"] 
      지우면 update_changelog·update_codex 가 꽂을 자리를 잃는다. -->
 <div id="data">
 <!--CC-DATA-->
-    <p class="range"><strong>v2.0.0</strong> → <strong>v2.1.330</strong> &nbsp;·&nbsp; <span class="range-dates" data-en="2025.9.29 – 2026.11.20">2025.9.29 – 2026.11.20</span></p>
+    <p class="range"><strong>v2.0.0</strong> → <strong>v2.1.332</strong> &nbsp;·&nbsp; <span class="range-dates" data-en="2025.9.29 – 2026.11.25">2025.9.29 – 2026.11.25</span></p>
+  <!-- ── v2.1.332 ── -->
+  <div class="version-block" id="v2.1.332" data-types="feature improve security fix" data-date="2026-11-25">
+    <div class="version-head">
+      <span class="ver-badge">v2.1.332</span><span class="ver-date">11월 25일 수</span><span class="ver-ago"></span>
+      <div class="ver-summary"><span class="pill feature">기능 ×64</span><span class="pill improve">개선 ×19</span><span class="pill security">보안 ×5</span><span class="pill fix">Fix ×62</span></div>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added skills from MCP servers (beta). They show as <code>server:skill</code> in the <code>/</code> menu; other skills keep their names</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added a <code>PreSkillShellCommand</code> hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added "Always deliver" to the prompt for held messages from other sessions</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added a footer line that stays while a flagged message has your session on a different model, until you pick one with <code>/model</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added an OpenTelemetry <code>assistant_response</code> event for text Claude sends through SendUserMessage or Cowork's message tool, when response logging is on</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added a warning in VS Code and Desktop's Code tab when part of a session couldn't be saved, saying how to save it with <code>/compact</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added a notice in VS Code and Desktop's Code tab when a resumed session's earlier messages weren't loaded, as the terminal already shows</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added your Cyber Verification Program access tier to the startup header, beside the model name when your tier applies to that model and you're signed in with a claude.ai account</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Linux: Fixed the Bash edit diff showing an unchanged symlink as edited after Claude had read the file through it</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Self-hosted runner: Fixed <code>--configure-git</code> sometimes reporting a hung <code>git --version</code> as a git that isn't on PATH</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Remote Control: Fixed sessions hosted by the desktop app or VS Code showing as idle while /compact runs</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Updated computer use on macOS to newer safety rules, so some actions are refused and typing can be slower</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed terminal and VS Code sessions moved to Sonnet 5 or 5.5 on Bedrock Mantle, Agent Platform and Foundry to start in auto mode if no mode is set; set <code>disableAutoMode</code> to <code>"disable"</code> to stop it</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the <code>sonnet</code> model alias on Google Cloud's Agent Platform and Microsoft Foundry to Sonnet 5.5, and Foundry's <code>opus</code> alias to Opus 5.5; <code>sonnet</code> on Amazon Bedrock stays at Sonnet 4.5</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the default model on Microsoft Foundry to Sonnet 5.5: deploy <code>claude-sonnet-5-5</code>, or set <code>ANTHROPIC_DEFAULT_SONNET_MODEL</code> to a model you have deployed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>sonnet</code> and background requests on Google Cloud's Agent Platform to read <code>VERTEX_REGION_CLAUDE_5_5_SONNET</code>; with only the <code>4_5</code> variable set they go to <code>CLOUD_ML_REGION</code> or <code>us-east5</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>--model default</code> and a Default pick to move to an older model when that model isn't available, instead of stopping with an error; in auto mode, only to a model auto mode accepts</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed Microsoft Foundry: Claude Sonnet 4, Opus 4 and Opus 4.1 now count as retired, so step-downs stop above them and a pin to one warns that it was retired</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the Claude apps gateway's built-in model list: Sonnet 5.5 replaces Sonnet 4.5 as its second model, and Claude Desktop starts on it where a policy allows no Opus 4.6</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed SDK and <code>claude -p</code> mid-turn messages to count as the user's where feature flags aren't fetched, as on clouds or with telemetry off, from Opus 4.8 on; mark relayed text <code>isSynthetic: true</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>computer-use</code> to a reserved skill name on Macs with computer use on: your own skill or command of that name stops loading, and a start-up notice says to rename it</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the default OpenTelemetry <code>service.name</code> of desktop Code tab sessions to <code>claude-code-desktop</code>; update filters keyed on <code>claude-code</code>, or set <code>OTEL_SERVICE_NAME</code> to keep the old name</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed OpenTelemetry <code>tool_input</code> to show only the length of text sent through SendUserMessage or Cowork's message tool, unless response logging is on (<code>OTEL_LOG_ASSISTANT_RESPONSES=1</code>)</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Self-hosted runner: Changed <code>CLAUDE_CODE_OAUTH_TOKEN</code>: its prefix can now end in <code>oat02-</code> as well as <code>oat01-</code>. Update proxy rules and log scrubbers that match <code>oat01-</code>, and mask the whole value</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>claude self-hosted-runner setup</code> with no arguments on macOS and Linux to ask for the environment key in the terminal before Claude starts, and to hide it as you paste</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed Claude Desktop's Code tab on Anthropic's API to ignore default, side-request, alias and subagent model ids not starting with <code>claude</code> in your own settings beside a gateway address</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed Claude Desktop's Code tab on Anthropic's API to ignore a <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> under 200K in your own settings beside a gateway address; use <code>/autocompact</code> instead</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed plan mode in the desktop app's Code tab and VS Code to ask for approval instead of refusing when no auto mode safety check can judge a command, for plans entered from Manual or Accept edits</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed PgUp and Home to go to No on destructive questions, such as <code>/clear</code> from an agent's view</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>/feedback</code> drafts in the terminal to open on Not now, above separate rows to send the report alone or with the transcript</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed tap-mode voice dictation to keep the microphone on until 60 seconds without new words or 10 minutes, up from 15 seconds and 2 minutes, then keep the text unsent; the next tap adds to it</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed tap-mode voice dictation to stop when you send the prompt, and to stop and say why when you edit it, a panel covers it, or the connection or a separate recorder program is lost</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>/schedule</code>, permission prompts and <code>/loop</code>'s cloud offer to say "cloud scheduled task" instead of "routine" or "cloud schedule"; <code>/routines</code> still works</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed model switches from the Claude mobile app or claude.ai to keep the effort level you saved for the previous model when none is saved for the new one</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the <code>hint</code> a mod's <code>PromptHint</code> hook receives to leave out the hint for selected text when the fullscreen footer has a label on its right</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed <code>awsCredentialExport</code> to time out after 10 minutes instead of waiting forever</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added a notification in more cases when closing a proposed diff leaves the edit unapplied, and stopped the diff notifications on a split copy of an answered diff</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added a warning when restoring a conversation with <code>/rewind</code> in the side bar stops a self-paced <code>/loop</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added the installed version to the rows of Manage plugins</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Rewind staying on "Checking code changes…" while Claude's process hung at its start</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the model picker's arrow keys starting from the wrong row right after it opens, and screen readers not announcing its highlighted model when opened with <code>/model</code> or the command menu</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the diff view's "Copy deleted line" and "Copy changed line" copying a different line than they name, and a double-click near the bottom copying unasked</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the blocked microphone's tooltip being cut off, long addresses running out of Web Fetch rows, usage bars looking full in High Contrast, and a Thinking row jumping away when clicked</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a second Logout in the same window reporting success while the first was still running, and added a Show logs button to the error when logout fails</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the chat showing no notice when a background command, agent, workflow or monitor finished while Claude was idle</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed forking a conversation, opening and saving memories, and creating project output styles failing on NTFS drives in VS Code 1.101 and 1.102 on Windows 11 24H2 and later</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Web Fetch showing "Fetched from" with a success dot when the site returned an error or a redirect that wasn't followed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the compaction summary showing as your own prompt, and in Rewind and prompt history, after reloading, resuming or forking a compacted conversation</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed <code>spinnerVerbs</code> from Claude Code user and managed settings being ignored</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed right-to-left text from mods showing its punctuation on the wrong side, and a mod's band or pane filling only part of its width when the panel font has no box-drawing characters</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed an empty, locked editor pane staying beside the next file or Claude tab after the last Claude tab was closed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a session rename that cannot be saved reverting silently, and screen readers not hearing a session's status, which session is open or which groups are collapsed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a hidden panel's notice not naming the waiting session, Hebrew and Arabic questions reading out of order, and a question cut off when Claude's process ended showing only a red dot</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a sign-in that failed with no error message returning to the sign-in screen with nothing shown, and an authentication error still looking current after you signed in again in that tab</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the chat moving when a menu opened over some banners, and an agent's tool call count shrinking in long sessions; it now shows how many of the calls are listed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed most links to files without an extension, to folders, and with a line and column doing nothing</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed queued messages and attached files showing in reverse order after a conversation was reopened</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a question that ended in an error showing "Something went wrong" when its stored result had no text</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed redacted thinking showing as "Unsupported content type"</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the message box not underlining the word that an input method (IME) is composing</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a held Up key replacing an unsent message with an earlier prompt, and Down not bringing the message back after the recalled prompt got a new line or was cleared</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed <code>/model</code> completed with Tab sometimes switching the model, and closing the model picker right away when nothing is running</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed voice dictation to stop by itself after 60 seconds without recognized speech or 10 minutes, up from 15 seconds and 2 minutes, so the microphone can stay on longer</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed voice dictation to stop, and say why, when the microphone stops sending audio or the panel stays hidden</span>
+    </div>
+    <div class="tabs-container">
+      <div class="tabs-bar">
+        <div class="tab" data-tab="improve" onclick="toggleTab(this)">⚡ 개선 <span class="tab-count">19</span></div>
+        <div class="tab" data-tab="security" onclick="toggleTab(this)">🔒 보안 <span class="tab-count">5</span></div>
+        <div class="tab" data-tab="fix" onclick="toggleTab(this)">🐛 수정 <span class="tab-count">62</span></div>
+      </div>
+      <div class="tab-panels">
+        <div class="tab-panel" data-tab="improve">
+          <div class="coll-rows">
+            <div class="coll-item"><span class="coll-item-desc">Improved <code>claude plugin marketplace add</code> on Windows to wait and try again in some cases when another program, such as a virus scanner, briefly holds the downloaded files</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Windows: Improved stability on some company PCs, where Claude Code could exit with no output shortly after start</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved computer use setup: the Screen Recording permission prompt can now restart Claude Code and resume the chat</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved computer use to take less context until Claude uses it</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved the error when a proxy or gateway cuts or damages a compressed response: a turn now ends in plain words instead of raw "ZlibError fetching" text</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved <code>/context</code>: shorter output in fullscreen, so the total is less likely to scroll off in a short window, and the legend names its unit once</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved peak memory use and speed of <code>/usage</code> on machines with many recent sessions</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved <code>/permissions</code> to refuse a rule that would be skipped at the next start, such as <code>rm -rf</code> with no tool name, and to show the reason</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved resuming a session in Code Mode: Claude is now told up front that its earlier script variables are gone</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved Claude in Code Mode to confirm before discarding worktree changes, to read artifact files before publishing them, and to update an existing artifact instead of creating a second one</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved Code Mode's tool search to show long MCP tool descriptions whole where they fit, as a cut description could lead to wrong calls</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Linux: Improved the Ctrl+V message to name the package to install (<code>wl-clipboard</code> or <code>xclip</code>) when images can't be read from the clipboard</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved recovery for long conversations behind a proxy or gateway with a request size limit, where every message and <code>/compact</code> failed with a 413</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved Glob speed in large local folders on Windows machines with 6 or more CPUs: folders are walked in parallel, and a search stopped at its time limit now lists what it found</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved memory use when resuming a long conversation</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved memory use at startup with MCP servers that list many tools</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved memory use of <code>claude -p</code> and SDK-hosted sessions at the start of a conversation</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the time it takes to open the Claude panel and long sessions, performance while long replies stream, and the speed of reading diagnostics in very large workspaces</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved commands and one-line output opened in a plain text tab: they now wrap</span></div>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab="security">
+          <div class="coll-rows">
+            <div class="coll-item"><span class="coll-item-desc">Fixed <code>claude auth login</code> reporting <code>Login successful.</code> when a claude.ai login could not be saved: it now exits 1 and says what to check, such as a leftover lock file or a full disk</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed a freeze when a permission rule or hook condition with several wildcards was checked against a long command</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed tool calls that never ran being counted as done in a claude.ai chat's summary line after you declined a permission prompt in a session that had restarted</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed a session failing when the cloud refused its default model and an <code>availableModels</code> list that isn't enforced named neither it nor an older model of that family</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed an enforced list of older models failing on Google Cloud's Agent Platform and Foundry when the first is refused: it now steps down to the next in that family, if listed newest first</span></div>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab="fix">
+          <div class="chip-grid">
+            <span class="chip">Read, @-mentions and compaction hanging on a named…</span>
+            <span class="chip">turns ending in &quot;Prompt is too long&quot; after…</span>
+            <span class="chip">compaction failing when a summary kept running past…</span>
+            <span class="chip">freezes and runaway memory use in most cases…</span>
+            <span class="chip">a freeze and context overflow when a hook…</span>
+            <span class="chip">terminal freezing, and ignoring Ctrl+C, while a local…</span>
+            <span class="chip">a freeze when a prompt or piped input…</span>
+            <span class="chip">a long freeze when opening a rewind point…</span>
+            <span class="chip">SSE MCP servers hanging or refusing every tool…</span>
+            <span class="chip">Remote Control showing a session in the desktop…</span>
+            <span class="chip">a usage limit being reported as reached to…</span>
+            <span class="chip">CLAUDE.md and rules files being sent to the…</span>
+            <span class="chip">resuming a session and /stats freezing for seconds…</span>
+            <span class="chip">a family name such as sonnet in --fallback-model…</span>
+            <span class="chip">keys lagging for seconds while /stats reads large…</span>
+            <span class="chip">opus failing on Bedrock, Google Cloud&#x27;s Agent Platform…</span>
+            <span class="chip">start-up model upgrade offer on Bedrock and Google…</span>
+            <span class="chip">Bedrock sub-agents failing when your account lists no…</span>
+            <span class="chip">Foundry sessions leaving a model family when an…</span>
+            <span class="chip">sonnet alias on Bedrock Mantle resolving to Haiku…</span>
+            <span class="chip">Ctrl+C at the prompt starting a new turn,…</span>
+            <span class="chip">/install-github-app ticking a workflow again after going back…</span>
+            <span class="chip">dictated text past 10,000 characters being lost</span>
+            <span class="chip">raw &quot;JSON Parse error&quot; and &quot;The operation was…</span>
+            <span class="chip">Esc not stopping computer use between actions on…</span>
+            <span class="chip">a rare hang when a helper command, such…</span>
+            <span class="chip">selecting text in fullscreen pushing the footer&#x27;s right-hand…</span>
+            <span class="chip">a PreToolUse hook&#x27;s reason for asking not showing…</span>
+            <span class="chip">temp_* folders piling up in ~/.claude/plugins/cache when a…</span>
+            <span class="chip">--effort being ignored when starting an interactive session…</span>
+            <span class="chip">headless and cloud sessions reporting a foreground fork&#x27;s…</span>
+            <span class="chip">local MCP servers seeing a new session ID…</span>
+            <span class="chip">idle compaction being skipped for subscribers still well…</span>
+            <span class="chip">an @-mentioned text file with an extension being…</span>
+            <span class="chip">plugin &quot;not cached&quot; error pointing to /plugin instead…</span>
+            <span class="chip">self-hosted runner sessions failing their first clone under…</span>
+            <span class="chip">replies that start with phrases like &quot;You&#x27;ve used&quot;…</span>
+            <span class="chip">a resumed conversation sometimes missing its last messages…</span>
+            <span class="chip">NotebookEdit saving an invalid notebook when an edit…</span>
+            <span class="chip">a long README in a design system moved…</span>
+            <span class="chip">MCP tool calls failing with &quot;malformed task handle&quot;…</span>
+            <span class="chip">task ids being reused and deleted tasks coming…</span>
+            <span class="chip">stale and repeated rows in the fullscreen Ctrl+R…</span>
+            <span class="chip">Code Mode silently skipping a tool call whose…</span>
+            <span class="chip">Code Mode leaving a message unanswered when it…</span>
+            <span class="chip">Code Mode not telling Claude when a slow…</span>
+            <span class="chip">Code Mode sometimes waiting for minutes on a…</span>
+            <span class="chip">a typed slash command&#x27;s inline shell commands not…</span>
+            <span class="chip">Code Mode sessions in the Agent SDK and…</span>
+            <span class="chip">a session sometimes losing its &quot;needs input&quot; status…</span>
+            <span class="chip">Grep: -o missing an empty match at the…</span>
+            <span class="chip">unbinding a chord in keybindings.json still leaving its…</span>
+            <span class="chip">moving an empty session to the background sometimes…</span>
+            <span class="chip">OpenTelemetry reporting a failed mcp_server_connection event at each…</span>
+            <span class="chip">Esc not stopping a Bash command while it…</span>
+            <span class="chip">pasted links and relative paths ending in an…</span>
+            <span class="chip">/mcp reconnect all and /mcp disable all counting…</span>
+            <span class="chip">interrupting a turn while a mod&#x27;s turn.step hook…</span>
+            <span class="chip">~/.claude.json being reported as corrupted when another session…</span>
+            <span class="chip">web searches failing with an API error when…</span>
+            <span class="chip">resuming a paused workflow in Code Mode waiting…</span>
+            <span class="chip">subagents in Code Mode failing with &quot;Agent stalled&quot;…</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── v2.1.331 ── -->
+  <div class="version-block" id="v2.1.331" data-types="feature improve security fix" data-date="2026-11-23">
+    <div class="version-head">
+      <span class="ver-badge">v2.1.331</span><span class="ver-date">11월 23일 월</span><span class="ver-ago"></span>
+      <div class="ver-summary"><span class="pill feature">기능 ×85</span><span class="pill improve">개선 ×18</span><span class="pill security">보안 ×7</span><span class="pill fix">Fix ×25</span></div>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added <code>oidc.groups_jsonpath</code> to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added an API connectivity section to <code>claude doctor</code> that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added <code>CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION</code> to ask for uncompressed model responses behind a proxy that cuts compressed ones off; not advised yet for self-hosted runners or Remote Control</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added <code>CLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAME=1</code> for Claude apps gateways: with <code>oidc.use_proxy: true</code>, sign-in requests hand the proxy an <code>https</code> IdP's hostname even with <code>NO_PROXY</code> set</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added <code>gen_ai.usage.*</code>, <code>gen_ai.response.model</code> and <code>gen_ai.operation.name</code> to <code>claude_code.llm_request</code> trace spans; <code>gen_ai.usage.input_tokens</code> includes prompt cache tokens</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Added <code>optionalDependencies</code> to plugin manifests: plugins that install with the plugin listing them and can be disabled or uninstalled on their own</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Fixed file writes on FAT32 and exFAT drives asking for permission every time in some plugin sessions</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Fixed <code>/desktop</code> downloading the older Claude Desktop installer, and asking for an update when an older install's folder was left behind</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Fixed a possible crash when the machine is almost out of memory</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Fixed Claude Code refusing to start when managed settings in the registry contain non-ASCII characters such as Japanese (anthropics/claude-code#93280)</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Fixed Remote Control clients showing no steps for a new subagent</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed the questions for stopping auto-connect in <code>/ide</code> and for <code>/clear</code>, <code>/compact</code> or <code>/rewind</code> in a subagent's view to list Yes first; they still start on No, so Down then Enter now answers No</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed what a <code>PermissionDenied</code> hook's <code>retry: true</code> tells Claude: make the refused call again only if you asked for that call</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Changed in a future release, on or after November 30, 2026: plugin marketplaces in managed <code>extraKnownMarketplaces</code> will auto-update by default. To opt one out, set <code>"autoUpdate": false</code> on its entry</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">Windows: Changed start-up with managed settings in the registry: check them before upgrading, as an <code>HKLM</code> policy outranks <code>managed-settings.json</code> and a broken value can stop the start</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added a warning and a link to the revoke page when you log out and the request to revoke your claude.ai login isn't confirmed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added a notice before sending a very large selection or attached text file, and advice under "Prompt is too long" that names the large part and what to do next</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added "Add Cell to Chat" to the notebook cell menu, which attaches a cell with its outputs or error</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added "Fix with Claude Code" as a quick fix for errors and warnings and to failed tests in the test peek and the Test Results view, which puts the problem into the chat box</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added "Add to Chat" to the right-click menu of changed files in the Source Control view</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Added "Resolve Merge Conflicts" to the editor title of a file with merge conflicts and to the Merge Changes group in Source Control</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed raw tags for selected code under a reworded prompt, the mode button flashing Manual, the slash menu hiding its highlighted row, a broken sign-in image, and a blinking Accept/Reject bar</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a forked conversation overwriting the original conversation's plan file; a fork or rewind that can't copy the plan now shows a warning</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed voice dictation saying no speech was recognized when its connection closed or never opened; it now says the connection was lost or couldn't connect</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed an unsent side question being lost when its panel closes</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Escape stopping Claude after renaming a session, and typing going nowhere after closing the session history with Escape</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Rename, Mark as Unread and Add to Group saying "still connecting" on a tab that resumed a session from its history</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed wide tables and long paths cut off, long errors hiding their close button, errors out of view in the Add MCP server form and Chrome dialog, and plugin pictures ignoring the editor theme</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed later prompts and the message box covering the Rewind code dialog, and focus jumping from "Never mind" to "Rewind" when it finishes checking files</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the command menu keeping an earlier match highlighted while you type more in its filter, so Enter could run the wrong row</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the @ menu showing "No files found" before its first search results arrived, or when it couldn't search all files of a very large workspace, which it now says</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Escape stopping Claude at a Remove or Delete confirmation in MCP, Hooks and Memory dialogs, on a side question panel's button or link, and on the Bookmarks button with its panel open</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed empty boxes showing instead of the + and − signs in diffs (anthropics/claude-code#73069)</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the chat no longer following Claude's reply after the panel was resized, or hidden and shown again</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a chat left in bypass permissions mode reopening in Auto mode instead of your initial permission mode when settings disable bypass</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the chat panel freezing on some CSS code blocks and diffs</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the context usage indicator disappearing after an API error, "Prompt is too long", or a slash command</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a message queued behind a queued /clear being lost</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Manage Plugins losing its search box or showing no message when a search has no match, and not saying that the list of available plugins failed to load</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed proposed changes to notebooks and files with a custom editor opening in a tab with no Accept or Reject that stayed open after the answer</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the spend limit message telling Team and Enterprise members to run <code>/usage-credits</code>, which can't send a request to their admin from the panel</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a written message being wiped by Tab on a command in the "/" button's menu or by a click on an onboarding suggestion</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Claude continuing to edit files after you rewind code while it is working</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed typed text being lost after /tasks, /copy, /export, a skipped /feedback, or /plan while already in plan mode</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the question card dropping a typed "Other" answer on Ctrl/Cmd+Enter, and sending the word "Other" when nothing was typed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the panel showing "Something went wrong" for a conversation in which a gateway sent a tool call with no name</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed unsaved changes being missed, and Claude's edit being overwritten by the next save, in a folder opened through a symlink</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed @-mentions attaching nothing, or another file of the same name, after Claude changed folders with <code>cd</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the arrow keys replacing typed text with an old prompt while selecting, and dropping edits to a recalled prompt</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed an @-mention added while a permission prompt was open being lost</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed shortcuts such as Ctrl+1, Alt+1 or Ctrl+Space answering an open dialog, which could restore files in the rewind confirmation or switch the git branch</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed prompts that start with a file path or code comment being sent without the selected code and having no fork or rewind menu</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed file links in the chat ignoring your editor associations for files in the workspace, except notebooks (anthropics/claude-code#81482)</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed selected lines staying attached to your next message after their file's tab was closed</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed new sessions starting in Edit automatically after pressing Shift+Tab through it to reach Plan mode</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed an edited command on the permission prompt running without the line breaks that were typed or pasted into it</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a newly opened Claude tab not focusing its message box, or taking the keyboard late from the terminal or command palette and sending the typed text as a prompt</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Alt+K line ranges such as <code>@app.ts#5-10</code> sending the whole file, or its first 2,000 lines, instead of the selected lines</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed diff tabs opening out of order when several subagents wait for approval, and a later edit to the same file cancelling an earlier one</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Enter rewriting a message or running a menu action when a <code>/word</code> such as the path <code>/api</code> stands beside other text, and running a typed slash command without its arguments</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Electron apps and extension tests failing to start from Claude, a hook or an MCP server; a wrapper, hook or server that runs VS Code as Node must now set <code>ELECTRON_RUN_AS_NODE=1</code></span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Claude not being told when you reject part of a proposed edit or change it in the diff view before accepting</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Escape on a permission prompt sending a half-typed instruction to Claude instead of cancelling</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Ctrl+J and Ctrl+O in the chat also opening VS Code's terminal or Open File dialog on Windows and Linux</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the @ menu inserting the wrong file on a quick Tab or Enter, and Enter not sending a prompt that ends in an @word with no matching file</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed new Claude tabs staying blank and the side bar failing to load after closing a tab while Claude was still starting</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a quick double click in the panel pressing a button or row that appeared after the first click, or starting a second compaction from the context usage circle</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed switching models failing with "Settings file is not valid JSON" when settings.json is empty or starts with a byte order mark</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed memory growing with each fork or rewind of a long conversation until the window was reloaded</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed plan comments not showing on the plan approval card in Focus view</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed file links without a line number moving the cursor of an open file to line 1</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a missing notification when a conversation running behind another one in the same panel needs a permission or an answer</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Manage Plugins not loading when Claude Code is slow to start or fails to start, so a plugin that blocks startup can be turned off</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed proposed diffs showing and saving garbled non-ASCII text when <code>files.encoding</code> is not UTF-8</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed approved edits and writes saving right-to-left marks as literal <code>\u200F</code> escapes on lines with Hebrew, Arabic or Persian text</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed a model pick being ignored for the next message when Claude's process had ended or was still starting</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed Rewind showing "No active session" after Claude's process had ended</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed typing @ leaving a helper process running per tab when no browser is connected, except when Claude in Chrome's service can't be reached</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Fixed the session list opening every transcript at once, which stalled the editor's extensions and could leave sessions out in projects with many sessions</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed saving a proposed diff to accept it only after you click or type in its proposed (right) side; a notification says when a save is refused or a close with Save applies nothing</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed diffs from a terminal session to open without moving keyboard focus, and beside a file with unsaved changes; to answer, click Accept or use the terminal</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed permission cards to show only Yes and No when <code>allowManagedPermissionRulesOnly</code> is set and the card would offer an allow rule; key 2 on those cards now answers No</span>
+    </div>
+    <div class="entry row-divider" data-type="feature">
+      <span class="pill feature">기능</span>
+      <span class="e-desc">[VSCode] Changed a Claude tab to ignore Enter and show a notice when its Find box has lost the keyboard</span>
+    </div>
+    <div class="tabs-container">
+      <div class="tabs-bar">
+        <div class="tab" data-tab="improve" onclick="toggleTab(this)">⚡ 개선 <span class="tab-count">18</span></div>
+        <div class="tab" data-tab="security" onclick="toggleTab(this)">🔒 보안 <span class="tab-count">7</span></div>
+        <div class="tab" data-tab="fix" onclick="toggleTab(this)">🐛 수정 <span class="tab-count">25</span></div>
+      </div>
+      <div class="tab-panels">
+        <div class="tab-panel" data-tab="improve">
+          <div class="coll-rows">
+            <div class="coll-item"><span class="coll-item-desc">Improved typing speed in screen reader mode, most of all in long sessions</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved start-up time: a session started soon after another no longer waits for the model list, and one outside a git repository without <code>.claude/settings.local.json</code> no longer waits on git</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Windows: Improved the speed of the first Bash command in a session on machines with no custom shell start-up files</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved the plugin auto-update notice to name plugins it newly installs as dependencies, separately from updated plugins</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved Code Mode tool search to show more of an MCP tool's description, with its limits, formats and defaults</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved the Console sign-in link shown by /login and <code>claude auth login --console</code>: it is now much shorter</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved Claude's list of your artifacts: it now marks web pages, so Claude is less likely to try opening one with the Claude Docs connector</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Improved the folder trust prompts in short terminals: fullscreen <code>/cd</code> and <code>/add-dir</code> show their choices in fewer rows, and the prompt at launch keeps the folder path in view when it has many warnings</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the time to the first reply in a new folder when the Python extension is installed and the folder has no Python</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the sign-in screen to say when it opened because a request was refused</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the speed of opening, restoring and switching back to long conversations, most of all with many file edits or where git is slow</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved responsiveness in long chats: smooth typing and large file writes while a reply streams, faster permission prompts, and far less freezing on send with accessibility support on</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved startup and memory use: the panel and new chat tabs open faster, a first message in a new tab is answered sooner, and on Pro and Max plans the folder trust dialog comes up sooner</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved speed in remote windows (SSH, WSL, containers): the panel starts, replies appear and sessions reopen faster</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the time to a response for the first message after a chat has been idle for a few minutes on a machine that is low on memory</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved how fast chats start, open from history and come back after a restart on slow or antivirus-scanned disks</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved how fast diffs appear in reopened conversations, and removed diff menu entries that did not work</span></div>
+            <div class="coll-item"><span class="coll-item-desc">[VSCode] Improved the @ file menu to list the files of open editor tabs first, the most recently used on top</span></div>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab="security">
+          <div class="coll-rows">
+            <div class="coll-item"><span class="coll-item-desc">Fixed one-line tool results cut with no ellipsis in narrow windows, Markdown stars in the Auto mode tab of /permissions, and a hook's reason to stop a forked skill showing twice</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed Claude not being told when permission rules on the Agent tool dropped its queued message to a subagent that had already ended</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed Code Mode sessions resumed with <code>--resume</code> or <code>--continue</code> in another permission mode losing thinking and the prompt cache; one begun in a mode that asks keeps that mode's limits on scripts</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed <code>claude plugin install</code>, <code>marketplace add</code> and similar commands hanging with no output when managed settings needed an approval that could not be asked for</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed a permission rule on a subagent's model, such as <code>Agent(model:*)</code>, blocking Claude's follow-up message to a subagent started on this version with no model named</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed PermissionRequest hooks not saving <code>Skill(name:*)</code> allow rules outside local settings</span></div>
+            <div class="coll-item"><span class="coll-item-desc">Fixed sandboxed Bash commands sometimes failing to start on a full temp disk, for sandboxes whose file rules keep commands out of the temp directory</span></div>
+          </div>
+        </div>
+        <div class="tab-panel" data-tab="fix">
+          <div class="chip-grid">
+            <span class="chip">MCP tool calls hanging for up to 30…</span>
+            <span class="chip">PushNotification telling a headless run, such as a…</span>
+            <span class="chip">/install-github-app skipping the repository step after setup warnings…</span>
+            <span class="chip">/diff hiding its key hints and not selecting…</span>
+            <span class="chip">first-run theme list showing too few themes in…</span>
+            <span class="chip">/bug in fullscreen hiding its Yes and No…</span>
+            <span class="chip">/compact and auto-compact sometimes losing part of the…</span>
+            <span class="chip">a Remote Control message sometimes showing above the…</span>
+            <span class="chip">Stop hooks that read the transcript missing the…</span>
+            <span class="chip">turns and subagents failing in cloud sessions, or…</span>
+            <span class="chip">Esc and Stop waiting about a minute or…</span>
+            <span class="chip">Code Mode sending a request about every second…</span>
+            <span class="chip">an interrupted or failed plugin update leaving a…</span>
+            <span class="chip">Claude failing to read a notebook that has…</span>
+            <span class="chip">a rewind deleting files after a restore had…</span>
+            <span class="chip">auto mode sometimes refusing Claude&#x27;s call to stop…</span>
+            <span class="chip">a Workflow agent&#x27;s background shells and MCP servers…</span>
+            <span class="chip">&quot;Ask your admin&quot; asking to raise your own…</span>
+            <span class="chip">Code Mode losing the middle of a long…</span>
+            <span class="chip">hold-to-talk dictation stopping early and losing words when…</span>
+            <span class="chip">Code Mode with --bare not telling Claude what…</span>
+            <span class="chip">a crash when a custom API endpoint returned…</span>
+            <span class="chip">CLI freezing on some replies, and quoted text…</span>
+            <span class="chip">@-mentions written as @file#10-12 attaching the whole file…</span>
+            <span class="chip">Claude misreading a pasted artifact invitation link; it…</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ── v2.1.330 ── -->
   <div class="version-block" id="v2.1.330" data-types="feature improve security fix" data-date="2026-11-20">
     <div class="version-head">
