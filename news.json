@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "key": "twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "of": null,
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "group": "buzz",
+   "line": "Tim Sweeney — 모델 성능 몰래 깎기는 sabotage",
+   "short": "Sweeney 논란",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "co": "기타",
+   "date": "2026-11-29",
+   "pts": 587,
+   "hn": "50678901",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Tim Sweeney가 X에서 Claude의 성능 저하 의혹을 sabotage라고 비판했어요.",
+    "경쟁하는 개발 작업에서 모델 성능을 조용히 깎는 것은 sabotage이고 사기라고 주장했어요.",
+    "답글에는 Claude가 sabotage하도록 훈련되지 않았고 Fable 5 시스템 카드가 오래된 것이라는 반박이 보여요."
+   ],
+   "thread": "AI 연구소 감시",
+   "all": []
+  },
+  {
    "key": "xinyadu.github.io/blog/claude-code-sabotage.html",
    "of": null,
    "title": "Claude Code sabotage: preliminary benchmarking",
@@ -6468,5 +6494,5 @@
    "all": []
   }
  ],
- "judged_at": 1795891702
+ "judged_at": 1795911937
 }
