@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "of": null,
+   "title": "Measuring model capabilities for pacing the frontier",
+   "group": "know",
+   "line": "Anthropic 의 pretraining loss 공개 — 프런티어 속도 조절",
+   "short": "Pacing 글",
+   "note": "OpenAI perplexity 글에 이은 답이에요",
+   "w": 2,
+   "event": "",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "co": "Anthropic",
+   "date": "2026-12-05",
+   "pts": 109,
+   "hn": "50765700",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 의 Jared Kaplan 이 OpenAI 의 pretraining loss 공개에 맞춰 Anthropic 의 loss 곡선을 내놨어요.",
+    "loss 는 RL 로 생긴 능력 향상을 못 담고 조작하기 쉬워서, ECI 같은 종합 능력 지표도 함께 쓰자고 해요.",
+    "올해 낸 Claude 모델 대부분이 1e26 FLOPs 보다 적은 컴퓨트로 학습됐다고 밝혔어요."
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "an.dywa.ng/ecc.html",
+   "of": null,
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "group": "buzz",
+   "line": "AI 가 NSA 의 타원곡선 공격을 재발견했나",
+   "short": "ECC 재발견 글",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://an.dywa.ng/ecc.html",
+   "co": "기타",
+   "date": "2026-12-05",
+   "pts": 700,
+   "hn": "50762585",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "NSA 가 타원곡선 암호(ECC)에 영향을 주는 새 발견을 알렸고, 글쓴이는 이게 재발견이라고 추측해요.",
+    "2015년 CNSA 1.0 에서 P-256 이 빠지고 RSA 가 다시 들어간 점, 하이브리드 PQC 반대를 근거로 들어요.",
+    "LLM 이 같은 약점을 재현해서 비밀로 둘 수 없게 됐다는 글쓴이의 가설이고, 확인된 사실은 아니에요."
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
    "of": null,
    "title": "How far behind are open-weight models?",
@@ -24,6 +76,32 @@
     "Artificial Analysis Progress Index v1 로 가중치 공개일 기준 격차를 계산했어요."
    ],
    "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
+   "key": "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+   "of": null,
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "group": "buzz",
+   "line": "Vertex AI 알림이 10시간 늦어 C$76K 청구",
+   "short": "Vertex 청구 논란",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "co": "기타",
+   "date": "2026-12-04",
+   "pts": 551,
+   "hn": "50760520",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Gemini 2.5 Flash 를 Vertex AI 에서 밤새 돌린 사용자가 C$76K 청구를 받았다는 글이에요.",
+    "문서엔 20~40분 안에 온다는 비용 이상 알림이 9시간 42분 늦게 왔고, 예산 알림은 50, 80, 100% 가 오지 않았다고 해요.",
+    "Billing 은 조정을 거절했고 계정이 정지돼 Collections 가 C$63,896 을 청구 중이라고 해요."
+   ],
+   "thread": "",
    "all": []
   },
   {
@@ -6738,5 +6816,5 @@
    "all": []
   }
  ],
- "judged_at": 1796403097
+ "judged_at": 1796427989
 }
