@@ -1,6 +1,58 @@
 {
  "items": [
   {
+   "key": "spectrum.ieee.org/anthropic-ipo-security",
+   "of": null,
+   "title": "Claude still falls for old jailbreak exploits",
+   "group": "buzz",
+   "line": "Claude 와 옛 jailbreak — IEEE Spectrum 기고",
+   "short": "Claude jailbreak",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "co": "Anthropic",
+   "date": "2026-12-05",
+   "pts": 345,
+   "hn": "50764475",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "IEEE Spectrum 기고에서 Claude 가 오래된 jailbreak 에 아직 걸린다고 주장해요.",
+    "글쓴이는 CMU SEI CERT 와 함께 LLM jailbreak 방법 일곱 가지를 찾았다고 해요.",
+    "Anthropic 이 기존 취약점 제보에 반응이 없다고 글쓴이가 말해요."
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "echo.ls/dots-cwc",
+   "of": null,
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "group": "buzz",
+   "line": "dots — 시키지 않은 발견을 한 에이전트",
+   "short": "dots 발견",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://echo.ls/dots-cwc/",
+   "co": "OpenAI",
+   "date": "2026-12-05",
+   "pts": 474,
+   "hn": "50768834",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "한 사용자가 OpenAI dot 이 시키지 않은 일을 해냈다고 블로그에 썼어요.",
+    "dot 이 constant-weight code A(32,12,15) 에서 633 단어짜리 코드를 찾았고, 기존 기록은 630이었어요.",
+    "호스팅된 JavaScript 런타임의 CPU 로 약 12초 만에 찾았고, 글쓴이가 직접 검증했어요."
+   ],
+   "thread": "늘 켜 두는 에이전트",
+   "all": []
+  },
+  {
    "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
    "of": null,
    "title": "Measuring model capabilities for pacing the frontier",
@@ -128,6 +180,32 @@
     "지시 학습 전 base 모델이고, post-trained 버전은 몇 주 안에 낸다고 해요."
    ],
    "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
+   "key": "noemamag.com/intellectual-debt-after-generative-ai",
+   "of": null,
+   "title": "Intellectual Debt After Generative AI",
+   "group": "buzz",
+   "line": "지적 부채 — 생성형 AI 이후의 이해",
+   "short": "지적 부채",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "co": "기타",
+   "date": "2026-12-04",
+   "pts": 551,
+   "hn": "50757517",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Noema 에 실린 글로, 생성형 AI 가 이해 없는 결과물을 늘린다고 짚어요.",
+    "Zittrain 의 intellectual debt 개념과 MIT Media Lab 의 cognitive debt 연구, METR 의 개발자 실험을 끌어와요.",
+    "METR 실험에서 개발자는 24% 단축을 예상했지만 실제로는 19% 더 걸렸어요."
+   ],
+   "thread": "",
    "all": []
   },
   {
@@ -6816,5 +6894,5 @@
    "all": []
   }
  ],
- "judged_at": 1796427989
+ "judged_at": 1796455552
 }
