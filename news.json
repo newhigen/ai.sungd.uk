@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "key": "lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "of": null,
+   "title": "Anthropic is not living up to its ideals",
+   "group": "buzz",
+   "line": "Anthropic 은 이상에 못 미친다 — LessWrong 글",
+   "short": "Anthropic 비판",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "co": "Anthropic",
+   "date": "2026-12-06",
+   "pts": 320,
+   "hn": "50777628",
+   "gn": "38436",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 이 지도부가 말한 세계관대로 행동하지 않는다는 비판 글이에요.",
+    "지도부가 인류 멸종 위험을 인정하면서 대중에게는 덜 알린다고 주장해요.",
+    "경쟁을 멈추려는 노력으로 공개 경고, 정책 지원 같은 할 일 목록을 내놓아요."
+   ],
+   "thread": "AI 연구소 감시",
+   "all": []
+  },
+  {
    "key": "anthropic.com/news/joint-statement-cryptography",
    "of": null,
    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -727,6 +753,32 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents",
+   "of": null,
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "group": "know",
+   "line": "코딩 에이전트 보안 가이드 — Anthropic",
+   "short": "에이전트 보안 가이드",
+   "note": "Team, Enterprise 용이라 Max 는 읽을거리예요",
+   "w": 1,
+   "event": "",
+   "url": "https://claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents",
+   "co": "기타",
+   "date": "2026-12-03",
+   "pts": 0,
+   "hn": null,
+   "gn": "38441",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 이 기업용 코딩 에이전트 보안 가이드를 냈어요.",
+    "프롬프트 인젝션, 자격 증명 유출, 데이터 유출, 미검증 의존성 네 가지 위험을 다뤄요.",
+    "Claude Team 과 Enterprise 요금제 조직을 대상으로 쓴 글이에요."
+   ],
    "thread": "",
    "all": []
   },
@@ -6846,5 +6898,5 @@
    "all": []
   }
  ],
- "judged_at": 1796511780
+ "judged_at": 1796529060
 }
