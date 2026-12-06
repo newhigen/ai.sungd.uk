@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "key": "hy.tencent.ai/research/hymath",
+   "of": null,
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "group": "buzz",
+   "line": "HyMath — 수학자를 돕는 오픈소스 모델",
+   "short": "HyMath",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "co": "기타",
+   "date": "2026-12-07",
+   "pts": 649,
+   "hn": "50784883",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "twitter.com/ns123abc/status/2128911006709457268",
+   "of": null,
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "group": "skip",
+   "line": "OpenAI 광고 매출 — 하루치를 연 환산",
+   "short": "광고 매출",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "co": "OpenAI",
+   "date": "2026-12-06",
+   "pts": 322,
+   "hn": "50784182",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "oleksgorpynich.com/blog/claude-drone",
+   "of": null,
+   "title": "I gave Claude a $100 drone and some instructions",
+   "group": "buzz",
+   "line": "Claude 에게 100달러 드론 맡기기",
+   "short": "Claude 드론",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "co": "Anthropic",
+   "date": "2026-12-06",
+   "pts": 314,
+   "hn": "50778976",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Ryze Tello 드론을 Claude가 도구 호출로 날려 벽에 걸린 그림을 찾게 했어요.",
+    "하네스가 Depth Anything V2로 거리를 재고 0.35m 안의 이동은 막아요.",
+    "한 단계에 약 9초가 걸리고, 그중 Claude의 생각 시간이 5.6초예요."
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
    "of": null,
    "title": "Anthropic is not living up to its ideals",
@@ -24,6 +94,58 @@
     "경쟁을 멈추려는 노력으로 공개 경고, 정책 지원 같은 할 일 목록을 내놓아요."
    ],
    "thread": "AI 연구소 감시",
+   "all": []
+  },
+  {
+   "key": "hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "of": null,
+   "title": "The bitter lesson for agent memory",
+   "group": "buzz",
+   "line": "에이전트 메모리의 쓴 교훈",
+   "short": "에이전트 메모리",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "co": "기타",
+   "date": "2026-12-06",
+   "pts": 513,
+   "hn": "50779419",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "에이전트가 자기 이벤트 로그를 SQL과 FTS5로 직접 검색하게 하자는 글이에요.",
+    "주요 메모리 benchmark에서 전문 메모리 시스템과 맞먹거나 앞선다고 해요.",
+    "Mem0, Supermemory, Codex, Letta의 인코딩, 통합, 검색 방식도 표로 비교해요."
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "of": null,
+   "title": "LLM UI Smells and How to Avoid Them",
+   "group": "buzz",
+   "line": "LLM UI Smells — AI가 만든 화면의 흔한 티",
+   "short": "LLM UI Smells",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "co": "기타",
+   "date": "2026-12-06",
+   "pts": 513,
+   "hn": "50783703",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "LLM이 만든 UI에 자주 보이는 군더더기를 8가지로 정리한 글이에요.",
+    "모노스페이스 eyebrow, 깜빡이는 배지, 보라색 그라데이션, 이모지 장식 같은 것들이에요.",
+    "화면에 쓰는 말은 개발자의 스택이 아니라 사용자의 일을 다루라는 점검표로 끝나요."
+   ],
+   "thread": "",
    "all": []
   },
   {
@@ -129,6 +251,173 @@
    ],
    "thread": "",
    "all": []
+  },
+  {
+   "key": "anthropic.com/news/announcements",
+   "of": null,
+   "title": "Announcements",
+   "group": "event",
+   "line": "Anthropic 발표 모음 — 발표 24개",
+   "short": "Anthropic 발표",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.anthropic.com/news/announcements",
+   "co": "Anthropic",
+   "date": "2026-12-05",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "thread": "",
+   "all": [
+    {
+     "cat": "연구와 정책",
+     "name": "암호 기술 공동 성명",
+     "line": "Anthropic 과 OpenAI 의 암호 공동 성명",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "cat": "회사",
+     "name": "IPO 종료",
+     "line": "공모 종료와 추가 주식 매입권 행사",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "IPO 가격 확정",
+     "line": "Anthropic 이 공모가를 확정",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "IPO 로드쇼",
+     "line": "공모 로드쇼 시작",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "모델",
+     "name": "Claude Fable 5.2 와 Mythos 5.2",
+     "line": "코딩, 금융, 과학에 강한 최상위 모델",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "AI for Science 확대",
+     "line": "과학 재단과 연구 기관 20곳과 협력",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "S-1 제출",
+     "line": "SEC 에 S-1 제출",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "생명과학 게스트 연구자 공모",
+     "line": "생명과학 연구자 특별 프로젝트 공모",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "Christopher Stubbs 합류",
+     "line": "물리학자가 Long-Term Benefit Trust 합류",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "공익 투자",
+     "line": "Anthropic Public Benefit Fund 에 주식 배정",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "싱가포르 사무소",
+     "line": "사무소 개설과 싱가포르 정부 MOU",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "모델",
+     "name": "Claude Haiku 5.5",
+     "line": "가장 빠르고 유능한 소형 모델",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "Cyber Verification Program 확대",
+     "line": "보안 전문가용 사이버 기능 확대",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "Claude Frontier Academy",
+     "line": "1억 달러로 엔지니어 1만 명 교육",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "고객 사례",
+     "name": "Barclays",
+     "line": "Barclays 가 Claude 도입 확대",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "모델",
+     "name": "Claude Sonnet 5.5",
+     "line": "Sonnet 5 보다 30% 이상 빠르고 저렴",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "모델",
+     "name": "Claude Opus 5.5",
+     "line": "에이전트 코딩 선두, 비용 40% 절감",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "Life Sciences Verification Program",
+     "line": "생명과학용 완화된 안전장치 제공",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "모델",
+     "name": "Claude Mythos 와 Fable 5.1",
+     "line": "코딩과 지식 작업 최상위 모델",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "Model Hardware Standard",
+     "line": "AI 가 물리 장치를 다루는 공통 규격",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "과학자 지원 확대",
+     "line": "과학자 1만 명에게 Claude 무료 제공",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "웰빙 평가 연구비",
+     "line": "AI 가 웰빙에 미치는 영향 연구비 500만 달러",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "회사",
+     "name": "Tino Cuéllar 영입",
+     "line": "첫 Chief Global Affairs Officer",
+     "url": "https://www.anthropic.com/news/announcements"
+    },
+    {
+     "cat": "연구와 정책",
+     "name": "Economic Futures 연구 의제",
+     "line": "Economic Futures Research Fund 의 연구 의제",
+     "url": "https://www.anthropic.com/news/announcements"
+    }
+   ]
   },
   {
    "key": "an.dywa.ng/ecc.html",
@@ -6822,107 +7111,7 @@
    "s": [],
    "thread": "",
    "all": []
-  },
-  {
-   "key": "danluu.com/ambitious",
-   "of": null,
-   "title": "우리가 만드는 소프트웨어에 더 큰 야심을 가져야 한다",
-   "group": "buzz",
-   "line": "더 큰 야심으로 소프트웨어 만들기",
-   "short": "더 큰 야심",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://danluu.com/ambitious/",
-   "co": "기타",
-   "date": "2026-10-25",
-   "pts": 0,
-   "hn": null,
-   "gn": "35950",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Dan Luu가 에이전트 시대에는 소프트웨어에 더 큰 야심을 가질 만하다고 썼어요.",
-    "정규식 엔진, ripgrep 포크, Rust 빌드 가속을 각각 한 자릿수 시간 안에 만들었다고 해요.",
-    "예전 비용 감각을 버리라는 주장이고, 모델이 좋아질수록 더 어려운 일을 맡게 된다고 해요."
-   ],
-   "thread": "AI 와 개발자의 일",
-   "all": []
-  },
-  {
-   "key": "arxiv.org/abs/2610.29162",
-   "of": null,
-   "title": "AI가 쓴 글은 왜 이해하기 어려울까?",
-   "group": "skip",
-   "line": "AI가 쓴 글은 왜 이해하기 어려울까 — 논문",
-   "short": "AI 글 난이도",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://arxiv.org/abs/2610.29162",
-   "co": "기타",
-   "date": "2026-10-25",
-   "pts": 0,
-   "hn": null,
-   "gn": "35947",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": []
-  },
-  {
-   "key": "apricitas.io/p/ai-and-the-fall-of-the-creative-class",
-   "of": null,
-   "title": "America has lost 200k of jobs in media, film and the arts. How much is AI?",
-   "group": "buzz",
-   "line": "AI 와 창작 직군의 몰락 — 미국 일자리 20만 개 감소",
-   "short": "창작 직군",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class",
-   "co": "기타",
-   "date": "2026-10-25",
-   "pts": 500,
-   "hn": "50226419",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Apricitas 가 AI 와 창작 산업 일자리 감소를 다룬 글이에요.",
-    "미국 미디어와 예술 일자리가 4년간 20만 개 넘게 줄었고, 최근 1년에만 약 5만 개예요.",
-    "AI 영향만 따로 떼어 증명하기는 어렵다고 글이 밝혀요."
-   ],
-   "thread": "",
-   "all": []
-  },
-  {
-   "key": "apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector",
-   "of": null,
-   "title": "No signs of AI payoff outside the tech sector",
-   "group": "buzz",
-   "line": "Apollo — 기술업계 밖 AI 성과 없음",
-   "short": "AI 투자 성과",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/no-signs-of-ai-payoff-outside-the-tech-sector",
-   "co": "기타",
-   "date": "2026-10-25",
-   "pts": 523,
-   "hn": "50224463",
-   "gn": "35937",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Apollo 수석 이코노미스트가 기술업계 밖에서는 AI 성과가 없다는 글을 냈어요.",
-    "1인당 매출과 이익률이 Mag 7 은 오르지만 S&P 493 은 제자리라고 해요.",
-    "일반 기업은 토큰 지출을 성장이 아닌 비용으로 보기 시작했다고 해요."
-   ],
-   "thread": "",
-   "all": []
   }
  ],
- "judged_at": 1796562760
+ "judged_at": 1796593541
 }
