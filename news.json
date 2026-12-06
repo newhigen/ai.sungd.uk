@@ -609,6 +609,32 @@
    "all": []
   },
   {
+   "key": "twitter.com/Steve_Yegge/status/2127977854944288923",
+   "of": null,
+   "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+   "group": "buzz",
+   "line": "Steve Yegge — 소프트웨어 공장 6번째",
+   "short": "Yegge 공장",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "co": "기타",
+   "date": "2026-12-03",
+   "pts": 0,
+   "hn": null,
+   "gn": "38300",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Gas Town을 만든 Steve Yegge가 소프트웨어 공장을 여섯 번째로 다시 만들었다고 써요.",
+    "22개였던 Claude Ultra tank를 11개로 줄였는데도 생산성은 더 높다고 해요.",
+    "에이전트가 늘수록 남는 병목은 사람의 주의력이라고 주장해요."
+   ],
+   "thread": "AI 와 개발자의 일",
+   "all": []
+  },
+  {
    "key": "openai.com/index/joint-statement-post-quantum-cryptography",
    "of": null,
    "title": "Joint statement on transition to post-quantum cryptography",
@@ -6898,5 +6924,5 @@
    "all": []
   }
  ],
- "judged_at": 1796529060
+ "judged_at": 1796562760
 }
