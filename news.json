@@ -45,6 +45,32 @@
    "all": []
   },
   {
+   "key": "potluria.com/blog/local-models-are-good-enough-now",
+   "of": null,
+   "title": "Local models are good enough now",
+   "group": "buzz",
+   "line": "로컬 모델은 이제 충분하다 — 24GB 카드 한 장",
+   "short": "로컬 모델 충분",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "co": "기타",
+   "date": "2026-12-06",
+   "pts": 535,
+   "hn": "50783316",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Claude 구독을 줄이고 Qwen3.8-27B 로컬 모델로 옮겼다는 글이에요.",
+    "Inkling 2 Mini 와 Qwen3.8-27B 는 24GB 그래픽카드와 200K 토큰 문맥에서 돌아가요.",
+    "병렬 세션은 어려워서 에이전트를 줄 세우는 스케줄러가 필요하다고 해요."
+   ],
+   "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
    "key": "oleksgorpynich.com/blog/claude-drone",
    "of": null,
    "title": "I gave Claude a $100 drone and some instructions",
@@ -7113,5 +7139,5 @@
    "all": []
   }
  ],
- "judged_at": 1796593541
+ "judged_at": 1796613365
 }
