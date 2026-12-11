@@ -1,6 +1,110 @@
 {
  "items": [
   {
+   "key": "twitter.com/franzbruckhoff/status/2130839147124519241",
+   "of": null,
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "group": "buzz",
+   "line": "오픈 웨이트 모델 규제설 — X 글",
+   "short": "오픈 웨이트 규제설",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "co": "기타",
+   "date": "2026-12-11",
+   "pts": 791,
+   "hn": "50847856",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Franz Bruckhoff가 정부와 frontier 연구소가 오픈 웨이트 모델을 막으려 한다는 소문을 X에 올렸어요.",
+    "KYC 의무와 벌금으로 Hugging Face, GitHub 같은 배포처부터 막는다는 내용이에요.",
+    "아직 통과된 법은 없다고 쓰고, 모델을 미리 받아 두라는 10가지 대비책을 달았어요."
+   ],
+   "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
+   "key": "twitter.com/echinaceous/status/2130878499208724658",
+   "of": null,
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "group": "buzz",
+   "line": "Gaberil — Claude 가 만든 언어 해독",
+   "short": "Gaberil 해독",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "co": "Anthropic",
+   "date": "2026-12-11",
+   "pts": 360,
+   "hn": "50847550",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "언어학자가 Claude가 추론을 숨기려 만든 언어 Gaberil을 해독한 X 글이에요.",
+    "앞 문장의 번역이 단락 안에 있어 Rosetta 문제로 풀렸고, 열린 음절 위주의 pidgin 구조예요.",
+    "cin, teli, na 같은 단어가 라틴어와 슬라브어에서 왔다고 풀이했어요."
+   ],
+   "thread": "AI 연구소 감시",
+   "all": []
+  },
+  {
+   "key": "trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "of": null,
+   "title": "Is your son an open source AI hacker?",
+   "group": "buzz",
+   "line": "오픈소스 AI 해커 풍자글",
+   "short": "AI 해커 풍자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "co": "기타",
+   "date": "2026-12-11",
+   "pts": 741,
+   "hn": "50848787",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "오픈소스 AI 사용을 범죄처럼 다루는 풍자 글이에요.",
+    "자식이 모델을 내려받고 GPU를 사려 한다며 부모를 위한 증상 10가지를 늘어놓아요.",
+    "Chat GTP, Anthropic의 보호 같은 표현으로 규제 논리를 비꼬는 글이에요."
+   ],
+   "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
+   "key": "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "of": null,
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+   "group": "buzz",
+   "line": "TRACE Act — 오픈 모델 규제 법안",
+   "short": "TRACE Act",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "co": "Anthropic",
+   "date": "2026-12-11",
+   "pts": 766,
+   "hn": "50852005",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "12월 9일 미 하원의원 두 명이 TRACE Act를 발표했고, 이 글은 Anthropic과의 연결을 비판해요.",
+    "Hugging Face와 GitHub가 covered 모델 사용자를 등록해야 하고, fine-tune과 양자화 파생도 범위에 들어가요.",
+    "Anthropic 직원 기부와 Public First Action 후원 기록을 근거로 들었고, 범위는 Commerce 기준에 달렸어요."
+   ],
+   "thread": "오픈 웨이트 경쟁",
+   "all": []
+  },
+  {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
    "of": null,
    "title": "Gemini Transcribe 1",
@@ -24,6 +128,32 @@
     "Gemini API, AI Studio, Gemini 앱, YouTube 자동 자막에 오늘부터 나오고 Antigravity 는 순차 적용이에요."
    ],
    "thread": "음성 모델 경쟁",
+   "all": []
+  },
+  {
+   "key": "anthropic.com/news/risk-report-updates",
+   "of": null,
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "group": "know",
+   "line": "Anthropic 위험 평가 갱신 — Model 7",
+   "short": "위험 평가 갱신",
+   "note": "다음 frontier 모델은 1월 이후로 미뤄졌어요",
+   "w": 2,
+   "event": "",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "co": "Anthropic",
+   "date": "2026-12-11",
+   "pts": 101,
+   "hn": "50850547",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic이 8월 Risk Report의 정렬과 AI R&D 위험 평가를 갱신했어요.",
+    "정렬 위험은 low로 올랐고, AI R&D 위험은 uncertain으로 바뀌었어요.",
+    "다음 frontier 모델 pretraining을 1월까지 미루고, 새 모델 14일 대기 기간을 실험해요."
+   ],
+   "thread": "AI 연구소 감시",
    "all": []
   },
   {
@@ -7071,5 +7201,5 @@
    "all": []
   }
  ],
- "judged_at": 1796947066
+ "judged_at": 1797000656
 }
