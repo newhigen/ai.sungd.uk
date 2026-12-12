@@ -62,6 +62,9 @@
   - 1줄 무엇인지(누가 무엇을 냈나, 무슨 글인가), 2줄 핵심 내용이나 숫자, 3줄 조건, 한계, 가격, 언제부터 같은 실용 정보.
   - **`body` 에 글자로 적힌 사실만 쓴다.** `body` 가 없으면 `desc`, `gn.desc` 로 쓰고, 그것도 없으면 `[]`. 평가와 수사(「놀랍게도」, 「~뿐만 아니라」)는 쓰지 않는다. 가운뎃점(·)도 쓰지 않는다.
   - 고유명사, 모델과 제품 이름, 업계에서 영어로 쓰는 용어(effort, benchmark 이름, agent)는 원문 그대로.
+- `b` — `s` 에서 굵게 보일 말 2~4개(한 줄에 최대 2개). `s` 가 비면 `[]`. 굵은 말만 훑어도 무슨 소식인지 남게 고른다.
+  - 고르는 것: 결과 숫자, 새로 되는 것, 쓸 수 있는 곳과 요금제, 걸리는 조건, 글의 핵심 주장. `line` 에 있는 제품 이름과 회사 이름, 「냈어요」 같은 흔한 동사는 고르지 않는다.
+  - `s` 의 글자를 띄어쓰기까지 그대로 자른다. 2~18자. 조사는 뗀다.
 - `thread` — 줄기 이름. 위 「주인」의 AI 업계 흐름에 드는 글만 단다. 비어 있어도 된다(대부분 비어 있다).
   - `news.json` 에 이미 있는 줄기면 **그 이름을 글자 그대로** 쓴다(「Decision model」, 「Open weight 경쟁」, 「Voice model 경쟁」, 「Always-on agent」, 「Agent 보안 사고」, 「AI lab 감시」, 「AI와 개발자의 일」).
   - 새 줄기는 같은 흐름의 글이 `news.json` 과 이번 후보를 합쳐 둘 이상일 때만 연다. 이름은 12자 안팎의 명사구, 그 분야에서 쓰는 말로. 은유로 지어내지 않는다.
@@ -75,7 +78,7 @@
 ```json
 [
   {"key": "openai.com/index/introducing-dots", "group": "know", "line": "dots — Always-on agent", "short": "dots", "note": "Pro, Business Premium 전용이라 Plus 는 아직이에요", "w": 3, "event": "OpenAI DevDay", "thread": "Always-on agent",
-   "s": ["OpenAI가 항상 켜져 있는 에이전트 dots를 선보였어요.", "GPT-6 Astra가 구동하고, 자기 클라우드 컴퓨터와 4,000개 넘는 앱 연동을 가져요.", "Pro, Business Premium, 일부 지역 Enterprise에 오늘부터 순차 공개돼요."]},
+   "s": ["OpenAI가 항상 켜져 있는 에이전트 dots를 선보였어요.", "GPT-6 Astra가 구동하고, 자기 클라우드 컴퓨터와 4,000개 넘는 앱 연동을 가져요.", "Pro, Business Premium, 일부 지역 Enterprise에 오늘부터 순차 공개돼요."], "b": ["항상 켜져 있는", "4,000개 넘는 앱 연동", "Pro, Business Premium"]},
   {"key": "openai.com/index/devday-2026-recap", "group": "event", "line": "OpenAI DevDay — 발표 25개", "short": "DevDay", "note": "", "w": 3, "all": [{"cat": "모델", "name": "GPT-6.1 Sol", "line": "Astra 에 가까운 성능을 5분의 1 가격에", "url": "https://openai.com/index/gpt-6-1-sol/"}, {"cat": "API", "name": "Decisions API", "line": "문장 대신 판단과 확률을 돌려주는 API", "url": "https://openai.com/index/devday-2026-recap/", "thread": "Decision model"}]},
   {"key": "openai.com/index/devday-2026-recap#1", "of": "openai.com/index/devday-2026-recap", "group": "try", "line": "Codex 어디서나 — 폰과 클라우드에서 Codex 돌리기", "short": "Codex 어디서나", "note": "Plus 에도 열렸어요", "w": 2, "url": "https://learn.chatgpt.com/docs/cloud"},
   {"key": "elevenlabs.io/blog/eleven-v4", "group": "know", "line": "Eleven v4 — 감정 표현이 풍부해진 음성 모델", "short": "Eleven v4", "note": "…", "w": 3, "demo": "https://elevenlabs.io/v4", "demo_as": "듣기"}
