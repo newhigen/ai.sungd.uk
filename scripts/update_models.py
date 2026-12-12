@@ -210,7 +210,7 @@ BLOCK = f'''<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 
 <div class="mh-hd"><span></span><span class="mh-tr mh-mo">{"".join(months)}<span class="mh-tdl" style="left:{br}%">오늘</span></span><span class="mh-nh"><span>지금 최신</span><span>나온 날</span><span>TB 4.1</span><span>내 도구</span></span></div>
 {"".join(rows)}
 </div>
-<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 Terminal-Bench 4.1 점수예요. 아래 차트는 같은 과제를 예전 채점으로 잰 4.0 이라 몇 점 달라요.<br>
+<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 아래 차트와 같은 Terminal-Bench 4.1 점수예요.<br>
 출시일 <a href="{URL}" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a> · 내 도구는 Claude Code, Antigravity 릴리스 노트와 Codex 모델 목록에 이름이 있는지로 봐요.</p>
 </div>
 <!--/MODELS-STATUS-->'''
