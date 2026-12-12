@@ -27,7 +27,7 @@ LINES = [
     ('Sonnet', r'^Claude Sonnet ([\d.]+)$'),
     ('Haiku', r'^Claude Haiku ([\d.]+)$'),
   ]),
-  ('OpenAI', '#168659', 'CX', 'Codex', 'GPT-', [
+  ('OpenAI', '#1c1e23', 'CX', 'Codex', 'GPT-', [
     ('Astra', r'^GPT-([\d.]+)(?: Astra)?$'),
     ('Sol', r'^GPT-([\d.]+) Sol$'),
     ('Terra', r'^GPT-([\d.]+) Terra$'),
