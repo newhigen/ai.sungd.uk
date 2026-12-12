@@ -517,7 +517,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     w.innerHTML = st.st === 'done' ? `<a class="fx" href="${esc(NB + st.href)}" target="_blank" rel="noopener">${I_FX}그림 설명 열기</a><span class="fh">만들어 뒀어요</span>`
       : st.st === 'run' ? `<span class="fx run">${I_FX}만드는 중</span><span class="fh">원문을 읽고 그리는 중, ${+st.sec || 0}초</span>`
       : st.st === 'off' ? `<button class="fx cp" type="button">${I_CP}설명 프롬프트 복사</button><span class="fh">Claude 앱에 붙여 넣으면 풀어 줘요</span>`
-      : `<button class="fx go" type="button">${I_FX}그림 설명 만들기</button><span class="fh">${st.st === 'err' ? '지난번엔 실패했어요: ' + esc(st.msg) : st.st === 'busy' ? '다른 글을 푸는 중이에요. 끝나면 다시 눌러 줘요' : '1~2분 걸려요'}</span>`;
+      : `<button class="fx go" type="button">${I_FX}그림 설명 만들기</button><span class="fh">${st.st === 'err' ? '지난번엔 실패했어요: ' + esc(st.msg) : st.st === 'bad' ? '만들지 못했어요: ' + esc(st.msg) : st.st === 'busy' ? '다른 글을 푸는 중이에요. 끝나면 다시 눌러 줘요' : '1~2분 걸려요'}</span>`;
   }
   // 줄을 닫거나 목록을 다시 그리면 w 가 화면에서 빠진다 — 그때는 묻기를 멈춘다
   function got(w, p) { p.then(r => r.json()).then(st => { if (!w.isConnected) return; show(w, st); if (st.st === 'run') setTimeout(() => { if (w.isConnected) poll(w) }, 3000) }).catch(() => { off = true; show(w, {st: 'off'}) }) }
