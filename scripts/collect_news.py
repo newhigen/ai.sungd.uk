@@ -9,6 +9,7 @@
   - 긱뉴스에만 있는 AI 글은 20점 이상
   - ElevenLabs 는 HN 점수가 안 나와 공식 블로그 글을 다 받는다(주인이 직접 고른 관심 회사).
     글 안 링크를 붙여 두면 판단이 그중 샘플 페이지를 demo 로 고른다
+  - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 공식 소식 창구가 없어 뉴스 검색에서 제목에 이름이 든 기사만, 한 번에 여섯까지
   - claude.dev 블로그(Anthropic 엔지니어의 Claude Code 사용 글)도 점수와 상관없이 다 받는다
 후보마다 본문을 r.jina.ai 로 받아 둔다 — 판단이 3줄 요약을 쓴다. openai.com 은 봇을 막고, github.com 은 jina 가 막혀 원 페이지를 푼다."""
 import re, json, os, time, subprocess, datetime, urllib.parse, html
@@ -160,6 +161,23 @@ for co, host, path, pat in MEDIA:
             desc=html.unescape(dd.group(1))[:300] if dd else '', links=links[:30],
             media=len(set(re.findall(r'[\w./:%-]+\.(?:mp4|webm|mov|mp3|wav|m4a)\b', y))))  # 글에 박힌 영상과 소리 수
 
+# ── AI 비서 서비스: 빙 뉴스 검색(원문 주소를 바로 준다). 이름이 흔한 낱말이라 제목에 AI 도 있어야 받는다 ──
+SVC = [('피클', r'피클|\bPickle\b'), ('Instinct', r'\bInstinct\b|인스팅트'), ('뮤즈', r'뮤즈|\bMuse\b'), ('버드', r'버드')]
+svc = {}
+for q, mkt in [('피클 AI 에이전트', 'ko-KR'), ('Instinct AI assistant Noah Shinn', 'en-US')]:
+    x = fetch('https://www.bing.com/news/search?' + urllib.parse.urlencode({'q': q, 'format': 'rss', 'mkt': mkt, 'qft': 'sortbydate="1"'}))
+    for it in re.findall(r'<item>(.*?)</item>', x, re.S):
+        g = lambda p: html.unescape((re.search(p, it, re.S) or [None, ''])[1]).strip()
+        try: ts = int(parsedate_to_datetime(g(r'<pubDate>(.*?)</pubDate>')).timestamp())
+        except Exception: continue
+        title, link = g(r'<title>(.*?)</title>'), g(r'<link>(.*?)</link>')
+        url = urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get('url', [link])[0]
+        co = next((n for n, p in SVC if re.search(p, title, re.I)), None)
+        if ts < T0 or not co or not re.search(r'AI|에이전트|비서', title) or 'msn.com' in url: continue  # msn 은 본문이 안 온다
+        # 국내 기사는 기사 번호가 ? 뒤에 있어 주소를 통째로 key 로 쓴다
+        svc[re.sub(r'^https?://(www\.|m\.)?', '', url)] = dict(url=url, title=title, co=co, official=False, date=kst(ts), src='svc', desc=g(r'<description>(.*?)</description>')[:300])
+for k, v in sorted(((k, v) for k, v in svc.items() if k not in judged), key=lambda x: x[1]['date'], reverse=True)[:6]: add(k, **v)
+
 # ── 긱뉴스: 한국어 제목과 요약을 붙이고, 긱뉴스에만 있는 글도 줍는다 ──
 R = (r"<a href='([^']+)' rel='nofollow' id='tr\d+' class='topic-title-link'><h2 class='topic-title-heading'>(.*?)</h2>"
      r".*?<a href='topic\?id=(\d+)' class='c99 breakall'>(.*?)</a>.*?<span id='tp\d+'>(\d+)</span> points.*?data-date=\"([\d-]+)\"")
@@ -192,10 +210,13 @@ new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
 big = any(c['official'] or c['pts'] >= 1000 for c in new)
 if new and not big and NOW - state.get('judged_at', 0) < 3 * 3600:
     print(f'소식 후보 {len(new)}개 — 3시간 안에 판단했으니 다음에'); new = []
+# 비서 서비스 기사만 있으면 하루에 한 번 — 다른 소식을 판단할 때 얹혀 간다
+if new and all(c['src'] == 'svc' for c in new) and NOW - state.get('judged_at', 0) < 24 * 3600:
+    print(f'비서 서비스 기사 {len(new)}개뿐 — 다른 소식과 같이'); new = []
 for c in new:  # 본문은 이번에 판단할 후보만 받는다
     c['bundle'] = bool(c['official'] and BUNDLE.search(c['title'] + ' ' + c.get('desc', '')))
     if 'ycombinator.com' in c['url']: continue  # HN 글 자체(Ask HN 등)는 본문이 없다
-    c['body'] = body(c['url'])[:60000 if c['bundle'] else 12000]  # 묶음은 받을 때마다 길이가 달라 넉넉히
+    c['body'] = body(c['url'])[:60000 if c['bundle'] else 5000 if c['src'] == 'svc' else 12000]  # 묶음은 받을 때마다 길이가 달라 넉넉히
 json.dump(new, open('news_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 gh = os.environ.get('GITHUB_OUTPUT')
 if gh: open(gh, 'a').write(f'news_has_new={"true" if new else "false"}\n')
