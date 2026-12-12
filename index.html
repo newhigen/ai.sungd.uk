@@ -141,7 +141,7 @@ html:not(.own) .ptabs{display:none}
 /* ── 소식 ── 주인에게만. 날짜, 점수, 흐름 선, 이름과 설명, 흐름 배지, 핵심 한 줄 */
 #news{--soft:#8a8f98;--fill:#f5f6f8;--acc2:#1e4fd8;--tint:#eff3ff;--good:#1e7a48;--h:24px;font-size:13px;line-height:1.5;word-break:keep-all}
 #news button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}#news ul{list-style:none}
-#news .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:8px}
+#news .top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:8px}
 #news h1{font-size:20px;line-height:32px;font-weight:700;letter-spacing:-.01em;margin-right:4px}
 #news .sg{display:flex;gap:3px;background:var(--fill);padding:3px;border-radius:9px}
 #news .sg button{padding:3px 10px;border-radius:7px;line-height:20px;color:var(--sub);white-space:nowrap}#news .sg button.on{background:#fff;color:var(--ink);font-weight:600}
@@ -161,8 +161,8 @@ html:not(.own) .ptabs{display:none}
 #news .fl.f::before{top:calc(var(--g) + var(--h) / 2)}#news .fl.e::before{bottom:auto;height:calc(var(--g) + var(--h) / 2)}#news .fl.f.e::before{display:none}
 #news .fl i{position:absolute;left:50%;top:calc(var(--g) + var(--h) / 2);width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);background:#fff;border:2px solid var(--c)}#news .fl i.k{background:var(--c)}
 #news .m{position:relative;min-width:0;padding:var(--g) 0 0 18px}
-/* 지난번에 본 뒤 들어온 글 */
-#news .un .m::before{content:"";position:absolute;left:6px;top:calc(var(--g) + var(--h) / 2);width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--acc)}#news .uc{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--acc2);line-height:20px}#news .uc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+/* 「모두 봤어요」를 누른 뒤 들어온 글 */
+#news .un .m::before{content:"";position:absolute;left:6px;top:calc(var(--g) + var(--h) / 2);width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--acc)}#news .uc{display:flex;align-items:baseline;gap:6px;font-weight:600;color:var(--acc2);line-height:20px}#news .uc::before{content:"";align-self:center;width:6px;height:6px;border-radius:50%;background:var(--acc)}
 #news .m>a{color:inherit;text-decoration:none;display:flex;gap:10px;width:100%;align-items:baseline;white-space:nowrap;border-radius:5px}#news .m>a:hover b{color:var(--acc2)}
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:#3a3d44}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
 #news .t b:only-child{margin-right:0}
@@ -407,7 +407,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
   const HUE = {'Always-on agent': '#2453c9', 'Open weight 경쟁': '#0a7ea4', 'AI lab 감시': '#a85a0c', 'Voice model 경쟁': '#b0315f', 'AI와 개발자의 일': '#6d3fd1', 'Decision model': '#7b6a00', 'Agent 보안 사고': '#5f646d'};
   const col = t => `--c:${HUE[t] || '#1c1e23'}`;
-  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf, base = Infinity;
+  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf, base = Infinity, asof = 0;
 
   function draw() {
     const time = ord === 'time', x = I.filter(i => sel ? i.thread === sel : T - i.n < span)
@@ -427,7 +427,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       return `<div class="nr ${i.group}${nw ? ' nw' : ''}${i.at > base ? ' un' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
     const fresh = x.filter(i => i.at > base).length;
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
-    box.innerHTML = `<div class="top"><h1>${sel ? esc(sel) : '소식'}</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${sel ? `<button type="button" class="all" data-t="${esc(sel)}">전체 소식으로</button>` : seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${fresh ? `<span class="uc" title="지난번에 본 뒤 들어온 글">새 글 ${fresh}개</span>` : ''}</div>
+    box.innerHTML = `<div class="top"><h1>${sel ? esc(sel) : '소식'}</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${sel ? `<button type="button" class="all" data-t="${esc(sel)}">전체 소식으로</button>` : seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${fresh ? `<span class="uc" title="「모두 봤어요」를 누른 뒤 들어온 글">새 글 ${fresh}개</span><button type="button" class="all" data-seen>모두 봤어요</button>` : ''}</div>
       <div class="ths">${(sel ? ALL : L).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" class="${t === sel ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>
       <p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`;
     const w = $('#news .fxw'); if (w) poll(w);
@@ -461,17 +461,16 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   box.addEventListener('focusin', e => { if (MOUSE.matches && e.target.matches('.m>a:focus-visible')) pop(e.target.parentNode, e.target.getBoundingClientRect().left + 200) });
   box.addEventListener('focusout', e => { const m = e.target.closest('.m'); if (hc && m && m.contains(hc) && !m.contains(e.relatedTarget) && !m.matches(':hover')) hide() });
 
-  /* 지난번에 어디까지 봤나 — 기기가 달라도 이어지게 seen.sungd.uk(seen/worker.js)에 숫자 하나로 둔다.
-     같은 기기에서 30분 안에 다시 열면 같은 방문으로 쳐서 표시를 남긴다. 서버가 안 닿으면 표시만 빠진다 */
-  function seen(at) {
-    let v = null; try { v = JSON.parse(localStorage.getItem('seen')) } catch (e) {}
-    const again = v && Date.now() - v.t < 18e5;
-    if (again) { base = v.base; draw() }
-    fetch('https://seen.sungd.uk/', {method: 'POST', credentials: 'include', body: String(at)}).then(r => r.ok ? r.text() : 0).then(last => {
-      if (again || !+last) return;
-      base = +last; localStorage.setItem('seen', JSON.stringify({t: Date.now(), base})); draw();
-    }).catch(() => {});
+  /* 어디까지 봤나 — 「모두 봤어요」를 누른 때의 judged_at. 기기가 달라도 이어지게 seen.sungd.uk(seen/worker.js)에 숫자 하나로 둔다.
+     1을 보내면 안 바꾸고 읽기만 한다. 서버 값이 퍼지는 데 1분쯤 걸려서 이 기기에서 누른 것도 기억해 둔다 */
+  const seen = at => fetch('https://seen.sungd.uk/', {method: 'POST', credentials: 'include', body: String(at)}).then(r => r.ok ? r.text() : 0);
+  function unread() {
+    seen(1).then(last => { if (+last) { base = Math.max(+last, +localStorage.getItem('seenAt') || 0); draw() } }).catch(() => {});
   }
+  box.addEventListener('click', e => {
+    if (!e.target.closest('[data-seen]')) return;
+    base = asof; localStorage.setItem('seenAt', asof); draw(); seen(asof).catch(() => {});
+  });
 
   window.loadNews = () => {
     if (I) return; I = [];
@@ -480,7 +479,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       v.forEach(i => { if (i.of) (SUB[i.of] = SUB[i.of] || []).push(i) });
       I = v.filter(i => !i.of); I.forEach(i => { if (i.thread) (TH[i.thread] = TH[i.thread] || []).push(i) });
       const last = t => Math.max(...TH[t].map(i => i.n)); ALL = Object.keys(TH).sort((a, b) => last(b) - last(a) || TH[b].length - TH[a].length);
-      draw(); seen(d.judged_at);
+      asof = d.judged_at; draw(); unread();
     }).catch(() => { I = null; box.innerHTML = '<p>소식을 못 불러왔어요. 새로 고침해 주세요.</p>' });
   };
   if (box.classList.contains('on')) loadNews();
