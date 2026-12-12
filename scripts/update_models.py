@@ -55,7 +55,7 @@ TOOL_SRC = {
   'CX': 'https://raw.githubusercontent.com/openai/codex/main/codex-rs/models-manager/models.json',
   'AG': 'https://github.com/google-antigravity/antigravity-cli/releases.atom',
 }
-OPEN = {'Z.ai GLM', 'Qwen', 'DeepSeek', 'Kimi'}
+TASKS = 66   # 4.1 의 과제 수. 페이지에는 전체 비용이 있어 과제 하나의 비용으로 나눈다
 
 
 def get(url):
@@ -78,7 +78,7 @@ def fetch():
     rel = {}
     for m in re.finditer(r'"name":"([^"(]+?)"[^{}]{0,300}?"releaseDate":"(\d{4}-\d\d-\d\d)"', big):
         rel.setdefault(m.group(1).strip(), m.group(2))
-    tb = {}
+    tb, cost, opened = {}, {}, []
     i = big.find('"initialModels":')
     if i >= 0:
         arr, _ = json.JSONDecoder().raw_decode(big[i + len('"initialModels":'):])
@@ -87,21 +87,34 @@ def fetch():
             if isinstance(v, (int, float)):
                 base = re.sub(r'\s*\(.*\)$', '', m['name']).strip()
                 tb[base] = max(tb.get(base, 0), round(v * 100, 1))
-    return rel, tb
+                c = m.get('evalCost'); c = c.get('total') if isinstance(c, dict) else c
+                if isinstance(c, (int, float)): cost[base] = round(c / TASKS, 2)
+                if m.get('isOpenWeights'): opened.append((base, m['releaseDate']))
+    return rel, tb, cost, opened
+
+
+def best_open(tb, cost, opened):
+    """차트에 한 줄로 잇는 오픈 웨이트 — 그보다 싼 것들보다 점수가 높은 모델만, 싼 순서로"""
+    out = []
+    for n, d in sorted((x for x in opened if cost.get(x[0], 0) >= .1 and tb[x[0]] >= 20), key=lambda x: cost[x[0]]):
+        if not out or tb[n] > out[-1][2]: out.append([re.sub(r' \d{4}$', '', n), d, tb[n], cost[n]])   # 이름 끝의 날짜(1017)는 뗀다
+    return out
 
 
 store = json.load(open(STORE, encoding='utf-8')) if os.path.exists(STORE) else {'release': {}}
 store.pop('tb4', None)      # 4.0 점수와 섞지 않는다
 store.setdefault('tb41', {})
 try:
-    rel, tb = fetch()
+    rel, tb, cost, opened = fetch()
     if len(rel) < 50: raise ValueError(f'출시일이 {len(rel)}개뿐 — 페이지 구조가 바뀐 듯')
     store['release'].update(rel)
     for k, v in tb.items(): store['tb41'][k] = v
+    if tb: store.update(cost41=cost, opened=[n for n, _ in opened], open41=best_open(tb, cost, opened))
     if not tb: print('::warning::Artificial Analysis 에서 점수를 하나도 못 읽었다 — 항목 이름이 바뀐 듯')
 except Exception as e:
     print(f'::warning::Artificial Analysis 를 못 읽어 지금 models.json 으로 그린다 — {e}')
 REL, TB = store['release'], store['tb41']
+COST, OPENED, LINE = store.get('cost41', {}), store.get('opened', []), store.get('open41', [])
 
 s = open(INDEX, encoding='utf-8').read()
 NOTES = {}
@@ -156,15 +169,19 @@ for co, col, tk, tool, head, lines in LINES:
         d, sh, nm = pts[-1]
         recent += [(co, n) for dd, _, n in pts if (TODAY - dd).days <= RECENT]
         sc = max((TB[n] for n in same.get(sh, [nm]) if n in TB), default=None)   # 표기가 같은 이름 중 최고 점수
-        state = 'open' if ln in OPEN else ''
+        names = same.get(sh, [nm])
+        # 가중치가 실제로 공개됐나는 Artificial Analysis 표시를 따른다. line 은 차트의 오픈 웨이트 선에 든 것
+        state = 'line' if any(x[0] in names for x in LINE) else 'open' if any(n in OPENED for n in names) else ''
         if tk:
             latest.append((nm, d))
             if nm in SEEN.get(tk, []) or in_notes(tk, nm, head):
                 SEEN[tk] = sorted({*SEEN.get(tk, []), nm})
                 state = 'ok'
             else: state = 'no'; missing.append((nm, tool))
-        rows.append({'ln': ln, 'nm': nm.replace('Claude ', ''), 'd': d.isoformat(), 'sc': sc, 'tool': state,
-                     'dots': [[dd.isoformat(), s_, n] for dd, s_, n in pts]})
+        row = {'ln': ln, 'nm': nm.replace('Claude ', ''), 'd': d.isoformat(), 'sc': sc, 'tool': state,
+               'dots': [[dd.isoformat(), s_, n] for dd, s_, n in pts]}
+        if not tk: row['c'] = next((COST[n] for n in names if n in COST and TB.get(n) == sc), None)
+        rows.append(row)
     out_groups.append({'co': co, 'tool': tool, 'c': col, 'rows': rows})
 
 # 실행 기록에 남기는 한 줄 — 지난 2주에 주력 모델을 바꾼 회사, 아직 내 도구에 없는 최신 모델
@@ -183,7 +200,7 @@ elif fresh_missing:
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 data = ',\n'.join('{' + f'"co":{J(g["co"])},"tool":{J(g["tool"])},"c":{J(g["c"])},"rows":[\n' + ',\n'.join(map(J, g['rows'])) + ']}' for g in out_groups)
 BLOCK = f'''<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 쓴다. 손으로 고치지 말 것 -->
-<script type="application/json" id="mstat">{{"asof":"{TODAY.isoformat()}","groups":[
+<script type="application/json" id="mstat">{{"asof":"{TODAY.isoformat()}","open":{J(LINE)},"groups":[
 {data}]}}</script>
 <!--/MODELS-STATUS-->'''
 
