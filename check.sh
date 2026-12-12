@@ -4,8 +4,8 @@
 #   ./check.sh
 #
 # 1) index.html 의 인라인 <script> 전부 문법 검사 — 하나라도 깨지면 탭이 안 뜬다
-# 2) 구간 표식 — 갱신 스크립트와 큐레이션이 경계로 쓰는 줄이 하나씩 있는지 (CLAUDE.md 「경고」)
-# 3) JSON — news.json, models.json, index.html 안의 docsmap
+# 2) 구간 표식 — 갱신 스크립트가 경계로 쓰는 줄이 하나씩 있는지 (CLAUDE.md 「경고」)
+# 3) JSON — news.json, models.json
 # 4) scripts/*.py — 문법, 그리고 ruff 가 있으면 정의 안 된 이름
 set -uo pipefail
 cd "$(dirname "$0")"
@@ -38,9 +38,7 @@ if broken or not blocks:
 else:
     print(f'✓ 인라인 스크립트 ({len(blocks)}개)')
 
-marks = ['<!--CC-DATA-->', '<!--CX-DATA-->', '<!--AG-DATA-->',
-         '<!--NEWS-->', '<!--/NEWS-->', '<!--MODELS-STATUS-->', '<!--/MODELS-STATUS-->',
-         '<div id="data"', '<div class="tab on" id="new">']
+marks = ['<!--NEWS-->', '<!--/NEWS-->', '<!--MODELS-STATUS-->', '<!--/MODELS-STATUS-->']
 off = [(m, src.count(m)) for m in marks if src.count(m) != 1]
 if off:
     bad = 1
@@ -53,17 +51,12 @@ jbad = []
 for name in ('news.json', 'models.json'):
     try: json.load(open(name, encoding='utf-8'))
     except Exception as e: jbad.append(f'{name}: {e}')
-m = re.search(r'<script type="application/json" id="docsmap">(.*?)</script>', src, flags=re.S)
-if not m: jbad.append('index.html 에 docsmap 이 없다')
-else:
-    try: json.loads(m.group(1))
-    except Exception as e: jbad.append(f'docsmap: {e}')
 if jbad:
     bad = 1
     print('✗ JSON')
     for line in jbad: print('   ' + line)
 else:
-    print('✓ JSON (news.json, models.json, docsmap)')
+    print('✓ JSON (news.json, models.json)')
 sys.exit(bad)
 PY
 

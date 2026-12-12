@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""모델 현황 — 「모델」 탭 맨 위 <!--MODELS-STATUS--> 구간을 다시 그린다. 토큰 0.
+"""모델 현황 — 「모델」 탭 차트 아래 <!--MODELS-STATUS--> 구간을 다시 그린다. 토큰 0.
 
 1. Artificial Analysis 의 Terminal-Bench 4.1 페이지 HTML 에서 모델 출시일(releaseDate)과
    처음 보이는 30개 모델의 점수를 읽어 models.json 에 쌓는다. 못 받으면 지금 models.json 으로 그린다.
 2. 회사 → 라인(Opus, Sol, Flash…)으로 묶어 지난 6개월 출시를 타임라인에 찍고, 지금 최신, 나온 날,
-   TB 4.1 점수, 내 도구(CC/CX/AG 릴리스 노트나 Codex 모델 목록에 이름이 있나)를 붙인다.
-3. 30일 안에 나온 세 회사 최신 모델이 아래 차트(MD)에 없으면 차트 기준일에 data-new 를 달아 「갱신할 때」를 알린다.
+   TB 4.1 점수, 내 도구(Claude Code, Antigravity 릴리스 노트나 Codex 모델 목록에 이름이 있나)를 붙인다.
+3. 30일 안에 나온 세 회사 최신 모델이 위 차트(MD)에 없으면 차트 기준일에 data-new 를 달아 「갱신할 때」를 알린다.
 
 라인 규칙(LINES)에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 받는다 — 보이면 LINES 에 넣을 것.
 """
@@ -19,7 +19,7 @@ TODAY = dt.datetime.now(KST).date()
 FROM, TO = TODAY - dt.timedelta(days=185), TODAY + dt.timedelta(days=7)
 RECENT, NEWNAME = 14, 30
 
-# (회사, 색, 노트 구간, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
+# (회사, 색, 목록 이름, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
 LINES = [
   ('Anthropic', '#d97757', 'CC', 'Claude Code', 'Claude ', [
     ('Fable', r'^Claude (?:Fable ([\d.]+)|(Mythos [\d.]+))$'),
@@ -49,8 +49,7 @@ LINES = [
     ('Meta Muse', r'^Muse (Spark [\d.]+|Wonder(?= Full$))'),
   ]),
 ]
-# 「내 도구에 들어왔나」를 매번 바로 보는 곳. index.html 의 노트는 주 1회만 채워지고,
-# Codex 는 노트에 안 적고 모델 목록에만 넣기도 한다(GPT-6.2 가 그랬다)
+# 「내 도구에 들어왔나」를 매번 바로 보는 곳. Codex 는 릴리스 노트에 안 적고 모델 목록에만 넣기도 한다(GPT-6.2 가 그랬다)
 TOOL_SRC = {
   'CC': 'https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md',
   'CX': 'https://raw.githubusercontent.com/openai/codex/main/codex-rs/models-manager/models.json',
@@ -105,10 +104,12 @@ except Exception as e:
 REL, TB = store['release'], store['tb41']
 
 s = open(INDEX, encoding='utf-8').read()
-NOTES = {t: s[s.index(f'<!--{t}-DATA-->'):s.index(f'<!--/{t}-DATA-->')] for t in ['CC', 'CX', 'AG']}
-for t in NOTES:
-    try: NOTES[t] += '<' + tool_text(t)
-    except Exception as e: print(f'::warning::{t} 목록을 못 읽어 노트와 지난 기록만 본다 — {e}')
+NOTES = {}
+for t in TOOL_SRC:
+    try: NOTES[t] = tool_text(t)
+    except Exception as e:
+        NOTES[t] = ''
+        print(f'::warning::{t} 목록을 못 읽어 지난 기록만 본다 — {e}')
 SEEN = store.setdefault('tool', {})   # 한 번 들어온 모델은 남긴다 — 목록을 못 읽은 날 「아직」으로 돌아가지 않게
 
 
@@ -205,12 +206,11 @@ bl, br = pct(TODAY - dt.timedelta(days=RECENT)), pct(TODAY)
 BLOCK = f'''<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 그린다. 손으로 고치지 말 것 -->
 <div class="mh">
 <p class="lead"><b>모델 현황</b> <span class="masof">{TODAY.isoformat()} 기준</span></p>
-<p class="mh-sum">{E(lead)}</p>
 <div class="mh-g" style="--bl:{bl / 100:.4f};--bw:{(br - bl) / 100:.4f}">
 <div class="mh-hd"><span></span><span class="mh-tr mh-mo">{"".join(months)}<span class="mh-tdl" style="left:{br}%">오늘</span></span><span class="mh-nh"><span>지금 최신</span><span>나온 날</span><span>TB 4.1</span><span>내 도구</span></span></div>
 {"".join(rows)}
 </div>
-<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 아래 차트와 같은 Terminal-Bench 4.1 점수예요.<br>
+<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 위 차트와 같은 Terminal-Bench 4.1 점수예요.<br>
 출시일 <a href="{URL}" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a> · 내 도구는 Claude Code, Antigravity 릴리스 노트와 Codex 모델 목록에 이름이 있는지로 봐요.</p>
 </div>
 <!--/MODELS-STATUS-->'''

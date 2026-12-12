@@ -1,16 +1,11 @@
-name: Changelog watch (weekly curation, hourly news)
+name: Hourly update (models, news)
 
-# 패치노트 수집과 큐레이션(새로 나온 것, 용도별)은 주 1회, 월요일 02~05시 KST 에 도는 매시 실행이 맡는다.
-# 수집 스크립트가 추적 중인 최신보다 새로운 버전을 모두 잡아, 한 주 밀린 버전이 한 번에 큐레이션된다.
-# 창 안에서 여러 번 돌아도 첫 실행이 버전을 꽂고 나면 뒤 실행은 새 기능이 없어 Claude 를 부르지 않는다.
-# 모델 현황(토큰 0)과 소식(주인 탭)은 매시 그대로 돈다.
-# (2026-08-13 까지 하루 한 번 05:20 KST, 2026-10-29 까지 매시, 2026-11-16 까지 월 05:20 KST 따로 예약.
-#  11/16 에 그 예약이 GitHub 지연으로 09:00 KST 에 돌아 번역과 큐레이션 38분이 Pro 5시간 한도를 다 썼다.
-#  늦게 밀린 실행이 낮에 한도를 쓰지 않게, 시각을 실행 안에서 확인한다.)
+# 모델 현황(토큰 0)과 소식(주인 탭)을 매시 돌린다. 소식은 새 글이 문턱을 넘었을 때만 Claude 를 부른다.
+# (2026-12-12 까지는 패치노트 수집과 큐레이션도 주 1회 돌았다. 「새로 나온 것」을 없애며 걷어 냈다.)
 on:
   schedule:
-    - cron: "5 * * * *"     # 매시 5분 — 모델 현황, 소식. 월 02~05시 KST 실행은 주간 단계까지. GitHub cron 은 정시에 몰려 밀리므로 5분 비켜 놓는다
-  workflow_dispatch:          # 수동 실행 버튼 — 주간 단계까지 다 돈다
+    - cron: "5 * * * *"     # 매시 5분 — GitHub cron 은 정시에 몰려 밀리므로 5분 비켜 놓는다
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -24,70 +19,13 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      # 주간 단계는 월 02:00~05:59 KST(일 17:00~20:59 UTC)에 실제로 돈 실행만 맡는다.
-      # 예약 시각이 아니라 도는 시각을 본다 — GitHub 은 예약을 몇 시간씩 늦게 돌리기도 한다.
-      - name: Weekly window
-        id: win
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%u)" = 7 ] && [ "$(date -u +%H)" -ge 17 ] && [ "$(date -u +%H)" -le 20 ]; }; then
-            echo "weekly=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "weekly=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      # ── 1단계(a): Claude Code 버전 목록 (토큰 0, 순수 스크립트) ──
-      - name: Update Claude Code version list
-        id: update
-        if: steps.win.outputs.weekly == 'true'
-        run: python scripts/update_changelog.py
-
-      - name: Commit CC version list
-        if: steps.update.outputs.changed == 'true'
-        run: |
-          git config user.name "ai-pick-bot"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git commit -m "chore: ${{ steps.update.outputs.added_versions }} 자동 추가"
-          git push
-
-      # ── 1단계(b): Codex 버전 목록 (토큰 0, openai/codex GitHub releases) ──
-      - name: Update Codex version list
-        id: codex
-        if: steps.win.outputs.weekly == 'true'
-        run: python scripts/update_codex.py
-
-      - name: Commit Codex version list
-        if: steps.codex.outputs.cx_changed == 'true'
-        run: |
-          git config user.name "ai-pick-bot"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git commit -m "chore(codex): ${{ steps.codex.outputs.cx_added_versions }} 자동 추가"
-          git push
-
-      # ── 1단계(c): Antigravity CLI 버전 목록 (토큰 0, google-antigravity/antigravity-cli GitHub releases) ──
-      - name: Update Antigravity version list
-        id: agy
-        if: steps.win.outputs.weekly == 'true'
-        run: python scripts/update_agy.py
-
-      - name: Commit Antigravity version list
-        if: steps.agy.outputs.ag_changed == 'true'
-        run: |
-          git config user.name "ai-pick-bot"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git commit -m "chore(agy): ${{ steps.agy.outputs.ag_added_versions }} 자동 추가"
-          git push
-
-      # ── 1단계(d): 모델 현황 (토큰 0, Artificial Analysis 출시일 + 위 세 노트) ──
-      # 버전 목록 뒤에 돌아야 「내 도구에 들어왔나」가 방금 꽂힌 노트까지 본다.
+      # ── 모델 현황 (토큰 0, Artificial Analysis 출시일 + 세 도구의 노트와 모델 목록) ──
       # 날짜가 바뀌면(「3일 전」, 지난 2주 띠) 하루 한 번은 바뀐다.
       - name: Update model status
         id: models
@@ -102,11 +40,6 @@ jobs:
           git commit -m "chore(models): 모델 현황 갱신"
           git push
 
-      # ── blog/news 수집 — 화면엔 안 올리고 철회·중단 감지에만 쓴다 ──
-      - name: Detect new blog/news posts
-        id: blog
-        run: python scripts/collect_blog.py || echo '[]' > new_blog.json
-
       # ── 소식: 나에게 맞춘 AI 회사 소식 (주인에게만 보이는 탭) ──
       # 수집은 토큰 0. 새로 문턱을 넘은 글이 있을 때만 claude -p 가 JSON 으로 가르고,
       # index.html 은 render_news.py 가 그린다 — 판단이 페이지를 직접 고치지 않는다.
@@ -114,20 +47,8 @@ jobs:
         id: news
         run: python scripts/collect_news.py || echo "news_has_new=false" >> "$GITHUB_OUTPUT"
 
-      # ── 큐레이션 실행 조건: CC·Codex·Antigravity 중 하나라도 새 feature ──
-      # 새 feature 가 있을 때만 큐레이션한다.
-      # 블로그는 화면에 안 올리므로 게이트에서 뺐다 — 블로그 화면을 없앤 뒤로
-      # index.html 에 아는 주소가 없어 매일 "새 글 12개" 가 잡히고, 그대로 두면
-      # 할 일이 없는 날에도 큐레이션이 매일 돌아 구독 사용량만 먹는다.
-      # 철회·중단 감지는 feature 가 있는 날 new_blog.json 을 같이 읽어 처리한다.
-      - name: Decide curation
-        id: gate
-        run: echo "go=${{ steps.update.outputs.has_features == 'true' || steps.codex.outputs.cx_has_features == 'true' || steps.agy.outputs.ag_has_features == 'true' }}" >> "$GITHUB_OUTPUT"
-
-      # ── stage-2: 헤드리스 claude -p 가 워킹트리 index.html을 직접 Edit (새로 나온 것·용도별) ──
-      # (구 claude-code-action@v1 은 PR/브랜치 모드라 워킹트리를 안 고쳐 매번 noop → 헤드리스로 교체)
       - name: Install Claude Code CLI
-        if: steps.gate.outputs.go == 'true' || steps.news.outputs.news_has_new == 'true'
+        if: steps.news.outputs.news_has_new == 'true'
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Judge news (headless)
@@ -153,55 +74,4 @@ jobs:
             git add index.html news.json
             git commit -m "chore(news): 소식 갱신 (Claude)"
             git push
-          fi
-
-      # ── 패치노트 기능(feature) 한국어화 — 전용 스텝(번들 curate가 버전 번역을 자주 누락해 분리) ──
-      - name: Translate feature notes (headless)
-        if: steps.gate.outputs.go == 'true'
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: |
-          claude -p "$(cat scripts/translate_features.md)" \
-            --model claude-sonnet-4-6 \
-            --max-turns 60 \
-            --permission-mode acceptEdits \
-            --allowedTools "Read,Edit,Glob,Grep" \
-            --output-format json \
-          || echo "::warning::feature translation step returned non-zero"
-
-      - name: Curate (headless claude -p)
-        if: steps.gate.outputs.go == 'true'
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-        run: |
-          claude -p "$(cat scripts/curate_prompt.md)" \
-            --model claude-sonnet-4-6 \
-            --max-turns 80 \
-            --permission-mode acceptEdits \
-            --allowedTools "Read,Edit,Glob,Grep" \
-            --output-format json \
-          || echo "::warning::curation step returned non-zero — JS verify/commit steps will gate the result"
-
-      - name: Verify JS integrity (revert if broken)
-        if: steps.gate.outputs.go == 'true'
-        run: |
-          node -e "const fs=require('fs');const s=fs.readFileSync('index.html','utf8');const i=s.lastIndexOf('<script>'),j=s.lastIndexOf('</script>');fs.writeFileSync('/tmp/c.js',s.slice(i+8,j))"
-          if ! node --check /tmp/c.js; then echo '::error::JS broken by curation — reverting index.html'; git checkout index.html; fi
-
-      # ── 링크 점검 (경고만) — 이 사이트는 값의 대부분이 링크다 ──
-      - name: Check links
-        if: steps.gate.outputs.go == 'true'
-        run: python3 scripts/check_links.py || echo "::warning::링크 점검에 걸린 게 있다 — 화면은 그대로 나가지만 확인할 것"
-
-      - name: Commit curation changes
-        if: steps.gate.outputs.go == 'true'
-        run: |
-          git config user.name "ai-pick-bot"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet index.html; then
-            git add index.html
-            git commit -m "chore: 큐레이션 갱신 — 새로 나온 것·용도별 (Claude)"
-            git push
-          else
-            echo "큐레이션 변경 없음"
           fi

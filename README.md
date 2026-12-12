@@ -2,7 +2,7 @@
 
 # ai.sungd.uk
 
-Claude Code, Codex 릴리스에서 오늘 써 볼 것을 골라 주는 큐레이션
+Claude Code, Codex, Antigravity 에서 쓰는 모델의 점수와 비용, 새로 나온 모델을 한 화면에 보여 주는 사이트
 
 [**ai.sungd.uk**](https://ai.sungd.uk/)
 
