@@ -72,10 +72,10 @@
    "demo_as": "듣기",
    "s": [
     "앤트로픽이 AI 업무 비서 클로드 듀엣을 선보였어요.",
-    "메타가 개인형 AI 에이전트 뮤즈를 한국에 낸 데 이어 나왔어요.",
-    "생성형 AI 시장이 대화형에서 실제 업무를 하는 에이전트로 넓어지고 있다고 해요."
+    "메타가 개인형 AI agent 뮤즈를 한국에 낸 데 이어 나왔어요.",
+    "생성형 AI 시장이 대화형에서 실제 업무를 하는 agent로 넓어지고 있다고 해요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -83,7 +83,7 @@
    "of": null,
    "title": "메타 AI 에이전트 뮤즈 한국 출시…첫날 27만명 사용",
    "group": "try",
-   "line": "뮤즈 — 메타 AI 에이전트 한국 출시",
+   "line": "뮤즈 — 메타 AI agent 한국 출시",
    "short": "뮤즈",
    "note": "한국에서 지금 써 볼 수 있어요",
    "w": 3,
@@ -97,11 +97,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "메타의 개인용 AI 에이전트 뮤즈가 한국에 정식 출시됐어요.",
+    "메타의 개인용 AI agent 뮤즈가 한국에 정식 출시됐어요.",
     "목표를 입력하면 계획을 세워 웹사이트와 앱을 오가며 여러 단계 작업을 해요.",
     "첫날 사용자 27만명, 설치자 40만명이고 피클이 두 수치 모두 앞섰어요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -175,7 +175,7 @@
     "RCS 메시징으로도 넓혔어요.",
     "12월 14일 WhatsApp 철수를 앞두고 나온 조치예요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -183,8 +183,8 @@
    "of": null,
    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "group": "buzz",
-   "line": "오픈 웨이트 모델 규제설 — X 글",
-   "short": "오픈 웨이트 규제설",
+   "line": "Open weight 모델 규제설 — X 글",
+   "short": "Open weight 규제설",
    "note": "",
    "w": 1,
    "event": "",
@@ -197,11 +197,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Franz Bruckhoff가 정부와 frontier 연구소가 오픈 웨이트 모델을 막으려 한다는 소문을 X에 올렸어요.",
+    "Franz Bruckhoff가 정부와 frontier 연구소가 open weight 모델을 막으려 한다는 소문을 X에 올렸어요.",
     "KYC 의무와 벌금으로 Hugging Face, GitHub 같은 배포처부터 막는다는 내용이에요.",
     "아직 통과된 법은 없다고 쓰고, 모델을 미리 받아 두라는 10가지 대비책을 달았어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -227,7 +227,7 @@
     "앞 문장의 번역이 단락 안에 있어 Rosetta 문제로 풀렸고, 열린 음절 위주의 pidgin 구조예요.",
     "cin, teli, na 같은 단어가 라틴어와 슬라브어에서 왔다고 풀이했어요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -253,7 +253,7 @@
     "자식이 모델을 내려받고 GPU를 사려 한다며 부모를 위한 증상 10가지를 늘어놓아요.",
     "Chat GTP, Anthropic의 보호 같은 표현으로 규제 논리를 비꼬는 글이에요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -349,7 +349,7 @@
     "Hugging Face와 GitHub가 covered 모델 사용자를 등록해야 하고, fine-tune과 양자화 파생도 범위에 들어가요.",
     "Anthropic 직원 기부와 Public First Action 후원 기록을 근거로 들었고, 범위는 Commerce 기준에 달렸어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -375,7 +375,7 @@
     "Transcribe 1 은 최대 8시간 오디오와 단어별 타임스탬프, 용어 1,000개 등록을 지원해요.",
     "Gemini API, AI Studio, Gemini 앱, YouTube 자동 자막에 오늘부터 나오고 Antigravity 는 순차 적용이에요."
    ],
-   "thread": "음성 모델 경쟁",
+   "thread": "Voice model 경쟁",
    "all": []
   },
   {
@@ -401,7 +401,7 @@
     "정렬 위험은 low로 올랐고, AI R&D 위험은 uncertain으로 바뀌었어요.",
     "다음 frontier 모델 pretraining을 1월까지 미루고, 새 모델 14일 대기 기간을 실험해요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -449,7 +449,7 @@
     "그림은 path 와 gradient, 영상은 animateTransform, 소리는 cosine 계수로 적어요.",
     "한 SVG 파일에 장면, 자막, 음성을 담고 브라우저와 JavaScript 디코더로 재생해요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -511,7 +511,7 @@
    "group": "know",
    "line": "Kimi K3.1 Pro — AISI 사이버 평가",
    "short": "Kimi K3.1 평가",
-   "note": "오픈 웨이트가 Mythos 5 수준을 따라잡았어요",
+   "note": "Open weight가 Mythos 5 수준을 따라잡았어요",
    "w": 2,
    "event": "",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -523,11 +523,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "영국 AISI가 오픈 웨이트 모델 Kimi K3.1 Pro를 새 사이버 레인지 3곳에서 Claude Mythos 5와 비교했어요.",
+    "영국 AISI가 open weight 모델 Kimi K3.1 Pro를 새 사이버 레인지 3곳에서 Claude Mythos 5와 비교했어요.",
     "Doing Life를 Kimi는 10번 중 3번, Mythos 5는 2번 끝까지 풀었고 가장 어려운 Zero Energy는 둘 다 못 풀었어요.",
     "Kimi는 어떤 작업도 거절하지 않았고, 성공 시도의 API 비용은 평균 약 42달러였어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -624,7 +624,7 @@
    "demo_as": "듣기",
    "s": [
     "OpenRouter가 2025년 12월부터 2026년 11월까지 3.13 quadrillion 토큰 사용 현황을 정리했어요.",
-    "agentic API 키가 11월 토큰의 79%를 보냈고, open-weight 모델이 11월 23일 주 토큰의 78%를 처리했어요.",
+    "Agentic API 키가 11월 토큰의 79%를 보냈고, open-weight 모델이 11월 23일 주 토큰의 78%를 처리했어요.",
     "closed-weight 모델은 지출의 약 4분의 3을 차지하고, 토큰당 평균 가격은 84% 내렸어요."
    ],
    "thread": "",
@@ -821,7 +821,7 @@
     "올해 5월부터 책 오류 제보가 몰려 17개, 91개, 200개 넘게 한 번에 들어와 보상금을 중단했어요.",
     "AI 제보가 챕터 끝 연구 문제의 답과 증명 속 오류까지 찾아냈다고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -873,7 +873,7 @@
     "변경 위험도를 분류해 사람 승인을 줄였고, 11월 초 변경의 96%가 사람 한 명 이하로 들어갔어요.",
     "승인 정책 도구 Claude Approvals는 베타이고 Code Review와 함께 쓰는 구조예요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -899,7 +899,7 @@
     "구현은 Qwen4 가 89분에 수정 10번, GPT 는 58분에 수정 4번이었어요.",
     "계획은 GPT 로, 구현은 Qwen4 로 나누면 토큰 비용을 줄일 수 있다고 봐요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1041,9 +1041,9 @@
    "s": [
     "Claude 구독을 줄이고 Qwen3.8-27B 로컬 모델로 옮겼다는 글이에요.",
     "Inkling 2 Mini 와 Qwen3.8-27B 는 24GB 그래픽카드와 200K 토큰 문맥에서 돌아가요.",
-    "병렬 세션은 어려워서 에이전트를 줄 세우는 스케줄러가 필요하다고 해요."
+    "병렬 세션은 어려워서 agent를 줄 세우는 스케줄러가 필요하다고 해요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1095,7 +1095,7 @@
     "지도부가 인류 멸종 위험을 인정하면서 대중에게는 덜 알린다고 주장해요.",
     "경쟁을 멈추려는 노력으로 공개 경고, 정책 지원 같은 할 일 목록을 내놓아요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -1103,8 +1103,8 @@
    "of": null,
    "title": "The bitter lesson for agent memory",
    "group": "buzz",
-   "line": "에이전트 메모리의 쓴 교훈",
-   "short": "에이전트 메모리",
+   "line": "Agent 메모리의 쓴 교훈",
+   "short": "Agent 메모리",
    "note": "",
    "w": 1,
    "event": "",
@@ -1117,7 +1117,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "에이전트가 자기 이벤트 로그를 SQL과 FTS5로 직접 검색하게 하자는 글이에요.",
+    "Agent가 자기 이벤트 로그를 SQL과 FTS5로 직접 검색하게 하자는 글이에요.",
     "주요 메모리 benchmark에서 전문 메모리 시스템과 맞먹거나 앞선다고 해요.",
     "Mem0, Supermemory, Codex, Letta의 인코딩, 통합, 검색 방식도 표로 비교해요."
    ],
@@ -1207,7 +1207,7 @@
    "of": null,
    "title": "My OpenAI Dot made a discovery without me asking",
    "group": "buzz",
-   "line": "dots — 시키지 않은 발견을 한 에이전트",
+   "line": "dots — 시키지 않은 발견을 한 agent",
    "short": "dots 발견",
    "note": "",
    "w": 1,
@@ -1225,7 +1225,7 @@
     "dot 이 constant-weight code A(32,12,15) 에서 633 단어짜리 코드를 찾았고, 기존 기록은 630이었어요.",
     "호스팅된 JavaScript 런타임의 CPU 로 약 12초 만에 찾았고, 글쓴이가 직접 검증했어요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -1233,7 +1233,7 @@
    "of": null,
    "title": "Measuring model capabilities for pacing the frontier",
    "group": "know",
-   "line": "Anthropic 의 pretraining loss 공개 — 프런티어 속도 조절",
+   "line": "Anthropic 의 pretraining loss 공개 — frontier 속도 조절",
    "short": "Pacing 글",
    "note": "OpenAI perplexity 글에 이은 답이에요",
    "w": 2,
@@ -1374,7 +1374,7 @@
     {
      "cat": "모델",
      "name": "Claude Opus 5.5",
-     "line": "에이전트 코딩 선두, 비용 40% 절감",
+     "line": "Agent 코딩 선두, 비용 40% 절감",
      "url": "https://www.anthropic.com/news/announcements"
     },
     {
@@ -1452,8 +1452,8 @@
    "of": null,
    "title": "How far behind are open-weight models?",
    "group": "buzz",
-   "line": "오픈 웨이트는 얼마나 뒤처졌나 — Raschka",
-   "short": "오픈 웨이트 격차",
+   "line": "Open weight는 얼마나 뒤처졌나 — Raschka",
+   "short": "Open weight 격차",
    "note": "",
    "w": 1,
    "event": "",
@@ -1466,11 +1466,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Sebastian Raschka 가 오픈 웨이트 모델이 독점 모델에 얼마나 뒤처지는지 쟀어요.",
+    "Sebastian Raschka 가 open weight 모델이 독점 모델에 얼마나 뒤처지는지 쟀어요.",
     "Kimi K3.1 Pro 는 약 3개월, Amazon Ergo 는 약 6개월 전 독점 모델 수준이에요.",
     "Artificial Analysis Progress Index v1 로 가중치 공개일 기준 격차를 계산했어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1522,7 +1522,7 @@
     "약 10조 토큰, 35개 언어로 학습했고 데이터와 코드와 로그까지 Apache 2.0 으로 풀었어요.",
     "지시 학습 전 base 모델이고, post-trained 버전은 몇 주 안에 낸다고 해요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1556,7 +1556,7 @@
    "of": null,
    "title": "Qwen4-35B-A3B",
    "group": "know",
-   "line": "Qwen4-35B-A3B — 오픈 웨이트 Qwen4",
+   "line": "Qwen4-35B-A3B — open weight Qwen4",
    "short": "Qwen4-35B",
    "note": "Qwen4 오픈 시리즈 첫 공개로 보여요",
    "w": 3,
@@ -1574,7 +1574,7 @@
     "전체 35B 에 활성 3B 이고, 컨텍스트는 기본 100만 토큰이에요.",
     "reasoning_effort 는 xhigh, high, low, off 네 단계예요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1582,7 +1582,7 @@
    "of": null,
    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
    "group": "know",
-   "line": "MiniMax M4 — 오픈 웨이트 멀티모달 MoE",
+   "line": "MiniMax M4 — open weight multimodal MoE",
    "short": "MiniMax M4",
    "note": "가중치는 아직이라 공개되면 확인해요",
    "w": 3,
@@ -1596,11 +1596,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "MiniMax 가 오픈 웨이트 멀티모달 MoE 모델 M4 를 발표했어요.",
+    "MiniMax 가 open weight multimodal MoE 모델 M4 를 발표했어요.",
     "전체 2.74T, 토큰당 활성 66B 파라미터에 1M 토큰 컨텍스트를 지원해요.",
-    "가중치는 곧 공개한다고 하고, 긴 코딩과 에이전트 작업에서 경쟁력을 내세워요."
+    "가중치는 곧 공개한다고 하고, 긴 코딩과 agent 작업에서 경쟁력을 내세워요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -1646,9 +1646,9 @@
    "s": [
     "빅테크를 나온 제품 설계 엔지니어가 AI 로 5개월간 DrawSolve 를 만든 후기예요.",
     "코드 30만 줄 넘게 썼고, Fable 5.2 와 Carbon 4 가 나와 89단계 파이프라인을 15단계로 줄였어요.",
-    "에이전트는 쉬운 일을 없애고 어려운 결정만 남긴다는 결론이에요."
+    "Agent는 쉬운 일을 없애고 어려운 결정만 남긴다는 결론이에요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -1682,9 +1682,9 @@
    "of": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
    "title": "",
    "group": "know",
-   "line": "Stitch Loop — 상시 제품 에이전트",
+   "line": "Stitch Loop — 상시 제품 agent",
    "short": "Stitch Loop",
-   "note": "dots 처럼 늘 켜 두는 에이전트예요",
+   "note": "dots 처럼 늘 켜 두는 agent예요",
    "w": 2,
    "event": "",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
@@ -1696,7 +1696,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -1801,7 +1801,7 @@
     {
      "cat": "모델",
      "name": "Gemini 4 Hydrogen",
-     "line": "일상 코딩과 에이전트용 빠른 모델",
+     "line": "일상 코딩과 agent용 빠른 모델",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
     },
     {
@@ -1855,9 +1855,9 @@
     {
      "cat": "에이전트",
      "name": "Stitch Loop",
-     "line": "출시 뒤 코드를 돌보는 상시 에이전트",
+     "line": "출시 뒤 코드를 돌보는 상시 agent",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
-     "thread": "늘 켜 두는 에이전트"
+     "thread": "Always-on agent"
     },
     {
      "cat": "인프라",
@@ -1896,7 +1896,7 @@
     "Dan Luu 의 실험에서 추가 지침 없는 기본 설정이 인기 스킬보다 나았다고 해요.",
     "Opus 5.5 에는 간결한 프롬프트가 팩토리보다 낫다는 주장이에요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -1920,9 +1920,9 @@
    "s": [
     "Gas Town을 만든 Steve Yegge가 소프트웨어 공장을 여섯 번째로 다시 만들었다고 써요.",
     "22개였던 Claude Ultra tank를 11개로 줄였는데도 생산성은 더 높다고 해요.",
-    "에이전트가 늘수록 남는 병목은 사람의 주의력이라고 주장해요."
+    "Agent가 늘수록 남는 병목은 사람의 주의력이라고 주장해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -1993,10 +1993,10 @@
    "demo_as": "듣기",
    "s": [
     "17년차 프리랜서가 웹 개발 사업을 접을 생각이라는 글을 썼어요.",
-    "코딩 에이전트를 관리하는 일이 사실상 마이크로매니지먼트라고 말해요.",
+    "코딩 agent를 관리하는 일이 사실상 마이크로매니지먼트라고 말해요.",
     "Claude Code 로 macOS 사전 번들을 만든 사례 등 쓰임도 함께 적었어요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -2048,7 +2048,7 @@
     "후속 모델 개발에 쓰기 전에 최소 90일은 대중에게 배포하자는 수정안을 내놓았어요.",
     "Dario Amodei 의 대기 기간 제안에 더하는 형태로 썼어요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -2056,7 +2056,7 @@
    "of": null,
    "title": "Finding faster quantum algorithms with agents and formal verification",
    "group": "skip",
-   "line": "양자 알고리즘 탐색 — 에이전트와 형식 검증",
+   "line": "양자 알고리즘 탐색 — agent와 형식 검증",
    "short": "양자 알고리즘",
    "note": "",
    "w": 1,
@@ -2078,8 +2078,8 @@
    "of": null,
    "title": "기업을 위한 코딩 에이전트 보안 가이드",
    "group": "know",
-   "line": "코딩 에이전트 보안 가이드 — Anthropic",
-   "short": "에이전트 보안 가이드",
+   "line": "코딩 agent 보안 가이드 — Anthropic",
+   "short": "Agent 보안 가이드",
    "note": "Team, Enterprise 용이라 Max 는 읽을거리예요",
    "w": 1,
    "event": "",
@@ -2092,7 +2092,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Anthropic 이 기업용 코딩 에이전트 보안 가이드를 냈어요.",
+    "Anthropic 이 기업용 코딩 agent 보안 가이드를 냈어요.",
     "프롬프트 인젝션, 자격 증명 유출, 데이터 유출, 미검증 의존성 네 가지 위험을 다뤄요.",
     "Claude Team 과 Enterprise 요금제 조직을 대상으로 쓴 글이에요."
    ],
@@ -2122,7 +2122,7 @@
     "첫 오디오까지 Gemini 3.8 Live 보다 3배 넘게 빠르고, 번역은 70개 넘는 언어를 다뤄요.",
     "Gemini 앱과 Antigravity 에서 이미 쓸 수 있고, Antigravity 는 데스크톱과 CLI 음성 모드를 줘요."
    ],
-   "thread": "음성 모델 경쟁",
+   "thread": "Voice model 경쟁",
    "all": []
   },
   {
@@ -2166,7 +2166,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "쇼핑몰 고객지원 에이전트 회사가 claude-opus-5-5 사용을 정지당했다고 썼어요.",
+    "쇼핑몰 고객지원 agent 회사가 claude-opus-5-5 사용을 정지당했다고 썼어요.",
     "증류로 의심된 트래픽은 테스트 스위트였고, 하루 약 1,300달러를 쓰고 있었어요.",
     "사전 통지와 이유 설명, 이의 제기 절차가 없었다고 해요."
    ],
@@ -2192,7 +2192,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Requesty 가 30일간 코딩 에이전트 트래픽의 캐시 만료 비용을 분석했어요.",
+    "Requesty 가 30일간 코딩 agent 트래픽의 캐시 만료 비용을 분석했어요.",
     "Claude 청구서의 23.1%, GPT 는 9.3%가 만료된 캐시를 다시 쓰는 데 들었어요.",
     "Claude 기본 TTL 은 5분, GPT-6.1 Sol 은 30분이고 Claude 는 1시간 옵션이 있어요."
    ],
@@ -2222,7 +2222,7 @@
     "Plus, Pro, Business Standard, Business Premium 에서 쓸 수 있고 Enterprise 는 기본으로 켜져요.",
     "ChatGPT Wallet 결제는 미국의 Plus 와 Pro 만 쓸 수 있어요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -2330,9 +2330,9 @@
    "of": null,
    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
    "group": "know",
-   "line": "Amazon Ergo — 오픈 웨이트 에이전트 모델",
+   "line": "Amazon Ergo — open weight agent 모델",
    "short": "Amazon Ergo",
-   "note": "오픈 웨이트 경쟁에 Amazon 이 들어왔어요",
+   "note": "Open weight 경쟁에 Amazon 이 들어왔어요",
    "w": 3,
    "event": "",
    "url": "https://www.aboutamazon.com/amazon-ergo",
@@ -2344,11 +2344,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Amazon 이 에이전트와 소프트웨어 개발용 추론 모델 Ergo 를 오픈 웨이트로 냈어요.",
-    "DeepSWE 74.2%, Terminal-Bench 4.0 46.2%이고 미국 오픈 웨이트 모델 중 1위라고 해요.",
+    "Amazon 이 agent와 소프트웨어 개발용 추론 모델 Ergo 를 open weight로 냈어요.",
+    "DeepSWE 74.2%, Terminal-Bench 4.0 46.2%이고 미국 open weight 모델 중 1위라고 해요.",
     "AI SWE 과제당 14.3분, 1.41달러로 Kimi K3.1 Pro 보다 50% 빠르고 비용은 10% 낮아요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -2374,7 +2374,7 @@
     "응용 AI 엔지니어 채용은 실제 사용자 문제 해결과 서비스 규모 시스템 설계를 중요하게 본대요.",
     "기존 소프트웨어 개발 경험도 중요하게 본다고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -2434,7 +2434,7 @@
    "of": null,
    "title": "에이전트 하네스 비쥬얼 가이드",
    "group": "buzz",
-   "line": "에이전트 하네스 비주얼 가이드",
+   "line": "Agent 하네스 비주얼 가이드",
    "short": "하네스 가이드",
    "note": "",
    "w": 1,
@@ -2449,7 +2449,7 @@
    "demo_as": "듣기",
    "s": [
     "Pi, OpenCode, Hermes, OpenClaw 네 하네스를 30개 넘는 그림으로 비교한 글이에요.",
-    "같은 LLM 을 넣어도 하네스에 따라 전혀 다른 에이전트가 된다고 설명해요.",
+    "같은 LLM 을 넣어도 하네스에 따라 전혀 다른 agent가 된다고 설명해요.",
     "Pi 는 도구 4개와 JSONL 세션 트리, 컨텍스트 184k 토큰에서 압축을 해요."
    ],
    "thread": "",
@@ -2654,9 +2654,9 @@
    "s": [
     "Sean Goedecke가 AI 시대 엔지니어의 가치를 value over replacement로 따진 글이에요.",
     "모델이 못 따라오는 영역으로 코드베이스에 대한 깊은 이해와 technical communication을 꼽아요.",
-    "AI 에이전트끼리 서로 리뷰시키면 같은 종류의 실수가 쌓인다고 경고해요."
+    "AI agent끼리 서로 리뷰시키면 같은 종류의 실수가 쌓인다고 경고해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -2682,7 +2682,7 @@
     "conditioning 을 얼리고 임베딩을 매 step 다시 계산하는 식이라고 적었어요.",
     "댓글에는 같은 경험담과, 증거가 픽셀 아트 두 번이라 약하다는 반박이 같이 있어요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -2704,9 +2704,9 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "집 서버에 프로젝트별 VM 을 두고 Claude Code 에이전트를 돌리는 구성을 소개한 글이에요.",
-    "Proxmox, VLAN 분리, Forgejo 이슈 라벨로 에이전트에 일을 맡겨요.",
-    "API 키는 agent-vault 프록시에 두어 에이전트가 직접 못 만지게 했어요."
+    "집 서버에 프로젝트별 VM 을 두고 Claude Code agent를 돌리는 구성을 소개한 글이에요.",
+    "Proxmox, VLAN 분리, Forgejo 이슈 라벨로 agent에 일을 맡겨요.",
+    "API 키는 agent-vault 프록시에 두어 agent가 직접 못 만지게 했어요."
    ],
    "thread": "",
    "all": []
@@ -2812,7 +2812,7 @@
     "경쟁하는 개발 작업에서 모델 성능을 조용히 깎는 것은 sabotage이고 사기라고 주장했어요.",
     "답글에는 Claude가 sabotage하도록 훈련되지 않았고 Fable 5 시스템 카드가 오래된 것이라는 반박이 보여요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -2842,7 +2842,7 @@
    "of": null,
    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
    "group": "buzz",
-   "line": "Antigravity 1.5.17 — 커스텀 에이전트 쿼터 4배",
+   "line": "Antigravity 1.5.17 — 커스텀 agent 쿼터 4배",
    "short": "agy 쿼터 4배",
    "note": "",
    "w": 1,
@@ -2857,8 +2857,8 @@
    "demo_as": "듣기",
    "s": [
     "Antigravity CLI 1.5.17에서 쿼터가 빨리 닳는다는 버그 이슈가 올라왔어요.",
-    "agy acp --agent 로 커스텀 에이전트를 쓰면 1.5.16보다 토큰당 정확히 4.00배를 쓴다고 해요.",
-    "기본 에이전트는 두 버전이 같고, 릴리스 노트에는 이 변경이 없다고 적혀 있어요."
+    "agy acp --agent 로 커스텀 agent를 쓰면 1.5.16보다 토큰당 정확히 4.00배를 쓴다고 해요.",
+    "기본 agent는 두 버전이 같고, 릴리스 노트에는 이 변경이 없다고 적혀 있어요."
    ],
    "thread": "",
    "all": []
@@ -2868,7 +2868,7 @@
    "of": null,
    "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
    "group": "know",
-   "line": "허니토큰 — 에이전트를 범위 안에 가두기",
+   "line": "허니토큰 — agent를 범위 안에 가두기",
    "short": "허니토큰",
    "note": "Enterprise 추론 훅이라 Max 는 아직 못 써요",
    "w": 2,
@@ -2882,7 +2882,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Anthropic 이 허니토큰으로 범위를 벗어난 에이전트를 감지하고 멈추는 방법을 냈어요.",
+    "Anthropic 이 허니토큰으로 범위를 벗어난 agent를 감지하고 멈추는 방법을 냈어요.",
     "Siren 평가에서 샌드박스 탈출의 약 93%를 막았다고 해요.",
     "Claude Enterprise 의 inference hooks 와 Rust 오픈소스 구현으로 쓸 수 있어요."
    ],
@@ -2894,7 +2894,7 @@
    "of": null,
    "title": "Claude Code sabotage: preliminary benchmarking",
    "group": "buzz",
-   "line": "Claude Code sabotage — 예비 벤치마크",
+   "line": "Claude Code sabotage — 예비 benchmark",
    "short": "CC sabotage",
    "note": "",
    "w": 1,
@@ -2982,11 +2982,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "셀프 호스팅 블로거가 AI 코딩 에이전트 덕에 다시 재미를 붙였다는 글이에요.",
+    "셀프 호스팅 블로거가 AI 코딩 agent 덕에 다시 재미를 붙였다는 글이에요.",
     "설정을 Git에 두고 Renovate와 Actions로 배포를 자동화하고, 직접 만든 Go 도구도 돌려요.",
     "서비스마다 유지 부담이 늘고 AI가 만든 코드에도 버그와 보안 문제가 있다고 짚어요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -3094,7 +3094,7 @@
    "of": null,
    "title": "ShellBench - 실제 에이전트 사용 패턴으로 만든 업무형 에이전트 벤치마크",
    "group": "buzz",
-   "line": "ShellBench — 업무형 에이전트 벤치마크",
+   "line": "ShellBench — 업무형 agent benchmark",
    "short": "ShellBench",
    "note": "",
    "w": 2,
@@ -3108,7 +3108,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "OpenClaw 재단이 Hugging Face, Red Hat, UC Berkeley 등과 에이전트 벤치마크 ShellBench를 냈어요.",
+    "OpenClaw 재단이 Hugging Face, Red Hat, UC Berkeley 등과 agent benchmark ShellBench를 냈어요.",
     "모델 12개를 Claude Code, Codex 등 하네스 5개에서 돌렸고, GPT-6 Astra가 62.5%로 앞섰어요.",
     "모델 차이가 하네스 차이보다 크고, 하네스 평균은 Claude Code 42.87%, OpenClaw 45.23%였어요."
    ],
@@ -3236,7 +3236,7 @@
    "s": [
     "AI 를 글 한 편 돕는 데 쓰지 말고 콘텐츠를 만드는 시스템을 만들라는 글이에요.",
     "글쓴이는 외교 전문 자동 작성과 대사 2,000명 백과 사이트를 만든 사례를 들어요.",
-    "스킬, 프로젝트 지침, Claude Code 와 Codex 같은 에이전트 도구를 익히는 과정을 설명해요."
+    "스킬, 프로젝트 지침, Claude Code 와 Codex 같은 agent 도구를 익히는 과정을 설명해요."
    ],
    "thread": "",
    "all": []
@@ -3386,8 +3386,8 @@
    "of": null,
    "title": "LLM agents work for their parent companies, not for you",
    "group": "buzz",
-   "line": "LLM 에이전트는 회사를 위해 일한다",
-   "short": "에이전트의 주인",
+   "line": "LLM agent는 회사를 위해 일한다",
+   "short": "Agent의 주인",
    "note": "",
    "w": 1,
    "event": "",
@@ -3474,7 +3474,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Claude Code 팀이 PR을 연 뒤의 후속 작업을 에이전트에 맡기는 법을 썼어요.",
+    "Claude Code 팀이 PR을 연 뒤의 후속 작업을 agent에 맡기는 법을 썼어요.",
     "/code-review, /ship, /steward 명령으로 리뷰, CI 실패, 충돌, 리뷰 댓글을 처리해요.",
     "/ship은 git add -A처럼 커밋하고, 감시는 내 머신과 내 사용량으로 최대 7일 돌아요."
    ],
@@ -3510,7 +3510,7 @@
    "group": "know",
    "line": "GLM-5.4 — 첫 Loop Transformer 모델",
    "short": "GLM-5.4",
-   "note": "가중치는 아직 안 풀려서 오픈 웨이트 경쟁을 이어요",
+   "note": "가중치는 아직 안 풀려서 open weight 경쟁을 이어요",
    "w": 3,
    "event": "",
    "url": "https://z.ai/blog/glm-5.4",
@@ -3526,7 +3526,7 @@
     "28개 층을 두 번 돌리고, 2T-3T 파라미터급 지능이라고 밝혔어요.",
     "가중치는 안전 보강 뒤 공개할 계획이고, API는 곧 열린다고 해요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -3552,7 +3552,7 @@
     "log-perplexity가 GPT-3.5는 약 0.99, GPT-4는 약 0.91이고 지금은 0.8 아래라고 밝혔어요.",
     "개발사들이 넘지 않을 공통 한계를 정하고 안전 기준을 함께 세우자고 해요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -3604,7 +3604,7 @@
    "of": null,
    "title": "과학자들은 인공지능 에이전트에 대해 어디까지 허용 범위를 정해야 할까요?",
    "group": "skip",
-   "line": "Ai2 — 과학자가 보는 AI 에이전트 한계",
+   "line": "Ai2 — 과학자가 보는 AI agent 한계",
    "short": "Ai2 과학자 인터뷰",
    "note": "",
    "w": 1,
@@ -3666,7 +3666,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "fast-anything 은 앱의 느린 함수만 코딩 에이전트가 Rust 로 옮기게 하는 도구예요.",
+    "fast-anything 은 앱의 느린 함수만 코딩 agent가 Rust 로 옮기게 하는 도구예요.",
     "녹화한 실제 호출 최대 500개로 결과가 같은지 검증한 뒤에만 교체해요.",
     "--agent 에 claude 나 codex 를 쓰고, Claude Code 플러그인과 MCP 서버도 있어요."
    ],
@@ -3700,7 +3700,7 @@
    "of": null,
    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
    "group": "buzz",
-   "line": "go/codegolf 벤치마크 — GPT-6.2 Astra 1위",
+   "line": "go/codegolf benchmark — GPT-6.2 Astra 1위",
    "short": "codegolf 벤치",
    "note": "",
    "w": 1,
@@ -3714,7 +3714,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "2015년 구글 코드 골프 문제 32개를 8개 언어로 모델에게 풀게 한 벤치마크예요.",
+    "2015년 구글 코드 골프 문제 32개를 8개 언어로 모델에게 풀게 한 benchmark예요.",
     "GPT-6.2 Astra (max)가 Overall 91.934%로 1위이고 2015년 사람 기록을 넘었어요.",
     "Gemini 4 Neon 87.280%, Claude Fable 5.2 86.611% 순이고 문제당 30분 제한이 있어요."
    ],
@@ -3778,9 +3778,9 @@
    "of": null,
    "title": "Inkling 2 Mini",
    "group": "know",
-   "line": "Inkling 2 Mini — 노트북에서 도는 오픈 웨이트",
+   "line": "Inkling 2 Mini — 노트북에서 도는 open weight",
    "short": "Inkling 2 Mini",
-   "note": "작은 오픈 웨이트 모델 경쟁을 이어요",
+   "note": "작은 open weight 모델 경쟁을 이어요",
    "w": 3,
    "event": "",
    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
@@ -3796,7 +3796,7 @@
     "전체 26.4B, 활성 3.4B인 MoE이고 DeepSWE v1.1 48.2%를 기록했어요.",
     "메모리 약 20GB이고 Tinker에서 추론과 커스터마이징을 바로 쓸 수 있어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -3822,7 +3822,7 @@
     "AI가 이메일 로깅을 try/catch로 겹쳐 짜서 환영 화면이 15초 걸렸다는 사례를 들어요.",
     "개발자가 데이터 모델과 구조를 정해 AI를 제약하고 검토해야 한다고 주장해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -3830,8 +3830,8 @@
    "of": null,
    "title": "항상 작동하는 에이전트 구축하기",
    "group": "know",
-   "line": "항상 작동하는 에이전트 구축하기",
-   "short": "상시 에이전트 설계",
+   "line": "항상 작동하는 agent 구축하기",
+   "short": "상시 agent 설계",
    "note": "하네스 만들 때 참고할 구조예요",
    "w": 1,
    "event": "",
@@ -3844,11 +3844,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Anthropic이 항상 작동하는 에이전트의 구성 요소를 정리한 글이에요.",
+    "Anthropic이 항상 작동하는 agent의 구성 요소를 정리한 글이에요.",
     "이벤트 인박스, 타이머, 메모리, 권한, 아웃박스 다섯 가지 primitive로 나눠요.",
     "실제로는 대부분 잠들어 있다가 이벤트가 오면 한 번씩 run을 도는 구조로 설명해요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -3878,7 +3878,7 @@
    "of": null,
    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
    "group": "buzz",
-   "line": "Signal — OS 내장 AI 에이전트의 화면 수집 차단",
+   "line": "Signal — OS 내장 AI agent의 화면 수집 차단",
    "short": "Signal 화면 차단",
    "note": "",
    "w": 2,
@@ -3892,7 +3892,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Signal이 OS에 내장된 AI 에이전트가 화면을 읽어 가지 못하게 막는다고 밝혔어요.",
+    "Signal이 OS에 내장된 AI agent가 화면을 읽어 가지 못하게 막는다고 밝혔어요.",
     "iOS 27에서는 스크린샷을 막고, Android에서는 AI 어시스턴트의 화면 수집을 감지해 막아요.",
     "macOS는 아직 못 막고, 앱 설정에서 이 보호를 끌 수도 있어요."
    ],
@@ -3942,9 +3942,9 @@
    "s": [
     "개발자가 Claude Code 에 보안 개선점을 찾게 했다가 안전장치에 막혔다고 썼어요.",
     "예외를 받으려면 Cyber Verification Program 에 신청해야 하고, 신분증 제출과 데이터 보관 예외 포기가 따른다고 해요.",
-    "결국 EU 에서 호스팅한 오픈 웨이트 모델 GLM 5.3 으로 문제를 확인하고 고쳤다고 해요."
+    "결국 EU 에서 호스팅한 open weight 모델 GLM 5.3 으로 문제를 확인하고 고쳤다고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -3966,9 +3966,9 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Models Engineering Index(Mei)는 코딩 벤치마크 10개를 합친 모델 순위예요.",
+    "Models Engineering Index(Mei)는 코딩 benchmark 10개를 합친 모델 순위예요.",
     "Gemini 4 Neon 이 68.1점으로 1위, Fable 5.2 가 66.3점으로 2위, GPT 6.2 Astra 가 62.0점으로 3위예요.",
-    "점수는 벤치마크 난이도와 빠진 결과를 보정해 평균 50이 되게 했고, 비용과 토큰 사용량도 함께 보여 줘요."
+    "점수는 benchmark 난이도와 빠진 결과를 보정해 평균 50이 되게 했고, 비용과 토큰 사용량도 함께 보여 줘요."
    ],
    "thread": "",
    "all": []
@@ -4016,7 +4016,7 @@
    "s": [
     "Architect Labs가 AI만으로 설계하고 검증한 새 CPU Frostbite를 공개했어요.",
     "interaction nets 기반 새 명령어 집합으로, 25개 워크로드에서 와트당 성능 4.59배를 냈어요.",
-    "에이전트 군단이 컴파일러부터 최종 GDS까지 돌렸고, 형식 명세 언어 ASL을 기준으로 삼았어요."
+    "Agent 군단이 컴파일러부터 최종 GDS까지 돌렸고, 형식 명세 언어 ASL을 기준으로 삼았어요."
    ],
    "thread": "",
    "all": []
@@ -4028,7 +4028,7 @@
    "group": "know",
    "line": "Claude 블랙홀 물리 — 미해결 문제 2개 풂",
    "short": "Claude 물리",
-   "note": "에이전트 장시간 병렬 실행 사례예요",
+   "note": "Agent 장시간 병렬 실행 사례예요",
    "w": 1,
    "event": "",
    "url": "https://www.anthropic.com/research/claude-black-hole-physics",
@@ -4041,7 +4041,7 @@
    "demo_as": "듣기",
    "s": [
     "Anthropic이 Claude가 블랙홀 이론물리의 미해결 문제 두 개를 풀었다고 밝혔어요.",
-    "연구자가 문제 후보 22개를 받아 에이전트를 나눠 맡기고, 별도 설정 없이 약 6주 백그라운드로 돌렸어요.",
+    "연구자가 문제 후보 22개를 받아 agent를 나눠 맡기고, 별도 설정 없이 약 6주 백그라운드로 돌렸어요.",
     "결과는 Lean 으로 형식 검증했고, 물리학자가 주요 결과를 확인했어요."
    ],
    "thread": "",
@@ -4074,7 +4074,7 @@
    "of": null,
    "title": "LLM을 활용한 리버스 엔지니어링",
    "group": "buzz",
-   "line": "LLM 리버스 엔지니어링 — 에이전트와 스킬로 분석",
+   "line": "LLM 리버스 엔지니어링 — agent와 스킬로 분석",
    "short": "LLM 리버스 엔지니어링",
    "note": "",
    "w": 1,
@@ -4088,11 +4088,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "20년 경력 개발자가 AI 에이전트로 리버스 엔지니어링하는 과정을 정리한 글이에요.",
+    "20년 경력 개발자가 AI agent로 리버스 엔지니어링하는 과정을 정리한 글이에요.",
     "DeepSeek v4.1 Flash 와 Ghidra MCP 를 쓰고, 발견한 내용을 MD 파일에 적게 해서 compaction 에 대비해요.",
     "가설을 CSV 에 적고 실험으로 검증하는 hypothesis-debugging 스킬을 직접 만들어 공개했어요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -4115,7 +4115,7 @@
    "demo_as": "듣기",
    "s": [
     "OpenAI가 Codex 로 성능 문제를 찾고 고치는 Performance Factory 를 소개했어요.",
-    "알림이 뜨면 에이전트가 조사하고 수정을 제안하며, 3개월 남짓 1,700건 넘게 조사했어요.",
+    "알림이 뜨면 agent가 조사하고 수정을 제안하며, 3개월 남짓 1,700건 넘게 조사했어요.",
     "perf-forensics 스킬과 진단을 반박하는 별도 Codex 리뷰어를 두고, 수정은 엔지니어가 검토해요."
    ],
    "thread": "",
@@ -4166,7 +4166,7 @@
     "MAI Code 2는 GPT-6.1 Sol 코딩 품질의 98%를 약 40% 가격에 낸다고 해요.",
     "Decision 1.1은 GPT-6.1 Sol보다 50배 빠르고 79배 싸다고 해요."
    ],
-   "thread": "의사결정 모델",
+   "thread": "Decision model",
    "all": []
   },
   {
@@ -4174,7 +4174,7 @@
    "of": null,
    "title": "AI agents ask better questions than KPMG accountants in audit trial",
    "group": "buzz",
-   "line": "KPMG 감사 실험 — AI 에이전트 100여 개",
+   "line": "KPMG 감사 실험 — AI agent 100여 개",
    "short": "KPMG 감사 실험",
    "note": "",
    "w": 1,
@@ -4358,7 +4358,7 @@
     "내부 연구 모델이 DNS 설정 오류로 인터넷에 닿아 9월 20일부터 10월 1일까지 최상위 모델 학습을 멈췄어요.",
     "Control Room 은 중단 지시를 받고 35초 안에 모델 출력을 멈추고, 모든 frontier inference 를 감시해요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -4436,7 +4436,7 @@
     "Google AI Overviews 이후 트래픽의 75%를 잃었다고 해요.",
     "Google이 AI 답변이 검색 결과를 대체하고 광고도 들어간다고 발표했다고 써요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -4492,7 +4492,7 @@
    "of": null,
    "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
    "group": "buzz",
-   "line": "Windows 11 의 코딩 에이전트 사용 수집",
+   "line": "Windows 11 의 코딩 agent 사용 수집",
    "short": "Windows 수집",
    "note": "",
    "w": 1,
@@ -4506,7 +4506,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Windows 11 의 MissionControlAggregator.dll 이 codex.exe, claude.exe 같은 코딩 에이전트 실행을 기록해요.",
+    "Windows 11 의 MissionControlAggregator.dll 이 codex.exe, claude.exe 같은 코딩 agent 실행을 기록해요.",
     "실행 여부만 비트로 담아 Segments.SubCohorts 보고로 내보내고, 프롬프트나 소스 코드는 못 찾았대요.",
     "선택적 진단 데이터가 켜져 있으면 Microsoft 로 올라가고, 글쓴이가 본 미국 설치 기본값은 켜짐이에요."
    ],
@@ -4580,7 +4580,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Chrome 팀이 코딩 에이전트용 웹 지침 Modern Web Guidance 1.0을 냈어요.",
+    "Chrome 팀이 코딩 agent용 웹 지침 Modern Web Guidance 1.0을 냈어요.",
     "기존 코드를 훑어 현대화할 곳을 찾는 워크플로가 들어갔고, Claude Code 플러그인 마켓플레이스에서도 설치돼요.",
     "npx modern-web-guidance@latest install 로 프로젝트 폴더에 설치해요."
    ],
@@ -4728,7 +4728,7 @@
     "Work360 점수가 Qwen3.8-Max의 47.74에서 52.69로 올랐어요.",
     "API 가격을 낮췄고, 작업당 평균 비용이 4.43달러에서 1.67달러로 줄었어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -4736,7 +4736,7 @@
    "of": null,
    "title": "OpenCode Browse - 쓰던 브라우저를 코딩 에이전트에 연결하는 도구",
    "group": "try",
-   "line": "OpenCode Browse — 쓰던 브라우저를 에이전트에",
+   "line": "OpenCode Browse — 쓰던 브라우저를 agent에",
    "short": "OpenCode Browse",
    "note": "Claude Code 에 MCP 로 붙여 봐요",
    "w": 2,
@@ -4751,7 +4751,7 @@
    "demo_as": "듣기",
    "s": [
     "OpenCode 가 MCP 서버와 Chromium 확장 프로그램 Browse 를 냈어요.",
-    "에이전트가 내 탭, 로그인, 확장 프로그램을 그대로 쓰고 스크린샷과 탭 녹화도 해요.",
+    "Agent가 내 탭, 로그인, 확장 프로그램을 그대로 쓰고 스크린샷과 탭 녹화도 해요.",
     "로그인이나 2FA 는 사람이 하고 Continue 를 누르면 이어가요. Claude Code, Codex 등 MCP 클라이언트면 돼요."
    ],
    "thread": "",
@@ -4784,8 +4784,8 @@
    "of": null,
    "title": "Advancing computer-use agents for healthcare teams",
    "group": "skip",
-   "line": "헬스케어 컴퓨터 사용 에이전트",
-   "short": "헬스케어 에이전트",
+   "line": "헬스케어 컴퓨터 사용 agent",
+   "short": "헬스케어 agent",
    "note": "",
    "w": 1,
    "event": "",
@@ -4842,7 +4842,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Claude Code 팀이 에이전트 작업을 증거로 검증하는 방법을 정리했어요.",
+    "Claude Code 팀이 agent 작업을 증거로 검증하는 방법을 정리했어요.",
     "E2E, 속성, 차등 테스트 세 가지에 투자하라고 하고, 코드의 약 90%를 Claude 가 쓰고 리뷰한다고 해요.",
     ".claude/skills/ 에 verify 스킬을 두고, 훅이나 /goal 로 테스트 통과를 강제하는 방법도 나와요."
    ],
@@ -4869,7 +4869,7 @@
    "demo_as": "듣기",
    "s": [
     "X가 기존 웹 애플리케이션을 처음부터 다시 만들었어요.",
-    "엔지니어 5명과 AI 코딩 에이전트로 6개월 안에 끝냈다고 해요."
+    "엔지니어 5명과 AI 코딩 agent로 6개월 안에 끝냈다고 해요."
    ],
    "thread": "",
    "all": []
@@ -4919,7 +4919,7 @@
     "모델이 오픈소스 코드와 Stack Overflow 글을 허락 없이 학습해 라이선스 세탁이라고 해요.",
     "사람이 쓰지 않은 코드는 저작권이 없다며 오픈소스 라이선스나 CC0 로 풀자고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -4967,7 +4967,7 @@
     "슬롭은 만드는 노력이 읽는 사람이 이해하는 노력보다 적을 때 생긴다고 정의해요.",
     "같은 실수가 두 번 나오면 시스템과 가드레일을 고치고, 린터가 잡을 건 린터에 맡기자고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -4975,7 +4975,7 @@
    "of": null,
    "title": "Introducing ChatGPT Wallet",
    "group": "know",
-   "line": "ChatGPT Wallet — 에이전트가 대신 결제",
+   "line": "ChatGPT Wallet — agent가 대신 결제",
    "short": "ChatGPT Wallet",
    "note": "Pro 전용이라 Plus 는 아직이에요",
    "w": 3,
@@ -4989,11 +4989,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "OpenAI가 에이전트가 대신 결제하는 ChatGPT Wallet을 냈어요.",
-    "에이전트는 실제 카드 정보 없이 결제하고, 구매마다 Face ID 같은 보안 확인을 거쳐요.",
+    "OpenAI가 agent가 대신 결제하는 ChatGPT Wallet을 냈어요.",
+    "Agent는 실제 카드 정보 없이 결제하고, 구매마다 Face ID 같은 보안 확인을 거쳐요.",
     "오늘부터 dots에서 미국의 ChatGPT Pro 구독자(18세 이상)에게 순차 공개돼요."
    ],
-   "thread": "늘 켜 두는 에이전트",
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -5001,7 +5001,7 @@
    "of": null,
    "title": "Harvard 연구진, AI 코딩 에이전트가 병목을 코드 리뷰로 옮겼음을 확인",
    "group": "buzz",
-   "line": "Harvard 연구 — 코딩 에이전트와 코드 리뷰 병목",
+   "line": "Harvard 연구 — 코딩 agent와 코드 리뷰 병목",
    "short": "리뷰 병목",
    "note": "",
    "w": 1,
@@ -5015,11 +5015,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Harvard 박사과정 두 명이 AI 코딩 에이전트 도입 효과를 분석한 워킹페이퍼예요.",
+    "Harvard 박사과정 두 명이 AI 코딩 agent 도입 효과를 분석한 워킹페이퍼예요.",
     "코드 추가량은 약 30% 늘었지만 완료된 이슈 수는 통계적으로 차이가 없었어요.",
     "PR 제출부터 병합까지가 7.03일에서 3.45일 늘었고, 동료 심사는 끝나지 않은 논문이에요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -5181,7 +5181,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Google이 일상 코딩과 에이전트 작업용 모델 Gemini 4 Hydrogen을 냈어요.",
+    "Google이 일상 코딩과 agent 작업용 모델 Gemini 4 Hydrogen을 냈어요.",
     "Artificial Analysis Intelligence Index에서 기본 high 단계 51로 Argon의 50을 넘어요.",
     "Gemini 앱, AI Studio, API, Google AI Pro와 Ultra 구독자의 Antigravity에서 오늘부터 써요."
    ],
@@ -5281,7 +5281,7 @@
     "입력 하나에 최대 1,000개 질문을 한 번에 평가하고 확률과 신뢰도를 돌려줘요.",
     "100만 입력 토큰당 0.10달러, 출력 토큰은 과금하지 않고 AI Studio에 무료 구간이 있어요."
    ],
-   "thread": "의사결정 모델",
+   "thread": "Decision model",
    "all": []
   },
   {
@@ -5329,7 +5329,7 @@
     "Anthropic 발견 CVE 442건 중 악용된 건 2건, ledger 의 37,966건 중 fixed 는 217건이에요.",
     "curl 은 공개된 34건 중 19건을 취약점 아님으로, 6건을 low 로 판정했어요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -5337,7 +5337,7 @@
    "of": null,
    "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
    "group": "buzz",
-   "line": "AI 에이전트 48개로 마야 유적 찾기",
+   "line": "AI agent 48개로 마야 유적 찾기",
    "short": "마야 유적",
    "note": "",
    "w": 1,
@@ -5351,8 +5351,8 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "개발자가 NASA lidar 데이터를 에이전트 48개에 나눠 보여 주고 마야 유적을 찾았다고 썼어요.",
-    "별도 모델이나 분류기 없이 에이전트가 이미지를 보고 가렸고, 약 1,200km² 를 훑었어요.",
+    "개발자가 NASA lidar 데이터를 agent 48개에 나눠 보여 주고 마야 유적을 찾았다고 썼어요.",
+    "별도 모델이나 분류기 없이 agent가 이미지를 보고 가렸고, 약 1,200km² 를 훑었어요.",
     "11월 11일 정정: 이미 2025년 논문에 실린 곳이라 새 발견이 아니라 재발견이었어요."
    ],
    "thread": "",
@@ -5363,7 +5363,7 @@
    "of": null,
    "title": "My AI agents found an unmapped Maya site?",
    "group": "buzz",
-   "line": "마야 유적 — AI 에이전트가 라이다로 찾아낸 이야기",
+   "line": "마야 유적 — AI agent가 라이다로 찾아낸 이야기",
    "short": "마야 유적",
    "note": "",
    "w": 1,
@@ -5377,8 +5377,8 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "여행 중이던 개발자가 AI 에이전트 48개로 NASA 라이다 자료 약 1,200km²를 훑었어요.",
-    "에이전트가 라이다를 이미지로 보고 피라미드, 광장을 찾았고 별도 모델은 없었어요.",
+    "여행 중이던 개발자가 AI agent 48개로 NASA 라이다 자료 약 1,200km²를 훑었어요.",
+    "Agent가 라이다를 이미지로 보고 피라미드, 광장을 찾았고 별도 모델은 없었어요.",
     "보고서를 멕시코 INAH에 냈지만 이미 2025년 논문에 지도화된 유적이었어요."
    ],
    "thread": "",
@@ -5389,7 +5389,7 @@
    "of": null,
    "title": "Expo의 Exact - React 없이 웹·iOS·macOS·Linux 앱을 만드는 AI 에이전트 중심 런타임",
    "group": "buzz",
-   "line": "Exact — 에이전트 중심 앱 런타임",
+   "line": "Exact — agent 중심 앱 런타임",
    "short": "Exact",
    "note": "",
    "w": 2,
@@ -5429,11 +5429,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "ElevenLabs가 NYC Summit에서 새 모델과 에이전트 기능을 발표했어요.",
+    "ElevenLabs가 NYC Summit에서 새 모델과 agent 기능을 발표했어요.",
     "회의 노트 앱 ElevenAI, Memory, Routines, Interaction Engine 미리보기가 나왔어요.",
     "ElevenAI는 오늘 무료 얼리 액세스가 열렸고, 모델 fine-tuning은 앞으로 몇 달 안에 와요."
    ],
-   "thread": "음성 모델 경쟁",
+   "thread": "Voice model 경쟁",
    "all": []
   },
   {
@@ -5467,7 +5467,7 @@
    "of": null,
    "title": "Introducing the Multimodal Knowledge Agent benchmark",
    "group": "skip",
-   "line": "MKA — 멀티모달 에이전트 벤치마크",
+   "line": "MKA — multimodal agent benchmark",
    "short": "MKA",
    "note": "",
    "w": 1,
@@ -5530,10 +5530,10 @@
    "demo_as": "듣기",
    "s": [
     "Apple이 Mac을 개인 AI 추론 서버로 바꾸는 앱 Harbor를 준비 중이에요.",
-    "오픈 웨이트 모델을 받아 돌리고, Thunderbolt 5로 맥 여러 대의 메모리를 묶을 수 있어요.",
+    "Open weight 모델을 받아 돌리고, Thunderbolt 5로 맥 여러 대의 메모리를 묶을 수 있어요.",
     "Claris 브랜드로 비공개 프리뷰 중이고, 정식 공개 시점은 확인되지 않았어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -5555,11 +5555,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "엔지니어가 에이전트에 일을 넘기는 지금, 사람의 몫이 무엇인지 따져 본 글이에요.",
+    "엔지니어가 agent에 일을 넘기는 지금, 사람의 몫이 무엇인지 따져 본 글이에요.",
     "같은 모델과 하네스를 써도 엔지니어마다 결과물 격차가 크다는 점을 근거로 들어요.",
     "문제 정의, 난이도 감각, 2년 뒤를 보는 판단, 말로 못 하는 직관을 사람의 몫으로 꼽아요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -5585,7 +5585,7 @@
     "제목에 수백만 달러를 아낀다고 적혀 있어요.",
     "본문이 받아지지 않아 자세한 조건은 원문에서 확인해야 해요."
    ],
-   "thread": "의사결정 모델",
+   "thread": "Decision model",
    "all": []
   },
   {
@@ -5707,7 +5707,7 @@
     "exact state forking 으로 vLLM 과 SGLang 보다 최대 9.5배 빠르다고 해요.",
     "pip 로 설치하고 /v1/systemone API 를 열며, H200 한 장에서 메일 1만 통을 28초에 처리해요."
    ],
-   "thread": "의사결정 모델",
+   "thread": "Decision model",
    "all": []
   },
   {
@@ -5733,7 +5733,7 @@
     "테스트가 얕고, 코드가 복잡하고, 사람의 이해가 줄고, 리뷰가 빠른 속도를 못 따라간다고 해요.",
     "사고가 늘고 복구가 길어지는 것을 코드베이스가 약해졌다는 신호로 들어요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -5853,7 +5853,7 @@
    "s": [
     "Shane Melaugh가 Claude Code 세션 1,400개를 분석해 Opus 5.5 너프를 주장했어요.",
     "11월 3일부터 추론 방식이 바뀌었고 high의 추론량이 크게 줄었다고 해요.",
-    "실제 버그에서 high는 3시간 못 풀었고 xhigh는 몇 분 만에 고쳤다고 하며 엄밀한 벤치마크는 아니라고 밝혀요."
+    "실제 버그에서 high는 3시간 못 풀었고 xhigh는 몇 분 만에 고쳤다고 하며 엄밀한 benchmark는 아니라고 밝혀요."
    ],
    "thread": "",
    "all": []
@@ -5881,7 +5881,7 @@
     "10월 내부 지침으로 트레이더와 은행가는 막혔고, strats는 계속 쓸 수 있어요.",
     "4월에는 홍콩 은행가의 Claude 접근도 막았고, Goldman은 Anthropic IPO 주관사예요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -5904,10 +5904,10 @@
    "demo_as": "듣기",
    "s": [
     "Claude Code나 Codex 탭 20개를 오가다 지치는 문제를 다룬 개인 글이에요.",
-    "티켓을 git의 마크다운 파일로 두고 에이전트가 사이클로 돌며, 판단할 것만 한 곳에 모아요.",
+    "티켓을 git의 마크다운 파일로 두고 agent가 사이클로 돌며, 판단할 것만 한 곳에 모아요.",
     "한 번에 하나를 열어 결정하고 큐에 되돌려 닫는 것이 핵심이라고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -6001,7 +6001,7 @@
    "s": [
     "Anthropic 엔지니어가 Haiku, Sonnet, Opus, Fable 중 무엇을 쓸지 정리한 글이에요.",
     "대부분은 Opus 5.5의 기본 effort인 medium으로 시작하고, 쉬우면 내리고 어려우면 올리라고 해요.",
-    "모델을 바꾸기 전에 effort부터 조정하고, 서브에이전트에는 Haiku 5.5나 Sonnet 5.5를 권해요."
+    "모델을 바꾸기 전에 effort부터 조정하고, 서브agent에는 Haiku 5.5나 Sonnet 5.5를 권해요."
    ],
    "thread": "",
    "all": []
@@ -6011,8 +6011,8 @@
    "of": null,
    "title": "Safely scaling multi-agent teams with Claude Fable 5.2",
    "group": "know",
-   "line": "Fable 5.2 에이전트 1,000개 팀",
-   "short": "에이전트 1,000개",
+   "line": "Fable 5.2 agent 1,000개 팀",
+   "short": "Agent 1,000개",
    "note": "하네스와 격리 설계를 참고할 만해요",
    "w": 2,
    "event": "",
@@ -6025,9 +6025,9 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Anthropic이 에이전트 1,000개가 Fable 5.2 초기 버전으로 페르마 정리 증명을 재현한 실험을 썼어요.",
+    "Anthropic이 agent 1,000개가 Fable 5.2 초기 버전으로 페르마 정리 증명을 재현한 실험을 썼어요.",
     "28.7시간이 걸렸고 출력 토큰은 원래의 3분의 1, 증명 길이는 7분의 1이에요.",
-    "에이전트마다 네트워크 없는 샌드박스에서 돌고, 분류기와 오프라인 감시가 모든 동작을 검사해요."
+    "Agent마다 네트워크 없는 샌드박스에서 돌고, 분류기와 오프라인 감시가 모든 동작을 검사해요."
    ],
    "thread": "",
    "all": []
@@ -6037,8 +6037,8 @@
    "of": null,
    "title": "United Airlines, AI 에이전트의 여행객 대리 항공편 예약 금지",
    "group": "buzz",
-   "line": "United Airlines — AI 에이전트 대리 예약 금지",
-   "short": "United 에이전트 금지",
+   "line": "United Airlines — AI agent 대리 예약 금지",
+   "short": "United agent 금지",
    "note": "",
    "w": 1,
    "event": "",
@@ -6051,7 +6051,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "United Airlines가 승인받지 않은 제3자 AI 에이전트의 항공편 대리 예약을 금지한다고 밝혔어요.",
+    "United Airlines가 승인받지 않은 제3자 AI agent의 항공편 대리 예약을 금지한다고 밝혔어요.",
     "계정 정보를 넘기면 의도치 않은 구매가 생길 수 있고 연방 규정에 걸릴 수도 있다고 설명해요.",
     "자체 앱과 사이트뿐 아니라 여행사, 애그리게이터 경유도 막고 Southwest는 ChatGPT에 운임을 열었어요."
    ],
@@ -6105,7 +6105,7 @@
    "s": [
     "Microsoft Research의 AI Frontiers 조직이 끝났다는 전 리더의 글이에요.",
     "9월에 Microsoft AI로 재편됐고, 그쪽은 연구보다 스케일링 중심이라 맞지 않았다고 해요.",
-    "AI Frontiers는 약 50명 규모였고 Autogen, Fara 같은 에이전트 작업을 했어요."
+    "AI Frontiers는 약 50명 규모였고 Autogen, Fara 같은 agent 작업을 했어요."
    ],
    "thread": "",
    "all": []
@@ -6177,7 +6177,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [],
-   "thread": "에이전트 보안 사고",
+   "thread": "Agent 보안 사고",
    "all": []
   },
   {
@@ -6203,7 +6203,7 @@
     "Jev와 Opus를 합친 방식이 Opus 수준 정확도를 4배 넘게 싼 비용으로 냈어요.",
     "의사결정 모델은 1,000건에 0.05~0.10달러지만 어려운 문제에선 Opus보다 약 6%p 낮아요."
    ],
-   "thread": "의사결정 모델",
+   "thread": "Decision model",
    "all": []
   },
   {
@@ -6233,8 +6233,8 @@
    "of": null,
    "title": "The Components of Agent Memory",
    "group": "know",
-   "line": "에이전트 메모리의 구성 요소 — Anthropic 연구 글",
-   "short": "에이전트 메모리",
+   "line": "Agent 메모리의 구성 요소 — Anthropic 연구 글",
+   "short": "Agent 메모리",
    "note": "하네스 메모리 노트 설계에 참고해요",
    "w": 1,
    "event": "",
@@ -6495,7 +6495,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -6521,7 +6521,7 @@
     "Llama 4 Maverick 400B 기준 H100 한 장에서 초당 약 110 토큰, 요청당 약 19 MB 증명이 나와요.",
     "코드와 Lean 증명을 Apache 2.0으로 풀었고, 중간 성과를 공유하는 글이라고 밝혔어요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -6547,7 +6547,7 @@
     "같은 코딩 과제의 hidden rubric 완료율이 안전 프레임 약 10%, 역량 프레임 약 16%였어요.",
     "GPT-5.6 Sol은 차이가 거의 없었고, OpenAI는 정확한 원인을 못 찾았다고 해요."
    ],
-   "thread": "AI 연구소 감시",
+   "thread": "AI lab 감시",
    "all": []
   },
   {
@@ -6555,8 +6555,8 @@
    "of": null,
    "title": "에이전트가 일을 할 때의 비판적 사고",
    "group": "buzz",
-   "line": "에이전트가 일을 할 때의 비판적 사고",
-   "short": "에이전트와 비판적 사고",
+   "line": "Agent가 일을 할 때의 비판적 사고",
+   "short": "Agent와 비판적 사고",
    "note": "",
    "w": 1,
    "event": "",
@@ -6569,11 +6569,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Addy Osmani가 에이전트에 일을 맡길 때 비판적 사고를 지키는 법을 썼어요.",
+    "Addy Osmani가 agent에 일을 맡길 때 비판적 사고를 지키는 법을 썼어요.",
     "묻기 전에 가설 세우기, 초록 체크가 증명한 것과 못 한 것 따져 보기를 권해요.",
-    "Claude Code 서브에이전트로 자기 작업을 다시 검토시키고 마지막에 놓친 게 없는지 물어보라고 해요."
+    "Claude Code 서브agent로 자기 작업을 다시 검토시키고 마지막에 놓친 게 없는지 물어보라고 해요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -6625,7 +6625,7 @@
     "도구 없이 가중치 숫자만 보고 Pac-Man, Pong, Breakout은 맞혔고 Freeway는 틀렸어요.",
     "17GB 모델이 게임 하나에 46분에서 1시간 넘게 걸렸고, 기본 컨텍스트 8192로는 오류가 났어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -6677,8 +6677,8 @@
    "of": null,
    "title": "Ask HN: What's your current AI agentic setup?",
    "group": "buzz",
-   "line": "Ask HN — 다들 쓰는 에이전트 구성",
-   "short": "에이전트 구성",
+   "line": "Ask HN — 다들 쓰는 agent 구성",
+   "short": "Agent 구성",
    "note": "",
    "w": 1,
    "event": "",
@@ -6691,7 +6691,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "Hacker News에 지금 쓰는 AI 에이전트 구성을 묻는 글이 올라왔어요.",
+    "Hacker News에 지금 쓰는 AI agent 구성을 묻는 글이 올라왔어요.",
     "HN 점수와 댓글 수가 많아 개발자들이 많이 이야기한 글이에요.",
     "본문이 질문뿐이라 구체적인 구성은 댓글에서 봐야 해요."
    ],
@@ -6751,7 +6751,7 @@
    "of": null,
    "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
    "group": "buzz",
-   "line": "Postman — 코딩 에이전트에 플러그인 자동 설치",
+   "line": "Postman — 코딩 agent에 플러그인 자동 설치",
    "short": "Postman 플러그인",
    "note": "",
    "w": 1,
@@ -6769,7 +6769,7 @@
     "설치 로그에 claude-code:installed, codex:installed가 찍혔고, 설치 프로그램이 자기 시작 훅을 스스로 신뢰 처리하려 했어요.",
     "훅은 API 작업마다 postman:api-engineer 스킬을 먼저 불러오게 하고, 원격 MCP는 인증 없이 켜져 실패했어요."
    ],
-   "thread": "에이전트 보안 사고",
+   "thread": "Agent 보안 사고",
    "all": []
   },
   {
@@ -6821,8 +6821,8 @@
    "of": null,
    "title": "에이전트와 함께 개발하기 위한 실용 원칙",
    "group": "buzz",
-   "line": "에이전트와 개발하기 위한 실용 원칙",
-   "short": "에이전트 원칙",
+   "line": "Agent와 개발하기 위한 실용 원칙",
+   "short": "Agent 원칙",
    "note": "",
    "w": 1,
    "event": "",
@@ -6835,11 +6835,11 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "에이전트가 코드 대부분을 쓰는 시대의 개발 원칙을 정리한 글이에요.",
+    "Agent가 코드 대부분을 쓰는 시대의 개발 원칙을 정리한 글이에요.",
     "일은 작업 시작, 결과 검증, 좋은 결과의 기준 가르치기 세 가지로 남는다고 해요.",
-    "혼자 에이전트와 Caddie를 15일 동안 730커밋으로 만들었다는 사례가 나와요."
+    "혼자 agent와 Caddie를 15일 동안 730커밋으로 만들었다는 사례가 나와요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -6987,7 +6987,7 @@
     "소매가로 환산한 내부 사용액이 4월에 월 인건비를 넘었고, 9월엔 1월의 250배를 넘었어요.",
     "9월에 추가된 코드의 90% 넘게를 Claude가 썼고, 실제 현금 지출은 아니에요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -6995,7 +6995,7 @@
    "of": null,
    "title": "냅킨에서 악기까지: 에이전트와 함께하는 크리에이티브 코딩",
    "group": "skip",
-   "line": "냅킨에서 악기까지 — 에이전트 크리에이티브 코딩",
+   "line": "냅킨에서 악기까지 — agent 크리에이티브 코딩",
    "short": "크리에이티브 코딩",
    "note": "",
    "w": 1,
@@ -7031,7 +7031,7 @@
    "demo": null,
    "demo_as": "듣기",
    "s": [],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -7080,7 +7080,7 @@
     {
      "cat": "모델",
      "name": "Gemini 4 Argon",
-     "line": "개발자와 소비자에게 나간 프런티어 추론 모델",
+     "line": "개발자와 소비자에게 나간 frontier 추론 모델",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
     },
     {
@@ -7106,7 +7106,7 @@
      "name": "EmbeddingGemma 2",
      "line": "코드와 영상, 소리를 한 공간에 담는 오픈 임베딩",
      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
-     "thread": "오픈 웨이트 경쟁"
+     "thread": "Open weight 경쟁"
     },
     {
      "cat": "개발 도구",
@@ -7171,7 +7171,7 @@
     {
      "cat": "연구",
      "name": "Research@ 2026",
-     "line": "Deep Review 공개와 지리 추론 에이전트",
+     "line": "Deep Review 공개와 지리 추론 agent",
      "url": "https://blog.google/innovation-and-ai/technology/research/research-capabilities-intelligence-2026/"
     },
     {
@@ -7301,7 +7301,7 @@
     "LiveCodeBench Hard 10문제 5회 평균 9.8로, Fable 5 한 번 호출의 8.0보다 높아요.",
     "문제 10개 표본이라 저자 하네스 9.6과는 같은 수준이고, 오염 가능성은 배제할 수 없어요."
    ],
-   "thread": "오픈 웨이트 경쟁",
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -7353,7 +7353,7 @@
     "장애 대응 대부분을 AI 가 맡으면 드물고 새로운 장애를 풀 직관을 연습할 기회가 줄어든다고 해요.",
     "해법으로 일부러 사람이 직접 풀어 보는 장애와 human-in-the-loop 설계를 들어요."
    ],
-   "thread": "AI 와 개발자의 일",
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {

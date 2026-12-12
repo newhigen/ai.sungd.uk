@@ -14,9 +14,9 @@ python3 -m http.server   # 로컬 확인
 ```
 index.html    전부 (화면, 스타일, 스크립트)
 models.json   모델 출시일, Terminal-Bench 4.1 점수, 내 도구에 들어온 모델. update_models.py 가 쌓는다
-news.json     소식 탭 원본. 6주치. render_news.py 만 고친다
+news.json     소식 탭 원본. 6주치. save_news.py 만 고친다. 탭을 열 때 브라우저가 받는다
 scripts/      update_models.py — Artificial Analysis 출시일과 점수, 세 도구의 노트와 모델 목록을 읽어 `#mstat` JSON 을 다시 쓴다
-              소식 — collect_news.py(수집) → news_prompt.md(claude -p 가 가름) → render_news.py(news.json 에 쌓고 그림)
+              소식 — collect_news.py(수집) → news_prompt.md(claude -p 가 가름) → save_news.py(news.json 에 쌓음). 그리기는 index.html
 ```
 
 ## 배포
@@ -30,14 +30,16 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 
 ## ⚠ 경고
 
-- 구간 표식(`<!--NEWS-->`, `<!--MODELS-STATUS-->`)은 스크립트가 경계로 쓴다. 그대로 둔다.
+- 구간 표식(`<!--MODELS-STATUS-->`)은 스크립트가 경계로 쓴다. 그대로 둔다.
 - 탭은 모델과 소식 둘이다. 첫 화면은 모델이다.
 - 「모델」 탭의 차트 값(MD)과 색(MC)은 손으로 갱신한다. 세 회사 최신 모델이 차트에 없으면 목록에 「차트에 없어요」로 뜨고, 30일 안에 나온 것이면 `update_models.py` 가 실행 기록에 경고를 남긴다. 값은 Artificial Analysis 「Score vs. Cost per Task」 점 툴팁으로 읽는다(데이터 내려받기는 유료).
 - `update_models.py` 는 값만 쓴다. 목록, 타임라인, 「어제 (금)」 같은 날짜는 `index.html` 이 여는 때 그린다 — 예약이 건너뛰어도 날짜가 안 틀린다.
 - 「모델」 탭 스타일은 모두 `#models` 로 시작한다. 짧은 클래스 이름이 소식 탭과 겹치지 않게 하려는 것이다.
 - 모델 현황의 라인은 `update_models.py` 의 `LINES` 정규식으로 묶는다. 규칙에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 뜨니, 보이면 `LINES` 에 넣는다.
-- 「소식」 탭은 주인(`sd_owner` 쿠키)에게만 보인다. 주인 구독이 바뀌면 `scripts/news_prompt.md` 의 표와 `render_news.py` 의 「기준」 줄을 같이 고친다.
+- 「소식」 탭은 주인(`sd_owner` 쿠키)에게만 보인다. 주인 구독이 바뀌면 `scripts/news_prompt.md` 의 표를 고친다.
 - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 빙 뉴스 검색에서 제목에 이름이 든 기사만 받는다(`collect_news.py` 의 `SVC`). 이것만 새로 있으면 하루에 한 번만 판단한다. 무엇을 남길지는 `news_prompt.md` 에 있다.
-- 소식 줄을 누르면 3줄 요약(`s`)과 줄기(`thread`, 같은 흐름의 글을 날짜순으로)가 펼쳐진다. 둘 다 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다 — 수집이 판단할 후보마다 본문을 받는다. 줄기 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
+- 소식은 시간순 목록이고, 같은 흐름(`thread`)의 글을 제목 앞 세로선으로 잇는다. 흐름 색은 `index.html` 의 `HUE` 에 이름으로 붙여 둔다. 새 흐름이 생기면 먹색으로 나오니 색을 하나 넣는다.
+- 목록에는 요약(`s`)의 둘째 줄이 바로 보이고, 누르면 세 줄이 다 펼쳐진다. 요약과 흐름은 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다. 흐름 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
+- `line` 은 「이름 — 설명」으로 쌓는다. 화면은 대시를 빼고 이름만 굵게 그린다.
 - 펼친 판의 「풀어 보기」는 이 맥의 Now(`127.0.0.1:8900/aiexplain`, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「프롬프트 복사」가 대신 뜬다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.
