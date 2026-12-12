@@ -5,4 +5,8 @@ compatibility_date = "2026-09-01"
 workers_dev = false
 preview_urls = false
 routes = [{ pattern = "seen.sungd.uk", custom_domain = true }]
-kv_namespaces = [{ binding = "SEEN", id = "82e566e02dd24512b6149d8f63989dab" }]
+durable_objects.bindings = [{ name = "SEEN", class_name = "Seen" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Seen"]

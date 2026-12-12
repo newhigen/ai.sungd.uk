@@ -40,7 +40,8 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 빙 뉴스 검색에서 제목에 이름이 든 기사만 받는다(`collect_news.py` 의 `SVC`). 이것만 새로 있으면 하루에 한 번만 판단한다. 무엇을 남길지는 `news_prompt.md` 에 있다.
 - 소식은 시간순 목록이고, 같은 흐름(`thread`)의 글을 제목 앞 세로선으로 잇는다. 흐름 색은 `index.html` 의 `HUE` 에 이름으로 붙여 둔다. 새 흐름이 생기면 먹색으로 나오니 색을 하나 넣는다.
 - 목록에는 요약(`s`)의 둘째 줄이 바로 보인다. 올리면 세 줄이 카드로 뜨고 누르면 원문이 열린다. 폰은 호버가 없어 누르면 펼쳐진다. 요약과 흐름은 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다. 흐름 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
-- 「새 글」 점은 글이 들어온 때(`at`)를 「모두 봤어요」를 누른 때의 숫자와 견준다. 열기만 해서는 안 바뀐다. 그 숫자는 `seen.sungd.uk`(`seen/`, Cloudflare Worker + KV)에 있다. 비밀이 아니라 시각 하나뿐이다. 올리기는 `cd seen && npx wrangler deploy`, 로그인은 `--scopes` 로 좁힌다(`account:read user:read workers_scripts:write workers_kv:write workers_routes:write zone:read`).
+- 본 글 체크는 글 `key` 로 `seen.sungd.uk`(`seen/`, Cloudflare Worker + Durable Object)에 있다. 비밀이 아니라 공개된 글의 key 뿐이다. `key` 를 바꾸면 체크가 풀린다. 올리기는 `cd seen && npx wrangler deploy`, 로그인은 `--scopes` 로 좁힌다(`account:read user:read workers_scripts:write workers_kv:write workers_routes:write zone:read`).
+- 흐름은 위 이름 단추로만 거른다. 왼쪽 선은 안 눌린다.
 - `line` 은 「이름 — 설명」으로 쌓는다. 화면은 대시를 빼고 이름만 굵게 그린다.
 - 펼친 판의 「풀어 보기」는 이 맥의 Now(`127.0.0.1:8900/aiexplain`, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「프롬프트 복사」가 대신 뜬다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.
