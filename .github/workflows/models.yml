@@ -1,0 +1,38 @@
+name: Model status (light)
+
+# 모델 현황만 다시 그린다. 토큰 0, 1분 안쪽.
+# GitHub 이 매시 예약을 많이 건너뛰어 daily-update 가 하루 두세 번만 돈다(2026-12 실측 — 간격 6~17시간).
+# 그래서 GPT-6.3 Astra 가 나온 날 반나절 동안 안 보였다. 가벼운 것만 떼어 시간마다 세 번 예약해 걸릴 기회를 늘린다.
+# 새 모델이 나온 걸 보고 바로 반영하고 싶으면 이 워크플로를 손으로 돌린다 — 큐레이션(토큰)은 안 돈다.
+on:
+  schedule:
+    - cron: "17,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# daily-update 와 같은 묶음 — 둘이 동시에 index.html 을 push 하지 않게
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update model status
+        id: models
+        run: python scripts/update_models.py
+      - name: Commit model status
+        if: steps.models.outputs.models_changed == 'true'
+        run: |
+          git config user.name "ai-pick-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html models.json
+          git commit -m "chore(models): 모델 현황 갱신"
+          git push
