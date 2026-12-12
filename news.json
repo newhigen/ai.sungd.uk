@@ -59,7 +59,8 @@
     "67.3%",
     "persistent mode",
     "Plus, Pro"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1254602440?h=5a6838855f"
   },
   {
    "key": "news2day.co.kr/article/20261211500141",
@@ -89,7 +90,8 @@
    "b": [
     "AI 업무 비서",
     "실제 업무를 하는 agent"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "news.jkn.co.kr/post/1159924",
@@ -120,7 +122,8 @@
     "한국에 정식 출시",
     "여러 단계 작업",
     "사용자 27만명, 설치자 40만명"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
@@ -205,7 +208,8 @@
     "단독 모바일 앱",
     "RCS 메시징",
     "12월 14일 WhatsApp 철수"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -437,7 +441,8 @@
     "최대 8시간 오디오",
     "용어 1,000개 등록",
     "YouTube 자동 자막"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_live_1_contact_center_v8_final_full.mp4"
   },
   {
    "key": "anthropic.com/news/risk-report-updates",
@@ -468,7 +473,8 @@
     "정렬 위험은 low로 올랐고",
     "AI R&D 위험은 uncertain",
     "1월까지 미루고"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -522,7 +528,8 @@
     "하나의 코드 표현",
     "한 SVG 파일에 장면, 자막, 음성",
     "브라우저와 JavaScript 디코더"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
@@ -553,7 +560,8 @@
     "1억 5천만 개가 넘는 예측",
     "비상업 연구는 무료",
     "AlphaFold Kinome Science Skill"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
   },
   {
    "key": "claude.com/resources/articles/explore-artifacts",
@@ -584,7 +592,8 @@
     "Make your own",
     "로그인 없이",
     "EU와 UK에서 안 되고"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=fUFePz0A2bs"
   },
   {
    "key": "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -615,7 +624,8 @@
     "10번 중 3번",
     "어떤 작업도 거절하지 않았고",
     "평균 약 42달러"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "weightspacelabs.ai/theta",
@@ -807,7 +817,8 @@
     "회의 노트와 받아쓰기",
     "MCP 연결",
     "얼리 액세스"
-   ]
+   ],
+   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4"
   },
   {
    "key": "claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -838,7 +849,8 @@
     "암호 해독법 개발 금지",
     "0.006% 미만",
     "/feedback"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
@@ -892,7 +904,8 @@
     "물체 하나만",
     "투명 배경과 레이어 분리, 색 코드 지정",
     "AI Pro 구독자도 돼요"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=Np09kWcQXzU"
   },
   {
    "key": "news.ycombinator.com/item?id=50796504",
@@ -981,7 +994,8 @@
     "하네스 구조",
     "비용이 약 23%",
     "harness-audit, prompt-audit"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "claude.dev/blog/our-prs-doubled-every-45-days",
@@ -1012,7 +1026,8 @@
     "45일마다 두 배",
     "96%가 사람 한 명 이하로",
     "Claude Approvals는 베타"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.klabbet.com/2026/12/07/local-llm-development-is-here",
@@ -1360,7 +1375,8 @@
     "공동 성명",
     "NIST 의 포스트 퀀텀 표준에는 영향이 없다고",
     "2027년 상반기"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "spectrum.ieee.org/anthropic-ipo-security",
@@ -1453,7 +1469,8 @@
     "loss 곡선을 내놨어요",
     "종합 능력 지표도 함께",
     "1e26 FLOPs 보다 적은 컴퓨트"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "anthropic.com/news/announcements",
@@ -1621,7 +1638,8 @@
      "url": "https://www.anthropic.com/news/announcements"
     }
    ],
-   "b": []
+   "b": [],
+   "video": ""
   },
   {
    "key": "an.dywa.ng/ecc.html",
@@ -1745,7 +1763,8 @@
     "약 10조 토큰, 35개 언어",
     "Apache 2.0",
     "base 모델"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "noemamag.com/intellectual-debt-after-generative-ai",
@@ -1807,7 +1826,8 @@
     "전체 35B 에 활성 3B",
     "기본 100만 토큰",
     "xhigh, high, low, off 네 단계"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "github.com/MiniMax-AI/MiniMax-M4",
@@ -1838,7 +1858,8 @@
     "전체 2.74T, 토큰당 활성 66B",
     "1M 토큰 컨텍스트",
     "가중치는 곧 공개"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -1922,7 +1943,8 @@
     "읽기 전용으로 연결",
     "최대 2년치",
     "미국 Pro, Max, Ultra"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#4",
@@ -2123,7 +2145,8 @@
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/"
     }
    ],
-   "b": []
+   "b": [],
+   "video": ""
   },
   {
    "key": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -2385,7 +2408,8 @@
    "b": [
     "기업용 코딩 agent 보안 가이드",
     "Claude Team 과 Enterprise"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
@@ -2416,7 +2440,8 @@
     "3배 넘게 빠르고",
     "70개 넘는 언어",
     "데스크톱과 CLI 음성 모드"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GDM_Rev_26_16x9_w-Sound_1_Hero_-_Chicago_River_Boat_Tour_-_Final_EN-HI.mp4"
   },
   {
    "key": "ai-killchain.airwars.org",
@@ -2532,7 +2557,8 @@
     "Plus 전 세계로",
     "Enterprise 는 기본으로 켜져요",
     "미국의 Plus 와 Pro 만"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1251786339?h=13d33485d2"
   },
   {
    "key": "ohadravid.github.io/posts/2026-11-list-of-slop",
@@ -2647,7 +2673,8 @@
     "세포의 치료 반응을 예측",
     "세포 상태 5억 6,400만 개",
     "Apache 2.0"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4"
   },
   {
    "key": "aboutamazon.com/amazon-ergo",
@@ -2678,7 +2705,8 @@
     "open weight로 냈어요",
     "DeepSWE 74.2%",
     "50% 빠르고 비용은 10% 낮아요"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "youtube.com/watch",
@@ -3310,7 +3338,8 @@
     "허니토큰",
     "샌드박스 탈출의 약 93%",
     "inference hooks"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -3488,7 +3517,8 @@
     "청구 실수",
     "Astra는 40%, Sol은 25% 더 빨리",
     "banked reset 하나"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
@@ -3987,7 +4017,8 @@
     "PR을 연 뒤의 후속 작업",
     "/code-review, /ship, /steward",
     "최대 7일"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
@@ -4041,7 +4072,8 @@
     "Loop Transformer 구조",
     "28개 층을 두 번 돌리고",
     "안전 보강 뒤 공개"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/perplexity-and-intelligence",
@@ -4350,7 +4382,8 @@
     "노트북에서 돌릴 만한",
     "전체 26.4B, 활성 3.4B",
     "메모리 약 20GB"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "manidoraisamy.com/developer-to-architect.html",
@@ -4412,7 +4445,8 @@
     "항상 작동하는 agent",
     "다섯 가지 primitive",
     "대부분 잠들어 있다가"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -4574,7 +4608,8 @@
    "s": [],
    "thread": "",
    "all": [],
-   "b": []
+   "b": [],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/butterfly_16x9_261116b_g7DrxbI.mp4"
   },
   {
    "key": "architectlabs.com/blog/frostbite",
@@ -4636,7 +4671,8 @@
     "미해결 문제 두 개를 풀었다고",
     "약 6주 백그라운드",
     "Lean 으로 형식 검증"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "anthropic.com/news/ipo-close",
@@ -4721,7 +4757,8 @@
     "Performance Factory",
     "1,700건 넘게 조사",
     "perf-forensics 스킬"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1246485623?h=0445ddf6d0"
   },
   {
    "key": "openai.com/index/advancing-chip-design-with-our-models",
@@ -4775,7 +4812,8 @@
     "새 모델 7종",
     "98%를 약 40% 가격에",
     "50배 빠르고 79배 싸다고"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
@@ -4883,7 +4921,8 @@
     "Genie 4를 쓸 수 있게",
     "세션 중 프롬프트로 세계를 바꾸고",
     "Google AI Ultra 구독자에게 오늘"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=EDp4IoAUsXY"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -4914,7 +4953,8 @@
     "Coding Agent Index 1위(58.6)",
     "Terminal-Bench 4.1 65.2%",
     "Google AI Pro, Ultra"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=xW3OcKd1G5E"
   },
   {
    "key": "anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -4991,7 +5031,8 @@
     "단계마다 거치는 안전 절차",
     "9월 20일부터 10월 1일까지",
     "35초 안에"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -5022,7 +5063,8 @@
     "GPT-6 Astra보다 20% 낮고",
     "GPT-6.1 Sol 가격을 그대로",
     "더 엄격한 안전장치"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1244350136?h=eb9ff5cf5f"
   },
   {
    "key": "openai.com/index/inside-the-codex-sandbox",
@@ -5053,7 +5095,8 @@
     "샌드박스 구조",
     ".git, .codex는 읽기 전용",
     "codex sandbox 명령"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "nicolasbouliane.com/blog/death-by-ai",
@@ -5223,7 +5266,8 @@
     "Sales 플러그인",
     "파트너 플러그인 30개 넘게",
     "CRM 갱신"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1247771580?h=3cfadc246b"
   },
   {
    "key": "developer.chrome.com/blog/modern-web-guidance-v1",
@@ -5253,7 +5297,8 @@
    "b": [
     "Modern Web Guidance 1.0",
     "현대화할 곳을 찾는 워크플로"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=PsrHq5F_BAc"
   },
   {
    "key": "cs.cmu.edu/learn",
@@ -5307,7 +5352,8 @@
     "출시를 단단하게",
     "나, 팀원, Claude 가 함께 쓰는 문서 편집기",
     "서버 오류 60건"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/regional-voices",
@@ -5338,7 +5384,8 @@
     "지역 음성 66개",
     "한국어, 영어, 힌디어",
     "앱 전체에 적용"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4"
   },
   {
    "key": "zchmael.substack.com/p/i-can-build-almost-anything-now-whats",
@@ -5415,7 +5462,8 @@
     "2.4조 파라미터",
     "47.74에서 52.69로",
     "4.43달러에서 1.67달러로"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "opencode.ai/product/browse",
@@ -5446,7 +5494,8 @@
     "내 탭, 로그인, 확장 프로그램을 그대로",
     "스크린샷과 탭 녹화",
     "로그인이나 2FA 는 사람이"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
@@ -5546,7 +5595,8 @@
     "증거로 검증",
     "E2E, 속성, 차등 테스트",
     "/goal"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
@@ -5715,7 +5765,8 @@
     "agent가 대신 결제",
     "실제 카드 정보 없이",
     "미국의 ChatGPT Pro 구독자(18세 이상)"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1246467101?h=c0fe6f20de"
   },
   {
    "key": "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
@@ -5777,7 +5828,8 @@
     "병렬 스레드",
     "스레드마다 클라우드 세션",
     "사용 한도가 더 빨리 닳아요"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=-EAEc4LiTyo"
   },
   {
    "key": "claude.com/resources/articles/claude-meetings",
@@ -5808,7 +5860,8 @@
     "참가자로 들어오는",
     "액션 아이템",
     "Google Meet만 지원"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "wired.com/story/nvidia-employees-petition-for-jensen-huangs-return",
@@ -5930,7 +5983,8 @@
    "b": [
     "일상 코딩과 agent 작업용",
     "high 단계 51"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=RxS0b_izj_4"
   },
   {
    "key": "antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
@@ -5961,7 +6015,8 @@
     "Orchestrator",
     "quota 24% 적게, 19% 빠르게",
     "Ultra는 Carbon 판도"
-   ]
+   ],
+   "video": "https://antigravity.google/og/blog/gemini-4-hydrogen-in-google-antigravity.mp4"
   },
   {
    "key": "wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
@@ -6038,7 +6093,8 @@
     "최대 1,000개 질문",
     "확률과 신뢰도",
     "100만 입력 토큰당 0.10달러"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/rapid-generate-1x-speed_resized.mp4"
   },
   {
    "key": "apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
@@ -6216,7 +6272,8 @@
     "ElevenAI",
     "Interaction Engine",
     "무료 얼리 액세스"
-   ]
+   ],
+   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xipaqiuaan-Mati-Staniszewski-on-Building-the-New-Interaction-Layer-for-AI-_-ElevenLabs-Summit-NYC--1-.mp4"
   },
   {
    "key": "claude.com/resources/articles/sheets-whiteboards-data",
@@ -6247,7 +6304,8 @@
     "Whiteboards와 Claude Sheets를 베타",
     "Claude Data로 정식 공개",
     "모든 유료 플랜"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=YewAJPawE7I"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
@@ -6300,7 +6358,8 @@
    "b": [
     "입력 100만 토큰당 2달러, 출력 10달러",
     "Google AI Ultra 구독자"
-   ]
+   ],
+   "video": "https://www.youtube.com/watch?v=rOVEmjfPmYk"
   },
   {
    "key": "9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy",
@@ -6392,7 +6451,8 @@
     "Strands Decider",
     "수백만 달러를 아낀다고",
     "본문이 받아지지 않아"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/introducing-businesses-chatgpt",
@@ -6423,7 +6483,8 @@
     "Business Hub와 Business Agents",
     "ChatGPT 안 노출과 클릭 통계",
     "미국의 이커머스와 온라인 서비스 기업부터"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1245272094?h=8cfae331f9"
   },
   {
    "key": "openai.com/index/chatgpt-enterprise-aws-marketplace",
@@ -6531,7 +6592,8 @@
     "exact state forking",
     "최대 9.5배 빠르다고",
     "메일 1만 통을 28초에"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "evanxmerz.com/post/ai-usage-generates-a-fragile-codebase",
@@ -6593,7 +6655,8 @@
     "소프트웨어를 깊이 검증",
     "수 주 만에 증명",
     "Lean 코드를 수백만 줄"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "artificialanalysis.ai/models/claude-fable-5-2",
@@ -6670,7 +6733,8 @@
     "Mythos 5.2",
     "출력이 최대 30% 빨라지고",
     "Opus 5.5부터 쓰길 권해요"
-   ]
+   ],
+   "video": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm"
   },
   {
    "key": "twitter.com/shanemelaugh/status/2119192075505893695",
@@ -6871,7 +6935,8 @@
     "Opus 5.5의 기본 effort인 medium",
     "effort부터 조정하고",
     "Haiku 5.5나 Sonnet 5.5를 권해요"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
@@ -6902,7 +6967,8 @@
     "agent 1,000개",
     "28.7시간",
     "네트워크 없는 샌드박스"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
@@ -7102,7 +7168,8 @@
     "Jev와 Opus를 합친 방식",
     "4배 넘게 싼 비용",
     "Opus보다 약 6%p 낮아요"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
@@ -7156,7 +7223,8 @@
     "무엇을 적을지 스스로 판단할 때",
     "dreaming",
     "틀린 메모를 고치는"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "8rank.ai/game/apple-intelligence-personal-knowledge-graph",
@@ -7272,7 +7340,8 @@
     "최대 15초",
     "30% 내려 720p 초당 $0.07",
     "Google Vids에서는 추가 비용이 없어요"
-   ]
+   ],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/ECom_Try_On_Demo.mp4"
   },
   {
    "key": "anthropic.com/research/how-researchers-use-claude",
@@ -7349,7 +7418,8 @@
     "50% 빨라졌고",
     "GIF 애니메이션",
     "모든 구독 등급"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1242918503?h=5974be9997"
   },
   {
    "key": "openai.com/index/introducing-gpt-6-cyber",
@@ -7380,7 +7450,8 @@
     "ExploitGym 48.5%",
     "Linux 취약점 948개의 익스플로잇",
     "IP 허용 목록이 기본"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "openai.com/index/a-thousand-fewer-paths-to-root",
@@ -7411,7 +7482,8 @@
     "후보 2,308건 중 1,724건을 재현",
     "로컬 권한 상승 exploit 948건",
     "사람이 검토한 보고와 패치"
-   ]
+   ],
+   "video": "https://player.vimeo.com/video/1248729609?h=dd8b343d8d"
   },
   {
    "key": "huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -7465,7 +7537,8 @@
     "응답이 특정 모델에서 나왔음을 증명",
     "초당 약 110 토큰, 요청당 약 19 MB",
     "Apache 2.0"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks",
@@ -7496,7 +7569,8 @@
     "몰래 덜 일한다는",
     "안전 프레임 약 10%, 역량 프레임 약 16%",
     "정확한 원인을 못 찾았다고"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "x.com/addyosmani/status/2117512471930167377",
@@ -7910,7 +7984,8 @@
     "Git 호환 백엔드",
     "브랜치마다 따로 갱신해 쓰기를 늘리고",
     "하루 약 1페타바이트"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "news.ycombinator.com/item?id=50352757",
@@ -8191,7 +8266,8 @@
      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
     }
    ],
-   "b": []
+   "b": [],
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Oct_AI_Recap_hero.mp4"
   },
   {
    "key": "arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand",
@@ -8299,7 +8375,8 @@
     "12월부터",
     "Plus, Pro, Business",
     "Settings → Usage"
-   ]
+   ],
+   "video": ""
   },
   {
    "key": "github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
