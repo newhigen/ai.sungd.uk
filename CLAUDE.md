@@ -32,7 +32,7 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 
 - 구간 표식(`<!--MODELS-STATUS-->`)은 스크립트가 경계로 쓴다. 그대로 둔다.
 - 탭은 모델과 소식 둘이다. 첫 화면은 모델이다.
-- 「모델」 탭의 차트 값(MD)과 색(MC)은 손으로 갱신한다. 색은 도구마다 하나(Claude Code 주황, Codex 초록, Antigravity 파랑)이고 작은 모델일수록 흰색을 10%씩 섞는다. 모델은 선 모양(`dash`)으로 가르고 순서는 MC 에 적은 순서다(도구마다 네 자리). 세 회사 최신 모델이 차트에 없으면 목록에 「차트에 없어요」로 뜨고, 30일 안에 나온 것이면 `update_models.py` 가 실행 기록에 경고를 남긴다. 값은 Artificial Analysis 「Score vs. Cost per Task」 점 툴팁으로 읽는다(데이터 내려받기는 유료).
+- 「모델」 탭의 차트 값(MD)과 색(MC)은 손으로 갱신한다. 색은 도구마다 하나(Claude Code 주황, Codex 초록, Antigravity 파랑)이고 작은 모델일수록 흰색을 10%씩 섞는다. 모델은 선 모양(`dash`)으로 가르고 순서는 MC 에 적은 순서다(도구마다 네 자리). 오픈 웨이트 선(보라)과 「그 밖」의 회색 점은 손대지 않는다 — `update_models.py` 가 매시 점수, 비용, 공개 여부를 읽어 `#mstat` 에 넣는다. 공개 여부는 회사로 짐작하지 말고 Artificial Analysis 의 `isOpenWeights` 를 따른다. 세 회사 최신 모델이 차트에 없으면 목록에 「차트에 없어요」로 뜨고, 30일 안에 나온 것이면 `update_models.py` 가 실행 기록에 경고를 남긴다. 값은 Artificial Analysis 「Score vs. Cost per Task」 점 툴팁으로 읽는다(데이터 내려받기는 유료).
 - `update_models.py` 는 값만 쓴다. 목록, 달마다 나온 모델, 「어제 (금)」 같은 날짜는 `index.html` 이 여는 때 그린다 — 예약이 건너뛰어도 날짜가 안 틀린다.
 - 「모델」 탭 스타일은 모두 `#models` 로 시작한다. 짧은 클래스 이름이 소식 탭과 겹치지 않게 하려는 것이다.
 - 모델 현황의 라인은 `update_models.py` 의 `LINES` 정규식으로 묶는다. 규칙에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 뜨니, 보이면 `LINES` 에 넣는다.

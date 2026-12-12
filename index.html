@@ -89,7 +89,7 @@ html:not(.own) .ptabs{display:none}
 #models .cval{display:flex;gap:14px;margin:2px 0 6px;font-size:14px}#models .cval b{font-weight:600}
 #models .cc{font-size:14px;line-height:1.45;color:var(--sub)}#models .cc .g{color:var(--good);font-weight:600}#models .cc .b{color:var(--bad);font-weight:600}
 #models .dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none;align-self:center}
-#models .ls{display:block;flex:none;align-self:center;width:22px;height:8px}#models .lr.x .dot{margin:0 6.5px}
+#models .ls{display:block;flex:none;align-self:center;width:22px;height:8px}#models .dot.one{margin:0 6.5px}
 #models .strip{display:none}#models .hint{font-size:13px;margin-top:6px}#models .strip .hint{display:none}
 
 /* 모델 목록 — 범례이자 값 */
@@ -135,7 +135,7 @@ html:not(.own) .ptabs{display:none}
   #models .two .list{margin:8px 0 0}
   #models .lh,#models .lr{grid-template-columns:minmax(0,1fr) 54px 30px 92px;column-gap:6px;padding-left:0;padding-right:0}
   #models .lh{font-size:11px;line-height:16px;padding-bottom:0}#models .lg,#models .lg:first-of-type{font-size:11px;line-height:16px;padding:4px 0 0}
-  #models .lr{font-size:12px;line-height:17px;padding-top:2px;padding-bottom:2px;border-radius:5px}#models .ln{gap:6px}#models .dot{width:7px;height:7px}#models .ls{width:16px;height:6px}#models .lr.x .dot{margin:0 4.5px}#models .lc small{font-size:11px;margin-left:4px}
+  #models .lr{font-size:12px;line-height:17px;padding-top:2px;padding-bottom:2px;border-radius:5px}#models .ln{gap:6px}#models .dot{width:7px;height:7px}#models .ls{width:16px;height:6px}#models .dot.one{margin:0 4.5px}#models .lc small{font-size:11px;margin-left:4px}
   #models .src{order:3;font-size:11px;line-height:1.5;margin-top:10px}
   #models .sec{margin-top:22px}
   #models .mt{display:block}#models .mt>div{padding:0}#models .mt .g{margin-top:8px;line-height:18px;font-size:11px;gap:6px}#models .mt .g .dot{margin-top:6px}
@@ -223,12 +223,12 @@ body{font-kerning:none}
 <div class="hd"><h1>성능 대비 비용</h1><p>왼쪽 위일수록 싸게 잘 풀어요</p><label class="base">기준 <select id="ref"></select></label></div>
 <div class="two">
   <div><div class="fig"></div><div class="strip"></div>
-  <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요.</p></div>
+  <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요. 오픈 웨이트 선은 값마다 점수가 가장 높은 모델을 이었어요.</p></div>
   <div class="list"></div>
 </div>
 <section class="sec"><div class="hd"><h2>달마다 나온 모델</h2></div><div class="mt"></div></section>
 <!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 쓴다. 손으로 고치지 말 것 -->
-<script type="application/json" id="mstat">{"asof":"2026-12-12","groups":[
+<script type="application/json" id="mstat">{"asof":"2026-12-12","open":[["DeepSeek V4.1 Flash","2026-10-17",32.3,0.88],["Ling 3.2 Flash","2026-12-05",35.4,1.45],["Tencent Hy4","2026-11-03",37.9,1.64],["Amazon Ergo","2026-12-01",49.0,2.78],["Kimi K3.1 Pro","2026-10-23",68.2,5.27]],"groups":[
 {"co":"Anthropic","tool":"Claude Code","c":"#d0501e","rows":[
 {"ln":"Fable","nm":"Fable 5.2","d":"2026-11-09","sc":61.6,"tool":"ok","dots":[["2026-09-01","5.1","Claude Fable 5.1"],["2026-11-09","5.2","Claude Fable 5.2"]]},
 {"ln":"Opus","nm":"Opus 5.5","d":"2026-09-22","sc":59.1,"tool":"ok","dots":[["2026-07-24","5","Claude Opus 5"],["2026-09-22","5.5","Claude Opus 5.5"]]},
@@ -244,12 +244,12 @@ body{font-kerning:none}
 {"ln":"Neon","nm":"Gemini 4 Neon","d":"2026-11-18","sc":65.2,"tool":"ok","dots":[["2026-09-30","4 Argon","Gemini 4 Argon"],["2026-11-18","4 Neon","Gemini 4 Neon"]]},
 {"ln":"Hydrogen","nm":"Gemini 4 Hydrogen","d":"2026-11-12","sc":55.1,"tool":"ok","dots":[["2026-07-21","3.6","Gemini 3.6 Flash"],["2026-08-13","3.7","Gemini 3.7 Flash"],["2026-09-02","3.8","Gemini 3.8 Flash"],["2026-11-12","4 Hydrogen","Gemini 4 Hydrogen"]]}]},
 {"co":"그 밖","tool":null,"c":"#8a8d93","rows":[
-{"ln":"xAI Grok","nm":"Grok 4.7","d":"2026-09-21","sc":24.2,"tool":"","dots":[["2026-07-08","4.5","Grok 4.5"],["2026-08-12","4.6","Grok 4.6"],["2026-09-21","4.7","Grok 4.7"]]},
-{"ln":"Z.ai GLM","nm":"GLM-5.4","d":"2026-12-02","sc":46.5,"tool":"open","dots":[["2026-06-16","5.2","GLM-5.2"],["2026-08-18","5.3","GLM-5.3"],["2026-12-02","5.4","GLM-5.4"]]},
-{"ln":"Qwen","nm":"Qwen4 Max","d":"2026-11-16","sc":47.5,"tool":"open","dots":[["2026-08-03","3.8","Qwen3.8 Max"],["2026-11-16","4","Qwen4 Max"]]},
-{"ln":"DeepSeek","nm":"DeepSeek V4.1 Flash","d":"2026-09-10","sc":32.3,"tool":"open","dots":[["2026-09-10","V4.1","DeepSeek V4.1 Flash"]]},
-{"ln":"Kimi","nm":"Kimi K3.1 Pro","d":"2026-10-23","sc":68.2,"tool":"open","dots":[["2026-06-12","K2.7","Kimi K2.7 Code"],["2026-07-16","K3","Kimi K3"],["2026-10-23","K3.1","Kimi K3.1 Pro"]]},
-{"ln":"Meta Muse","nm":"Muse Wonder Full","d":"2026-10-12","sc":55.6,"tool":"","dots":[["2026-07-09","Spark 1.1","Muse Spark 1.1"],["2026-08-05","Spark 1.2","Muse Spark 1.2"],["2026-09-02","Spark 1.3","Muse Spark 1.3"],["2026-10-12","Wonder","Muse Wonder Full"]]}]}]}</script>
+{"ln":"xAI Grok","nm":"Grok 4.7","d":"2026-09-21","sc":24.2,"tool":"","dots":[["2026-07-08","4.5","Grok 4.5"],["2026-08-12","4.6","Grok 4.6"],["2026-09-21","4.7","Grok 4.7"]],"c":20.44},
+{"ln":"Z.ai GLM","nm":"GLM-5.4","d":"2026-12-02","sc":46.5,"tool":"","dots":[["2026-06-16","5.2","GLM-5.2"],["2026-08-18","5.3","GLM-5.3"],["2026-12-02","5.4","GLM-5.4"]],"c":5.77},
+{"ln":"Qwen","nm":"Qwen4 Max","d":"2026-11-16","sc":47.5,"tool":"","dots":[["2026-08-03","3.8","Qwen3.8 Max"],["2026-11-16","4","Qwen4 Max"]],"c":6.43},
+{"ln":"DeepSeek","nm":"DeepSeek V4.1 Flash","d":"2026-09-10","sc":32.3,"tool":"line","dots":[["2026-09-10","V4.1","DeepSeek V4.1 Flash"]],"c":0.88},
+{"ln":"Kimi","nm":"Kimi K3.1 Pro","d":"2026-10-23","sc":68.2,"tool":"line","dots":[["2026-06-12","K2.7","Kimi K2.7 Code"],["2026-07-16","K3","Kimi K3"],["2026-10-23","K3.1","Kimi K3.1 Pro"]],"c":5.27},
+{"ln":"Meta Muse","nm":"Muse Wonder Full","d":"2026-10-12","sc":55.6,"tool":"","dots":[["2026-07-09","Spark 1.1","Muse Spark 1.1"],["2026-08-05","Spark 1.2","Muse Spark 1.2"],["2026-09-02","Spark 1.3","Muse Spark 1.3"],["2026-10-12","Wonder","Muse Wonder Full"]],"c":null}]}]}</script>
 <!--/MODELS-STATUS-->
 </div>
 
@@ -291,14 +291,17 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   const MC = {"Fable 5.2":"#d0501e","Opus 5.5":"#d56234","Sonnet 5.5":"#d9734b","Haiku 5.5":"#de8462",
               "GPT-6.3 Astra":"#168659","GPT-6.2 Sol":"#2d926a","GPT-6.1 Terra":"#459e7a","GPT-6 Luna":"#5caa8b",
               "Gemini 4 Carbon":"#2560d6","Gemini 4 Neon":"#3b70da","Gemini 4 Hydrogen":"#5180de"};
-  const dash = m => ['', '7 5', '1 5', '7 4 1 4'][Object.keys(MC).indexOf(m) % 4];
-  const line = m => `<svg class="ls" viewBox="0 0 22 8" aria-hidden="true"><path d="M1.5 4H20.5" fill="none" stroke="${MC[m]}" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="${dash(m)}"/></svg>`;
+  const OW = '오픈 웨이트', ETC = {};   // 오픈 웨이트는 여러 모델을 한 줄로 잇는다(effort 자리에 모델 이름). ETC 는 점 하나뿐인 나머지 모델
+  const dash = m => m === OW || ETC[m] ? '' : ['', '7 5', '1 5', '7 4 1 4'][Object.keys(MC).indexOf(m) % 4];
+  const line = m => ETC[m] ? `<i class="dot one" style="background:${MC[m]}"></i>` : `<svg class="ls" viewBox="0 0 22 8" aria-hidden="true"><path d="M1.5 4H20.5" fill="none" stroke="${MC[m]}" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="${dash(m)}"/></svg>`;
   $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
   const money = c => '$' + c.toFixed(2);
   const short = m => m.replace(/^GPT-|^Gemini 4 /, '');
 
   /* 모델 현황 — update_models.py 가 쌓은 출시일. 「어제」, 어느 달 칸인지는 여는 때 계산한다 */
   const ST = JSON.parse($('#mstat').textContent), day = t => Date.parse(t) / 864e5;
+  for (const [n, , s, c] of ST.open || []) { MC[OW] = '#7a4fc4'; MD.push({m: OW, e: n, s, c}) }
+  for (const r of ST.groups.filter(g => !g.tool).flatMap(g => g.rows)) if (r.c && r.tool !== 'line') { ETC[r.nm] = 1; MC[r.nm] = '#8a9099'; MD.push({m: r.nm, e: '', s: r.sc, c: r.c}) }
   const TODAY = Math.floor((Date.now() + 9 * 36e5) / 864e5), RECENT = 14;
   const md = n => { const d = new Date(n * 864e5); return `${d.getUTCMonth() + 1}/${d.getUTCDate()} (${'일월화수목금토'[d.getUTCDay()]})` };
   const when = n => { const k = TODAY - n, w = md(n).slice(-3); return k === 0 ? '오늘' : k === 1 ? '어제 ' + w : k > 1 && k <= 7 ? `${k}일 전 ${w}` : md(n) };
@@ -319,19 +322,22 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     const ds = p.s - r.s, k = p.c / r.c, A = Math.abs(ds).toFixed(1);
     const s = Math.abs(ds) < .05 ? '점수는 같고' : ds > 0 ? `<span class="g">${A}점 높고</span>` : `<span class="b">${A}점 낮고</span>`;
     const c = Math.abs(k - 1) < .02 ? '값도 같아요' : k < 1 ? `<span class="g">${Math.round((1 - k) * 100)}% 싸요</span>` : `<span class="b">${k >= 2 ? k.toFixed(1) + '배 비싸요' : Math.round((k - 1) * 100) + '% 비싸요'}</span>`;
-    return `${r.m} ${r.e} 보다 ${s} ${c}`;
+    return `${esc(r.m === OW ? r.e : r.m + ' ' + r.e)} 보다 ${s} ${c}`;
   }
-  const tip = p => `<p class="ct">${line(p.m)}${p.m} <small>${p.e}</small></p><p class="cval"><b>${p.s.toFixed(1)}점</b><b>${money(p.c)}</b></p><p class="cc">${versus(p)}</p>${same(p, ref) ? '' : '<p class="cc hint">누르면 기준이 돼요</p>'}`;
+  const tip = p => `<p class="ct">${line(p.m)}${esc(p.m)} <small>${esc(p.e)}</small></p><p class="cval"><b>${p.s.toFixed(1)}점</b><b>${money(p.c)}</b></p><p class="cc">${versus(p)}</p>${same(p, ref) ? '' : '<p class="cc hint">누르면 기준이 돼요</p>'}`;
 
-  const options = () => Object.keys(MC).map(m => `<optgroup label="${m}">${MD.filter(p => p.m === m).map(p => `<option value="${m}|${p.e}"${same(p, ref) ? ' selected' : ''}>${m} ${p.e}</option>`).join('')}</optgroup>`).join('');
+  const options = () => Object.keys(MC).map(m => `<optgroup label="${esc(m)}">${MD.filter(p => p.m === m).map(p => `<option value="${esc(m + '|' + p.e)}"${same(p, ref) ? ' selected' : ''}>${esc(m === OW ? p.e : (m + ' ' + p.e).trim())}</option>`).join('')}</optgroup>`).join('');
 
-  const score = r => MC[r.nm] ? top(r.nm).toFixed(1) : r.sc ? r.sc.toFixed(1) : '—';
+  const score = r => r.sc ? r.sc.toFixed(1) : '—';
   function list() {
-    return '<div class="lh"><span>모델</span><span>나온 날</span><span>점수</span><span>기준만큼 하려면</span></div>' + ST.groups.map(g => `<p class="lg">${g.tool || g.co}</p>` + g.rows.map(r => {
-      const n = day(r.d), d = r.tool === 'no' ? `<span class="no2" title="${g.tool} 에 아직 없어요">아직 없어요</span>` : `<span class="ld${fresh(n) ? ' new' : ''}">${when(n)}</span>`;
-      if (!MC[r.nm]) return `<div class="lr x"><span class="ln"><i class="dot" style="background:#d5d8dd"></i>${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc no">${r.tool === 'open' ? '오픈 웨이트' : g.tool ? '차트에 없어요' : ''}</span></div>`;
-      const q = reach(r.nm), cls = !q ? 'no' : q.c < R().c ? 'g' : '';
-      return `<button type="button" class="lr" data-m="${r.nm}"><span class="ln">${line(r.nm)}${r.nm}</span>${d}<span>${score(r)}</span><span class="lc ${cls}">${q ? `<small>${q.e}</small> <b>${money(q.c)}</b>` : '못 미쳐요'}</span></button>`;
+    const rest = ST.groups.filter(g => !g.tool).flatMap(g => g.rows).filter(r => r.tool !== 'line');
+    const gs = [...ST.groups.filter(g => g.tool).map(g => ({...g, name: g.tool, rows: g.rows.map(r => MC[r.nm] ? {...r, sc: top(r.nm)} : r)})),
+      {name: OW, rows: (ST.open || []).map(([nm, d, sc, c]) => ({nm, d, sc, c, m: OW})).sort((a, b) => b.sc - a.sc)}, {name: '그 밖', rows: rest}];
+    return '<div class="lh"><span>모델</span><span>나온 날</span><span>점수</span><span>기준만큼 하려면</span></div>' + gs.filter(g => g.rows.length).map(g => `<p class="lg">${g.name}</p>` + g.rows.map(r => {
+      const n = day(r.d), m = r.m || r.nm, d = r.tool === 'no' ? `<span class="no2" title="${g.tool} 에 아직 없어요">아직 없어요</span>` : `<span class="ld${fresh(n) ? ' new' : ''}">${when(n)}</span>`;
+      if (!MC[m]) return `<div class="lr x"><span class="ln"><i class="dot one" style="background:#d5d8dd"></i>${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc no">${g.tool ? '차트에 없어요' : '비용을 몰라요'}</span></div>`;
+      const q = r.m ? (r.sc >= R().s ? r : null) : reach(m), cls = !q ? 'no' : q.c < R().c ? 'g' : '';
+      return `<button type="button" class="lr" data-m="${esc(m)}"><span class="ln">${line(m)}${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc ${cls}">${q ? `${q.e ? `<small>${q.e}</small> ` : ''}<b>${money(q.c)}</b>` : '못 미쳐요'}</span></button>`;
     }).join('')).join('');
   }
   /* 이번 달부터 여섯 칸. 그보다 앞선 달은 마지막 칸에 합친다. 다음 버전이 나온 모델은 옅게 */
@@ -366,7 +372,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     if (X(r.c) - mg.l > zw + 24 && Y(r.s) - mg.t > 30) { add('text', {class: 'zl', x: mg.l + 12, y: mg.t + 21}, zl); placed.push({x0: mg.l + 8, x1: mg.l + zw + 16, y0: mg.t + 6, y1: mg.t + 26}) }
     const foc = (over && over.m) || hover || pin, ms = Object.keys(MC), labs = []; pts = [];
     for (const m of foc ? [...ms.filter(x => x !== foc), foc] : ms) {
-      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = foc ? m === foc : top(m) >= 40, c = lit ? MC[m] : '#d5d8dd';
+      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = !foc || m === foc, c = lit ? MC[m] : '#d5d8dd';
       add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', stroke: c, 'stroke-width': lit ? (foc ? 2.8 : 2.2) : 1.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'stroke-dasharray': lit ? dash(m) : ''});
       ps.forEach((p, i) => {
         const x = X(p.c), y = Y(p.s); pts.push({p, x, y});
