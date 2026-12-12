@@ -175,11 +175,11 @@ html:not(.own) .ptabs{display:none}
 #news .hc h2{font-size:15px;line-height:1.4;font-weight:400}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
 #news .op{padding:2px 0 12px;line-height:1.55;color:#3a3d44}#news .ls li{position:relative;padding:2px 0 2px 13px}#news .ls li::before{content:"";position:absolute;left:1px;top:10px;width:4px;height:4px;border-radius:50%;background:var(--acc)}#news .ls b{font-weight:600;color:var(--ink)}
 #news .mt{font-size:12px;line-height:18px;color:var(--sub);margin-bottom:8px}
-#news .me{display:flex;gap:8px;margin-top:10px;padding:7px 12px;border-radius:8px;line-height:20px;font-weight:600;color:var(--good);background:#eef8f2}#news .me svg{display:block;flex:none;margin-top:2px}#news .me.go{flex-wrap:wrap;align-items:center;padding-right:8px}#news .me.go svg{margin-top:0}#news .me button{margin-left:auto;padding:4px 11px;border-radius:7px;line-height:20px;color:#fff;background:var(--good)}
+#news .me{display:flex;gap:8px;margin-top:10px;padding:7px 12px;border-radius:8px;line-height:20px;font-weight:600;color:var(--good);background:#eef8f2}#news .me svg{display:block;flex:none;margin-top:2px}
 #news .bs{columns:3 300px;column-gap:40px}#news .bs div{break-inside:avoid;margin-bottom:10px}#news .bs h3{font-size:13px;font-weight:700;color:var(--ink)}#news .bs a{margin-right:4px;font-weight:600;color:var(--ink);text-decoration:none}#news .bs a:hover{color:var(--acc2)}
 #news .sa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}#news .fxw{display:contents}
-#news .sa a,#news .sa .fx{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:7px;line-height:20px;font-weight:600;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--fill)}
-#news .sa svg{display:block;flex:none}#news .sa a.og{color:#fff;background:var(--ink)}#news .sa .fx{color:var(--acc2);background:var(--tint)}#news .sa .fx.run{cursor:default}#news .sa .fh{font-size:12px;color:var(--sub)}
+#news .sa a,#news .sa .fx,#news .sa .tr{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:7px;line-height:20px;font-weight:600;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--fill)}
+#news .sa svg{display:block;flex:none}#news .sa a.og{color:#fff;background:var(--ink)}#news .sa .fx{color:var(--acc2);background:var(--tint)}#news .sa .tr{color:var(--good);background:#eef8f2}#news .sa .fx.run{cursor:default}#news .sa .fh{font-size:12px;color:var(--sub)}
 @media(max-width:700px){
   #news .sh,#news .fl{display:none}
   #news .nr{grid-template-columns:30px minmax(0,1fr) 36px;padding:3px 0}#news .nr.nw{--g:0px;padding-top:12px}#news .nr:first-child{padding-top:4px}
@@ -428,8 +428,8 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     const bold = (t, b) => b.reduce((h, p) => h.replace(esc(p), m => `<b>${m}</b>`), esc(t));
     const meta = i => [/^https?:/.test(i.url) ? new URL(i.url).hostname.replace(/^www\./, '') : '', `${md(i.n)} ${ago(i.n)}`, i.pts ? `Hacker News ${i.pts}점` : ''].filter(Boolean).join(', ');
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + `<p class="mt">${esc(meta(i))}</p>` + (i.all.length ? bundle(i) : `<ul class="ls">${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${bold(t, i.b || [])}</li>`).join('')}</ul>`) +
-      (i.note ? i.group === 'try' ? `<div class="me go">${I_TRY}${esc(i.note)}<button type="button" data-try="${esc(i.key)}">${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</button></div>` : `<p class="me">${I_KNOW}${esc(i.note)}</p>` : '') +
-      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
+      (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') +
+      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
     cardOf = i => panel(i, 1);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
       return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && CK.has(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${CK.has(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' && !o ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
@@ -506,10 +506,11 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
      맥은 8900, 윈도우는 8950. 안 닿으면(폰, 다른 기기) 둘 다 프롬프트 복사. Now 는 ai.sungd.uk 출처의 /aiexplain 만 받는다 */
   let NB = '', off = false, found = null;
   const at = p => fetch(`http://127.0.0.1:${p}/aiexplain?k=x`).then(r => r.json()).then(() => `http://127.0.0.1:${p}`);
-  const now = () => found = found || Promise.any([at(8900), at(8950)]).then(u => { NB = u }, () => { off = true }).then(() => box.querySelectorAll('[data-try]').forEach(b => { if (NB) b.textContent = '바로 써 보기' }));
+  const now = () => found = found || Promise.any([at(8900), at(8950)]).then(u => { NB = u }, () => { off = true }).then(() => box.querySelectorAll('[data-try]').forEach(b => { if (NB) b.lastChild.textContent = '바로 써 보기' }));
   const svg = (s, d) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   // 「내게는」 한 줄의 아이콘 — 써 볼 것은 손가락, 알아 둘 것은 전구
   const I_TRY = svg(16, '<path d="M9 9l5 12 1.8-5.2L21 14z"/><path d="M7.2 2.2L8 5.1M5.1 8l-2.9-.8M14 4.1L12 6M6 12l-1.9 2"/>'), I_KNOW = svg(16, '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/>');
+  const I_GO = svg(14, '<path d="M6 4l14 8-14 8z"/>');
   const I_FX = svg(14, '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>'), I_CP = svg(13, '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>');
   function show(w, st) {
     w.innerHTML = st.st === 'done' ? `<a class="fx" href="${esc(NB + st.href)}" target="_blank" rel="noopener">${I_FX}그림 설명 열기</a><span class="fh">만들어 뒀어요</span>`
@@ -526,10 +527,9 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
 
 소식: ${i.line}
 원문: ${i.url}
-메모: ${i.note}
-${i.s.map(t => '- ' + t).join('\n')}
+${i.note ? '메모: ' + i.note + '\n' : ''}${i.s.map(t => '- ' + t).join('\n')}
 
-1. 원문을 읽고, 내 구독(Claude Max, ChatGPT Plus, Google AI Pro)과 이 기기에서 지금 되는지 먼저 확인해 줘.
+1. 원문을 읽고, 내 구독(Claude Max, ChatGPT Plus, Google AI Pro)과 이 기기에서 지금 되는지 먼저 확인해 줘. 제품이나 기능이 아닌 소식(연구, 정책, 업계 소식)이면, 거기 나온 방법이나 생각 중 내 작업에 작게 시험해 볼 것을 하나 골라 줘. 시험할 게 없으면 없다고 말해 줘.
 2. 되면 5분 안에 끝나는 예시 하나를 골라 여기서 직접 해 보고 결과를 보여 줘. 앱이나 웹에서만 되는 것이면 내가 누를 순서와 붙여 넣을 문장을 줘.
 3. 지금 쓰는 방식과 무엇이 달라지는지, 계속 쓸 만한지 한 줄로 알려 줘.
 
@@ -538,7 +538,7 @@ ${i.s.map(t => '- ' + t).join('\n')}
     const b = e.target.closest('[data-try]'); if (!b) return;
     const i = I.find(i => i.key === b.dataset.try), say = tryout(i);
     if (NB) return void window.open(`${NB}/personal.html#new?` + new URLSearchParams({eng: ENG[i.co] || 'claude', name: i.short + ' 써 보기', say}));
-    navigator.clipboard.writeText(say).then(() => { b.textContent = '복사했어요' }, () => { b.textContent = '복사하지 못했어요' });
+    navigator.clipboard.writeText(say).then(() => { b.lastChild.textContent = '복사했어요' }, () => { b.lastChild.textContent = '복사하지 못했어요' });
   });
   box.addEventListener('click', e => {
     const b = e.target.closest('.sa button.fx'); if (!b) return;
