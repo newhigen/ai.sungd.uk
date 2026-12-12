@@ -31,6 +31,7 @@ for j in judged if isinstance(judged, list) else []:
         pts=0 if sub else base['pts'], hn=None if sub else base.get('hn'), gn=(base.get('gn') or {}).get('tid') if not sub else None,
         demo=j.get('demo') if str(j.get('demo') or '').startswith('http') else None, demo_as='보기' if j.get('demo_as') == '보기' else '듣기',
         s=[str(t).strip() for t in (j.get('s') or []) if str(t).strip()][:3] if j['group'] in ('try', 'know', 'buzz') else [],
+        b=[p for p in (j.get('b') or []) if isinstance(p, str) and 1 < len(p) <= 30 and any(p in str(t) for t in (j.get('s') or []))][:4],  # s 에서 굵게 보일 말
         thread=str(j.get('thread') or '').strip()[:20],
         all=[x for x in (j.get('all') or []) if isinstance(x, dict) and x.get('name')] if j['group'] == 'event' else [])
     added += 1
