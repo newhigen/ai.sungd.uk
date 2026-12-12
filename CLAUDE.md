@@ -16,8 +16,8 @@ index.html    전부 (화면, 스타일, 스크립트 + <div id="data"> 안의 �
 scripts/      갱신 자동화 — update_changelog.py, update_codex.py, update_agy.py, collect_blog.py, curate_prompt.md
               소식 — collect_news.py(수집) → news_prompt.md(claude -p 가 가름) → render_news.py(news.json 에 쌓고 그림)
 news.json     소식 탭 원본. 6주치. render_news.py 만 고친다
-              모델 현황 — update_models.py 가 Artificial Analysis 출시일과 세 노트로 「모델」 탭 맨 위를 매시 다시 그린다
-models.json   모델 출시일과 Terminal-Bench 4.0 점수. update_models.py 가 쌓는다
+              모델 현황 — update_models.py 가 Artificial Analysis 출시일과 세 도구의 릴리스 노트, Codex 모델 목록으로 「모델」 탭 맨 위를 매시 다시 그린다
+models.json   모델 출시일, Terminal-Bench 4.1 점수, 내 도구에 들어온 모델. update_models.py 가 쌓는다
 ```
 
 ## 배포
