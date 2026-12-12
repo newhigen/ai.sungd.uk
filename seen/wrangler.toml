@@ -1,0 +1,8 @@
+name = "ai-seen"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+# 들어오는 길은 seen.sungd.uk 하나. 올리기 — cd seen && npx wrangler deploy
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "seen.sungd.uk", custom_domain = true }]
+kv_namespaces = [{ binding = "SEEN", id = "82e566e02dd24512b6149d8f63989dab" }]

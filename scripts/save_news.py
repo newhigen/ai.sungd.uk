@@ -20,6 +20,7 @@ try:
 except (OSError, ValueError):
     cands, judged = {}, []
 added = 0
+NOW = int(datetime.datetime.now(KST).timestamp())
 for j in judged if isinstance(judged, list) else []:
     base = cands.get(j.get('of') or j.get('key'))
     if not base or j.get('group') not in ('try', 'know', 'buzz', 'event', 'skip') or not j.get('line'): continue
@@ -32,10 +33,11 @@ for j in judged if isinstance(judged, list) else []:
         demo=j.get('demo') if str(j.get('demo') or '').startswith('http') else None, demo_as='보기' if j.get('demo_as') == '보기' else '듣기',
         s=[str(t).strip() for t in (j.get('s') or []) if str(t).strip()][:3] if j['group'] in ('try', 'know', 'buzz') else [],
         thread=str(j.get('thread') or '').strip()[:20],
+        at=items.get(j['key'], {}).get('at') or NOW,  # 들어온 때 — 「지난번에 본 뒤 새 글」을 이것으로 가른다
         all=[x for x in (j.get('all') or []) if isinstance(x, dict) and x.get('name')] if j['group'] == 'event' else [])
     added += 1
 cut = (TODAY - datetime.timedelta(days=KEEP_DAYS)).isoformat()
 state['items'] = sorted((i for i in items.values() if i['date'] >= cut), key=lambda i: (i['date'], i['key']), reverse=True)
-if added: state['judged_at'] = int(datetime.datetime.now(KST).timestamp())
+if added: state['judged_at'] = NOW
 json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'소식 {added}개 쌓음 · 모두 {len(state["items"])}개')
