@@ -34,7 +34,7 @@ for j in judged if isinstance(judged, list) else []:
     items[j['key']] = dict(
         key=j['key'], of=j.get('of'), title='' if sub else base['title'], group=j['group'], line=tidy(j['line']), short=(j.get('short') or j['line'].split(' — ')[0]).strip(),
         note=(j.get('note') or '').strip(), w=int(j.get('w') or 1), event=j.get('event') or '',
-        url=(j.get('url') or base['url']) if sub else base['url'], co=base['co'], date=base['date'],
+        url=(j.get('url') or base['url']) if sub else base['url'], co=(base.get('src') == 'svc' and j.get('co')) or base['co'], date=base['date'],
         pts=0 if sub else base['pts'], hn=None if sub else base.get('hn'), gn=(base.get('gn') or {}).get('tid') if not sub else None,
         demo=j.get('demo') if str(j.get('demo') or '').startswith('http') else None, demo_as='보기' if j.get('demo_as') == '보기' else '듣기',
         s=[str(t).strip() for t in (j.get('s') or []) if str(t).strip()][:3] if j['group'] in ('try', 'know', 'buzz') else [],
