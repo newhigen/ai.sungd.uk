@@ -24,7 +24,8 @@
     "글쓴이는 Claude를 지우고 비밀번호를 바꾸라고 권해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "openai.com/index/introducing-gpt-6-3-astra",
@@ -50,7 +51,8 @@
     "ChatGPT와 Codex의 Plus, Pro 등에 오늘부터 순차 공개되고, API 가격은 GPT-6.2 Astra와 같아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "news2day.co.kr/article/20261211500141",
@@ -76,7 +78,8 @@
     "생성형 AI 시장이 대화형에서 실제 업무를 하는 agent로 넓어지고 있다고 해요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "news.jkn.co.kr/post/1159924",
@@ -102,7 +105,8 @@
     "첫날 사용자 27만명, 설치자 40만명이고 피클이 두 수치 모두 앞섰어요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
@@ -124,7 +128,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
@@ -150,7 +155,8 @@
     "Coding Agent Index에서는 Antigravity CLI 59, Claude Code 58이 앞서고 Codex는 5위예요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "adgully.com/post/25002/ai-agent-instinct-launches-standalone-app-ahead-of-dec-14-whatsapp-exit",
@@ -176,7 +182,8 @@
     "12월 14일 WhatsApp 철수를 앞두고 나온 조치예요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -202,7 +209,8 @@
     "아직 통과된 법은 없다고 쓰고, 모델을 미리 받아 두라는 10가지 대비책을 달았어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1797000656
   },
   {
    "key": "twitter.com/echinaceous/status/2130878499208724658",
@@ -228,7 +236,8 @@
     "cin, teli, na 같은 단어가 라틴어와 슬라브어에서 왔다고 풀이했어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1797000656
   },
   {
    "key": "trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
@@ -254,7 +263,8 @@
     "Chat GTP, Anthropic의 보호 같은 표현으로 규제 논리를 비꼬는 글이에요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1797000656
   },
   {
    "key": "openface.co",
@@ -280,7 +290,8 @@
     "원본이 내려가도 BitTorrent로 다시 받을 수 있게 하려는 프로젝트예요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "mediapic.co.kr/news/articleView.html?idxno=4097",
@@ -302,7 +313,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "it.chosun.com/news/articleView.html?idxno=3000000003089",
@@ -324,7 +336,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1797055942
   },
   {
    "key": "impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
@@ -350,7 +363,8 @@
     "Anthropic 직원 기부와 Public First Action 후원 기록을 근거로 들었고, 범위는 Commerce 기준에 달렸어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1797000656
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
@@ -376,7 +390,8 @@
     "Gemini API, AI Studio, Gemini 앱, YouTube 자동 자막에 오늘부터 나오고 Antigravity 는 순차 적용이에요."
    ],
    "thread": "Voice model 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "anthropic.com/news/risk-report-updates",
@@ -402,7 +417,8 @@
     "다음 frontier 모델 pretraining을 1월까지 미루고, 새 모델 14일 대기 기간을 실험해요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1797000656
   },
   {
    "key": "openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -424,7 +440,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "github.com/QwenLM/Qwen-SVG",
@@ -450,7 +467,8 @@
     "한 SVG 파일에 장면, 자막, 음성을 담고 브라우저와 JavaScript 디코더로 재생해요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
@@ -476,7 +494,8 @@
     "비상업 연구는 무료이고 Google Antigravity 용 AlphaFold Kinome Science Skill 도 함께 나왔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "claude.com/resources/articles/explore-artifacts",
@@ -502,7 +521,8 @@
     "공개 페이지는 EU와 UK에서 안 되고, 만들려면 Claude 계정이 필요해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -528,7 +548,8 @@
     "Kimi는 어떤 작업도 거절하지 않았고, 성공 시도의 API 비용은 평균 약 42달러였어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "weightspacelabs.ai/theta",
@@ -550,7 +571,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "web.eecs.umich.edu/~paulgrub/essay.html",
@@ -576,7 +598,8 @@
     "제한이 넓어지면 독립 연구와 학계가 약해지고 NSA 에 유리하다고 주장해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "twitter.com/ID_AA_Carmack/status/2130364067005251907",
@@ -602,7 +625,8 @@
     "더 싸게 만드는 것은 칭찬할 일이라 하고, 질문 글에는 조회 81만 회가 붙었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "openrouter.ai/state-of-ai/2026",
@@ -628,7 +652,8 @@
     "closed-weight 모델은 지출의 약 4분의 3을 차지하고, 토큰당 평균 가격은 84% 내렸어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50822944",
@@ -650,7 +675,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -672,7 +698,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "elevenlabs.io/blog/elevenai",
@@ -698,7 +725,8 @@
     "얼리 액세스로 풀렸고, 기록은 기기에 두거나 공유할 때만 서버에 저장해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -724,7 +752,8 @@
     "암호 추가나 취약점 수정은 대상이 아니고, 오탐은 Claude Code의 /feedback 으로 알려요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
@@ -746,7 +775,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
@@ -772,7 +802,8 @@
     "Gemini 앱, 검색, Antigravity에서 오늘부터 쓸 수 있고 AI Studio는 AI Pro 구독자도 돼요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50796504",
@@ -796,7 +827,8 @@
     "지난달 직장에서 AI 작업 방식을 공유한 뒤 AI 활용 능력이 별 의미 없을 수 있다고 느꼈다는 Ask HN 글이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796885049
   },
   {
    "key": "lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -822,7 +854,8 @@
     "AI 제보가 챕터 끝 연구 문제의 답과 증명 속 오류까지 찾아냈다고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/unhobbling-agent-harnesses",
@@ -848,7 +881,8 @@
     "claude-api 스킬의 harness-audit, prompt-audit 명령으로 내 하네스를 점검할 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/our-prs-doubled-every-45-days",
@@ -874,7 +908,8 @@
     "승인 정책 도구 Claude Approvals는 베타이고 Code Review와 함께 쓰는 구조예요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.klabbet.com/2026/12/07/local-llm-development-is-here",
@@ -900,7 +935,8 @@
     "계획은 GPT 로, 구현은 Qwen4 로 나누면 토큰 비용을 줄일 수 있다고 봐요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796947066
   },
   {
    "key": "twitter.com/rohanpaul_ai/status/2128994665320079536",
@@ -926,7 +962,8 @@
     "금지할 변경을 \"do not\" 규칙으로 하나씩 적으면 두 모델 모두 따랐다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/game00dev/status/2129709935953076495",
@@ -952,7 +989,8 @@
     "댓글에서는 API 사용인지 구독인지 묻고 있고, 글에 확인된 답은 없어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -974,7 +1012,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "hy.tencent.ai/research/hymath",
@@ -996,7 +1035,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/ns123abc/status/2128911006709457268",
@@ -1018,7 +1058,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "potluria.com/blog/local-models-are-good-enough-now",
@@ -1044,7 +1085,8 @@
     "병렬 세션은 어려워서 agent를 줄 세우는 스케줄러가 필요하다고 해요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "oleksgorpynich.com/blog/claude-drone",
@@ -1070,7 +1112,8 @@
     "한 단계에 약 9초가 걸리고, 그중 Claude의 생각 시간이 5.6초예요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -1096,7 +1139,8 @@
     "경쟁을 멈추려는 노력으로 공개 경고, 정책 지원 같은 할 일 목록을 내놓아요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -1122,7 +1166,8 @@
     "Mem0, Supermemory, Codex, Letta의 인코딩, 통합, 검색 방식도 표로 비교해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -1148,7 +1193,8 @@
     "화면에 쓰는 말은 개발자의 스택이 아니라 사용자의 일을 다루라는 점검표로 끝나요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/news/joint-statement-cryptography",
@@ -1174,7 +1220,8 @@
     "두 회사는 자사 시스템의 포스트 퀀텀 이전을 2027년 상반기로 앞당겨요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "spectrum.ieee.org/anthropic-ipo-security",
@@ -1200,7 +1247,8 @@
     "Anthropic 이 기존 취약점 제보에 반응이 없다고 글쓴이가 말해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "echo.ls/dots-cwc",
@@ -1226,7 +1274,8 @@
     "호스팅된 JavaScript 런타임의 CPU 로 약 12초 만에 찾았고, 글쓴이가 직접 검증했어요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -1252,7 +1301,8 @@
     "올해 낸 Claude 모델 대부분이 1e26 FLOPs 보다 적은 컴퓨트로 학습됐다고 밝혔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/news/announcements",
@@ -1419,7 +1469,8 @@
      "line": "Economic Futures Research Fund 의 연구 의제",
      "url": "https://www.anthropic.com/news/announcements"
     }
-   ]
+   ],
+   "at": 1796833290
   },
   {
    "key": "an.dywa.ng/ecc.html",
@@ -1445,7 +1496,8 @@
     "LLM 이 같은 약점을 재현해서 비밀로 둘 수 없게 됐다는 글쓴이의 가설이고, 확인된 사실은 아니에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -1471,7 +1523,8 @@
     "Artificial Analysis Progress Index v1 로 가중치 공개일 기준 격차를 계산했어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
@@ -1497,7 +1550,8 @@
     "Billing 은 조정을 거절했고 계정이 정지돼 Collections 가 C$63,896 을 청구 중이라고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openeurollm.eu/blog/prelude-announcement",
@@ -1523,7 +1577,8 @@
     "지시 학습 전 base 모델이고, post-trained 버전은 몇 주 안에 낸다고 해요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "noemamag.com/intellectual-debt-after-generative-ai",
@@ -1549,7 +1604,8 @@
     "METR 실험에서 개발자는 24% 단축을 예상했지만 실제로는 19% 더 걸렸어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -1575,7 +1631,8 @@
     "reasoning_effort 는 xhigh, high, low, off 네 단계예요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/MiniMax-AI/MiniMax-M4",
@@ -1601,7 +1658,8 @@
     "가중치는 곧 공개한다고 하고, 긴 코딩과 agent 작업에서 경쟁력을 내세워요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -1623,7 +1681,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "drawsolve.com/blog/building-with-ai",
@@ -1649,7 +1708,8 @@
     "Agent는 쉬운 일을 없애고 어려운 결정만 남긴다는 결론이에요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -1675,7 +1735,8 @@
     "미국 Pro, Max, Ultra 요금제에 베타로 풀리기 시작했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#4",
@@ -1697,7 +1758,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#3",
@@ -1719,7 +1781,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#2",
@@ -1741,7 +1804,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#1",
@@ -1763,7 +1827,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
@@ -1871,7 +1936,8 @@
      "line": "DNA 변이의 세포별 영향을 예측",
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/"
     }
-   ]
+   ],
+   "at": 1796833290
   },
   {
    "key": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -1897,7 +1963,8 @@
     "Opus 5.5 에는 간결한 프롬프트가 팩토리보다 낫다는 주장이에요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/Steve_Yegge/status/2127977854944288923",
@@ -1923,7 +1990,8 @@
     "Agent가 늘수록 남는 병목은 사람의 주의력이라고 주장해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/joint-statement-post-quantum-cryptography",
@@ -1945,7 +2013,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
@@ -1971,7 +2040,8 @@
     "내년 SpaceX 의 Starmind 위성에 실어 궤도에 올릴 계획이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "marcarea.com/weblog/2026/11/04/ai-and-me",
@@ -1997,7 +2067,8 @@
     "Claude Code 로 macOS 사전 번들을 만든 사례 등 쓰임도 함께 적었어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -2023,7 +2094,8 @@
     "v2 설계를 메일링 리스트에서 같이 하자는 초대는 아니라고 선을 그었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "dwarkesh.com/p/no-internal-external-gap",
@@ -2049,7 +2121,8 @@
     "Dario Amodei 의 대기 기간 제안에 더하는 형태로 썼어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
@@ -2071,7 +2144,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/ko/resources/articles/enterprise-guide-to-securing-coding-agents",
@@ -2097,7 +2171,8 @@
     "Claude Team 과 Enterprise 요금제 조직을 대상으로 쓴 글이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
@@ -2123,7 +2198,8 @@
     "Gemini 앱과 Antigravity 에서 이미 쓸 수 있고, Antigravity 는 데스크톱과 CLI 음성 모드를 줘요."
    ],
    "thread": "Voice model 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ai-killchain.airwars.org",
@@ -2145,7 +2221,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
@@ -2171,7 +2248,8 @@
     "사전 통지와 이유 설명, 이의 제기 절차가 없었다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "requesty.ai/blog/claude-5-minute-prompt-cache",
@@ -2197,7 +2275,8 @@
     "Claude 기본 TTL 은 5분, GPT-6.1 Sol 은 30분이고 Claude 는 1시간 옵션이 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -2223,7 +2302,8 @@
     "ChatGPT Wallet 결제는 미국의 Plus 와 Pro 만 쓸 수 있어요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ohadravid.github.io/posts/2026-11-list-of-slop",
@@ -2249,7 +2329,8 @@
     "필요 없는 테스트와 불필요한 래퍼는 지우라는 쪽이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "eugenrochko.com/robots",
@@ -2275,7 +2356,8 @@
     "계속 고쳐 쓰는 글이고, 2026년 12월 2일 날짜로 올라왔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "deepmind.google/models/gemma/cellgemma",
@@ -2297,7 +2379,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
@@ -2323,7 +2406,8 @@
     "Apache 2.0 라이선스이고 Hugging Face, Colab, AI Studio 에서 써 볼 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "aboutamazon.com/amazon-ergo",
@@ -2349,7 +2433,8 @@
     "AI SWE 과제당 14.3분, 1.41달러로 Kimi K3.1 Pro 보다 50% 빠르고 비용은 10% 낮아요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "youtube.com/watch",
@@ -2375,7 +2460,8 @@
     "기존 소프트웨어 개발 경험도 중요하게 본다고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/justalexoki/status/2127397764250456277",
@@ -2401,7 +2487,8 @@
     "본문은 Anthropic 이 발표하기 전엔 더 밝히지 않겠다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/people-must-remain-in-control-of-the-future",
@@ -2427,7 +2514,8 @@
     "9월에 가장 강한 모델의 학습과 평가를 멈추고 안전 작업을 했다고 밝혔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
@@ -2453,7 +2541,8 @@
     "Pi 는 도구 4개와 JSONL 세션 트리, 컨텍스트 184k 토큰에서 압축을 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "hetzner.com/ai/inference-api",
@@ -2479,7 +2568,8 @@
     "Anthropic 의 /v1/messages 인터페이스도 지원하고 프롬프트와 응답은 저장하지 않는다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
@@ -2505,7 +2595,8 @@
     "11월 30일 커밋으로 추가됐고 이 논문은 quasi-polynomial 양자 알고리즘을 다뤄요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "crowdgpt.net",
@@ -2531,7 +2622,8 @@
     "서버가 사용자 급증으로 멈춰 학습 재개를 기다리는 중이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
@@ -2553,7 +2645,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "cirg.org/statements/1",
@@ -2579,7 +2672,8 @@
     "post-quantum 전환은 계속하고, 최고 보안 수준과 하이브리드 방식을 권해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "weights-as-code.pages.dev",
@@ -2605,7 +2699,8 @@
     "컴파일러는 Gemini 4 Neon 이 설계했고 학습 없이 사실 1만 개를 추가해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/AndrewCurran_/status/2127127873802911864",
@@ -2631,7 +2726,8 @@
     "공식 발표는 아직 없고 글쓴이의 추측이에요. 곧 발표가 나올 거라고 예상해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "seangoedecke.com/you-have-to-beat-the-models-at-something",
@@ -2657,7 +2753,8 @@
     "AI agent끼리 서로 리뷰시키면 같은 종류의 실수가 쌓인다고 경고해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
@@ -2683,7 +2780,8 @@
     "댓글에는 같은 경험담과, 증거가 픽셀 아트 두 번이라 약하다는 반박이 같이 있어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "kudmitry.com/articles/self-hosted-software-development-factory",
@@ -2709,7 +2807,8 @@
     "API 키는 agent-vault 프록시에 두어 agent가 직접 못 만지게 했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
@@ -2735,7 +2834,8 @@
     "지름은 약 590 km 로 추정하고 이름은 아직 없으며 Minor Planet Center 에 접수했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/QuixiAI/nvdriver",
@@ -2761,7 +2861,8 @@
     "Volta 는 실제 8장으로 검증했고 Turing 이후 세대는 아직 실물 테스트를 기다려요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/complex_maths/status/2126864616538165581",
@@ -2787,7 +2888,8 @@
     "약관을 분명히 하고 탐지를 덜 민감하게 해야 한다는 주장이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/TimSweeneyEpic/status/2126682647862862063",
@@ -2813,7 +2915,8 @@
     "답글에는 Claude가 sabotage하도록 훈련되지 않았고 Fable 5 시스템 카드가 오래된 것이라는 반박이 보여요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "revfactory.github.io/slotbound-case-study",
@@ -2835,7 +2938,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/google-antigravity/antigravity-cli/issues/1890",
@@ -2861,7 +2965,8 @@
     "기본 agent는 두 버전이 같고, 릴리스 노트에는 이 변경이 없다고 적혀 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/honeytokens",
@@ -2887,7 +2992,8 @@
     "Claude Enterprise 의 inference hooks 와 Rust 오픈소스 구현으로 쓸 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -2909,7 +3015,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "research.google/blog/supercharging-transformer-residual-connections",
@@ -2935,7 +3042,8 @@
     "추가 파라미터는 전체의 0.2% 미만이고, 이미 학습된 트랜스포머에 덧붙일 수도 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/RealAstropulse/status/2126119408997466389",
@@ -2961,7 +3069,8 @@
     "고해상도 샘플을 일부러 덜 쓰게 짰다고 주장하지만, 글쓴이 한 사람의 테스트예요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "janlukas.blog/posts/ai-self-hosting",
@@ -2987,7 +3096,8 @@
     "서비스마다 유지 부담이 늘고 AI가 만든 코드에도 버그와 보안 문제가 있다고 짚어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "construct22.com",
@@ -3013,7 +3123,8 @@
     "Claude 나 Gemini 등 대화 기록이 쌓인 어시스턴트에도 써 볼 수 있다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/thsottiaux/status/2125784147889393806",
@@ -3039,7 +3150,8 @@
     "과거 사용분은 청구하지 않고, Go, Plus, Pro, Business 모두에게 banked reset 하나를 줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
@@ -3065,7 +3177,8 @@
     "어떤 기능이 문제인지는 불분명하고, Adobe는 아직 답하지 않았어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to",
@@ -3087,7 +3200,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openclaw.ai/blog/shellbench",
@@ -3113,7 +3227,8 @@
     "모델 차이가 하네스 차이보다 크고, 하네스 평균은 Claude Code 42.87%, OpenClaw 45.23%였어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "micjm.com/blog/openai-is-in-cost-control-mode",
@@ -3139,7 +3254,8 @@
     "추론 토큰 감소의 p값은 Sol 0.00013, Astra 0.0064이고 비용 절감 튜닝으로 봤어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
@@ -3161,7 +3277,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/lsernau/grh-lean",
@@ -3187,7 +3304,8 @@
     "기계 검사만 통과했고 수학자가 읽은 적은 없어요. 빌드에 12코어로 1~2시간 걸려요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
@@ -3213,7 +3331,8 @@
     "Ultra effort와 goal mode로 돌렸고, 답변이 수수께끼처럼 낯설어질 때가 있다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "choosingvictory.com/p/the-rise-of-the-one-person-institution",
@@ -3239,7 +3358,8 @@
     "스킬, 프로젝트 지침, Claude Code 와 Codex 같은 agent 도구를 익히는 과정을 설명해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -3261,7 +3381,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50630809",
@@ -3283,7 +3404,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
@@ -3309,7 +3431,8 @@
     "같은 저장소에 Lean 형식 증명 폴더와 다른 수학 원고도 함께 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.emailengine.app/the-very-long-road-to-20k-mrr",
@@ -3331,7 +3454,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "x.com/divaagurlxw/status/2115418017891020888",
@@ -3353,7 +3477,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/ylecun/status/2124550037912920090",
@@ -3379,7 +3504,8 @@
     "글은 조회수 130만을 넘겼고, 의회 청문회 발언 영상에 대한 답이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
@@ -3405,7 +3531,8 @@
     "그래서 자기 이익을 따르는 로컬 모델을 homelab 에 두고 싶다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/anthropics/formal-math/tree/main/vp-vnp",
@@ -3431,7 +3558,8 @@
     "2026년 11월 23일에 올라왔고, 본문에는 증명 방법 설명이 따로 없어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "elenaverna.com/p/the-end-of-feature-discovery-as-we",
@@ -3453,7 +3581,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/the-work-after-you-open-a-pr",
@@ -3479,7 +3608,8 @@
     "/ship은 git add -A처럼 커밋하고, 감시는 내 머신과 내 사용량으로 최대 7일 돌아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
@@ -3501,7 +3631,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "z.ai/blog/glm-5.4",
@@ -3527,7 +3658,8 @@
     "가중치는 안전 보강 뒤 공개할 계획이고, API는 곧 열린다고 해요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/perplexity-and-intelligence",
@@ -3553,7 +3685,8 @@
     "개발사들이 넘지 않을 공통 한계를 정하고 안전 기준을 함께 세우자고 해요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
@@ -3575,7 +3708,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "human-md.ai",
@@ -3597,7 +3731,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
@@ -3619,7 +3754,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
@@ -3645,7 +3781,8 @@
     "Inkling 2 Mini는 4비트 파일이 17.6GB라 같은 카드에 올라간다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/EL4CTEO/fast-anything",
@@ -3671,7 +3808,8 @@
     "--agent 에 claude 나 codex 를 쓰고, Claude Code 플러그인과 MCP 서버도 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
@@ -3693,7 +3831,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "bjin.github.io/go-codegolf-benchmark/",
@@ -3719,7 +3858,8 @@
     "Gemini 4 Neon 87.280%, Claude Fable 5.2 86.611% 순이고 문제당 30분 제한이 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "a90.com/experiments/same-advice",
@@ -3745,7 +3885,8 @@
     "자기 상황을 구체적으로 말하거나 선택지 열 개를 받아 직접 고르면 나아져요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power",
@@ -3771,7 +3912,8 @@
     "계약된 컴퓨팅은 15GW이고 그중 5.9~9.6GW만 특정 부지에 묶여 있다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "thinkingmachines.ai/news/inkling-2-mini",
@@ -3797,7 +3939,8 @@
     "메모리 약 20GB이고 Tinker에서 추론과 커스터마이징을 바로 쓸 수 있어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "manidoraisamy.com/developer-to-architect.html",
@@ -3823,7 +3966,8 @@
     "개발자가 데이터 모델과 구조를 정해 AI를 제약하고 검토해야 한다고 주장해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/ko/resources/articles/building-always-on-agents",
@@ -3849,7 +3993,8 @@
     "실제로는 대부분 잠들어 있다가 이벤트가 오면 한 번씩 run을 도는 구조로 설명해요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -3871,7 +4016,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "signal.org/blog/protecting-your-privacy",
@@ -3897,7 +4043,8 @@
     "macOS는 아직 못 막고, 앱 설정에서 이 보호를 끌 수도 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19",
@@ -3919,7 +4066,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ounapuu.ee/posts/2026/11/19/unsafeguards",
@@ -3945,7 +4093,8 @@
     "결국 EU 에서 호스팅한 open weight 모델 GLM 5.3 으로 문제를 확인하고 고쳤다고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "git-aarvin.github.io/mei",
@@ -3971,7 +4120,8 @@
     "점수는 benchmark 난이도와 빠진 결과를 보정해 평균 50이 되게 했고, 비용과 토큰 사용량도 함께 보여 줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
@@ -3993,7 +4143,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "architectlabs.com/blog/frostbite",
@@ -4019,7 +4170,8 @@
     "Agent 군단이 컴파일러부터 최종 GDS까지 돌렸고, 형식 명세 언어 ASL을 기준으로 삼았어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/claude-black-hole-physics",
@@ -4045,7 +4197,8 @@
     "결과는 Lean 으로 형식 검증했고, 물리학자가 주요 결과를 확인했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/news/ipo-close",
@@ -4067,7 +4220,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "slowchronicle.com/posts/llm-assisted-reverse-engineering",
@@ -4093,7 +4247,8 @@
     "가설을 CSV 에 적고 실험으로 검증하는 hypothesis-debugging 스킬을 직접 만들어 공개했어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
@@ -4119,7 +4274,8 @@
     "perf-forensics 스킬과 진단을 반박하는 별도 Codex 리뷰어를 두고, 수정은 엔지니어가 검토해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/advancing-chip-design-with-our-models",
@@ -4141,7 +4297,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "microsoft.ai/news/microsoft-ignite-2026",
@@ -4167,7 +4324,8 @@
     "Decision 1.1은 GPT-6.1 Sol보다 50배 빠르고 79배 싸다고 해요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
@@ -4193,7 +4351,8 @@
     "정식 감사 결과로는 안 쓰였고, 최대 20건의 더 큰 감사로 넓힐 계획이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "deepmind.google/blog/introducing-gemini-4-neon",
@@ -4215,7 +4374,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
@@ -4237,7 +4397,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
@@ -4263,7 +4424,8 @@
     "Google AI Ultra 구독자에게 오늘 열렸고, Pro는 대기 명단에 올릴 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -4289,7 +4451,8 @@
     "유료 Google AI Pro, Ultra 는 Antigravity 와 Gemini 앱에서 오늘부터 순차 제공돼요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -4311,7 +4474,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "revscope.co/blog/search-seo-geo-2026",
@@ -4333,7 +4497,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/managing-frontier-ai-risk",
@@ -4359,7 +4524,8 @@
     "Control Room 은 중단 지시를 받고 35초 안에 모델 출력을 멈추고, 모든 frontier inference 를 감시해요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -4385,7 +4551,8 @@
     "둘 다 사이버 보안 도움에는 더 엄격한 안전장치가 걸린 채 나왔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/inside-the-codex-sandbox",
@@ -4411,7 +4578,8 @@
     "config.toml의 permissions에서 프로필을 만들고, codex sandbox 명령으로 다른 도구에도 쓸 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "nicolasbouliane.com/blog/death-by-ai",
@@ -4437,7 +4605,8 @@
     "Google이 AI 답변이 검색 결과를 대체하고 광고도 들어간다고 발표했다고 써요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
@@ -4459,7 +4628,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "zonderlabs.com/slop",
@@ -4485,7 +4655,8 @@
     "AI 글과 사람 글, Claude Code와 Stack Overflow의 불명확 비율을 견줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "xusheng.dev/posts/windows-coding-agent-telemetry",
@@ -4511,7 +4682,8 @@
     "선택적 진단 데이터가 켜져 있으면 Microsoft 로 올라가고, 글쓴이가 본 미국 설치 기본값은 켜짐이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/strengthening-online-child-safety",
@@ -4533,7 +4705,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-chatgpt-for-sales",
@@ -4559,7 +4732,8 @@
     "잠재 고객 조사, 피치 준비, CRM 갱신, 거래 진행에 써요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "developer.chrome.com/blog/modern-web-guidance-v1",
@@ -4585,7 +4759,8 @@
     "npx modern-web-guidance@latest install 로 프로젝트 폴더에 설치해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "cs.cmu.edu/learn",
@@ -4607,7 +4782,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/chaos-loop-claude-docs-launch",
@@ -4633,7 +4809,8 @@
     "Docs 는 2026년 9월 16일에 나왔고 서버 오류 60건을 다뤘다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/regional-voices",
@@ -4659,7 +4836,8 @@
     "고른 음성은 앱 전체에 적용돼요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "zchmael.substack.com/p/i-can-build-almost-anything-now-whats",
@@ -4681,7 +4859,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis",
@@ -4703,7 +4882,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "qwen.ai/blog",
@@ -4729,7 +4909,8 @@
     "API 가격을 낮췄고, 작업당 평균 비용이 4.43달러에서 1.67달러로 줄었어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "opencode.ai/product/browse",
@@ -4755,7 +4936,8 @@
     "로그인이나 2FA 는 사람이 하고 Continue 를 누르면 이어가요. Claude Code, Codex 등 MCP 클라이언트면 돼요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
@@ -4777,7 +4959,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/advancing-computer-use-for-healthcare-teams",
@@ -4799,7 +4982,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "elevenlabs.io/blog/kotoba",
@@ -4821,7 +5005,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
@@ -4847,7 +5032,8 @@
     ".claude/skills/ 에 verify 스킬을 두고, 훅이나 /goal 로 테스트 통과를 강제하는 방법도 나와요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
@@ -4872,7 +5058,8 @@
     "엔지니어 5명과 AI 코딩 agent로 6개월 안에 끝냈다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
@@ -4894,7 +5081,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "jakub.jankiewicz.org/blog/ai-code-open-source",
@@ -4920,7 +5108,8 @@
     "사람이 쓰지 않은 코드는 저작권이 없다며 오픈소스 라이선스나 CC0 로 풀자고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
@@ -4942,7 +5131,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "slopmanifesto.com",
@@ -4968,7 +5158,8 @@
     "같은 실수가 두 번 나오면 시스템과 가드레일을 고치고, 린터가 잡을 건 린터에 맡기자고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-chatgpt-wallet",
@@ -4994,7 +5185,8 @@
     "오늘부터 dots에서 미국의 ChatGPT Pro 구독자(18세 이상)에게 순차 공개돼요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
@@ -5020,7 +5212,8 @@
     "PR 제출부터 병합까지가 7.03일에서 3.45일 늘었고, 동료 심사는 끝나지 않은 논문이에요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/resources/articles/projects-redesigned",
@@ -5046,7 +5239,8 @@
     "클라우드 세션을 쓰는 일부 Pro, Max 에 베타로 열리고, 스레드가 많아 사용 한도가 더 빨리 닳아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/resources/articles/claude-meetings",
@@ -5072,7 +5266,8 @@
     "Team과 Enterprise 플랜에 순차 공개되고, 지금은 Google Meet만 지원해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "wired.com/story/nvidia-employees-petition-for-jensen-huangs-return",
@@ -5094,7 +5289,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "status.claude.com/incidents/nn11wk485zfn",
@@ -5116,7 +5312,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "deepmind.google/blog/introducing-gemini-4-hydrogen",
@@ -5138,7 +5335,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen",
@@ -5160,7 +5358,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
@@ -5186,7 +5385,8 @@
     "Gemini 앱, AI Studio, API, Google AI Pro와 Ultra 구독자의 Antigravity에서 오늘부터 써요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
@@ -5212,7 +5412,8 @@
     "Google AI Pro 유료 구독자는 Orchestrator (Argon)을, Ultra는 Carbon 판도 쓸 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
@@ -5234,7 +5435,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ipo.anthropic.com/us",
@@ -5256,7 +5458,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
@@ -5282,7 +5485,8 @@
     "100만 입력 토큰당 0.10달러, 출력 토큰은 과금하지 않고 AI Studio에 무료 구간이 있어요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
@@ -5304,7 +5508,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "vulncheck.com/blog/anthropic-glasswing-november-update",
@@ -5330,7 +5535,8 @@
     "curl 은 공개된 34건 중 19건을 취약점 아님으로, 6건을 low 로 판정했어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "pietromiotti.com/latest/maya-site/",
@@ -5356,7 +5562,8 @@
     "11월 11일 정정: 이미 2025년 논문에 실린 곳이라 새 발견이 아니라 재발견이었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "pietromiotti.com/latest/maya-site",
@@ -5382,7 +5589,8 @@
     "보고서를 멕시코 INAH에 냈지만 이미 2025년 논문에 지도화된 유적이었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/expo/exact",
@@ -5408,7 +5616,8 @@
     "pre-1.0이라 API 안정성이 없고 매일 바뀐다고 적혀 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "elevenlabs.io/blog/nyc-summit",
@@ -5434,7 +5643,8 @@
     "ElevenAI는 오늘 무료 얼리 액세스가 열렸고, 모델 fine-tuning은 앞으로 몇 달 안에 와요."
    ],
    "thread": "Voice model 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.com/resources/articles/sheets-whiteboards-data",
@@ -5460,7 +5670,8 @@
     "모든 유료 플랜에서 웹, 데스크톱, 모바일로 쓰고, Claude Data는 데이터 커넥터가 필요해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
@@ -5482,7 +5693,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -5508,7 +5720,8 @@
     "Google AI Ultra 구독자에게 Antigravity, Gemini 앱, AI Mode 순으로 제공되고 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy",
@@ -5534,7 +5747,8 @@
     "Claris 브랜드로 비공개 프리뷰 중이고, 정식 공개 시점은 확인되지 않았어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/shaharglazner/status/2119796029256032278",
@@ -5560,7 +5774,8 @@
     "문제 정의, 난이도 감각, 2년 뒤를 보는 판단, 말로 못 하는 직관을 사람의 몫으로 꼽아요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider",
@@ -5586,7 +5801,8 @@
     "본문이 받아지지 않아 자세한 조건은 원문에서 확인해야 해요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-businesses-chatgpt",
@@ -5612,7 +5828,8 @@
     "Business Agents는 미국의 이커머스와 온라인 서비스 기업부터 열렸고, 다른 시장은 앞으로 넓힌다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/chatgpt-enterprise-aws-marketplace",
@@ -5634,7 +5851,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "korea.kr/briefing/actuallyView.do",
@@ -5656,7 +5874,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/thisisme6598/gemini_files",
@@ -5682,7 +5901,8 @@
     "Gemini 앱에서 Connected Apps를 켜 둔 경우가 해당돼요. 기밀 정보는 연결하지 말라고 도움말에 적혀 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/OmniJev/Flide",
@@ -5708,7 +5928,8 @@
     "pip 로 설치하고 /v1/systemone API 를 열며, H200 한 장에서 메일 1만 통을 28초에 처리해요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "evanxmerz.com/post/ai-usage-generates-a-fragile-codebase",
@@ -5734,7 +5955,8 @@
     "사고가 늘고 복구가 길어지는 것을 코드베이스가 약해졌다는 신호로 들어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "deepmind.google/blog/introducing-alphaproof-code",
@@ -5760,7 +5982,8 @@
     "Lean 코드를 수백만 줄 생성해서 증명하고, 보통은 전문가 팀이 수년 걸리는 일이라고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "artificialanalysis.ai/models/claude-fable-5-2",
@@ -5782,7 +6005,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/news/roadshow-launch",
@@ -5804,7 +6028,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/claude-fable-and-mythos-5-2",
@@ -5830,7 +6055,8 @@
     "fast mode는 최대 2.5배 빠르고 입력 16달러 출력 80달러예요. 대부분의 작업은 Opus 5.5부터 쓰길 권해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/shanemelaugh/status/2119192075505893695",
@@ -5856,7 +6082,8 @@
     "실제 버그에서 high는 3시간 못 풀었고 xhigh는 몇 분 만에 고쳤다고 하며 엄밀한 benchmark는 아니라고 밝혀요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
@@ -5882,7 +6109,8 @@
     "4월에는 홍콩 은행가의 Claude 접근도 막았고, Goldman은 Anthropic IPO 주관사예요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "sergeykuhne.com/blog/fighting-ai-brain-fry",
@@ -5908,7 +6136,8 @@
     "한 번에 하나를 열어 결정하고 큐에 되돌려 닫는 것이 핵심이라고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ramp.com/blog/how-to-give-ai-context",
@@ -5930,7 +6159,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "nvidianews.nvidia.com/news/a-message-to-our-company",
@@ -5952,7 +6182,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html",
@@ -5978,7 +6209,8 @@
     "데이터센터 투자는 일회성이고 Alphabet, Meta, NVIDIA의 P/E가 20대라 닷컴과 다르다고 봐요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/which-claude-model-should-you-build-with",
@@ -6004,7 +6236,8 @@
     "모델을 바꾸기 전에 effort부터 조정하고, 서브agent에는 Haiku 5.5나 Sonnet 5.5를 권해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
@@ -6030,7 +6263,8 @@
     "Agent마다 네트워크 없는 샌드박스에서 돌고, 분류기와 오프라인 감시가 모든 동작을 검사해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
@@ -6056,7 +6290,8 @@
     "자체 앱과 사이트뿐 아니라 여행사, 애그리게이터 경유도 막고 Southwest는 ChatGPT에 운임을 열었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "simonwillison.net/2026/Nov/9/mysterious-beeps",
@@ -6082,7 +6317,8 @@
     "WebSocket 으로 listener 에 새 코드를 보내는 hot-swap 으로 Claude 가 스스로 고쳐 가며 일했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "hunch.net/",
@@ -6108,7 +6344,8 @@
     "AI Frontiers는 약 50명 규모였고 Autogen, Fara 같은 agent 작업을 했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "caleb.software/posts/claude-to-pi.html",
@@ -6134,7 +6371,8 @@
     "Pi는 오픈 소스 하네스이고, 글쓴이는 확장을 직접 짜서 쓰고 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.nota.ai/kr/insights/local-llm-ternary-quantization",
@@ -6156,7 +6394,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
@@ -6178,7 +6417,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "Agent 보안 사고",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "hightouch.com/blog/llm-judges-identity-resolution",
@@ -6204,7 +6444,8 @@
     "의사결정 모델은 1,000건에 0.05~0.10달러지만 어려운 문제에선 Opus보다 약 6%p 낮아요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
@@ -6226,7 +6467,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/components-of-agent-memory",
@@ -6252,7 +6494,8 @@
     "dreaming은 쉬는 동안 기록을 돌아보며 틀린 메모를 고치는 방식이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "8rank.ai/game/apple-intelligence-personal-knowledge-graph",
@@ -6278,7 +6521,8 @@
     "SQLite 51개가 평문으로 저장되고, 읽어 볼 대시보드 iKnow를 오픈소스로 냈어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/anthropics/claude-code/issues/107757",
@@ -6304,7 +6548,8 @@
     "버전 2.1.318, macOS 에서 확인됐고 이슈는 열려 있으며 area:security 라벨이 붙었어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
@@ -6326,7 +6571,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
@@ -6352,7 +6598,8 @@
     "Gemini 앱은 Google AI Ultra 구독자부터 순차 제공하고, Google Vids에서는 추가 비용이 없어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/how-researchers-use-claude",
@@ -6374,7 +6621,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/openai-to-acquire-pierre",
@@ -6396,7 +6644,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-images-2-6",
@@ -6422,7 +6671,8 @@
     "모든 구독 등급의 ChatGPT와 Codex에서 오늘부터 쓸 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/introducing-gpt-6-cyber",
@@ -6448,7 +6698,8 @@
     "Daybreak Blue와 Daybreak Red를 통해 제공하고, Red API는 IP 허용 목록이 기본이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/a-thousand-fewer-paths-to-root",
@@ -6474,7 +6725,8 @@
     "곧 나올 cyber 모델이 핵심이고, 사람이 검토한 보고와 패치를 메인테이너에 보내고 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -6496,7 +6748,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "anthropic.com/research/provable-inference",
@@ -6522,7 +6775,8 @@
     "코드와 Lean 증명을 Apache 2.0으로 풀었고, 중간 성과를 공유하는 글이라고 밝혔어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks",
@@ -6548,7 +6802,8 @@
     "GPT-5.6 Sol은 차이가 거의 없었고, OpenAI는 정확한 원인을 못 찾았다고 해요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "x.com/addyosmani/status/2117512471930167377",
@@ -6574,7 +6829,8 @@
     "Claude Code 서브agent로 자기 작업을 다시 검토시키고 마지막에 놓친 게 없는지 물어보라고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
@@ -6600,7 +6856,8 @@
     "악용되기 전에 연구자가 PHP Foundation에 알려 패치가 먼저 나왔어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights",
@@ -6626,7 +6883,8 @@
     "17GB 모델이 게임 하나에 46분에서 1시간 넘게 걸렸고, 기본 컨텍스트 8192로는 오류가 났어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/daybreak-red-aws-govcloud",
@@ -6648,7 +6906,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html",
@@ -6670,7 +6929,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50366117",
@@ -6696,7 +6956,8 @@
     "본문이 질문뿐이라 구체적인 구성은 댓글에서 봐야 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50363461",
@@ -6718,7 +6979,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
@@ -6744,7 +7006,8 @@
     "WSL은 Windows 드라이버를 거쳐 65.1 토큰이라 Nvidia의 Linux 드라이버 수정을 기다려야 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/postmanlabs/postman-app-support/issues/14370",
@@ -6770,7 +7033,8 @@
     "훅은 API 작업마다 postman:api-engineer 스킬을 먼저 불러오게 하고, 원격 MCP는 인증 없이 켜져 실패했어요."
    ],
    "thread": "Agent 보안 사고",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/milind-soni/OpenMausBot",
@@ -6792,7 +7056,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "vickiboykis.com/2026/10/17/how-to-learn-ml-in-2026-interview",
@@ -6814,7 +7079,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "usecaddie.app/blog/agents",
@@ -6840,7 +7106,8 @@
     "혼자 agent와 Caddie를 15일 동안 730커밋으로 만들었다는 사례가 나와요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public",
@@ -6862,7 +7129,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "rikiyat.github.io/blog/weight-space-programming",
@@ -6888,7 +7156,8 @@
     "경사하강법 없이, 파이썬 커널에서 가중치를 편집했다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "openai.com/index/scaling-git-at-openai",
@@ -6914,7 +7183,8 @@
     "중앙값 push 지연이 약 5배 줄고, 하루 약 1페타바이트의 Git 데이터를 내려줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "news.ycombinator.com/item?id=50352757",
@@ -6936,7 +7206,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "honnibal.dev/blog/astra-read-write-misleading",
@@ -6962,7 +7233,8 @@
     "Qwen3.5 MATH-500 이 7.9%에서 48.1%로 오른 것은 사람 ML 엔지니어도 하는 일을 Astra 가 해낸 것이라고 봐요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
@@ -6988,7 +7260,8 @@
     "9월에 추가된 코드의 90% 넘게를 Claude가 썼고, 실제 현금 지출은 아니에요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "brunch.co.kr/@hongchanchoi/19",
@@ -7010,7 +7283,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026#2",
@@ -7032,7 +7306,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026#1",
@@ -7054,7 +7329,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
@@ -7180,7 +7456,8 @@
      "line": "Willow 에서 오류를 약 40배 줄임",
      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
     }
-   ]
+   ],
+   "at": 1796833290
   },
   {
    "key": "arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand",
@@ -7202,7 +7479,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "andrewchen.substack.com/p/new-founder-archetypes-in-the-ai-84e",
@@ -7224,7 +7502,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "twitter.com/jiahaoshao1/status/2116475922190922088",
@@ -7250,7 +7529,8 @@
     "RFT, SFT 관련 요청에서 Opus 5.5가 Opus 5로 내려가거나 세션이 끊긴다고 해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
@@ -7276,7 +7556,8 @@
     "Settings → Usage에서 남은 사용량과 초기화 시각을 볼 수 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
@@ -7302,7 +7583,8 @@
     "문제 10개 표본이라 저자 하네스 9.6과는 같은 수준이고, 오염 가능성은 배제할 수 없어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "parameter.ai/labs/we-found-a-gap-at-openai",
@@ -7328,7 +7610,8 @@
     "OpenAI가 10월 26일에 고쳤고 P1로 분류했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
@@ -7354,7 +7637,8 @@
     "해법으로 일부러 사람이 직접 풀어 보는 장애와 human-in-the-loop 설계를 들어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "at": 1796833290
   },
   {
    "key": "ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f",
@@ -7376,7 +7660,8 @@
    "demo_as": "듣기",
    "s": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "at": 1796833290
   }
  ],
  "judged_at": 1797055942

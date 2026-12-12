@@ -160,7 +160,9 @@ html:not(.own) .ptabs{display:none}
 #news .fl.l::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:color-mix(in srgb,var(--c) 32%,#fff)}
 #news .fl.f::before{top:calc(var(--g) + var(--h) / 2)}#news .fl.e::before{bottom:auto;height:calc(var(--g) + var(--h) / 2)}#news .fl.f.e::before{display:none}
 #news .fl i{position:absolute;left:50%;top:calc(var(--g) + var(--h) / 2);width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);background:#fff;border:2px solid var(--c)}#news .fl i.k{background:var(--c)}
-#news .m{position:relative;min-width:0;padding:var(--g) 0 0 10px}
+#news .m{position:relative;min-width:0;padding:var(--g) 0 0 18px}
+/* 지난번에 본 뒤 들어온 글 */
+#news .un .m::before{content:"";position:absolute;left:6px;top:calc(var(--g) + var(--h) / 2);width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--acc)}#news .uc{display:flex;align-items:center;gap:6px;font-weight:600;color:var(--acc2);line-height:20px}#news .uc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
 #news .m>a{color:inherit;text-decoration:none;display:flex;gap:10px;width:100%;align-items:baseline;white-space:nowrap;border-radius:5px}#news .m>a:hover b{color:var(--acc2)}
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:#3a3d44}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
 #news .t b:only-child{margin-right:0}
@@ -179,7 +181,7 @@ html:not(.own) .ptabs{display:none}
   #news .sh,#news .fl{display:none}
   #news .ths{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}#news .ths button{padding:2px 8px;border-radius:7px;font-size:12px;line-height:20px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}#news .ths button.on{color:#fff;background:var(--c)}
   #news .nr{grid-template-columns:minmax(0,1fr) 36px;padding:3px 0}#news .nr.nw{--g:0px;padding-top:12px}#news .nr:first-child{padding-top:4px}
-  #news .dt{grid-column:1/-1;line-height:21px}#news .dt:empty{display:none}#news .m{order:1;padding:0}#news .sc{order:2;padding:0;height:20px}#news .sc i{display:none}
+  #news .dt{grid-column:1/-1;line-height:21px}#news .dt:empty{display:none}#news .m{order:1;padding:0}#news .un .m::before{left:-10px;top:10px}#news .sc{order:2;padding:0;height:20px}#news .sc i{display:none}
   #news .m>a{display:block;line-height:20px}#news .t{display:block}
   #news .sb{display:block;font-size:12px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#news .sb:empty{display:none}
   #news .th{display:inline-block;font-size:11px;line-height:16px;padding:0 5px;margin-right:6px}#news .nt+.gi{display:none}
@@ -405,7 +407,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
   const HUE = {'Always-on agent': '#2453c9', 'Open weight 경쟁': '#0a7ea4', 'AI lab 감시': '#a85a0c', 'Voice model 경쟁': '#b0315f', 'AI와 개발자의 일': '#6d3fd1', 'Decision model': '#7b6a00', 'Agent 보안 사고': '#5f646d'};
   const col = t => `--c:${HUE[t] || '#1c1e23'}`;
-  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf;
+  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf, base = Infinity;
 
   function draw() {
     const time = ord === 'time', x = I.filter(i => sel ? i.thread === sel : T - i.n < span)
@@ -422,9 +424,10 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, '댓글 보기') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
     cardOf = i => panel(i, 1);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
-      return `<div class="nr ${i.group}${nw ? ' nw' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
+      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${i.at > base ? ' un' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
+    const fresh = x.filter(i => i.at > base).length;
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
-    box.innerHTML = `<div class="top"><h1>${sel ? esc(sel) : '소식'}</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${sel ? `<button type="button" class="all" data-t="${esc(sel)}">전체 소식으로</button>` : seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}</div>
+    box.innerHTML = `<div class="top"><h1>${sel ? esc(sel) : '소식'}</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${sel ? `<button type="button" class="all" data-t="${esc(sel)}">전체 소식으로</button>` : seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${fresh ? `<span class="uc" title="지난번에 본 뒤 들어온 글">새 글 ${fresh}개</span>` : ''}</div>
       <div class="ths">${(sel ? ALL : L).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" class="${t === sel ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>
       <p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`;
     const w = $('#news .fxw'); if (w) poll(w);
@@ -458,6 +461,18 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   box.addEventListener('focusin', e => { if (MOUSE.matches && e.target.matches('.m>a:focus-visible')) pop(e.target.parentNode, e.target.getBoundingClientRect().left + 200) });
   box.addEventListener('focusout', e => { const m = e.target.closest('.m'); if (hc && m && m.contains(hc) && !m.contains(e.relatedTarget) && !m.matches(':hover')) hide() });
 
+  /* 지난번에 어디까지 봤나 — 기기가 달라도 이어지게 seen.sungd.uk(seen/worker.js)에 숫자 하나로 둔다.
+     같은 기기에서 30분 안에 다시 열면 같은 방문으로 쳐서 표시를 남긴다. 서버가 안 닿으면 표시만 빠진다 */
+  function seen(at) {
+    let v = null; try { v = JSON.parse(localStorage.getItem('seen')) } catch (e) {}
+    const again = v && Date.now() - v.t < 18e5;
+    if (again) { base = v.base; draw() }
+    fetch('https://seen.sungd.uk/', {method: 'POST', credentials: 'include', body: String(at)}).then(r => r.ok ? r.text() : 0).then(last => {
+      if (again || !+last) return;
+      base = +last; localStorage.setItem('seen', JSON.stringify({t: Date.now(), base})); draw();
+    }).catch(() => {});
+  }
+
   window.loadNews = () => {
     if (I) return; I = [];
     fetch('news.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
@@ -465,7 +480,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       v.forEach(i => { if (i.of) (SUB[i.of] = SUB[i.of] || []).push(i) });
       I = v.filter(i => !i.of); I.forEach(i => { if (i.thread) (TH[i.thread] = TH[i.thread] || []).push(i) });
       const last = t => Math.max(...TH[t].map(i => i.n)); ALL = Object.keys(TH).sort((a, b) => last(b) - last(a) || TH[b].length - TH[a].length);
-      draw();
+      draw(); seen(d.judged_at);
     }).catch(() => { I = null; box.innerHTML = '<p>소식을 못 불러왔어요. 새로 고침해 주세요.</p>' });
   };
   if (box.classList.contains('on')) loadNews();
