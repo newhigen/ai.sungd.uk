@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""모델 현황 — 「모델」 탭 차트 아래 <!--MODELS-STATUS--> 구간을 다시 그린다. 토큰 0.
+"""모델 현황 — 「모델」 탭의 <!--MODELS-STATUS--> 구간(#mstat)을 다시 쓴다. 토큰 0.
 
 1. Artificial Analysis 의 Terminal-Bench 4.1 페이지 HTML 에서 모델 출시일(releaseDate)과
    처음 보이는 30개 모델의 점수를 읽어 models.json 에 쌓는다. 못 받으면 지금 models.json 으로 그린다.
-2. 회사 → 라인(Opus, Sol, Flash…)으로 묶어 지난 6개월 출시를 타임라인에 찍고, 지금 최신, 나온 날,
-   TB 4.1 점수, 내 도구(Claude Code, Antigravity 릴리스 노트나 Codex 모델 목록에 이름이 있나)를 붙인다.
-3. 30일 안에 나온 세 회사 최신 모델이 위 차트(MD)에 없으면 차트 기준일에 data-new 를 달아 「갱신할 때」를 알린다.
+2. 회사 → 라인(Opus, Sol, Flash…)으로 묶어 지난 6개월 출시, 지금 최신, TB 4.1 점수, 내 도구(Claude Code,
+   Antigravity 릴리스 노트나 Codex 모델 목록에 이름이 있나)를 JSON 으로 쓴다. 목록과 타임라인은 index.html 이 그린다.
+3. 30일 안에 나온 세 회사 최신 모델이 차트(MD)에 없으면 경고를 남긴다. 화면 목록에는 「차트에 없어요」로 뜬다.
 
 라인 규칙(LINES)에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 받는다 — 보이면 LINES 에 넣을 것.
 """
@@ -16,7 +16,7 @@ INDEX, STORE = os.path.join(ROOT, 'index.html'), os.path.join(ROOT, 'models.json
 URL = 'https://artificialanalysis.ai/evaluations/terminalbench-4-1'   # 4.0 과 같은 과제 66개를 다시 채점한 판. 2026-12 부터 새 모델은 4.1 에만 점수가 붙는다
 KST = dt.timezone(dt.timedelta(hours=9))
 TODAY = dt.datetime.now(KST).date()
-FROM, TO = TODAY - dt.timedelta(days=185), TODAY + dt.timedelta(days=7)
+FROM = TODAY - dt.timedelta(days=185)
 RECENT, NEWNAME = 14, 30
 
 # (회사, 색, 목록 이름, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
@@ -128,19 +128,10 @@ def in_notes(tool, name, head):
 
 
 D = dt.date.fromisoformat
-WD = '월화수목금토일'
-def when(d):
-    n = (TODAY - d).days
-    if n == 0: return '오늘'
-    if n == 1: return f'어제 ({WD[d.weekday()]})'
-    if 0 < n <= 7: return f'{n}일 전 ({WD[d.weekday()]})'
-    return f'{d.month}/{d.day} ({WD[d.weekday()]})'
-pct = lambda d: round((d - FROM).days / (TO - FROM).days * 100, 2)
-E = html.escape
 
-rows, recent, missing, latest = [], [], [], []
+out_groups, recent, missing, latest = [], [], [], []
 for co, col, tk, tool, head, lines in LINES:
-    body, taken = [], set()
+    taken = set()
     groups = []
     for ln, pat in lines:
         rx = re.compile(pat)
@@ -159,32 +150,24 @@ for co, col, tk, tool, head, lines in LINES:
                      if n.startswith(head) and n not in taken and (TODAY - D(d)).days <= NEWNAME and '(' not in n)
         if new: groups.append(('새 이름', new, {}))
     if not groups: continue
-    rows.append(f'<div class="mh-co"><span class="mh-cn"><i style="background:{col}"></i>{E(co)}</span><span class="mh-tr"></span><span></span></div>')
+    rows = []
     for ln, pts, same in groups:
-        cur = pts[-1]
-        dots = []
-        for d, sh, nm in pts:
-            if d < FROM: continue
-            new = (TODAY - d).days <= RECENT
-            cls = 'mh-dot' + (' new' if new else '') + (' cur' if (d, sh, nm) == cur else '')
-            dots.append(f'<span class="{cls}" style="left:{pct(d)}%;--c:{col}" title="{E(nm)} · {d.month}/{d.day}"><i></i><em>{E(sh)}</em></span>')
-            if new: recent.append((co, nm))
-        d, sh, nm = cur
-        if tk: latest.append((nm, d))
+        pts = [p for p in pts if p[0] >= FROM]
+        d, sh, nm = pts[-1]
+        recent += [(co, n) for dd, _, n in pts if (TODAY - dd).days <= RECENT]
         sc = max((TB[n] for n in same.get(sh, [nm]) if n in TB), default=None)   # 표기가 같은 이름 중 최고 점수
+        state = 'open' if ln in OPEN else ''
         if tk:
+            latest.append((nm, d))
             if nm in SEEN.get(tk, []) or in_notes(tk, nm, head):
                 SEEN[tk] = sorted({*SEEN.get(tk, []), nm})
-                chip = f'<span class="mh-tool ok">{E(tool)} <b>✓</b></span>'
-            else: chip = f'<span class="mh-tool no">{E(tool)} 아직</span>'; missing.append((nm, tool))
-        elif ln in OPEN: chip = '<span class="mh-tool ow">오픈 웨이트</span>'
-        else: chip = ''
-        isnew = ' new' if (TODAY - d).days <= RECENT else ''
-        now = (f'<span class="mh-nm{isnew}" style="--c:{col}">{E(nm.replace("Claude ", ""))}</span>'
-               f'<span class="mh-d">{when(d)}</span><span class="mh-sc">{f"{sc:.1f}" if sc else "—"}</span>{chip}')
-        rows.append(f'<div class="mh-ln"><span class="mh-lb">{E(ln)}</span><span class="mh-tr">{"".join(dots)}</span><span class="mh-now">{now}</span></div>')
+                state = 'ok'
+            else: state = 'no'; missing.append((nm, tool))
+        rows.append({'ln': ln, 'nm': nm.replace('Claude ', ''), 'd': d.isoformat(), 'sc': sc, 'tool': state,
+                     'dots': [[dd.isoformat(), s_, n] for dd, s_, n in pts]})
+    out_groups.append({'co': co, 'tool': tool, 'c': col, 'rows': rows})
 
-# 결론 한 줄 — 지난 2주에 주력 모델을 바꾼 회사, 아직 내 도구에 없는 최신 모델
+# 실행 기록에 남기는 한 줄 — 지난 2주에 주력 모델을 바꾼 회사, 아직 내 도구에 없는 최신 모델
 big3 = [c for c, *_ in LINES[:3]]
 cos = [c for c in big3 if any(r[0] == c for r in recent)]
 if len(cos) == 3: lead = '지난 2주에 세 회사가 모두 새 모델을 냈어요.'
@@ -196,35 +179,24 @@ if len(fresh_missing) == 1:
 elif fresh_missing:
     lead += ' ' + ', '.join(f'{n.replace("Claude ", "")}({t})' for n, t in fresh_missing) + ' 은 아직 내 도구에 없어요.'
 
-months = []
-m = dt.date(FROM.year, FROM.month, 1)
-while m <= TO:
-    if m >= FROM and abs(pct(m) - pct(TODAY)) > 5: months.append(f'<span style="left:{pct(m)}%">{m.month}월</span>')
-    m = dt.date(m.year + (m.month == 12), m.month % 12 + 1, 1)
-bl, br = pct(TODAY - dt.timedelta(days=RECENT)), pct(TODAY)
-
-BLOCK = f'''<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 그린다. 손으로 고치지 말 것 -->
-<div class="mh">
-<p class="lead"><b>모델 현황</b> <span class="masof">{TODAY.isoformat()} 기준</span></p>
-<div class="mh-g" style="--bl:{bl / 100:.4f};--bw:{(br - bl) / 100:.4f}">
-<div class="mh-hd"><span></span><span class="mh-tr mh-mo">{"".join(months)}<span class="mh-tdl" style="left:{br}%">오늘</span></span><span class="mh-nh"><span>지금 최신</span><span>나온 날</span><span>TB 4.1</span><span>내 도구</span></span></div>
-{"".join(rows)}
-</div>
-<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 위 차트와 같은 Terminal-Bench 4.1 점수예요.<br>
-출시일 <a href="{URL}" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a> · 내 도구는 Claude Code, Antigravity 릴리스 노트와 Codex 모델 목록에 이름이 있는지로 봐요.</p>
-</div>
+# 줄마다 한 모델 — 커밋에서 무엇이 바뀌었는지 보이게. 「<」 는 태그로 읽히지 않게 바꿔 쓴다
+J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+data = ',\n'.join('{' + f'"co":{J(g["co"])},"tool":{J(g["tool"])},"c":{J(g["c"])},"rows":[\n' + ',\n'.join(map(J, g['rows'])) + ']}' for g in out_groups)
+BLOCK = f'''<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 쓴다. 손으로 고치지 말 것 -->
+<script type="application/json" id="mstat">{{"asof":"{TODAY.isoformat()}","groups":[
+{data}]}}</script>
 <!--/MODELS-STATUS-->'''
 
 a, b = s.index('<!--MODELS-STATUS-->'), s.index('<!--/MODELS-STATUS-->') + len('<!--/MODELS-STATUS-->')
 out = s[:a] + BLOCK + s[b:]
 
-# 30일 안에 나온 세 회사 최신 모델이 차트(MD)에 없으면 → 기준일에 data-new
+# 30일 안에 나온 세 회사 최신 모델이 차트(MD)에 없으면 손으로 넣을 때
 absent = [n.replace('Claude ', '') for n, d in latest if (TODAY - d).days <= 30 and f'["{n.replace("Claude ", "")}",' not in out]
-out = re.sub(r'(<span class="masof" data-asof="[\d-]+")(?: data-new="[^"]*")?', lambda m: m.group(1) + (f' data-new="{E(", ".join(absent))}"' if absent else ''), out, count=1)
+if absent: print(f'::warning::차트(MD)에 없는 새 모델 — {", ".join(absent)}')
 
 changed = out != s
 if changed: open(INDEX, 'w', encoding='utf-8').write(out)
 json.dump(store, open(STORE, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
-print(f'모델 현황: 줄 {sum(1 for r in rows if "mh-ln" in r)}개, 바뀜 {changed} · {lead}' + (f' · 차트에 없음: {absent}' if absent else ''))
+print(f'모델 현황: 줄 {sum(len(g["rows"]) for g in out_groups)}개, 바뀜 {changed}. {lead}')
 if os.environ.get('GITHUB_OUTPUT'):
     with open(os.environ['GITHUB_OUTPUT'], 'a') as f: f.write(f'models_changed={"true" if changed else "false"}\n')

@@ -42,77 +42,108 @@
 :root{--sans:Arw,Freesentation,-apple-system,system-ui,sans-serif;
       --mono:Freesentation,-apple-system,system-ui,sans-serif;
       --bg:#ffffff;--ink:#1c1e23;--dim:#838487;--faint:#b7b8b9;--line:#dededf;--line2:#dadadb;
-      --acc:#2f6bff;--green:#1e7a48;--boxw:34px}
+      --acc:#2f6bff;--sub:#5f646d;--green:#1e7a48;--boxw:34px}
 html{color-scheme:light;scrollbar-gutter:stable}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:13px;font-variant-numeric:tabular-nums;
-     line-height:1.55;-webkit-font-smoothing:antialiased;padding:0 22px}
-.wrap{max-width:1400px;margin:0 auto;padding:30px 0 90px}
+     line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1400px;margin:0 auto;padding:0 28px 72px}
 code{font-family:var(--mono);font-size:.92em;opacity:.9}
 
-/* ── 제품 상단바 ── */
-.pbar{display:flex;align-items:center;gap:18px;padding-bottom:11px;margin-bottom:16px;
-      border-bottom:1px solid var(--line)}
-.pbrand{font-family:var(--sans);font-weight:600;font-size:12.5px;white-space:nowrap;color:var(--ink)}
-.pbrand i{font-style:normal;font-family:var(--mono);font-weight:400;color:var(--acc)}
-.ptabs{display:flex;gap:10px}
-.ptabs a{font-size:12px;color:var(--dim);text-decoration:none;cursor:pointer;padding:1px 8px;
-         border-radius:3px}
-.ptabs a:hover{color:var(--ink)}
-.ptabs a:not(.on):hover{background:rgba(28,30,35,.07)}
-.ptabs a.on{background:#e6e7e7;color:var(--ink);font-weight:600}
+/* ── 상단바 ── */
+.pbar{display:flex;align-items:baseline;gap:24px;padding:22px 0 26px;line-height:1.5}
+.pbrand{font-size:15px;font-weight:700;white-space:nowrap}
+.ptabs{display:flex;gap:18px}
+.ptabs a{font-size:15px;color:var(--sub);text-decoration:none;padding:4px 0}
+.ptabs a.on{color:var(--ink);font-weight:600}.ptabs a:hover{color:var(--ink)}
+/* 탭이 하나뿐인 방문자에겐 탭 줄을 안 보인다 */
+html:not(.own) .ptabs{display:none}
+#at{margin-left:auto;font-size:13px;color:var(--sub)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:6px}
 
 .tab{display:none}.tab.on{display:block}
 .lead{color:#999a9c;font-size:11px;font-family:var(--mono);margin-bottom:4px;overflow:hidden}
 .lead b{color:var(--acc);font-weight:400}
-
-/* ── 모델 ── 성능 대비 비용 차트와 모델 현황 */
-.mdl{margin-bottom:48px}
-.mdesc{color:#646569;font-size:12.5px;margin:2px 0 12px}
-.masof{font-family:var(--mono);font-size:11px;color:#999a9c;margin-left:6px}
-.masof.old{color:var(--faint);text-decoration:line-through}
-.mchart{display:flex;flex-direction:column}
-.mc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
-.mc-chips button{font:500 13px/1 var(--sans);border:1px solid #dcdee2;background:transparent;color:#999a9c;border-radius:14px;
-  padding:7px 11px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
-.mc-chips button i{width:8px;height:8px;border-radius:50%;background:#d0d0d1}
-.mc-chips button.on{color:var(--ink);border-color:#999a9c}
-.mchart svg{display:block;max-width:100%;overflow:visible}
-.mchart svg text{font-family:var(--sans);font-size:12.5px;fill:var(--dim)}
-.mchart .ax{stroke:var(--line);stroke-width:1}
-.mchart svg .nm{font-size:13.5px;font-weight:600}
-.mchart svg .ef{font-size:11.5px;fill:#999a9c}
-.mchart .ref{stroke:#d97757;stroke-width:1.2;stroke-dasharray:5 4}.mchart svg .rl{fill:#c0603f}
-.mchart .nm,.mchart .ef,.mchart .rl{paint-order:stroke;stroke:var(--bg);stroke-width:3px}
-/* 폰 — 칩은 그림 아래(엄지 쪽) */
-.mchart.phone .mc-chips{order:3;margin:14px 0 0}
-.mfoot{font-size:11px;color:#999a9c;margin-top:14px;line-height:1.7}
-.mfoot a{color:#646569;text-decoration:none;border-bottom:1px solid #d0d0d1}
-.mfoot a:hover{color:var(--acc);border-bottom-color:currentColor}
-.mfoot a i{font-style:normal;font-size:10px}
 .c-day{display:flex;align-items:center;gap:9px;color:#999a9c;margin:20px 0 5px;font-size:11px}
 .c-day i{flex:1;border-top:1px dashed var(--line2)}
 .c-day em{font-style:normal;color:#adadaf;white-space:nowrap}
 
-@media(max-width:1080px){
-  .pbar{flex-wrap:wrap;gap:10px}
+/* ── 모델 ── 성능 대비 비용 차트, 범례를 겸한 모델 목록, 출시 타임라인 */
+#models{--line:#e6e8eb;--soft:#8a8f98;--fill:#f5f6f8;--acc2:#1e4fd8;--tint:#eff3ff;--good:#1e7a48;--bad:#c8372d;font-size:14px;line-height:1.5;word-break:keep-all}
+#models button,#models select{font:inherit;color:inherit}
+#models h1,#models h2{font-size:24px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+#models h2{font-size:20px}
+#models .hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:16px}
+#models .hd p{font-size:14px;color:var(--sub)}
+#models .base{margin-left:auto;display:flex;align-items:baseline;gap:8px;font-size:14px;color:var(--sub)}
+#models .base select{appearance:none;border:0;border-radius:8px;padding:6px 30px 6px 12px;font-weight:600;color:var(--acc2);cursor:pointer;line-height:20px;
+  background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%231e4fd8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center}
+
+/* 차트 */
+#models .fig{position:relative;touch-action:pan-y}
+#models .fig svg{display:block;overflow:visible}
+#models .fig text{font-family:inherit;font-size:13px;fill:var(--sub)}
+#models .fig .ax{stroke:var(--line)}
+#models .fig .nm{font-size:14px;font-weight:600;cursor:pointer}
+#models .fig .ef{font-size:13px;fill:var(--sub)}
+#models .fig .nm,#models .fig .ef{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+#models .fig .zone{fill:var(--tint)}#models .fig .zl{fill:var(--acc2);font-weight:500}
+#models .fig .dotg{cursor:pointer}
+#models .card{position:absolute;z-index:3;pointer-events:none;background:#fff;border-radius:12px;padding:12px 14px;width:268px;box-shadow:0 1px 2px rgba(28,30,35,.08),0 10px 30px rgba(28,30,35,.14)}
+#models .card[hidden]{display:none}
+#models .ct{display:flex;align-items:baseline;gap:7px;font-size:15px;font-weight:700}#models .ct small{font-size:14px;font-weight:500;color:var(--sub)}
+#models .cval{display:flex;gap:14px;margin:2px 0 6px;font-size:14px}#models .cval b{font-weight:600}
+#models .cc{font-size:14px;line-height:1.45;color:var(--sub)}#models .cc .g{color:var(--good);font-weight:600}#models .cc .b{color:var(--bad);font-weight:600}
+#models .dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none;align-self:center}
+#models .strip{display:none}#models .hint{font-size:13px;margin-top:6px}#models .strip .hint{display:none}
+
+/* 모델 목록 — 범례이자 값 */
+#models .lh,#models .lr{display:grid;grid-template-columns:minmax(0,1fr) 66px 42px 104px;column-gap:8px;align-items:baseline}
+#models .lh{font-size:13px;color:var(--sub);padding:0 10px 4px}#models .lh span:nth-child(n+3),#models .lr>span:nth-child(n+3){text-align:right}
+#models .lg{font-size:14px;font-weight:700;padding:14px 10px 4px}#models .lg:first-of-type{padding-top:6px}
+#models .lr{width:100%;border:0;background:none;text-align:left;font-size:14px;line-height:20px;padding:5px 10px;border-radius:8px;cursor:pointer}
+#models .lr.x{cursor:default}
+#models button.lr:hover,#models .lr.on{background:var(--fill)}#models .lr.pin{background:var(--tint)}
+#models .ln{display:flex;align-items:baseline;gap:8px;font-weight:600;white-space:nowrap}
+#models .ld{color:var(--sub);white-space:nowrap}#models .ld.new{color:var(--acc2);font-weight:600}
+#models .lc{white-space:nowrap}#models .lc small{font-size:13px;color:var(--sub);margin-left:6px}#models .lc.no{color:var(--soft)}#models .lc.g b{color:var(--good)}#models .lc b{font-weight:600}
+#models .x .ln{font-weight:500}#models .no2{color:var(--bad);font-weight:600}
+
+/* 출시 타임라인 */
+#models .tl{position:relative;--l:120px}
+#models .tr{position:relative;display:grid;grid-template-columns:var(--l) minmax(0,1fr);align-items:start;min-height:34px}
+#models .tl .band{position:absolute;top:0;bottom:0;background:var(--tint);border-radius:8px}
+#models .tr .tn{font-size:14px;line-height:23px;padding-left:18px;white-space:nowrap}#models .tr.grp .tn{font-weight:700;padding-left:0;display:flex;align-items:baseline;gap:9px}
+#models .tr.grp{min-height:30px;margin-top:8px}
+#models .tk{position:relative;height:34px;display:block}
+#models .tr.grp .tk{height:22px}
+#models .tk.l::after{content:"";position:absolute;left:0;right:0;top:11px;height:1px;background:var(--line)}
+#models .tk i{position:absolute;top:11.5px;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #bfc3ca;z-index:1}
+#models .tk i.cur{border-color:var(--c)}#models .tk i.new{background:var(--c);border-color:var(--c);width:11px;height:11px}
+#models .tk em{position:absolute;top:-9px;transform:translateX(-50%);font-style:normal;font-size:13px;line-height:14px;color:var(--sub);white-space:nowrap;z-index:1}#models .tk em.new{color:var(--ink);font-weight:700}
+#models .mo{height:24px;font-size:13px;color:var(--sub)}#models .mo span{position:absolute;transform:translateX(-50%);white-space:nowrap}#models .mo .now{color:var(--acc2);font-weight:600}
+
+#models .src{font-size:13px;line-height:1.6;color:var(--sub);margin-top:16px;max-width:860px}#models .src a{color:inherit;text-underline-offset:3px;text-decoration-color:#c3c7ce}
+#models .sec{margin-top:60px}
+
+#models .two{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:0 32px;align-items:start}
+@media(max-width:1100px){#models .two{grid-template-columns:minmax(0,1fr)}#models .two .list{margin-top:28px}}
+@media(max-width:700px){
+  #models h1{font-size:21px}#models h2{font-size:18px}#models .hd{margin-bottom:12px}#models .hd p{flex-basis:100%}#models .base{margin-left:0}
+  #models .card{display:none}
+  #models .strip{display:block;background:var(--fill);border-radius:12px;padding:11px 14px;min-height:72px;margin-top:12px}#models .strip .cval{margin:0 0 2px}
+  #models .strip .ct{float:left;margin-right:12px}#models .strip .cval{line-height:23px}#models .strip .cc{clear:both}
+  #models .list{margin:22px -10px 0}#models .two .list{margin-top:22px}
+  #models .lh,#models .lr{grid-template-columns:minmax(0,1fr) 62px 34px 92px;column-gap:6px}
+  #models .sec{margin-top:40px}#models .sec.tls{display:none}
+  #models .lr{padding-top:7px;padding-bottom:7px}
 }
 
-@media(max-width:640px){
-  body{font-size:11.5px;padding:0 13px}
-  .wrap{padding:16px 0 60px}
-
-  /* 상단바 — 1줄: 이름, 2줄: 탭 */
-  .pbar{flex-wrap:wrap;gap:7px 11px;margin-bottom:12px;padding-bottom:9px}
-  .pbrand{order:1}
-  .pbar::after{content:"";order:3;flex-basis:100%;height:0}
-  .ptabs{order:4;gap:5px}
-  .ptabs a{padding:3px 7px}
-  .lead{font-size:10.5px;overflow:visible;margin-bottom:7px}
-  .c-day{margin:15px 0 4px}
+@media(max-width:700px){
+  .wrap{padding:0 16px 48px}
+  .pbar{padding:16px 0 18px;gap:16px}
 }
 
 /* ── 소식 ── 주인에게만. 구간 안은 render_news.py 가 그린다 */
-html:not(.own) .ptabs a[data-tab="news"]{display:none}
 .nwz{max-width:1180px;word-break:keep-all}
 .nwz .nvd{font-size:11.5px;color:#999a9c;margin:2px 0 4px}
 .nwz a{color:inherit;text-decoration:none}
@@ -156,7 +187,6 @@ html:not(.own) .ptabs a[data-tab="news"]{display:none}
   .nwz .c-day span{white-space:nowrap}.nwz .c-day em{white-space:normal}
 }
 :root{--tryBg:#d3f3ea;--tryFg:#0b7d68;--dim:#6b7079}
-.ptabs a.on{background:#eff3ff;color:#1e4fd8}
 
 body{font-kerning:none}
 
@@ -164,11 +194,6 @@ body{font-kerning:none}
 :root{--c-dt:64px;--c-np:90px;--c-co:84px;--c-gp:66px;--c-gap:12px;
   --c-tt:calc(var(--c-dt) + var(--c-np) + var(--c-co) + var(--c-gp) + 4 * var(--c-gap))}
 body{font-variant-numeric:tabular-nums}
-.pbar{padding-bottom:14px;margin-bottom:24px;gap:20px;align-items:baseline}
-.pbar>*{align-self:center}
-.pbrand{font-size:14.5px;font-weight:700}
-.ptabs{gap:4px}
-.ptabs a{font-size:13.5px;padding:3px 10px;border-radius:6px;line-height:1.5}
 .nwz .lead{font-family:var(--sans);margin:0 0 6px;overflow:visible}
 .nwz .lead b{font-size:21px;line-height:1.3;font-weight:700;color:var(--ink);letter-spacing:-.01em}
 .nwz .nvd{font-size:13px;line-height:1.6;color:var(--dim);margin:0 0 4px}
@@ -213,7 +238,7 @@ body{font-variant-numeric:tabular-nums}
   .nwz .ar{grid-template-columns:auto auto auto 1fr;padding:8px 12px;row-gap:3px}
   .nwz .bgs{margin-left:0;columns:1}
   .nwz .lead b{font-size:19px}
-  .pbar{gap:6px 12px;margin-bottom:18px}.ptabs{gap:2px}.ptabs a{font-size:13px;padding:2px 7px}
+
 }
 
 /* ── 소식 3줄 요약 — 요약이 있는 줄(.hs)을 누르면 아래 판(.sm)이 펼쳐진다. 「풀어 보기」는 이 맥의 Now 가 답할 때만 ── */
@@ -248,85 +273,48 @@ body{font-variant-numeric:tabular-nums}
 .nwz .sa .fh{font-size:12.5px;color:var(--dim)}
 @media (max-width:760px){ .nwz .sm{padding:2px 12px 12px} }
 
-/* ── 모델 현황 ── */
-.mh-g{position:relative}
-.mh-g > div{display:grid;grid-template-columns:92px minmax(0,1fr) 430px;column-gap:18px;align-items:baseline}
-.mh-tr{position:relative;display:block;height:100%;min-height:30px}
-/* 지난 2주 띠 — 표 전체에 한 장. 타임라인 칸 = 왼쪽 92px + 18px 뒤, 폭 = 전체 - 92 - 430 - 18*2 */
-.mh-g::before{content:"";position:absolute;top:0;bottom:0;background:#eff3ff;
-  left:calc(110px + (100% - 558px) * var(--bl));width:calc((100% - 558px) * var(--bw))}
-.mh-hd{font:10.5px var(--mono);color:var(--dim)}
-.mh-hd .mh-tr{min-height:22px}
-.mh-g > div{position:relative}
-.mh-g > .mh-hd{align-items:start}
-.mh-mo span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;line-height:inherit}
-.mh-mo .mh-tdl{color:#2f6bff}
-.mh-nh{display:grid;grid-template-columns:150px 92px 52px 1fr;column-gap:10px}
-.mh-co{padding-top:14px}
-.mh-co .mh-tr{min-height:20px}
-.mh-cn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ink);grid-column:1 / span 1;white-space:nowrap}
-.mh-cn i{width:8px;height:8px;border-radius:50%;flex:none}
-.mh-ln{padding-top:14px}
-.mh-ln .mh-tr{min-height:20px}
-.mh-lb{font-size:12.5px;color:#3a3d44;padding-left:14px;white-space:nowrap}
-/* 선과 점은 라인 이름 대문자 높이 가운데에 — 헤드리스로 재서 맞춘 값(9.5px) */
-.mh-tr::after{content:"";position:absolute;left:0;right:0;top:9.5px;height:1px;background:#e6e7e8}
-.mh-hd .mh-tr::after,.mh-co .mh-tr::after{display:none}
-.mh-dot{position:absolute;top:10px;z-index:1}
-.mh-dot i{position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;border:1.5px solid #c4c5c8;box-sizing:border-box}
-.mh-dot.cur i{border-color:var(--c)}
-.mh-dot.new i{background:var(--c);border-color:var(--c);width:10px;height:10px;left:-5px;top:-5px}
-.mh-dot em{position:absolute;bottom:7px;left:0;transform:translateX(-50%);font:10.5px var(--mono);font-style:normal;color:var(--dim);white-space:nowrap}
-.mh-dot.new em{color:var(--ink);font-weight:600}
-.mh-now{display:grid;grid-template-columns:150px 92px 52px 1fr;column-gap:10px;align-items:baseline;font-size:12.5px}
-.mh-nm{font-weight:600;color:var(--ink);white-space:nowrap}
-.mh-d{color:var(--dim);font-size:12px;white-space:nowrap}
-.mh-sc{font:11.5px var(--mono);color:#3a3d44;font-variant-numeric:tabular-nums}
-.mh-tool{font-size:11.5px;white-space:nowrap;color:var(--dim)}
-.mh-tool.ok b{color:#1e7a48;font-weight:700}
-.mh-tool.no{color:#c8372d;background:#fde2df;border-radius:4px;padding:1px 6px}
-.mh-tool.ow{color:var(--faint)}
-@media (max-width:760px){
-  /* 폰은 타임라인을 빼고 지금 최신만 한 줄씩. 지난 2주에 나온 건 이름 앞 색 점 */
-  .mh-g::before,.mh-hd,.mh-lb,.mh-g .mh-tr{display:none !important}
-  .mh-g > div{grid-template-columns:minmax(0,1fr)}
-  .mh-ln{padding-top:7px}
-  .mh-now{grid-template-columns:132px 62px 40px minmax(0,1fr);column-gap:8px}
-  .mh-now .mh-sc{font-weight:600}
-  .mh-tool{justify-self:end}
-  .mh-nm.new::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--c);margin:0 6px 0 -12px;vertical-align:middle;transform:translateY(var(--dy,-1px))}
-  .mh-ln{padding-left:12px}
-}
 </style>
 </head>
 <body>
 <div class="wrap">
-<div class="pbar">
-  <span class="pbrand"><i>&gt;_</i> 오늘 뭐 써볼까</span>
-  <span class="ptabs"><a class="on" data-tab="models" href="#!models">모델</a>
-    <a data-tab="news" href="#!news">소식</a></span>
-</div>
+<header class="pbar">
+  <span class="pbrand">오늘 뭐 써볼까</span>
+  <nav class="ptabs"><a class="on" data-tab="models" href="#!models">모델</a>
+    <a data-tab="news" href="#!news">소식</a></nav>
+  <span id="at"></span>
+</header>
 
 <div class="tab on" id="models">
-<!--MODELS--><!-- 손으로 갱신한다. 새 모델이 나올 때만. 기준일(data-asof)도 같이 바꿀 것. -->
-<div class="mdl">
-<p class="lead"><b>코딩 모델 · 성능 대비 비용</b> <span class="masof" data-asof="2026-12-12">2026-12-12 기준</span></p>
-<p class="mdesc">Terminal-Bench 4.1 점수와 과제 하나에 드는 비용이에요. 모델마다 effort 단계를 가벼운 쪽부터 이었어요. 왼쪽 위일수록 싸게 잘 풀어요. 비용 눈금은 같은 폭이 같은 배수예요.</p>
-<div class="mchart" id="mchart"><div class="mc-chips"></div><div class="mc-fig"></div></div>
-<p class="mfoot">과제당 비용은 API 정가로 낸 값이에요. 구독이면 한도를 얼마나 빨리 쓰는지의 상대 비교로 읽어요.<br>
-출처 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis · Terminal-Bench 4.1 (mini-swe-agent) ↗</a> · GPT-6 Luna 의 low 와 medium 은 $0.1 아래라 그림에 없어요.</p>
+<div class="hd"><h1>성능 대비 비용</h1><p>왼쪽 위일수록 싸게 잘 풀어요</p><label class="base">기준 <select id="ref"></select></label></div>
+<div class="two">
+  <div><div class="fig"></div><div class="strip"></div>
+  <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요.</p></div>
+  <div class="list"></div>
 </div>
-<!--/MODELS-->
-<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 그린다. 손으로 고치지 말 것 -->
-<div class="mh">
-<p class="lead"><b>모델 현황</b> <span class="masof">2026-12-12 기준</span></p>
-<div class="mh-g" style="--bl:0.8906;--bw:0.0729">
-<div class="mh-hd"><span></span><span class="mh-tr mh-mo"><span style="left:10.94%">7월</span><span style="left:27.08%">8월</span><span style="left:43.23%">9월</span><span style="left:58.85%">10월</span><span style="left:75.0%">11월</span><span style="left:90.62%">12월</span><span class="mh-tdl" style="left:96.35%">오늘</span></span><span class="mh-nh"><span>지금 최신</span><span>나온 날</span><span>TB 4.1</span><span>내 도구</span></span></div>
-<div class="mh-co"><span class="mh-cn"><i style="background:#d97757"></i>Anthropic</span><span class="mh-tr"></span><span></span></div><div class="mh-ln"><span class="mh-lb">Fable</span><span class="mh-tr"><span class="mh-dot" style="left:43.23%;--c:#d97757" title="Claude Fable 5.1 · 9/1"><i></i><em>5.1</em></span><span class="mh-dot cur" style="left:79.17%;--c:#d97757" title="Claude Fable 5.2 · 11/9"><i></i><em>5.2</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#d97757">Fable 5.2</span><span class="mh-d">11/9 (월)</span><span class="mh-sc">61.6</span><span class="mh-tool ok">Claude Code <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Opus</span><span class="mh-tr"><span class="mh-dot" style="left:22.92%;--c:#d97757" title="Claude Opus 5 · 7/24"><i></i><em>5</em></span><span class="mh-dot cur" style="left:54.17%;--c:#d97757" title="Claude Opus 5.5 · 9/22"><i></i><em>5.5</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#d97757">Opus 5.5</span><span class="mh-d">9/22 (화)</span><span class="mh-sc">59.1</span><span class="mh-tool ok">Claude Code <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Sonnet</span><span class="mh-tr"><span class="mh-dot" style="left:10.42%;--c:#d97757" title="Claude Sonnet 5 · 6/30"><i></i><em>5</em></span><span class="mh-dot cur" style="left:57.29%;--c:#d97757" title="Claude Sonnet 5.5 · 9/28"><i></i><em>5.5</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#d97757">Sonnet 5.5</span><span class="mh-d">9/28 (월)</span><span class="mh-sc">65.2</span><span class="mh-tool ok">Claude Code <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Haiku</span><span class="mh-tr"><span class="mh-dot cur" style="left:61.98%;--c:#d97757" title="Claude Haiku 5.5 · 10/7"><i></i><em>5.5</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#d97757">Haiku 5.5</span><span class="mh-d">10/7 (수)</span><span class="mh-sc">33.3</span><span class="mh-tool ok">Claude Code <b>✓</b></span></span></div><div class="mh-co"><span class="mh-cn"><i style="background:#1c1e23"></i>OpenAI</span><span class="mh-tr"></span><span></span></div><div class="mh-ln"><span class="mh-lb">Astra</span><span class="mh-tr"><span class="mh-dot" style="left:44.27%;--c:#1c1e23" title="GPT-6 Astra · 9/3"><i></i><em>6</em></span><span class="mh-dot" style="left:83.33%;--c:#1c1e23" title="GPT-6.2 Astra · 11/17"><i></i><em>6.2</em></span><span class="mh-dot new cur" style="left:95.83%;--c:#1c1e23" title="GPT-6.3 Astra · 12/11"><i></i><em>6.3</em></span></span><span class="mh-now"><span class="mh-nm new" style="--c:#1c1e23">GPT-6.3 Astra</span><span class="mh-d">어제 (금)</span><span class="mh-sc">66.2</span><span class="mh-tool ok">Codex <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Sol</span><span class="mh-tr"><span class="mh-dot" style="left:15.1%;--c:#1c1e23" title="GPT-5.6 Sol · 7/9"><i></i><em>5.6</em></span><span class="mh-dot" style="left:54.17%;--c:#1c1e23" title="GPT-6 Sol · 9/22"><i></i><em>6</em></span><span class="mh-dot" style="left:57.81%;--c:#1c1e23" title="GPT-6.1 Sol · 9/29"><i></i><em>6.1</em></span><span class="mh-dot cur" style="left:83.33%;--c:#1c1e23" title="GPT-6.2 Sol · 11/17"><i></i><em>6.2</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#1c1e23">GPT-6.2 Sol</span><span class="mh-d">11/17 (화)</span><span class="mh-sc">60.1</span><span class="mh-tool ok">Codex <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Terra</span><span class="mh-tr"><span class="mh-dot" style="left:15.1%;--c:#1c1e23" title="GPT-5.6 Terra · 7/9"><i></i><em>5.6</em></span><span class="mh-dot cur" style="left:71.88%;--c:#1c1e23" title="GPT-6.1 Terra · 10/26"><i></i><em>6.1</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#1c1e23">GPT-6.1 Terra</span><span class="mh-d">10/26 (월)</span><span class="mh-sc">56.6</span><span class="mh-tool ok">Codex <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Luna</span><span class="mh-tr"><span class="mh-dot" style="left:15.1%;--c:#1c1e23" title="GPT-5.6 Luna · 7/9"><i></i><em>5.6</em></span><span class="mh-dot cur" style="left:54.17%;--c:#1c1e23" title="GPT-6 Luna · 9/22"><i></i><em>6</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#1c1e23">GPT-6 Luna</span><span class="mh-d">9/22 (화)</span><span class="mh-sc">12.6</span><span class="mh-tool ok">Codex <b>✓</b></span></span></div><div class="mh-co"><span class="mh-cn"><i style="background:#3b6fd6"></i>Google</span><span class="mh-tr"></span><span></span></div><div class="mh-ln"><span class="mh-lb">Carbon</span><span class="mh-tr"><span class="mh-dot cur" style="left:72.92%;--c:#3b6fd6" title="Gemini 4 Carbon · 10/28"><i></i><em>4</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#3b6fd6">Gemini 4 Carbon</span><span class="mh-d">10/28 (수)</span><span class="mh-sc">66.2</span><span class="mh-tool ok">Antigravity <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Neon</span><span class="mh-tr"><span class="mh-dot" style="left:58.33%;--c:#3b6fd6" title="Gemini 4 Argon · 9/30"><i></i><em>4 Argon</em></span><span class="mh-dot cur" style="left:83.85%;--c:#3b6fd6" title="Gemini 4 Neon · 11/18"><i></i><em>4 Neon</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#3b6fd6">Gemini 4 Neon</span><span class="mh-d">11/18 (수)</span><span class="mh-sc">65.2</span><span class="mh-tool ok">Antigravity <b>✓</b></span></span></div><div class="mh-ln"><span class="mh-lb">Hydrogen</span><span class="mh-tr"><span class="mh-dot" style="left:21.35%;--c:#3b6fd6" title="Gemini 3.6 Flash · 7/21"><i></i><em>3.6</em></span><span class="mh-dot" style="left:33.33%;--c:#3b6fd6" title="Gemini 3.7 Flash · 8/13"><i></i><em>3.7</em></span><span class="mh-dot" style="left:43.75%;--c:#3b6fd6" title="Gemini 3.8 Flash · 9/2"><i></i><em>3.8</em></span><span class="mh-dot cur" style="left:80.73%;--c:#3b6fd6" title="Gemini 4 Hydrogen · 11/12"><i></i><em>4 Hydrogen</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#3b6fd6">Gemini 4 Hydrogen</span><span class="mh-d">11/12 (목)</span><span class="mh-sc">55.1</span><span class="mh-tool ok">Antigravity <b>✓</b></span></span></div><div class="mh-co"><span class="mh-cn"><i style="background:#8a8d93"></i>그 밖</span><span class="mh-tr"></span><span></span></div><div class="mh-ln"><span class="mh-lb">xAI Grok</span><span class="mh-tr"><span class="mh-dot" style="left:14.58%;--c:#8a8d93" title="Grok 4.5 · 7/8"><i></i><em>4.5</em></span><span class="mh-dot" style="left:32.81%;--c:#8a8d93" title="Grok 4.6 · 8/12"><i></i><em>4.6</em></span><span class="mh-dot cur" style="left:53.65%;--c:#8a8d93" title="Grok 4.7 · 9/21"><i></i><em>4.7</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#8a8d93">Grok 4.7</span><span class="mh-d">9/21 (월)</span><span class="mh-sc">24.2</span></span></div><div class="mh-ln"><span class="mh-lb">Z.ai GLM</span><span class="mh-tr"><span class="mh-dot" style="left:3.12%;--c:#8a8d93" title="GLM-5.2 · 6/16"><i></i><em>5.2</em></span><span class="mh-dot" style="left:35.94%;--c:#8a8d93" title="GLM-5.3 · 8/18"><i></i><em>5.3</em></span><span class="mh-dot new cur" style="left:91.15%;--c:#8a8d93" title="GLM-5.4 · 12/2"><i></i><em>5.4</em></span></span><span class="mh-now"><span class="mh-nm new" style="--c:#8a8d93">GLM-5.4</span><span class="mh-d">12/2 (수)</span><span class="mh-sc">46.5</span><span class="mh-tool ow">오픈 웨이트</span></span></div><div class="mh-ln"><span class="mh-lb">Qwen</span><span class="mh-tr"><span class="mh-dot" style="left:28.12%;--c:#8a8d93" title="Qwen3.8 Max · 8/3"><i></i><em>3.8</em></span><span class="mh-dot cur" style="left:82.81%;--c:#8a8d93" title="Qwen4 Max · 11/16"><i></i><em>4</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#8a8d93">Qwen4 Max</span><span class="mh-d">11/16 (월)</span><span class="mh-sc">47.5</span><span class="mh-tool ow">오픈 웨이트</span></span></div><div class="mh-ln"><span class="mh-lb">DeepSeek</span><span class="mh-tr"><span class="mh-dot cur" style="left:47.92%;--c:#8a8d93" title="DeepSeek V4.1 Flash · 9/10"><i></i><em>V4.1</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#8a8d93">DeepSeek V4.1 Flash</span><span class="mh-d">9/10 (목)</span><span class="mh-sc">32.3</span><span class="mh-tool ow">오픈 웨이트</span></span></div><div class="mh-ln"><span class="mh-lb">Kimi</span><span class="mh-tr"><span class="mh-dot" style="left:1.04%;--c:#8a8d93" title="Kimi K2.7 Code · 6/12"><i></i><em>K2.7</em></span><span class="mh-dot" style="left:18.75%;--c:#8a8d93" title="Kimi K3 · 7/16"><i></i><em>K3</em></span><span class="mh-dot cur" style="left:70.31%;--c:#8a8d93" title="Kimi K3.1 Pro · 10/23"><i></i><em>K3.1</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#8a8d93">Kimi K3.1 Pro</span><span class="mh-d">10/23 (금)</span><span class="mh-sc">68.2</span><span class="mh-tool ow">오픈 웨이트</span></span></div><div class="mh-ln"><span class="mh-lb">Meta Muse</span><span class="mh-tr"><span class="mh-dot" style="left:15.1%;--c:#8a8d93" title="Muse Spark 1.1 · 7/9"><i></i><em>Spark 1.1</em></span><span class="mh-dot" style="left:29.17%;--c:#8a8d93" title="Muse Spark 1.2 · 8/5"><i></i><em>Spark 1.2</em></span><span class="mh-dot" style="left:43.75%;--c:#8a8d93" title="Muse Spark 1.3 · 9/2"><i></i><em>Spark 1.3</em></span><span class="mh-dot cur" style="left:64.58%;--c:#8a8d93" title="Muse Wonder Full · 10/12"><i></i><em>Wonder</em></span></span><span class="mh-now"><span class="mh-nm" style="--c:#8a8d93">Muse Wonder Full</span><span class="mh-d">10/12 (월)</span><span class="mh-sc">55.6</span></span></div>
-</div>
-<p class="mfoot">점 하나가 출시 하나예요. 파란 띠는 지난 2주, 채운 점이 그 안에 나온 모델이에요. TB 4.1 은 위 차트와 같은 Terminal-Bench 4.1 점수예요.<br>
-출시일 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis ↗</a> · 내 도구는 Claude Code, Antigravity 릴리스 노트와 Codex 모델 목록에 이름이 있는지로 봐요.</p>
-</div>
+<section class="sec tls"><div class="hd"><h2>지난 여섯 달 출시</h2></div><div class="tl"></div></section>
+<!--MODELS-STATUS--><!-- scripts/update_models.py 가 매시 다시 쓴다. 손으로 고치지 말 것 -->
+<script type="application/json" id="mstat">{"asof":"2026-12-12","groups":[
+{"co":"Anthropic","tool":"Claude Code","c":"#d97757","rows":[
+{"ln":"Fable","nm":"Fable 5.2","d":"2026-11-09","sc":61.6,"tool":"ok","dots":[["2026-09-01","5.1","Claude Fable 5.1"],["2026-11-09","5.2","Claude Fable 5.2"]]},
+{"ln":"Opus","nm":"Opus 5.5","d":"2026-09-22","sc":59.1,"tool":"ok","dots":[["2026-07-24","5","Claude Opus 5"],["2026-09-22","5.5","Claude Opus 5.5"]]},
+{"ln":"Sonnet","nm":"Sonnet 5.5","d":"2026-09-28","sc":65.2,"tool":"ok","dots":[["2026-06-30","5","Claude Sonnet 5"],["2026-09-28","5.5","Claude Sonnet 5.5"]]},
+{"ln":"Haiku","nm":"Haiku 5.5","d":"2026-10-07","sc":33.3,"tool":"ok","dots":[["2026-10-07","5.5","Claude Haiku 5.5"]]}]},
+{"co":"OpenAI","tool":"Codex","c":"#1c1e23","rows":[
+{"ln":"Astra","nm":"GPT-6.3 Astra","d":"2026-12-11","sc":66.2,"tool":"ok","dots":[["2026-09-03","6","GPT-6 Astra"],["2026-11-17","6.2","GPT-6.2 Astra"],["2026-12-11","6.3","GPT-6.3 Astra"]]},
+{"ln":"Sol","nm":"GPT-6.2 Sol","d":"2026-11-17","sc":60.1,"tool":"ok","dots":[["2026-07-09","5.6","GPT-5.6 Sol"],["2026-09-22","6","GPT-6 Sol"],["2026-09-29","6.1","GPT-6.1 Sol"],["2026-11-17","6.2","GPT-6.2 Sol"]]},
+{"ln":"Terra","nm":"GPT-6.1 Terra","d":"2026-10-26","sc":56.6,"tool":"ok","dots":[["2026-07-09","5.6","GPT-5.6 Terra"],["2026-10-26","6.1","GPT-6.1 Terra"]]},
+{"ln":"Luna","nm":"GPT-6 Luna","d":"2026-09-22","sc":12.6,"tool":"ok","dots":[["2026-07-09","5.6","GPT-5.6 Luna"],["2026-09-22","6","GPT-6 Luna"]]}]},
+{"co":"Google","tool":"Antigravity","c":"#3b6fd6","rows":[
+{"ln":"Carbon","nm":"Gemini 4 Carbon","d":"2026-10-28","sc":66.2,"tool":"ok","dots":[["2026-10-28","4","Gemini 4 Carbon"]]},
+{"ln":"Neon","nm":"Gemini 4 Neon","d":"2026-11-18","sc":65.2,"tool":"ok","dots":[["2026-09-30","4 Argon","Gemini 4 Argon"],["2026-11-18","4 Neon","Gemini 4 Neon"]]},
+{"ln":"Hydrogen","nm":"Gemini 4 Hydrogen","d":"2026-11-12","sc":55.1,"tool":"ok","dots":[["2026-07-21","3.6","Gemini 3.6 Flash"],["2026-08-13","3.7","Gemini 3.7 Flash"],["2026-09-02","3.8","Gemini 3.8 Flash"],["2026-11-12","4 Hydrogen","Gemini 4 Hydrogen"]]}]},
+{"co":"그 밖","tool":null,"c":"#8a8d93","rows":[
+{"ln":"xAI Grok","nm":"Grok 4.7","d":"2026-09-21","sc":24.2,"tool":"","dots":[["2026-07-08","4.5","Grok 4.5"],["2026-08-12","4.6","Grok 4.6"],["2026-09-21","4.7","Grok 4.7"]]},
+{"ln":"Z.ai GLM","nm":"GLM-5.4","d":"2026-12-02","sc":46.5,"tool":"open","dots":[["2026-06-16","5.2","GLM-5.2"],["2026-08-18","5.3","GLM-5.3"],["2026-12-02","5.4","GLM-5.4"]]},
+{"ln":"Qwen","nm":"Qwen4 Max","d":"2026-11-16","sc":47.5,"tool":"open","dots":[["2026-08-03","3.8","Qwen3.8 Max"],["2026-11-16","4","Qwen4 Max"]]},
+{"ln":"DeepSeek","nm":"DeepSeek V4.1 Flash","d":"2026-09-10","sc":32.3,"tool":"open","dots":[["2026-09-10","V4.1","DeepSeek V4.1 Flash"]]},
+{"ln":"Kimi","nm":"Kimi K3.1 Pro","d":"2026-10-23","sc":68.2,"tool":"open","dots":[["2026-06-12","K2.7","Kimi K2.7 Code"],["2026-07-16","K3","Kimi K3"],["2026-10-23","K3.1","Kimi K3.1 Pro"]]},
+{"ln":"Meta Muse","nm":"Muse Wonder Full","d":"2026-10-12","sc":55.6,"tool":"","dots":[["2026-07-09","Spark 1.1","Muse Spark 1.1"],["2026-08-05","Spark 1.2","Muse Spark 1.2"],["2026-09-02","Spark 1.3","Muse Spark 1.3"],["2026-10-12","Wonder","Muse Wonder Full"]]}]}]}</script>
 <!--/MODELS-STATUS-->
 </div>
 
@@ -385,20 +373,9 @@ document.querySelectorAll('.ptabs a').forEach(function (a) {
 });
 if (location.hash === '#!news' && window.__sdOwner) goTab('news');
 
-/* 모델 표 기준일이 90일을 넘기거나, 세 회사 최신 모델이 차트에 없으면(update_models.py 가 data-new 를 단다) 흐리게 */
-document.querySelectorAll('.masof').forEach(function (el) {
-  if (el.dataset.new) {
-    el.classList.add('old');
-    el.title = '차트에 아직 없는 새 모델: ' + el.dataset.new;
-  } else if (Date.now() - Date.parse(el.dataset.asof) > 90 * 864e5) {
-    el.classList.add('old');
-    el.title = '90일 넘게 갱신 안 됨';
-  }
-});
-
-/* ── 모델 차트 — 성능 대비 비용. 데이터는 MD·MC, 새 모델이 나올 때만 손으로 ── */
+/* ── 모델 — 차트와 목록과 타임라인. 차트 값(MD)과 색(MC)은 새 모델이 나올 때 손으로, 출시일과 나머지는 #mstat ── */
 (function () {
-  // [모델, effort, 점수, 과제당 비용 $] — Terminal-Bench 4.1 · Artificial Analysis · 2026-12-12
+  // [모델, effort, 점수, 과제당 비용 $] — Terminal-Bench 4.1, Artificial Analysis, 2026-12-12 에 읽음
   const MD = [
     ["Fable 5.2","low",54.5,4.34],["Fable 5.2","medium",54.5,5.25],["Fable 5.2","high",60.1,13.47],["Fable 5.2","xhigh",61.6,20.81],["Fable 5.2","max",61.6,31.59],
     ["Opus 5.5","low",31.3,2.08],["Opus 5.5","medium",53.0,4.04],["Opus 5.5","high",56.1,5.12],["Opus 5.5","xhigh",59.6,8.78],["Opus 5.5","max",59.1,13.11],
@@ -412,137 +389,139 @@ document.querySelectorAll('.masof').forEach(function (el) {
     ["Gemini 4 Neon","low",32.8,1.58],["Gemini 4 Neon","medium",55.1,2.92],["Gemini 4 Neon","high",63.6,4.92],["Gemini 4 Neon","xhigh",65.2,6.70],
     ["Gemini 4 Hydrogen","low",6.6,0.66],["Gemini 4 Hydrogen","medium",28.3,1.58],["Gemini 4 Hydrogen","high",56.1,2.80],["Gemini 4 Hydrogen","xhigh",55.1,3.66],
   ].map(([m, e, s, c]) => ({m, e, s, c}));
-  // 도구 색 계열 안에서 모델마다 다른 값 — Claude Code 주황·붉은 계열, Codex 먹의 농담, Antigravity 파랑
-  // 칩 순서 = 이 순서. 회사마다 줄의 최신 모델만. Terra 는 Sol 과 붙어 있어 먹 대신 흙빛으로 가른다
   const MC = {"Fable 5.2":"#b8325a","Opus 5.5":"#d97757","Sonnet 5.5":"#e0981f","Haiku 5.5":"#eab08d",
               "GPT-6.3 Astra":"#1c1e23","GPT-6.2 Sol":"#6e7076","GPT-6.1 Terra":"#9a7b52","GPT-6 Luna":"#b4b6ba",
               "Gemini 4 Carbon":"#1f4fb8","Gemini 4 Neon":"#4f86e8","Gemini 4 Hydrogen":"#7cc0dd"};
-  // 처음 켜 두는 모델 — 데스크톱·폰 같다. 나머지는 회색으로 깔리고 칩으로 켠다
-  const DEFAULT_ON = Object.keys(MC).filter((m) => m !== "Haiku 5.5" && m !== "GPT-6 Luna");
-  const EORD = ["none","low","medium","high","xhigh","max"];
-  // 기준선 — 지금 쓰는 모델. 이 선보다 위에 있고 이 점보다 왼쪽이면 더 잘하고 더 싸다
-  const REF = ["Opus 5.5", "high"];
-  // 비용은 로그 눈금 — 직선 눈금이면 점 51개 중 37개가 왼쪽 4분의 1에 몰린다
-  const XMIN = 0.1, XMAX = 35, YMAX = 70, NS = "http://www.w3.org/2000/svg";
-  const root = document.getElementById("mchart");
-  if (!root) return;
-  const chipsEl = root.querySelector(".mc-chips"), fig = root.querySelector(".mc-fig");
-  const models = Object.keys(MC);
-  let phone = null, on = null, hover = null, lastW = 0;
+  $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+  const money = c => '$' + c.toFixed(2);
+  const short = m => m.replace(/^GPT-|^Gemini 4 /, '');
 
-  const esc = (x) => String(x).replace(/[&<]/g, (c) => ({"&":"&amp;","<":"&lt;"})[c]);
-  function svg(w, h) { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", `0 0 ${w} ${h}`); s.setAttribute("width", w); s.setAttribute("height", h); return s; }
-  function add(p, tag, a, txt) { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); if (txt != null) e.innerHTML = txt; p.appendChild(e); return e; }
+  /* 모델 현황 — update_models.py 가 쌓은 출시일. 「어제」, 타임라인 자리는 여는 때 계산한다 */
+  const ST = JSON.parse($('#mstat').textContent), day = t => Date.parse(t) / 864e5;
+  const TODAY = Math.floor((Date.now() + 9 * 36e5) / 864e5), FROM = TODAY - 185, TO = TODAY + 7, RECENT = 14;
+  const pct = d => (d - FROM) / (TO - FROM) * 100 + '%';
+  const md = n => { const d = new Date(n * 864e5); return `${d.getUTCMonth() + 1}/${d.getUTCDate()} (${'일월화수목금토'[d.getUTCDay()]})` };
+  const when = n => { const k = TODAY - n, w = md(n).slice(-3); return k === 0 ? '오늘' : k === 1 ? '어제 ' + w : k > 1 && k <= 7 ? `${k}일 전 ${w}` : md(n) };
+  // 이름은 바깥 페이지에서 온 글이라 태그로 읽히지 않게 바꾼다
+  const esc = t => t.replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`);
+  const fresh = n => TODAY - n <= RECENT;
+  $('#at').textContent = md(day(ST.asof)) + ' 기준';
 
-  function chips() {
-    chipsEl.innerHTML = models.map((m) => `<button type="button" data-m="${esc(m)}"><i></i>${esc(m)}</button>`).join("");
-    chipsEl.querySelectorAll("button").forEach((b) => {
-      const m = b.dataset.m;
-      b.addEventListener("click", () => { on.has(m) ? on.delete(m) : on.add(m); hover = null; paint(); draw(); });
-      // 데스크톱은 올리면 그 모델만 남긴다
-      b.addEventListener("mouseenter", () => { if (!phone && on.has(m)) { hover = m; draw(); } });
-      b.addEventListener("mouseleave", () => { if (hover) { hover = null; draw(); } });
-    });
-    paint();
+  let ref = {m: 'Opus 5.5', e: 'high'}, hover = null, pin = null, over = null;
+  try { const s = JSON.parse(localStorage.getItem('ref')); if (s && MD.some(p => p.m === s.m && p.e === s.e)) ref = s } catch (e) {}
+  const R = () => MD.find(p => p.m === ref.m && p.e === ref.e);
+  const same = (a, b) => a && b && a.m === b.m && a.e === b.e;
+  const top = m => Math.max(...MD.filter(p => p.m === m).map(p => p.s));
+  /* 기준 점수를 내는 가장 싼 effort */
+  const reach = m => MD.filter(p => p.m === m && p.s >= R().s).sort((a, b) => a.c - b.c)[0];
+  function versus(p) {
+    const r = R(); if (same(p, r)) return '지금 기준이에요';
+    const ds = p.s - r.s, k = p.c / r.c, A = Math.abs(ds).toFixed(1);
+    const s = Math.abs(ds) < .05 ? '점수는 같고' : ds > 0 ? `<span class="g">${A}점 높고</span>` : `<span class="b">${A}점 낮고</span>`;
+    const c = Math.abs(k - 1) < .02 ? '값도 같아요' : k < 1 ? `<span class="g">${Math.round((1 - k) * 100)}% 싸요</span>` : `<span class="b">${k >= 2 ? k.toFixed(1) + '배 비싸요' : Math.round((k - 1) * 100) + '% 비싸요'}</span>`;
+    return `${r.m} ${r.e} 보다 ${s} ${c}`;
   }
-  function paint() {
-    chipsEl.querySelectorAll("button").forEach((b) => {
-      const m = b.dataset.m, lit = on.has(m);
-      b.classList.toggle("on", lit);
-      b.querySelector("i").style.background = lit ? MC[m] : "";
-    });
+  const tip = p => `<p class="ct"><i class="dot" style="background:${MC[p.m]}"></i>${p.m} <small>${p.e}</small></p><p class="cval"><b>${p.s.toFixed(1)}점</b><b>${money(p.c)}</b></p><p class="cc">${versus(p)}</p>${same(p, ref) ? '' : '<p class="cc hint">누르면 기준이 돼요</p>'}`;
+
+  const options = () => Object.keys(MC).map(m => `<optgroup label="${m}">${MD.filter(p => p.m === m).map(p => `<option value="${m}|${p.e}"${same(p, ref) ? ' selected' : ''}>${m} ${p.e}</option>`).join('')}</optgroup>`).join('');
+
+  const score = r => MC[r.nm] ? top(r.nm).toFixed(1) : r.sc ? r.sc.toFixed(1) : '—';
+  function list() {
+    return '<div class="lh"><span>모델</span><span>나온 날</span><span>점수</span><span>기준만큼 하려면</span></div>' + ST.groups.map(g => `<p class="lg">${g.tool || g.co}</p>` + g.rows.map(r => {
+      const n = day(r.d), d = r.tool === 'no' ? `<span class="no2" title="${g.tool} 에 아직 없어요">아직 없어요</span>` : `<span class="ld${fresh(n) ? ' new' : ''}">${when(n)}</span>`;
+      if (!MC[r.nm]) return `<div class="lr x"><span class="ln"><i class="dot" style="background:#d5d8dd"></i>${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc no">${r.tool === 'open' ? '오픈 웨이트' : g.tool ? '차트에 없어요' : ''}</span></div>`;
+      const q = reach(r.nm), cls = !q ? 'no' : q.c < R().c ? 'g' : '';
+      return `<button type="button" class="lr" data-m="${r.nm}"><span class="ln"><i class="dot" style="background:${MC[r.nm]}"></i>${r.nm}</span>${d}<span>${score(r)}</span><span class="lc ${cls}">${q ? `<small>${q.e}</small> <b>${money(q.c)}</b>` : '못 미쳐요'}</span></button>`;
+    }).join('')).join('');
+  }
+  function timeline() {
+    const months = [], t = new Date(FROM * 864e5);
+    for (let y = t.getUTCFullYear(), m = t.getUTCMonth(), n; (n = Date.UTC(y, m, 1) / 864e5) <= TO; m++)
+      if (n >= FROM && Math.abs(n - TODAY) > 9) months.push(`<span style="left:${pct(n)}">${new Date(n * 864e5).getUTCMonth() + 1}월</span>`);
+    return `<div class="band"></div><div class="tr"><span></span><span class="tk mo">${months.join('')}<span class="now" style="left:${pct(TODAY)}">오늘</span></span></div>` +
+      ST.groups.map(g => `<div class="tr grp"><span class="tn"><i class="dot" style="background:${g.c}"></i>${g.tool || g.co}</span><span class="tk"></span></div>` +
+        g.rows.map(r => `<div class="tr"><span class="tn">${esc(r.ln)}</span><span class="tk l">${r.dots.map(([d, t, nm], i) => { const n = day(d), w = fresh(n) ? 'new' : ''; return n < FROM ? '' : `<i class="${w}${i === r.dots.length - 1 ? ' cur' : ''}" style="left:${pct(n)};--c:${g.c}" title="${esc(nm)}, ${md(n)}"></i><em class="${w}" style="left:${pct(n)}">${esc(t)}</em>` }).join('')}</span></div>`).join('')).join('');
   }
 
-  const pen = document.createElement("canvas").getContext("2d");
-  const wide = (t, f) => { pen.font = f + " Freesentation, sans-serif"; return pen.measureText(t).width; };
-  const money = (c) => "$" + (c < 10 ? c.toFixed(2) : c.toFixed(1));
-
+  const pen = document.createElement('canvas').getContext('2d');
+  const wide = (t, f) => { pen.font = f + ' Freesentation, sans-serif'; return pen.measureText(t).width };
+  const NS = 'http://www.w3.org/2000/svg', fig = $('.fig');
+  let pts = [];
   function draw() {
-    const cw = root.clientWidth;
-    const nowPhone = cw < 640;
-    if (nowPhone !== phone) {
-      phone = nowPhone;
-      on = new Set(DEFAULT_ON);
-      root.classList.toggle("phone", phone);
-      chips();
+    const W = fig.clientWidth; if (!W) return;
+    const ph = W < 620, H = ph ? 350 : Math.max(480, Math.min(660, innerHeight - 190));
+    const mg = {l: 30, r: ph ? 8 : 16, t: 14, b: 44}, X0 = .1, X1 = 35, Y1 = 70;
+    const X = v => mg.l + Math.log(v / X0) / Math.log(X1 / X0) * (W - mg.l - mg.r), Y = v => mg.t + (1 - v / Y1) * (H - mg.t - mg.b);
+    const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', '모델마다 effort 별 점수와 과제당 비용');
+    const add = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; s.appendChild(e); return e };
+    const r = R(), placed = [], on = [], hit = (l, b) => l.some(q => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0);
+    add('rect', {class: 'zone', x: mg.l, y: mg.t, width: Math.max(0, X(Math.max(r.c, X0)) - mg.l), height: Math.max(0, Y(r.s) - mg.t), rx: 8});
+    for (let v = 0; v < Y1; v += 10) { add('line', {class: 'ax', x1: mg.l, x2: W - mg.r, y1: Y(v), y2: Y(v)}); add('text', {x: mg.l - 8, y: Y(v) + 4.5, 'text-anchor': 'end'}, v) }
+    for (const v of ph ? [.1, .3, 1, 3, 10, 30] : [.1, .2, .5, 1, 2, 5, 10, 20, 30]) add('text', {x: X(v), y: H - mg.b + 20, 'text-anchor': 'middle'}, '$' + v);
+    add('text', {x: W - mg.r, y: H - 5, 'text-anchor': 'end'}, '과제 하나의 비용');
+    const zl = '기준보다 잘하고 싼 쪽', zw = wide(zl, '500 13px');
+    if (X(r.c) - mg.l > zw + 24 && Y(r.s) - mg.t > 30) { add('text', {class: 'zl', x: mg.l + 12, y: mg.t + 21}, zl); placed.push({x0: mg.l + 8, x1: mg.l + zw + 16, y0: mg.t + 6, y1: mg.t + 26}) }
+    const foc = (over && over.m) || hover || pin, ms = Object.keys(MC), labs = []; pts = [];
+    for (const m of foc ? [...ms.filter(x => x !== foc), foc] : ms) {
+      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = foc ? m === foc : top(m) >= 40, c = lit ? MC[m] : '#d5d8dd';
+      add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', stroke: c, 'stroke-width': lit ? (foc ? 2.8 : 2.2) : 1.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round'});
+      ps.forEach((p, i) => {
+        const x = X(p.c), y = Y(p.s); pts.push({p, x, y});
+        add('circle', {cx: x, cy: y, r: same(p, over) ? 6.5 : lit ? 4 : 2.6, fill: c, stroke: '#fff', 'stroke-width': lit ? 1.5 : 0, class: 'dotg'});
+        if (lit) placed.push({x0: x - 6, x1: x + 6, y0: y - 6, y1: y + 6});
+        if (i) { const a = ps[i - 1], n = Math.ceil(Math.hypot(x - X(a.c), y - Y(a.s)) / 6); for (let k = 0; k <= n; k++) { const xx = X(a.c) + (x - X(a.c)) * k / n, yy = Y(a.s) + (y - Y(a.s)) * k / n; if (lit) on.push({x0: xx - 2, x1: xx + 2, y0: yy - 2, y1: yy + 2}) } }
+      });
+      if (lit) { labs.push({m, at: ps.slice(-2).reverse(), name: 1}); if (foc) ps.forEach(p => labs.push({m, at: [p], txt: p.e})) }
     }
-    const W = cw, H = phone ? 340 : Math.round(Math.min(500, Math.max(400, W * 0.44)));
-    const mg = {l:30, r: phone ? 10 : 20, t:20, b:34};
-    const X = (v) => mg.l + Math.log(v / XMIN) / Math.log(XMAX / XMIN) * (W - mg.l - mg.r), Y = (v) => mg.t + (1 - v / YMAX) * (H - mg.t - mg.b);
-    const s = svg(W, H);
-    for (let v = 0; v < YMAX; v += 10) { add(s, "line", {class:"ax", x1:mg.l, x2:W-mg.r, y1:Y(v), y2:Y(v)}); add(s, "text", {x:mg.l-7, y:Y(v)+4, "text-anchor":"end"}, v); }
-    for (const v of phone ? [0.1,0.3,1,3,10,30] : [0.1,0.2,0.5,1,2,5,10,20,30]) add(s, "text", {x:X(v), y:H-mg.b+17, "text-anchor":"middle"}, "$" + v);
-    add(s, "text", {x:W-mg.r, y:H-1, "text-anchor":"end"}, "과제당 비용 →");
-    add(s, "text", {x:2, y:9}, "점수");
-
-    // 이름표가 피할 자리 — placed 는 점과 이름표, onLine 은 선
-    const placed = [], onLine = [], over = (l, b) => l.some((q) => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0);
-    const trace = (x0, y0, x1, y1) => { const n = Math.ceil(Math.hypot(x1-x0, y1-y0) / 6); for (let k = 0; k <= n; k++) { const x = x0 + (x1-x0)*k/n, y = y0 + (y1-y0)*k/n; onLine.push({x0:x-2, x1:x+2, y0:y-2, y1:y+2}); } };
-    const ref = MD.find((p) => p.m === REF[0] && p.e === REF[1]);
-    if (ref) {
-      const y = Y(ref.s), t = `기준 ${REF[0]} ${REF[1]}`;
-      add(s, "line", {class:"ref", x1:mg.l, x2:W-mg.r, y1:y, y2:y});
-      trace(mg.l, y, W - mg.r, y);
-      if (!phone) { add(s, "text", {class:"rl", x:mg.l+4, y:y-6}, esc(t)); placed.push({x0:mg.l, x1:mg.l + wide(t, "12.5px") + 8, y0:y-18, y1:y}); }
-    }
-
-    const lit = hover ? new Set([hover]) : on, labs = [];
-    // 꺼진 모델을 먼저 깔고 켜진 모델을 위에
-    for (const m of [...models.filter((m) => !lit.has(m)), ...models.filter((m) => lit.has(m))]) {
-      const ps = MD.filter((p) => p.m === m && p.c >= XMIN).sort((a, b) => EORD.indexOf(a.e) - EORD.indexOf(b.e));
-      const L = lit.has(m), c = L ? MC[m] : "#d9dbdf";
-      add(s, "path", {d: ps.map((p, i) => `${i ? "L" : "M"}${X(p.c)} ${Y(p.s)}`).join(""), fill:"none", stroke:c, "stroke-width": L ? 2 : 1.2, "stroke-linejoin":"round"});
-      for (const p of ps) add(add(s, "circle", {cx:X(p.c), cy:Y(p.s), r: L ? 3.8 : 2, fill:c}), "title", {}, `${esc(m)} ${p.e}: ${p.s}점, ${money(p.c)}`);
-      ps.forEach((p, i) => i && trace(X(ps[i-1].c), Y(ps[i-1].s), X(p.c), Y(p.s)));
-      if (!L) continue;
-      ps.forEach((p) => placed.push({x0:X(p.c)-5, x1:X(p.c)+5, y0:Y(p.s)-5, y1:Y(p.s)+5}));
-      labs.push({m, at: ps.slice(-2).reverse(), name: true});
-      if (!phone) ps.forEach((p) => labs.push({m, at: [p], txt: p.e}));
-    }
-    // 모델 이름 먼저, 그다음 effort. 선 이름은 짧게 쓴다 — 전체 이름은 칩에 있고, 길면 폰에서 자리를 못 찾아 빠진다. 이름은 선 끝 두 점 둘레에서 찾고, 다 막히면 선을 겹쳐서라도 쓴다. effort 는 자리가 없으면 안 쓴다
-    labs.sort((a, b) => !!b.name - !!a.name);
-    const near = [[9, 4, "start"], [0, -9, "middle"], [-9, 4, "end"], [0, 17, "middle"]];
-    const far = [...near, [9, -7, "start"], [-9, -7, "end"], [9, 15, "start"], [-9, 15, "end"], [10, -20, "start"], [-10, -20, "end"], [10, 28, "start"], [-10, 28, "end"],
-                 [0, -24, "middle"], [0, 32, "middle"], [10, -34, "start"], [-10, -34, "end"], [12, 42, "start"], [-12, 42, "end"]];
+    // 기준 점 — 고리
+    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: 8, fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 9, x1: X(r.c) + 9, y0: Y(r.s) - 9, y1: Y(r.s) + 9}); if (!foc) labs.push({m: ref.m, at: [r], txt: ph ? '기준' : '기준 ' + ref.e, ref: 1}) }
+    labs.sort((a, b) => (b.ref || 0) - (a.ref || 0) || !!b.name - !!a.name || b.at[0].s - a.at[0].s);
+    const near = [[0, -13, 'middle'], [0, 23, 'middle'], [12, 5, 'start'], [-12, 5, 'end'], [12, 20, 'start'], [-12, 20, 'end'], [12, -10, 'start'], [-12, -10, 'end']];
+    const far = [[10, 5, 'start'], [0, -12, 'middle'], [-10, 5, 'end'], [0, 20, 'middle'], [10, -9, 'start'], [-10, -9, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -27, 'middle'], [10, -24, 'start'], [-10, -24, 'end'], [0, 35, 'middle'], [10, 32, 'start'], [-10, 32, 'end'], [0, -42, 'middle'], [12, 48, 'start'], [-12, 48, 'end']];
     for (const L of labs) {
-      const txt = L.name ? L.m.replace(/^GPT-|^Gemini 4 /, "") : L.txt, w = wide(txt, L.name ? "600 13.5px" : "11.5px");
-      const tries = (L.name ? [false, true] : [false]).flatMap((loose) => L.at.flatMap((q) => (L.name ? far : near).map((d) => [q, ...d, loose])));
-      for (const [q, dx, dy, a, loose] of tries) {
-        const x = X(q.c) + dx, y = Y(q.s) + dy, x0 = a === "start" ? x : a === "end" ? x - w : x - w / 2;
-        // 이름표끼리 붙어 한 낱말로 읽히지 않게 좌우 3px 를 띄운다
-        const b = {x0: x0 - 3, x1: x0 + w + 3, y0: y - 11, y1: y + 3};
-        if (b.x0 < mg.l || b.x1 > W + 2 || b.y0 < 0 || b.y1 > H - mg.b || over(placed, b) || (!loose && over(onLine, b))) continue;
-        const e = add(s, "text", {class: L.name ? "nm" : "ef", "text-anchor": a, x, y}, esc(txt));
-        if (L.name) e.style.fill = MC[L.m];
-        placed.push(b); break;
+      const t = L.name ? short(L.m) : L.txt, w = wide(t, L.name ? '600 14px' : '13px');
+      out: for (const loose of L.name || L.ref ? [0, 1] : [0]) for (const q of L.at) for (const [dx, dy, a] of L.name ? (ph ? far.slice(0, 8) : far) : near) {
+        const x = X(q.c) + dx, y = Y(q.s) + dy, x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 4, x1: x0 + w + 4, y0: y - 12, y1: y + 4};
+        if (b.x0 < mg.l || b.x1 > W + 4 || b.y0 < 0 || b.y1 > H - mg.b || hit(placed, b) || (!loose && hit(on, b))) continue;
+        const e = add('text', {class: L.name ? 'nm' : 'ef', x, y, 'text-anchor': a}, t); if (L.name) { e.style.fill = MC[L.m]; e.dataset.m = L.m } if (L.ref) { e.style.fill = '#1e4fd8'; e.style.fontWeight = 600 }
+        placed.push(b); break out;
       }
     }
-    fig.innerHTML = "";
-    fig.appendChild(s);
+    $$('svg', fig).forEach(x => x.remove()); fig.prepend(s);
+    let c = $('.card'); if (!c) { c = document.createElement('div'); c.className = 'card'; fig.appendChild(c) }
+    c.hidden = !over;
+    if (over) { const q = pts.find(z => same(z.p, over)); c.innerHTML = tip(over); const h = c.offsetHeight, w = 268, mine = pts.filter(z => z.p.m === over.m);
+      // 고른 선을 가리지 않는 자리 — 아래, 위, 옆 순서로 본다
+      const spots = [[18, 22], [-w - 18, 22], [18, -h - 22], [-w - 18, -h - 22], [24, -h / 2], [-w - 24, -h / 2]].map(([dx, dy], k) => {
+        const x = Math.max(0, Math.min(W - w, q.x + dx)), y = Math.max(0, Math.min(H - h, q.y + dy));
+        return {x, y, n: k / 10 + mine.filter(z => z.x > x - 14 && z.x < x + w + 14 && z.y > y - 14 && z.y < y + h + 14).length};
+      }).sort((a, b) => a.n - b.n)[0];
+      c.style.left = spots.x + 'px'; c.style.top = spots.y + 'px' }
+    // 폰 — 그림 아래 한 칸. 안 골랐으면 기준보다 잘하면서 가장 싼 점
+    $('.strip').innerHTML = tip(over || (pin ? MD.filter(p => p.m === pin).pop() : MD.filter(p => p.s >= r.s).sort((a, b) => a.c - b.c)[0]));
+    $$('.lr[data-m]').forEach(b => { b.classList.toggle('on', b.dataset.m === foc); b.classList.toggle('pin', b.dataset.m === pin); b.setAttribute('aria-pressed', b.dataset.m === pin) });
   }
-
-  // 탭이 숨어 있을 때는 폭이 0 — 보일 때 그린다
-  new ResizeObserver(() => { const w = root.clientWidth; if (w && w !== lastW) { lastW = w; draw(); } }).observe(root);
-  // 이름표 폭은 글꼴로 재니, 글꼴이 늦게 오면 다시 놓는다
-  document.fonts.load("600 13.5px Freesentation").then(() => { if (lastW) draw(); });
-
-})();
-
-/* ── 모델 현황 ── */
-(function () {
-  // 같은 줄에서 이름표가 겹치면(4px 안) 앞의 옛 버전 이름표를 숨긴다
+  /* 지난 2주 띠, 그리고 이름표가 겹치면 앞의 옛 버전 이름표를 숨긴다 */
   function fit() {
-    document.querySelectorAll('.mh-ln .mh-tr').forEach(function (tr) {
-      var ems = [].slice.call(tr.querySelectorAll('.mh-dot em'));
-      ems.forEach(function (e) { e.style.visibility = '' });
-      for (var i = ems.length - 1; i > 0; i--) {
-        var a = ems[i - 1].getBoundingClientRect(), b = ems[i].getBoundingClientRect();
-        if (a.width && b.width && a.right + 4 > b.left) ems[i - 1].style.visibility = 'hidden';
-      }
-    });
+    const k = $('.mo'), b = $('.band'), w = k.offsetWidth; if (!w) return;
+    b.style.left = k.offsetLeft + w * (TODAY - RECENT - FROM) / (TO - FROM) + 'px'; b.style.width = w * RECENT / (TO - FROM) + 'px';
+    $$('.tk.l').forEach(t => { const e = $$('em', t), q = e.map(x => x.getBoundingClientRect()); e.forEach((x, i) => x.style.visibility = q[i + 1] && q[i].right + 4 > q[i + 1].left ? 'hidden' : '') });
   }
-  (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
-  addEventListener('resize', fit);
+  function bindList() { $$('.lr[data-m]').forEach(b => { b.onmouseenter = () => { hover = b.dataset.m; draw() }; b.onmouseleave = () => { hover = null; draw() }; b.onclick = () => { pin = pin === b.dataset.m ? null : b.dataset.m; hover = null; draw();
+    if (pin && fig.getBoundingClientRect().bottom < 120) fig.scrollIntoView({behavior: 'smooth', block: 'start'}) } }) }
+  function setRef(m, e) { ref = {m, e}; localStorage.setItem('ref', JSON.stringify(ref)); $('#ref').value = m + '|' + e; $('.list').innerHTML = list(); bindList(); draw() }
+  function pick(ev) { const b = fig.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top; let n = null, d = 26; for (const q of pts) { const k = Math.hypot(q.x - x, q.y - y); if (k < d) { d = k; n = q.p } } return n }
+  fig.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const p = pick(e); if (!same(p, over) && (p || over)) { over = p; draw() } });
+  fig.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && over) { over = null; draw() } });
+  fig.addEventListener('click', e => { const p = pick(e), t = e.target.closest('.nm'); if (t) { pin = pin === t.dataset.m ? null : t.dataset.m; draw(); return } if (matchMedia('(hover:none)').matches || innerWidth < 700) { over = p; draw(); return } if (p) setRef(p.m, p.e); else if (pin) { pin = null; draw() } });
+  $('#ref').onchange = e => setRef(...e.target.value.split('|'));
+  $('#ref').innerHTML = options(); $('.list').innerHTML = list(); $('.tl').innerHTML = timeline(); bindList();
+  const all = () => { draw(); fit() };
+  let lastW = 0;
+  new ResizeObserver(() => { const w = fig.clientWidth; if (w && w !== lastW) { lastW = w; all() } }).observe(fig);
+  addEventListener('resize', all);
+  // 이름표 폭은 글꼴로 재니, 글꼴이 늦게 오면 다시 놓는다
+  document.fonts.load('600 14px Freesentation').then(all);
 })();
 
 /* ── 소식 3줄 요약 펼치기와 「풀어 보기」 — 풀어 보기는 이 맥의 Now(127.0.0.1:8900)가 원문을 그림 페이지로 푼다.
