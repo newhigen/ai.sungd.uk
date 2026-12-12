@@ -21,19 +21,19 @@ RECENT, NEWNAME = 14, 30
 
 # (회사, 색, 목록 이름, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
 LINES = [
-  ('Anthropic', '#d97757', 'CC', 'Claude Code', 'Claude ', [
+  ('Anthropic', '#d0501e', 'CC', 'Claude Code', 'Claude ', [
     ('Fable', r'^Claude (?:Fable ([\d.]+)|(Mythos [\d.]+))$'),
     ('Opus', r'^Claude Opus ([\d.]+)$'),
     ('Sonnet', r'^Claude Sonnet ([\d.]+)$'),
     ('Haiku', r'^Claude Haiku ([\d.]+)$'),
   ]),
-  ('OpenAI', '#1c1e23', 'CX', 'Codex', 'GPT-', [
+  ('OpenAI', '#168659', 'CX', 'Codex', 'GPT-', [
     ('Astra', r'^GPT-([\d.]+)(?: Astra)?$'),
     ('Sol', r'^GPT-([\d.]+) Sol$'),
     ('Terra', r'^GPT-([\d.]+) Terra$'),
     ('Luna', r'^GPT-(?:([\d.]+) Luna|([\d.]+ mini))$'),
   ]),
-  ('Google', '#3b6fd6', 'AG', 'Antigravity', 'Gemini ', [
+  ('Google', '#2560d6', 'AG', 'Antigravity', 'Gemini ', [
     # 원소 이름은 등급 순서 — Neon 이 Pro·Argon 을, Hydrogen 이 Flash 를 이었다 (2026-11-18, 9to5google)
     ('Carbon', r'^Gemini ([\d.]+) Carbon(?: Preview)?$'),
     ('Neon', r'^Gemini ([\d.]+ (?:Pro|Argon|Ultra|Neon))(?: Preview)?$'),
