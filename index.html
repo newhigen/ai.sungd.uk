@@ -73,6 +73,9 @@ html:not(.own) .ptabs{display:none}
 #models .base select{appearance:none;border:0;border-radius:8px;padding:6px 30px 6px 12px;font-weight:600;color:var(--acc2);cursor:pointer;line-height:20px;
   background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%231e4fd8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center}
 
+/* effort 단추 — 앞의 점이 그래프의 점 크기라 범례를 겸한다 */
+#models .eff{display:flex;gap:6px;margin-bottom:8px}#models .eff button{display:flex;align-items:center;gap:7px;border:0;border-radius:8px;padding:5px 12px;line-height:20px;color:var(--sub);background:var(--fill);cursor:pointer}#models .eff button:hover{color:var(--ink)}#models .eff button[aria-pressed=true]{color:#fff;background:var(--acc2);font-weight:600}#models .eff i{display:block;flex:none;border-radius:50%;background:currentColor}
+
 /* 차트 */
 #models .fig{position:relative;touch-action:pan-y}
 #models .fig svg{display:block;overflow:visible}
@@ -127,6 +130,7 @@ html:not(.own) .ptabs{display:none}
 @media(max-width:700px){
   #models{font-size:12px}#models h1,#models h2{font-size:15px}#models .hd{margin-bottom:4px}#models .hd p{display:none}
   #models .base{font-size:11px;gap:5px}#models .hd{flex-wrap:nowrap}#models .base select{padding:2px 22px 2px 8px;border-radius:7px;background-position:right 5px center;line-height:18px}
+  #models .eff{gap:4px;margin-bottom:2px}#models .eff button{gap:4px;padding:3px 7px;border-radius:6px;font-size:11px;line-height:18px}#models .eff i{zoom:.8}
   #models .fig text,#models .fig .ef{font-size:11px}#models .fig .nm{font-size:12px}
   #models .card{display:none}
   #models .two{display:flex;flex-direction:column;align-items:stretch}#models .two>div:first-child{display:contents}
@@ -222,7 +226,7 @@ body{font-kerning:none}
 <div class="tab on" id="models">
 <div class="hd"><h1>성능 대비 비용</h1><p>왼쪽 위일수록 싸게 잘 풀어요</p><label class="base">기준 <select id="ref"></select></label></div>
 <div class="two">
-  <div><div class="fig"></div><div class="strip"></div>
+  <div><div class="eff" role="group" aria-label="effort 고르기"></div><div class="fig"></div><div class="strip"></div>
   <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요. 오픈 웨이트 선은 값마다 점수가 가장 높은 모델을 이었어요.</p></div>
   <div class="list"></div>
 </div>
@@ -310,8 +314,9 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   const fresh = n => TODAY - n <= RECENT;
   $('#at').textContent = md(day(ST.asof)) + ' 기준';
 
-  let ref = {m: 'Opus 5.5', e: 'high'}, hover = null, pin = null, over = null;
+  let ref = {m: 'Opus 5.5', e: 'high'}, hover = null, pin = null, over = null, eff = '';   // eff 는 고른 effort. 비면 전체
   try { const s = JSON.parse(localStorage.getItem('ref')); if (s && MD.some(p => p.m === s.m && p.e === s.e)) ref = s } catch (e) {}
+  const EF = {low: 2.8, medium: 3.8, high: 4.9, xhigh: 6.1, max: 7.4};   // effort 가 높을수록 점이 크다
   const R = () => MD.find(p => p.m === ref.m && p.e === ref.e);
   const same = (a, b) => a && b && a.m === b.m && a.e === b.e;
   const top = m => Math.max(...MD.filter(p => p.m === m).map(p => p.s));
@@ -370,27 +375,31 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     add('text', {x: W - mg.r, y: H - (ph ? 4 : 5), 'text-anchor': 'end'}, '과제 하나의 비용');
     const zl = '기준보다 잘하고 싼 쪽', zw = wide(zl, '500 13px');
     if (X(r.c) - mg.l > zw + 24 && Y(r.s) - mg.t > 30) { add('text', {class: 'zl', x: mg.l + 12, y: mg.t + 21}, zl); placed.push({x0: mg.l + 8, x1: mg.l + zw + 16, y0: mg.t + 6, y1: mg.t + 26}) }
-    const foc = (over && over.m) || hover || pin, ms = Object.keys(MC), labs = []; pts = [];
+    const foc = eff ? null : (over && over.m) || hover || pin, ms = Object.keys(MC), labs = [], dots = [], rad = p => (EF[p.e] || 4) * (ph ? .8 : 1); pts = [];
     for (const m of foc ? [...ms.filter(x => x !== foc), foc] : ms) {
-      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = !foc || m === foc, c = lit ? MC[m] : '#d5d8dd';
-      add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', stroke: c, 'stroke-width': lit ? (foc ? 2.8 : 2.2) : 1.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'stroke-dasharray': lit ? dash(m) : ''});
+      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = !eff && (!foc || m === foc), c = lit || eff ? MC[m] : '#d5d8dd';
+      add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', stroke: c, opacity: eff ? .16 : 1, 'stroke-width': lit ? (foc ? 2.8 : 2.2) : eff ? 2.2 : 1.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'stroke-dasharray': lit || eff ? dash(m) : ''});
       ps.forEach((p, i) => {
-        const x = X(p.c), y = Y(p.s); pts.push({p, x, y});
-        add('circle', {cx: x, cy: y, r: same(p, over) ? 6.5 : lit ? 4 : 2.6, fill: c, stroke: '#fff', 'stroke-width': lit ? 1.5 : 0, class: 'dotg'});
-        if (lit) placed.push({x0: x - 6, x1: x + 6, y0: y - 6, y1: y + 6});
-        if (i) { const a = ps[i - 1], n = Math.ceil(Math.hypot(x - X(a.c), y - Y(a.s)) / 6); for (let k = 0; k <= n; k++) { const xx = X(a.c) + (x - X(a.c)) * k / n, yy = Y(a.s) + (y - Y(a.s)) * k / n; if (lit) on.push({x0: xx - 2, x1: xx + 2, y0: yy - 2, y1: yy + 2}) } }
+        const x = X(p.c), y = Y(p.s), hit = eff && p.e === eff, k = hit ? (ph ? 5.2 : 6.5) : lit || eff ? rad(p) : 2.6;
+        if (!eff || hit) pts.push({p, x, y});
+        dots.push({x, y, r: same(p, over) ? k + 2 : k, c, w: lit || hit ? 1.5 : 0, o: eff && !hit ? .13 : 1, z: (hit || (foc && lit) ? 100 : 0) - k});
+        if (lit || hit) placed.push({x0: x - k - 2, x1: x + k + 2, y0: y - k - 2, y1: y + k + 2});
+        if (lit && i) { const a = ps[i - 1], n = Math.ceil(Math.hypot(x - X(a.c), y - Y(a.s)) / 6); for (let k = 0; k <= n; k++) { const xx = X(a.c) + (x - X(a.c)) * k / n, yy = Y(a.s) + (y - Y(a.s)) * k / n; on.push({x0: xx - 2, x1: xx + 2, y0: yy - 2, y1: yy + 2}) } }
+        if (hit) labs.push({m, at: [p], name: 1});
       });
       if (lit) { labs.push({m, at: ps.slice(-2).reverse(), name: 1}); if (foc) ps.forEach(p => labs.push({m, at: [p], txt: p.e})) }
     }
+    // 큰 점이 작은 점을 덮지 않게 큰 것부터 그린다
+    dots.sort((a, b) => a.z - b.z).forEach(d => add('circle', {cx: d.x, cy: d.y, r: d.r, fill: d.c, stroke: '#fff', 'stroke-width': d.w, opacity: d.o, class: 'dotg'}));
     // 기준 점 — 고리
-    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: 8, fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 9, x1: X(r.c) + 9, y0: Y(r.s) - 9, y1: Y(r.s) + 9}); if (!foc) labs.push({m: ref.m, at: [r], txt: ph ? '기준' : '기준 ' + ref.e, ref: 1}) }
+    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: rad(r) + (ph ? 4 : 5), fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 9, x1: X(r.c) + 9, y0: Y(r.s) - 9, y1: Y(r.s) + 9}); if (!foc && !eff) labs.push({m: ref.m, at: [r], txt: ph ? '기준' : '기준 ' + ref.e, ref: 1}) }
     labs.sort((a, b) => (b.ref || 0) - (a.ref || 0) || !!b.name - !!a.name || b.at[0].s - a.at[0].s);
     const near = [[0, -13, 'middle'], [0, 23, 'middle'], [12, 5, 'start'], [-12, 5, 'end'], [12, 20, 'start'], [-12, 20, 'end'], [12, -10, 'start'], [-12, -10, 'end']];
     const far = [[10, 5, 'start'], [0, -12, 'middle'], [-10, 5, 'end'], [0, 20, 'middle'], [10, -9, 'start'], [-10, -9, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -27, 'middle'], [10, -24, 'start'], [-10, -24, 'end'], [0, 35, 'middle'], [10, 32, 'start'], [-10, 32, 'end'], [0, -42, 'middle'], [12, 48, 'start'], [-12, 48, 'end']];
     for (const L of labs) {
       const t = L.name ? short(L.m) : L.txt, w = wide(t, (L.name ? '600 ' : '') + (ph ? 12 : L.name ? 14 : 13) + 'px');
-      out: for (const loose of L.name || L.ref ? [0, 1] : [0]) for (const q of L.at) for (const [dx, dy, a] of L.name ? (ph ? far.slice(0, 8) : far) : near) {
-        const x = X(q.c) + dx, y = Y(q.s) + dy, x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 4, x1: x0 + w + 4, y0: y - 12, y1: y + 4};
+      out: for (const loose of L.name || L.ref ? [0, 1] : [0]) for (const q of L.at) for (const [dx, dy, a] of L.name ? (ph || eff ? far.slice(0, 8) : far) : near) {
+        const g = Math.max(0, (eff ? (ph ? 5.2 : 6.5) : rad(q)) - 4), x = X(q.c) + dx + Math.sign(dx) * g, y = Y(q.s) + dy + (dx ? 0 : Math.sign(dy) * g), x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 4, x1: x0 + w + 4, y0: y - 12, y1: y + 4};
         if (b.x0 < mg.l || b.x1 > W + 4 || b.y0 < 0 || b.y1 > H - mg.b || hit(placed, b) || (!loose && hit(on, b))) continue;
         const e = add('text', {class: L.name ? 'nm' : 'ef', x, y, 'text-anchor': a}, t); if (L.name) { e.style.fill = MC[L.m]; e.dataset.m = L.m } if (L.ref) { e.style.fill = '#1e4fd8'; e.style.fontWeight = 600 }
         placed.push(b); break out;
@@ -407,18 +416,21 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       }).sort((a, b) => a.n - b.n)[0];
       c.style.left = spots.x + 'px'; c.style.top = spots.y + 'px' }
     // 폰 — 그림 아래 한 칸. 안 골랐으면 기준보다 잘하면서 가장 싼 점
-    $('.strip').innerHTML = tip(over || (pin ? MD.filter(p => p.m === pin).pop() : MD.filter(p => p.s >= r.s).sort((a, b) => a.c - b.c)[0]));
+    $('.strip').innerHTML = tip(over || (pin ? MD.filter(p => p.m === pin).pop() : eff ? MD.filter(p => p.e === eff).sort((a, b) => (b.s >= r.s) - (a.s >= r.s) || (a.s >= r.s ? a.c - b.c : b.s - a.s))[0] : MD.filter(p => p.s >= r.s).sort((a, b) => a.c - b.c)[0]));
     $$('.lr[data-m]').forEach(b => { b.classList.toggle('on', b.dataset.m === foc); b.classList.toggle('pin', b.dataset.m === pin); b.setAttribute('aria-pressed', b.dataset.m === pin) });
   }
-  function bindList() { $$('.lr[data-m]').forEach(b => { b.onmouseenter = () => { hover = b.dataset.m; draw() }; b.onmouseleave = () => { hover = null; draw() }; b.onclick = () => { pin = pin === b.dataset.m ? null : b.dataset.m; hover = null; draw();
+  function setEff(e) { eff = e; over = hover = pin = null; draw();
+    $('.eff').innerHTML = ['', ...Object.keys(EF)].map(k => `<button type="button" data-e="${k}" aria-pressed="${k === eff}">${k ? `<i style="width:${2 * EF[k]}px;height:${2 * EF[k]}px"></i>${k}` : '전체'}</button>`).join('');
+    $$('.eff button').forEach(b => { b.onclick = () => { setEff(b.dataset.e === eff ? '' : b.dataset.e); $(`.eff [data-e="${eff}"]`).focus({preventScroll: true}) } }) }
+  function bindList() { $$('.lr[data-m]').forEach(b => { b.onmouseenter = () => { hover = b.dataset.m; draw() }; b.onmouseleave = () => { hover = null; draw() }; b.onclick = () => { if (eff) setEff(''); pin = pin === b.dataset.m ? null : b.dataset.m; hover = null; draw();
     if (pin && fig.getBoundingClientRect().bottom < 120) fig.scrollIntoView({behavior: 'smooth', block: 'start'}) } }) }
   function setRef(m, e) { ref = {m, e}; localStorage.setItem('ref', JSON.stringify(ref)); $('#ref').value = m + '|' + e; $('.list').innerHTML = list(); bindList(); draw() }
   function pick(ev) { const b = fig.getBoundingClientRect(), x = ev.clientX - b.left, y = ev.clientY - b.top; let n = null, d = 26; for (const q of pts) { const k = Math.hypot(q.x - x, q.y - y); if (k < d) { d = k; n = q.p } } return n }
   fig.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const p = pick(e); if (!same(p, over) && (p || over)) { over = p; draw() } });
   fig.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && over) { over = null; draw() } });
-  fig.addEventListener('click', e => { const p = pick(e), t = e.target.closest('.nm'); if (t) { pin = pin === t.dataset.m ? null : t.dataset.m; draw(); return } if (matchMedia('(hover:none)').matches || innerWidth < 700) { over = p; draw(); return } if (p) setRef(p.m, p.e); else if (pin) { pin = null; draw() } });
+  fig.addEventListener('click', e => { const p = pick(e), t = e.target.closest('.nm'); if (t) { if (eff) setEff(''); pin = pin === t.dataset.m ? null : t.dataset.m; draw(); return } if (matchMedia('(hover:none)').matches || innerWidth < 700) { over = p; draw(); return } if (p) setRef(p.m, p.e); else if (pin) { pin = null; draw() } });
   $('#ref').onchange = e => setRef(...e.target.value.split('|'));
-  $('#ref').innerHTML = options(); $('.list').innerHTML = list(); $('.mt').innerHTML = months(); bindList();
+  $('#ref').innerHTML = options(); $('.list').innerHTML = list(); $('.mt').innerHTML = months(); bindList(); setEff('');
   let lastW = 0;
   new ResizeObserver(() => { const w = fig.clientWidth; if (w && w !== lastW) { lastW = w; draw() } }).observe(fig);
   addEventListener('resize', draw);
