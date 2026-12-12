@@ -2,6 +2,7 @@
 """소식 쌓기 — news_judged.json(claude -p 가 가른 것)을 news.json 에 더하고 6주 지난 것을 뺀다. 토큰 0.
 그리기는 index.html 이 여는 때 한다."""
 import json, os, re, datetime
+from find_video import find
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(KST).date()
@@ -37,6 +38,12 @@ for j in judged if isinstance(judged, list) else []:
     added += 1
 cut = (TODAY - datetime.timedelta(days=KEEP_DAYS)).isoformat()
 state['items'] = sorted((i for i in items.values() if i['date'] >= cut), key=lambda i: (i['date'], i['key']), reverse=True)
+# ── 데모 영상: 공식 글에서 한 번만 찾는다. 글을 못 받았으면 사흘 동안 다시 본다 ──
+new3 = (TODAY - datetime.timedelta(days=3)).isoformat()
+for i in state['items']:
+    if 'video' in i or i.get('of') or i['group'] not in ('try', 'know', 'event') or not (i['date'] >= new3 or os.environ.get('VIDEO_ALL')): continue
+    v = find(i['url'])
+    if v is not None: i['video'] = v
 if added: state['judged_at'] = int(datetime.datetime.now(KST).timestamp())
 json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'소식 {added}개 쌓음 · 모두 {len(state["items"])}개')
