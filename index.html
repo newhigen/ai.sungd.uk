@@ -234,7 +234,7 @@ body{font-kerning:none}
 {"ln":"Opus","nm":"Opus 5.5","d":"2026-09-22","sc":59.1,"tool":"ok","dots":[["2026-07-24","5","Claude Opus 5"],["2026-09-22","5.5","Claude Opus 5.5"]]},
 {"ln":"Sonnet","nm":"Sonnet 5.5","d":"2026-09-28","sc":65.2,"tool":"ok","dots":[["2026-06-30","5","Claude Sonnet 5"],["2026-09-28","5.5","Claude Sonnet 5.5"]]},
 {"ln":"Haiku","nm":"Haiku 5.5","d":"2026-10-07","sc":33.3,"tool":"ok","dots":[["2026-10-07","5.5","Claude Haiku 5.5"]]}]},
-{"co":"OpenAI","tool":"Codex","c":"#168659","rows":[
+{"co":"OpenAI","tool":"Codex","c":"#1c1e23","rows":[
 {"ln":"Astra","nm":"GPT-6.3 Astra","d":"2026-12-11","sc":66.2,"tool":"ok","dots":[["2026-09-03","6","GPT-6 Astra"],["2026-11-17","6.2","GPT-6.2 Astra"],["2026-12-11","6.3","GPT-6.3 Astra"]]},
 {"ln":"Sol","nm":"GPT-6.2 Sol","d":"2026-11-17","sc":60.1,"tool":"ok","dots":[["2026-07-09","5.6","GPT-5.6 Sol"],["2026-09-22","6","GPT-6 Sol"],["2026-09-29","6.1","GPT-6.1 Sol"],["2026-11-17","6.2","GPT-6.2 Sol"]]},
 {"ln":"Terra","nm":"GPT-6.1 Terra","d":"2026-10-26","sc":56.6,"tool":"ok","dots":[["2026-07-09","5.6","GPT-5.6 Terra"],["2026-10-26","6.1","GPT-6.1 Terra"]]},
@@ -289,7 +289,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   ].map(([m, e, s, c]) => ({m, e, s, c}));
   // 도구마다 한 색, 작은 모델일수록 아주 조금 옅게. 모델은 선 모양으로 가른다(순서대로 실선, 긴 점선, 점선, 섞은 점선)
   const MC = {"Fable 5.2":"#d0501e","Opus 5.5":"#d56234","Sonnet 5.5":"#d9734b","Haiku 5.5":"#de8462",
-              "GPT-6.3 Astra":"#168659","GPT-6.2 Sol":"#2d926a","GPT-6.1 Terra":"#459e7a","GPT-6 Luna":"#5caa8b",
+              "GPT-6.3 Astra":"#1c1e23","GPT-6.2 Sol":"#3c3e42","GPT-6.1 Terra":"#5c5d61","GPT-6 Luna":"#7b7c7f",
               "Gemini 4 Carbon":"#2560d6","Gemini 4 Neon":"#3b70da","Gemini 4 Hydrogen":"#5180de"};
   const OW = '오픈 웨이트', ETC = {};   // 오픈 웨이트는 여러 모델을 한 줄로 잇는다(effort 자리에 모델 이름). ETC 는 점 하나뿐인 나머지 모델
   const dash = m => m === OW || ETC[m] ? '' : ['', '7 5', '1 5', '7 4 1 4'][Object.keys(MC).indexOf(m) % 4];
@@ -348,7 +348,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     const head = k => !k ? '이번 달' : k === 5 && first !== name(5) ? `${first}~${name(5)}월` : name(k) + '월';
     return '<div class="h"></div>' + OP.map((o, k) => `<div class="h${k ? '' : ' n'}">${head(k)}</div>`).join('') + ST.groups.map(g => `<div class="g"><i class="dot" style="background:${g.c}"></i>${g.co}</div>` + OP.map((o, k) => {
       const v = V.filter(x => x.g === g && x.k === k);
-      return v.length ? `<div class="k${k > 1 ? ' old' : ''}" data-m="${head(k)}" style="--c:${g.c};--o:${g.tool ? o : o * .5}%">${v.map(x => `<p class="${x.next ? 'p' : ''}" title="${md(x.n)}${x.next ? ', 지금은 ' + esc(x.next) : ''}">${esc(x.nm)}${k > 1 ? '' : `<small>${TODAY - x.n <= 7 ? when(x.n) : new Date(x.n * 864e5).getUTCDate() + '일'}</small>`}</p>`).join('')}</div>` : '<div class="e"></div>';
+      return v.length ? `<div class="k${k > 1 ? ' old' : ''}" data-m="${head(k)}" style="--c:${g.c};--o:${g.co === 'OpenAI' || !g.tool ? o * .5 : o}%">${v.map(x => `<p class="${x.next ? 'p' : ''}" title="${md(x.n)}${x.next ? ', 지금은 ' + esc(x.next) : ''}">${esc(x.nm)}${k > 1 ? '' : `<small>${TODAY - x.n <= 7 ? when(x.n) : new Date(x.n * 864e5).getUTCDate() + '일'}</small>`}</p>`).join('')}</div>` : '<div class="e"></div>';
     }).join('')).join('');
   }
 
