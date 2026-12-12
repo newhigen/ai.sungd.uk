@@ -122,20 +122,29 @@ html:not(.own) .ptabs{display:none}
   #models .mt .k::before{content:attr(data-m);font-size:13px;color:var(--sub)}
 }
 @media(max-width:1100px){#models .two{grid-template-columns:minmax(0,1fr)}#models .two .list{margin-top:28px}}
+/* 폰 — 그래프와 모델 표가 한 화면에 들어오게. 출처는 표 아래로, 달마다 나온 모델은 달마다 한 줄 */
 @media(max-width:700px){
-  #models h1{font-size:21px}#models h2{font-size:18px}#models .hd{margin-bottom:12px}#models .hd p{flex-basis:100%}#models .base{margin-left:0}
+  #models{font-size:12px}#models h1,#models h2{font-size:15px}#models .hd{margin-bottom:4px}#models .hd p{display:none}
+  #models .base{font-size:11px;gap:5px}#models .hd{flex-wrap:nowrap}#models .base select{padding:2px 22px 2px 8px;border-radius:7px;background-position:right 5px center;line-height:18px}
+  #models .fig text,#models .fig .ef{font-size:11px}#models .fig .nm{font-size:12px}
   #models .card{display:none}
-  #models .strip{display:block;background:var(--fill);border-radius:12px;padding:11px 14px;min-height:72px;margin-top:12px}#models .strip .cval{margin:0 0 2px}
-  #models .strip .ct{float:left;margin-right:12px}#models .strip .cval{line-height:23px}#models .strip .cc{clear:both}
-  #models .list{margin:22px -10px 0}#models .two .list{margin-top:22px}
-  #models .lh,#models .lr{grid-template-columns:minmax(0,1fr) 62px 34px 92px;column-gap:6px}
-  #models .sec{margin-top:40px}
-  #models .lr{padding-top:7px;padding-bottom:7px}
+  #models .two{display:flex;flex-direction:column;align-items:stretch}#models .two>div:first-child{display:contents}
+  #models .strip{display:block;background:var(--fill);border-radius:8px;padding:5px 10px;min-height:44px;margin-top:6px}#models .strip .cval{margin:0;font-size:12px;gap:10px;line-height:17px}
+  #models .ct{font-size:12px;line-height:17px}#models .ct small{font-size:12px}#models .strip .ct{float:left;margin-right:10px}#models .cc{font-size:11.5px}#models .strip .cc{clear:both}
+  #models .two .list{margin:8px 0 0}
+  #models .lh,#models .lr{grid-template-columns:minmax(0,1fr) 60px 30px 92px;column-gap:6px;padding-left:0;padding-right:0}
+  #models .lh{font-size:11px;line-height:16px;padding-bottom:0}#models .lg,#models .lg:first-of-type{font-size:11px;line-height:16px;padding:4px 0 0}
+  #models .lr{font-size:12px;line-height:17px;padding-top:2px;padding-bottom:2px;border-radius:5px}#models .ln{gap:6px}#models .dot{width:7px;height:7px}#models .lc small{font-size:11px;margin-left:4px}
+  #models .src{order:3;font-size:11px;line-height:1.5;margin-top:10px}
+  #models .sec{margin-top:22px}
+  #models .mt{display:block}#models .mt>div{padding:0}#models .mt .g{margin-top:8px;line-height:18px;font-size:11px;gap:6px}#models .mt .g .dot{margin-top:6px}
+  #models .mt .k{display:flex;flex-wrap:wrap;gap:0 10px;padding:2px 8px 2px 62px;margin-top:2px;border-radius:5px;line-height:18px}#models .mt .k::before{flex:none;width:44px;margin-left:-54px;font-size:11px}
+  #models .mt p{gap:4px}#models .mt .old p{font-size:12px}#models .mt p small{font-size:11px}
 }
 
 @media(max-width:700px){
   .wrap{padding:0 16px 48px}
-  .pbar{padding:16px 0 18px;gap:16px}
+  .pbar{padding:10px 0 12px;gap:16px}
 }
 
 /* ── 소식 ── 주인에게만. 날짜, 점수, 흐름 선, 이름과 설명, 흐름 배지, 핵심 한 줄 */
@@ -183,7 +192,7 @@ html:not(.own) .ptabs{display:none}
 /* 폰 — 한 화면에 많이 들어오게 글마다 한 줄. 흐름 배지는 같은 색 점으로, 이름은 위 단추가 알려 준다 */
 @media(max-width:700px){
   #news{font-size:12px}#news .sh,#news .fl,#news h1{display:none}
-  #news .top{flex-wrap:nowrap;align-items:center;gap:6px;margin:-8px 0 6px;font-size:11px}#news .top .sg{padding:2px;gap:0;border-radius:7px}#news .top .sg button{padding:2px 6px;border-radius:5px;line-height:18px}
+  #news .top{flex-wrap:nowrap;align-items:center;gap:6px;margin:-4px 0 6px;font-size:11px}#news .top .sg{padding:2px;gap:0;border-radius:7px}#news .top .sg button{padding:2px 6px;border-radius:5px;line-height:18px}
   #news .uc{margin-left:auto;line-height:18px;white-space:nowrap}#news .all{padding:2px 7px;border-radius:7px;line-height:18px;white-space:nowrap}
   #news .ths{gap:4px;margin-bottom:4px}#news .ths button{padding:0 5px;border-radius:5px;font-size:10.5px;line-height:18px}
   #news .nr{grid-template-columns:24px minmax(0,1fr) 34px;--h:24px;--g:0px}#news .nr.nw{--g:0px;padding-top:6px}#news .nr:first-child{padding-top:0}
@@ -339,16 +348,16 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   let pts = [];
   function draw() {
     const W = fig.clientWidth; if (!W) return;
-    const ph = W < 620, H = ph ? 350 : Math.max(480, Math.min(660, innerHeight - 190));
-    const mg = {l: 30, r: ph ? 8 : 16, t: 14, b: 44}, X0 = .1, X1 = 35, Y1 = 70;
+    const ph = W < 620, H = ph ? 284 : Math.max(480, Math.min(660, innerHeight - 190));
+    const mg = {l: ph ? 22 : 30, r: ph ? 8 : 16, t: ph ? 20 : 14, b: ph ? 36 : 44}, X0 = .1, X1 = 35, Y1 = 70;
     const X = v => mg.l + Math.log(v / X0) / Math.log(X1 / X0) * (W - mg.l - mg.r), Y = v => mg.t + (1 - v / Y1) * (H - mg.t - mg.b);
     const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', '모델마다 effort 별 점수와 과제당 비용');
     const add = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; s.appendChild(e); return e };
     const r = R(), placed = [], on = [], hit = (l, b) => l.some(q => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0);
     add('rect', {class: 'zone', x: mg.l, y: mg.t, width: Math.max(0, X(Math.max(r.c, X0)) - mg.l), height: Math.max(0, Y(r.s) - mg.t), rx: 8});
     for (let v = 0; v < Y1; v += 10) { add('line', {class: 'ax', x1: mg.l, x2: W - mg.r, y1: Y(v), y2: Y(v)}); add('text', {x: mg.l - 8, y: Y(v) + 4.5, 'text-anchor': 'end'}, v) }
-    for (const v of ph ? [.1, .3, 1, 3, 10, 30] : [.1, .2, .5, 1, 2, 5, 10, 20, 30]) add('text', {x: X(v), y: H - mg.b + 20, 'text-anchor': 'middle'}, '$' + v);
-    add('text', {x: W - mg.r, y: H - 5, 'text-anchor': 'end'}, '과제 하나의 비용');
+    for (const v of ph ? [.1, .3, 1, 3, 10, 30] : [.1, .2, .5, 1, 2, 5, 10, 20, 30]) add('text', {x: X(v), y: H - mg.b + (ph ? 17 : 20), 'text-anchor': 'middle'}, '$' + v);
+    add('text', {x: W - mg.r, y: H - (ph ? 4 : 5), 'text-anchor': 'end'}, '과제 하나의 비용');
     const zl = '기준보다 잘하고 싼 쪽', zw = wide(zl, '500 13px');
     if (X(r.c) - mg.l > zw + 24 && Y(r.s) - mg.t > 30) { add('text', {class: 'zl', x: mg.l + 12, y: mg.t + 21}, zl); placed.push({x0: mg.l + 8, x1: mg.l + zw + 16, y0: mg.t + 6, y1: mg.t + 26}) }
     const foc = (over && over.m) || hover || pin, ms = Object.keys(MC), labs = []; pts = [];
@@ -369,7 +378,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     const near = [[0, -13, 'middle'], [0, 23, 'middle'], [12, 5, 'start'], [-12, 5, 'end'], [12, 20, 'start'], [-12, 20, 'end'], [12, -10, 'start'], [-12, -10, 'end']];
     const far = [[10, 5, 'start'], [0, -12, 'middle'], [-10, 5, 'end'], [0, 20, 'middle'], [10, -9, 'start'], [-10, -9, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -27, 'middle'], [10, -24, 'start'], [-10, -24, 'end'], [0, 35, 'middle'], [10, 32, 'start'], [-10, 32, 'end'], [0, -42, 'middle'], [12, 48, 'start'], [-12, 48, 'end']];
     for (const L of labs) {
-      const t = L.name ? short(L.m) : L.txt, w = wide(t, L.name ? '600 14px' : '13px');
+      const t = L.name ? short(L.m) : L.txt, w = wide(t, (L.name ? '600 ' : '') + (ph ? 12 : L.name ? 14 : 13) + 'px');
       out: for (const loose of L.name || L.ref ? [0, 1] : [0]) for (const q of L.at) for (const [dx, dy, a] of L.name ? (ph ? far.slice(0, 8) : far) : near) {
         const x = X(q.c) + dx, y = Y(q.s) + dy, x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 4, x1: x0 + w + 4, y0: y - 12, y1: y + 4};
         if (b.x0 < mg.l || b.x1 > W + 4 || b.y0 < 0 || b.y1 > H - mg.b || hit(placed, b) || (!loose && hit(on, b))) continue;
