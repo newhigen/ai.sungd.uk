@@ -43,5 +43,5 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 본 글 체크는 글 `key` 로 `seen.sungd.uk`(`seen/`, Cloudflare Worker + Durable Object)에 있다. 비밀이 아니라 공개된 글의 key 뿐이다. `key` 를 바꾸면 체크가 풀린다. 올리기는 `cd seen && npx wrangler deploy`, 로그인은 `--scopes` 로 좁힌다(`account:read user:read workers_scripts:write workers_kv:write workers_routes:write zone:read`).
 - 흐름은 위 이름 단추로만 거른다. 왼쪽 선은 안 눌린다.
 - `line` 은 「이름 — 설명」으로 쌓는다. 화면은 대시를 빼고 이름만 굵게 그린다.
-- 펼친 판의 「풀어 보기」는 이 맥의 Now(`127.0.0.1:8900/aiexplain`, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「프롬프트 복사」가 대신 뜬다.
+- 펼친 판의 「그림 설명 만들기」는 그 기기의 Now(`127.0.0.1:8900/aiexplain`, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「프롬프트 복사」가 대신 뜬다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.

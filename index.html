@@ -169,7 +169,7 @@ html:not(.own) .ptabs{display:none}
 #news .t b:only-child{margin-right:0}
 #news .sb{display:contents}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:6px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
-#news .nt{flex:none;font-size:12px;font-weight:500;color:var(--good)}#news .gi{min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:#70757e}
+#news .nt{flex:none;font-size:12px;font-weight:500;color:var(--good)}
 /* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 눌러서 펼치는 칸(.op) */
 #news .hc{position:absolute;z-index:5;width:460px;max-height:calc(100vh - 24px);overflow:auto;padding:12px 16px 14px;border-radius:12px;background:#fff;line-height:1.55;color:#3a3d44;box-shadow:0 1px 2px rgba(28,30,35,.08),0 10px 30px rgba(28,30,35,.16)}#news .hc.w{width:680px}
 #news .hc h2{font-size:14px;line-height:1.45;font-weight:400;margin-bottom:4px}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc li{padding:1px 0}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
@@ -181,10 +181,10 @@ html:not(.own) .ptabs{display:none}
 @media(max-width:700px){
   #news .sh,#news .fl{display:none}
   #news .nr{grid-template-columns:30px minmax(0,1fr) 36px;padding:3px 0}#news .nr.nw{--g:0px;padding-top:12px}#news .nr:first-child{padding-top:4px}
-  #news .dt{grid-column:1/-1;line-height:21px}#news .dt:empty{display:none}#news .ck{order:1;height:auto;min-height:38px;padding:0 10px 0 0;margin-left:-2px;align-items:flex-start}#news .ck i{width:18px;height:18px;margin-top:1px;border-radius:5px}#news .m{order:2;padding:0}#news .sc{order:3;padding:0;height:20px}#news .sc i{display:none}
+  #news .dt{grid-column:1/-1;line-height:21px}#news .dt:empty{display:none}#news .ck{order:1;height:auto;min-height:26px;padding:0 10px 0 0;margin-left:-2px;align-items:flex-start}#news .ck i{width:18px;height:18px;margin-top:1px;border-radius:5px}#news .m{order:2;padding:0}#news .sc{order:3;padding:0;height:20px}#news .sc i{display:none}
   #news .m>a{display:block;line-height:20px}#news .t{display:block}
   #news .sb{display:block;font-size:12px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#news .sb:empty{display:none}
-  #news .th{display:inline-block;font-size:11px;line-height:16px;padding:0 5px;margin-right:6px}#news .nt+.gi{display:none}
+  #news .th{display:inline-block;font-size:11px;line-height:16px;padding:0 5px;margin-right:6px}
 }
 
 body{font-kerning:none}
@@ -418,14 +418,13 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     if (time) L.forEach(t => { const at = x.map((i, k) => i.thread === t ? k : -1).filter(k => k >= 0); ext[t] = [at[0], TH[t].some(i => !x.includes(i)) ? Infinity : at[at.length - 1]] });
     const lanes = (i, k) => L.map(t => { const e = ext[t], on = e && k >= e[0] && k <= e[1]; return `<span class="fl${on ? ' l' : ''}${on && k === e[0] ? ' f' : ''}${on && k === e[1] ? ' e' : ''}" style="${col(t)}" title="${esc(t)}">${i.thread === t ? `<i class="${i.group === 'buzz' ? '' : 'k'}"></i>` : ''}</span>` }).join('');
     const title = i => { const [a, ...b] = i.line.split(' — '); return b.length || i.group !== 'buzz' ? `<b>${esc(a)}</b>${b.length ? `<span>${esc(b.join(' — '))}</span>` : ''}` : esc(i.line) };
-    const gist = i => i.s[1] || i.s[0] || i.all.slice(0, 6).map(a => a.name).join(', ');
     const bundle = i => { const c = {}; i.all.forEach(a => (c[a.cat || '발표'] = c[a.cat || '발표'] || []).push(a));
       return '<div class="bs">' + Object.entries(c).map(([k, v]) => `<div><h3>${esc(k)}</h3>${v.map(a => { const s = (SUB[i.key] || []).find(s => s.short === a.name); return `<p>${out(a.url || i.url, esc(a.name))} ${esc(a.line)}${s && s.note ? ` <span class="nt">${esc(s.note)}</span>` : ''}</p>` }).join('')}</div>`).join('') + '</div>' };
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + (i.all.length ? bundle(i) : `<ul>${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${esc(t)}</li>`).join('')}</ul>`) +
-      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, '댓글 보기') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
+      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
     cardOf = i => panel(i, 1);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
-      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && CK.has(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${CK.has(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
+      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && CK.has(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${CK.has(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
     const left = CK ? x.filter(i => !CK.has(i.key)).length : 0;
     const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>모두 체크 되돌리기</button>' : left ? `<span class="uc">안 본 글 ${left}개</span><button type="button" class="all" data-all>모두 체크</button>` : '';
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
@@ -495,16 +494,16 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   };
   if (box.classList.contains('on')) loadNews();
 
-  /* 「풀어 보기」 — 이 맥의 Now(127.0.0.1:8900)가 원문을 그림 페이지로 푼다. Now 가 안 닿으면(폰, 다른 기기) 프롬프트 복사.
+  /* 「그림 설명 만들기」 — 이 기기의 Now(127.0.0.1:8900)가 원문을 그림 페이지로 푼다. Now 가 안 닿으면(폰, 다른 기기) 프롬프트 복사.
      Now 는 ai.sungd.uk 출처만 받는다(now-web ai_explain.py) */
   const NB = 'http://127.0.0.1:8900', NX = NB + '/aiexplain';
   const svg = (s, d) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
   const I_FX = svg(14, '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/>'), I_CP = svg(13, '<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>');
   function show(w, st) {
-    w.innerHTML = st.st === 'done' ? `<a class="fx" href="${esc(NB + st.href)}" target="_blank" rel="noopener">${I_FX}풀이 열기</a><span class="fh">만들어 뒀어요</span>`
-      : st.st === 'run' ? `<span class="fx run">${I_FX}만드는 중</span><span class="fh">Now 가 원문을 읽고 그리는 중, ${+st.sec || 0}초</span>`
+    w.innerHTML = st.st === 'done' ? `<a class="fx" href="${esc(NB + st.href)}" target="_blank" rel="noopener">${I_FX}그림 설명 열기</a><span class="fh">만들어 뒀어요</span>`
+      : st.st === 'run' ? `<span class="fx run">${I_FX}만드는 중</span><span class="fh">원문을 읽고 그리는 중, ${+st.sec || 0}초</span>`
       : st.st === 'off' ? `<button class="fx cp" type="button">${I_CP}프롬프트 복사</button><span class="fh">Claude 앱에 붙여 넣으면 풀어 줘요</span>`
-      : `<button class="fx go" type="button">${I_FX}풀어 보기</button><span class="fh">${st.st === 'err' ? '지난번엔 실패했어요: ' + esc(st.msg) : st.st === 'busy' ? '다른 글을 푸는 중이에요. 끝나면 다시 눌러 줘요' : 'Now 가 그림으로 풀어 줘요(1~2분)'}</span>`;
+      : `<button class="fx go" type="button">${I_FX}그림 설명 만들기</button><span class="fh">${st.st === 'err' ? '지난번엔 실패했어요: ' + esc(st.msg) : st.st === 'busy' ? '다른 글을 푸는 중이에요. 끝나면 다시 눌러 줘요' : '1~2분 걸려요'}</span>`;
   }
   // 줄을 닫거나 목록을 다시 그리면 w 가 화면에서 빠진다 — 그때는 묻기를 멈춘다
   function got(w, p) { p.then(r => r.json()).then(st => { if (!w.isConnected) return; show(w, st); if (st.st === 'run') setTimeout(() => { if (w.isConnected) poll(w) }, 3000) }).catch(() => { off = true; show(w, {st: 'off'}) }) }
