@@ -160,13 +160,16 @@ html:not(.own) .ptabs{display:none}
 #news .fl.l::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:color-mix(in srgb,var(--c) 32%,#fff)}
 #news .fl.f::before{top:calc(var(--g) + var(--h) / 2)}#news .fl.e::before{bottom:auto;height:calc(var(--g) + var(--h) / 2)}#news .fl.f.e::before{display:none}
 #news .fl i{position:absolute;left:50%;top:calc(var(--g) + var(--h) / 2);width:10px;height:10px;border-radius:50%;transform:translate(-50%,-50%);background:#fff;border:2px solid var(--c)}#news .fl i.k{background:var(--c)}
-#news .m{min-width:0;padding:var(--g) 0 0 10px}
-#news .m>button{display:flex;gap:10px;width:100%;align-items:baseline;white-space:nowrap;border-radius:5px}#news .m>button:hover b{color:var(--acc2)}
+#news .m{position:relative;min-width:0;padding:var(--g) 0 0 10px}
+#news .m>a{color:inherit;text-decoration:none;display:flex;gap:10px;width:100%;align-items:baseline;white-space:nowrap;border-radius:5px}#news .m>a:hover b{color:var(--acc2)}
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:#3a3d44}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
+#news .t b:only-child{margin-right:0}
 #news .sb{display:contents}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:6px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
 #news .nt{flex:none;font-size:12px;font-weight:500;color:var(--good)}#news .gi{min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:#70757e}
-/* 누르면 펼치는 요약 */
+/* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 눌러서 펼치는 칸(.op) */
+#news .hc{position:absolute;z-index:5;width:460px;max-height:calc(100vh - 24px);overflow:auto;padding:12px 16px 14px;border-radius:12px;background:#fff;line-height:1.55;color:#3a3d44;box-shadow:0 1px 2px rgba(28,30,35,.08),0 10px 30px rgba(28,30,35,.16)}#news .hc.w{width:680px}
+#news .hc h2{font-size:14px;line-height:1.45;font-weight:400;margin-bottom:4px}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc li{padding:1px 0}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
 #news .op{padding:2px 0 12px;line-height:1.55;color:#3a3d44}#news .op li{padding:1px 0}
 #news .bs{columns:3 300px;column-gap:40px}#news .bs div{break-inside:avoid;margin-bottom:10px}#news .bs h3{font-size:13px;font-weight:700;color:var(--ink)}#news .bs a{margin-right:4px;font-weight:600;color:var(--ink);text-decoration:none}#news .bs a:hover{color:var(--acc2)}
 #news .sa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}#news .fxw{display:contents}
@@ -177,7 +180,7 @@ html:not(.own) .ptabs{display:none}
   #news .ths{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}#news .ths button{padding:2px 8px;border-radius:7px;font-size:12px;line-height:20px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}#news .ths button.on{color:#fff;background:var(--c)}
   #news .nr{grid-template-columns:minmax(0,1fr) 36px;padding:3px 0}#news .nr.nw{--g:0px;padding-top:12px}#news .nr:first-child{padding-top:4px}
   #news .dt{grid-column:1/-1;line-height:21px}#news .dt:empty{display:none}#news .m{order:1;padding:0}#news .sc{order:2;padding:0;height:20px}#news .sc i{display:none}
-  #news .m>button{display:block;line-height:20px}#news .t{display:block}
+  #news .m>a{display:block;line-height:20px}#news .t{display:block}
   #news .sb{display:block;font-size:12px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#news .sb:empty{display:none}
   #news .th{display:inline-block;font-size:11px;line-height:16px;padding:0 5px;margin-right:6px}#news .nt+.gi{display:none}
 }
@@ -407,7 +410,7 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
   const HUE = {'Always-on agent': '#2453c9', 'Open weight 경쟁': '#0a7ea4', 'AI lab 감시': '#a85a0c', 'Voice model 경쟁': '#b0315f', 'AI와 개발자의 일': '#6d3fd1', 'Decision model': '#7b6a00', 'Agent 보안 사고': '#5f646d'};
   const col = t => `--c:${HUE[t] || '#1c1e23'}`;
-  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null;
+  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf;
 
   function draw() {
     const time = ord === 'time', x = I.filter(i => sel ? i.thread === sel : T - i.n < span)
@@ -416,14 +419,15 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
     // 선은 그 흐름의 첫 줄에서 마지막 줄까지. 보이는 기간 앞에 더 있으면 바닥까지 잇는다
     if (time) L.forEach(t => { const at = x.map((i, k) => i.thread === t ? k : -1).filter(k => k >= 0); ext[t] = [at[0], TH[t].some(i => !x.includes(i)) ? Infinity : at[at.length - 1]] });
     const lanes = (i, k) => L.map(t => { const e = ext[t], on = e && k >= e[0] && k <= e[1]; return `<span class="fl${on ? ' l' : ''}${on && k === e[0] ? ' f' : ''}${on && k === e[1] ? ' e' : ''}" style="${col(t)}" data-t="${esc(t)}" title="${esc(t)}">${i.thread === t ? `<i class="${i.group === 'buzz' ? '' : 'k'}"></i>` : ''}</span>` }).join('');
-    const title = i => { const [a, ...b] = i.line.split(' — '); return b.length || i.group !== 'buzz' ? `<b>${esc(a)}</b>${esc(b.join(' — '))}` : esc(i.line) };
+    const title = i => { const [a, ...b] = i.line.split(' — '); return b.length || i.group !== 'buzz' ? `<b>${esc(a)}</b>${b.length ? `<span>${esc(b.join(' — '))}</span>` : ''}` : esc(i.line) };
     const gist = i => i.s[1] || i.s[0] || i.all.slice(0, 6).map(a => a.name).join(', ');
     const bundle = i => { const c = {}; i.all.forEach(a => (c[a.cat || '발표'] = c[a.cat || '발표'] || []).push(a));
       return '<div class="bs">' + Object.entries(c).map(([k, v]) => `<div><h3>${esc(k)}</h3>${v.map(a => { const s = (SUB[i.key] || []).find(s => s.short === a.name); return `<p>${out(a.url || i.url, esc(a.name))} ${esc(a.line)}${s && s.note ? ` <span class="nt">${esc(s.note)}</span>` : ''}</p>` }).join('')}</div>`).join('') + '</div>' };
-    const panel = i => '<div class="op">' + (i.all.length ? bundle(i) : `<ul>${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${esc(t)}</li>`).join('')}</ul>`) +
-      `<div class="sa">${out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, '댓글 보기') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div></div>`;
+    const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + (i.all.length ? bundle(i) : `<ul>${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${esc(t)}</li>`).join('')}</ul>`) +
+      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, '댓글 보기') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span></div>`;
+    cardOf = i => panel(i, 1);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
-      return `<div class="nr ${i.group}${nw ? ' nw' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}<div class="m"><button type="button" data-k="${esc(i.key)}" aria-expanded="${o}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></button>${o ? panel(i) : ''}</div></div>` };
+      return `<div class="nr ${i.group}${nw ? ' nw' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}${o ? '' : `<span class="gi">${esc(gist(i))}</span>`}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
     box.innerHTML = `<div class="top"><h1>${sel ? esc(sel) : '소식'}</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${sel ? `<button type="button" class="all" data-t="${esc(sel)}">전체 소식으로</button>` : seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}</div>
       <div class="ths">${(sel ? ALL : L).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" class="${t === sel ? 'on' : ''}">${esc(t)}</button>`).join('')}</div>
@@ -433,9 +437,32 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
   box.addEventListener('click', e => {
     const b = e.target.closest('[data-k],[data-t],[data-o],[data-s]'); if (!b || b.matches('.fxw')) return;
     const d = b.dataset, y = scrollY;
+    if (d.k) { if (MOUSE.matches) return; e.preventDefault() }  // 마우스면 링크 그대로 원문이 열린다
     if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) ord = d.o; else span = +d.s;
     draw(); scrollTo(0, d.t ? 0 : y);
   });
+  /* 올리면 뜨는 요약 — 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
+  const MOUSE = matchMedia('(hover:hover) and (pointer:fine)');
+  let tm = 0, hc = null;
+  const hide = () => { clearTimeout(tm); if (hc) hc.remove(); hc = null };
+  function pop(m, x) {
+    hide();
+    const i = I.find(i => i.key === m.firstElementChild.dataset.k), r = m.getBoundingClientRect();
+    hc = document.createElement('div'); hc.className = 'hc' + (i.all.length ? ' w' : ''); hc.innerHTML = cardOf(i); m.append(hc);
+    const w = hc.offsetWidth, end = document.documentElement.clientWidth - 12, l = x + 24 + w <= end ? x + 24 : Math.max(12, Math.min(x - 24, end) - w);
+    hc.style.left = l - r.left + 'px'; hc.style.top = Math.max(12, Math.min(r.top - 4, innerHeight - 12 - hc.offsetHeight)) - r.top + 'px';
+    poll(hc.querySelector('.fxw'));
+  }
+  box.addEventListener('mouseover', e => {
+    const m = e.target.closest('.m'); if (!MOUSE.matches || !m || m.contains(e.relatedTarget)) return;
+    let x = e.clientX; const mv = e => { x = e.clientX };
+    m.addEventListener('mousemove', mv); hide(); tm = setTimeout(() => { m.removeEventListener('mousemove', mv); pop(m, x) }, 120);
+    m.addEventListener('mouseleave', () => { m.removeEventListener('mousemove', mv); hide() }, {once: true});
+  });
+  // 키보드로 옮겨 다닐 때도 보인다
+  box.addEventListener('focusin', e => { if (MOUSE.matches && e.target.matches('.m>a:focus-visible')) pop(e.target.parentNode, e.target.getBoundingClientRect().left + 200) });
+  box.addEventListener('focusout', e => { const m = e.target.closest('.m'); if (hc && m && m.contains(hc) && !m.contains(e.relatedTarget) && !m.matches(':hover')) hide() });
+
   window.loadNews = () => {
     if (I) return; I = [];
     fetch('news.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
@@ -460,8 +487,9 @@ if (location.hash === '#!news' && window.__sdOwner) goTab('news');
       : `<button class="fx go" type="button">${I_FX}풀어 보기</button><span class="fh">${st.st === 'err' ? '지난번엔 실패했어요: ' + esc(st.msg) : st.st === 'busy' ? '다른 글을 푸는 중이에요. 끝나면 다시 눌러 줘요' : 'Now 가 그림으로 풀어 줘요(1~2분)'}</span>`;
   }
   // 줄을 닫거나 목록을 다시 그리면 w 가 화면에서 빠진다 — 그때는 묻기를 멈춘다
-  function got(w, p) { p.then(r => r.json()).then(st => { if (!w.isConnected) return; show(w, st); if (st.st === 'run') setTimeout(() => { if (w.isConnected) poll(w) }, 3000) }).catch(() => show(w, {st: 'off'})) }
-  function poll(w) { got(w, fetch(NX + '?k=' + encodeURIComponent(w.dataset.k))) }
+  function got(w, p) { p.then(r => r.json()).then(st => { if (!w.isConnected) return; show(w, st); if (st.st === 'run') setTimeout(() => { if (w.isConnected) poll(w) }, 3000) }).catch(() => { off = true; show(w, {st: 'off'}) }) }
+  let off = false;
+  function poll(w) { if (off) show(w, {st: 'off'}); else got(w, fetch(NX + '?k=' + encodeURIComponent(w.dataset.k))) }
   box.addEventListener('click', e => {
     const b = e.target.closest('.sa button.fx'); if (!b) return;
     const w = b.closest('.fxw');
