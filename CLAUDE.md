@@ -37,6 +37,7 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 「모델」 탭 스타일은 모두 `#models` 로 시작한다. 짧은 클래스 이름이 소식 탭과 겹치지 않게 하려는 것이다.
 - 모델 현황의 라인은 `update_models.py` 의 `LINES` 정규식으로 묶는다. 규칙에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 뜨니, 보이면 `LINES` 에 넣는다.
 - 「소식」 탭은 주인(`sd_owner` 쿠키)에게만 보인다. 주인 구독이 바뀌면 `scripts/news_prompt.md` 의 표와 `render_news.py` 의 「기준」 줄을 같이 고친다.
+- AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 빙 뉴스 검색에서 제목에 이름이 든 기사만 받는다(`collect_news.py` 의 `SVC`). 이것만 새로 있으면 하루에 한 번만 판단한다. 무엇을 남길지는 `news_prompt.md` 에 있다.
 - 소식 줄을 누르면 3줄 요약(`s`)과 줄기(`thread`, 같은 흐름의 글을 날짜순으로)가 펼쳐진다. 둘 다 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다 — 수집이 판단할 후보마다 본문을 받는다. 줄기 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
 - 펼친 판의 「풀어 보기」는 이 맥의 Now(`127.0.0.1:8900/aiexplain`, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「프롬프트 복사」가 대신 뜬다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.
