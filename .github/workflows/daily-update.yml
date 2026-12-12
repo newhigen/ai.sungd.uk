@@ -42,7 +42,7 @@ jobs:
 
       # ── 소식: 나에게 맞춘 AI 회사 소식 (주인에게만 보이는 탭) ──
       # 수집은 토큰 0. 새로 문턱을 넘은 글이 있을 때만 claude -p 가 JSON 으로 가르고,
-      # index.html 은 render_news.py 가 그린다 — 판단이 페이지를 직접 고치지 않는다.
+      # save_news.py 가 news.json 에 쌓는다 — 판단이 페이지를 직접 고치지 않는다.
       - name: Collect news candidates
         id: news
         run: python scripts/collect_news.py || echo "news_has_new=false" >> "$GITHUB_OUTPUT"
@@ -62,16 +62,16 @@ jobs:
             --permission-mode acceptEdits \
             --allowedTools "Read,Write" \
             --output-format json \
-          || echo "::warning::news judging returned non-zero — render keeps the previous news"
+          || echo "::warning::news judging returned non-zero — previous news is kept"
 
-      - name: Render and commit news
+      - name: Save and commit news
         if: steps.news.outputs.news_has_new == 'true'
         run: |
-          python scripts/render_news.py
+          python scripts/save_news.py
           git config user.name "ai-pick-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet index.html news.json; then
-            git add index.html news.json
+          if ! git diff --quiet news.json; then
+            git add news.json
             git commit -m "chore(news): 소식 갱신 (Claude)"
             git push
           fi

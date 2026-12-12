@@ -38,7 +38,7 @@ if broken or not blocks:
 else:
     print(f'✓ 인라인 스크립트 ({len(blocks)}개)')
 
-marks = ['<!--NEWS-->', '<!--/NEWS-->', '<!--MODELS-STATUS-->', '<!--/MODELS-STATUS-->']
+marks = ['<!--MODELS-STATUS-->', '<!--/MODELS-STATUS-->']
 off = [(m, src.count(m)) for m in marks if src.count(m) != 1]
 if off:
     bad = 1

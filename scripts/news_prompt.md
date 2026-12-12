@@ -15,7 +15,7 @@
 
 개인 사이트와 도구(정적 사이트, Python 스크립트, Android 앱)를 Claude Code 로 만든다. API 는 거의 안 쓰고 구독으로 쓴다. 기기는 맥(macOS)과 갤럭시(Android) 폰이다.
 
-주인은 **AI 업계 흐름 중 중요한 줄기**를 따라간다 — 의사결정 모델(Jev, Decisions API, Clef), 오픈 웨이트 경쟁(DeepSeek, Qwen, GLM, Kimi), 음성 모델 경쟁, 늘 켜 두는 에이전트(dots 와 피클, Instinct, 뮤즈, 버드 같은 AI 비서), 에이전트 보안 사고처럼 여러 회사가 같은 방향으로 움직이는 것. 자기 도구에 당장 안 닿아도 이런 줄기의 새 발표는 알아 두려 한다. Claude Code 를 잘 쓰는 법(effort, 스킬, 하네스)을 다룬 Anthropic 엔지니어 글도 챙겨 읽는다.
+주인은 **AI 업계 흐름 중 중요한 줄기**를 따라간다 — Decision model(Jev, Decisions API, Clef), Open weight 경쟁(DeepSeek, Qwen, GLM, Kimi), Voice model 경쟁, Always-on agent(dots 와 피클, Instinct, 뮤즈, 버드 같은 AI 비서), Agent 보안 사고처럼 여러 회사가 같은 방향으로 움직이는 것. 자기 도구에 당장 안 닿아도 이런 줄기의 새 발표는 알아 두려 한다. Claude Code 를 잘 쓰는 법(effort, 스킬, 하네스)을 다룬 Anthropic 엔지니어 글도 챙겨 읽는다.
 
 ## 가르는 기준
 
@@ -36,7 +36,7 @@
 - AI 비서 서비스(`co` 가 피클, Instinct, 뮤즈, 버드)는 뉴스 검색에서 온 기사다. 주인은 이런 서비스가 **어디까지 대신해 주고 어디서 막히는지**를 본다.
   - `know` 는 다섯뿐이다: 출시와 한국에서 쓸 수 있게 됨, 요금 변경, 큰 새 기능, 큰 플랫폼의 차단이나 제휴(카카오, 네이버, 쿠팡, 코레일, 통신사, WhatsApp), 보안이나 개인정보 사고. 한국에서 지금 쓸 수 있는 새 서비스나 큰 새 기능은 `try` 로 한다.
   - 투자, 기업 가치, 이용자 수, 인터뷰, 전망, 여러 서비스를 훑는 비교 기사는 `skip`. 같은 일을 다룬 기사가 여럿이면 사실이 가장 자세한 하나만 남긴다(`news.json` 에 이미 있으면 모두 `skip`).
-  - `co` 는 제목에 든 이름일 뿐이라 본문이 다른 서비스 이야기면 `line` 에 맞는 이름을 쓰고, 항목에 `co` 를 더해 바로잡는다(Claude Duet 이면 `"co": "Anthropic"`). `line` 은 「피클 — 쿠팡 접속 차단」 꼴. `thread` 는 「늘 켜 두는 에이전트」.
+  - `co` 는 제목에 든 이름일 뿐이라 본문이 다른 서비스 이야기면 `line` 에 맞는 이름을 쓰고, 항목에 `co` 를 더해 바로잡는다(Claude Duet 이면 `"co": "Anthropic"`). `line` 은 「피클 — 쿠팡 접속 차단」 꼴. `thread` 는 「Always-on agent」.
 - 몇 줄을 보일지는 화면이 자른다(무게 순). 개수를 맞추려고 `skip` 하지 않는다.
 
 ## 묶음 글 (`bundle: true`)
@@ -48,7 +48,8 @@
 
 ## 쓰는 법
 
-- `line` — **25자 안팎.** 이름이 먼저고, 이름만으로 뭔지 모를 때만 `— 짧은 설명`을 붙인다. 좋은 예: 「Claude Sonnet 5.5」, 「Gemini 4 Argon」, 「dots — 늘 켜 두는 에이전트」, 「Codex 어디서나 — 폰과 클라우드에서 Codex」. 나쁜 예: 「Sonnet 5.5 — 코딩과 문서 작업, 출력 30% 이상 빨라짐」(설명은 note 나 원문 몫이다). HN 점수는 넣지 않는다(화면이 붙인다). `skip` 도 쓴다(접힌 목록에 보인다). `이름 — 무엇` 꼴. 이름은 원문 그대로(GPT-6.1 Sol, Decisions API). 가운뎃점(·)은 쓰지 않는다.
+- `line` — **25자 안팎.** 이름이 먼저고, 이름만으로 뭔지 모를 때만 `— 짧은 설명`을 붙인다. 좋은 예: 「Claude Sonnet 5.5」, 「Gemini 4 Argon」, 「dots — Always-on agent」, 「Codex 어디서나 — 폰과 클라우드에서 Codex」. 나쁜 예: 「Sonnet 5.5 — 코딩과 문서 작업, 출력 30% 이상 빨라짐」(설명은 note 나 원문 몫이다). HN 점수는 넣지 않는다(화면이 붙인다). `skip` 도 쓴다(접힌 목록에 보인다). `이름 — 무엇` 꼴. 이름은 원문 그대로(GPT-6.1 Sol, Decisions API). 가운뎃점(·)은 쓰지 않는다.
+- **업계에서 영어로 쓰는 말은 영어로 쓴다**: agent, open weight, benchmark, frontier, multimodal, harness, reasoning, inference. `line`, `note`, `s`, 줄기 이름 모두 같다. 한국어로 굳은 말(모델, 요금제, 출시, 음성 인식)은 한국어로 둔다.
 - `short` — 15자 안팎 짧은 이름. 지난 주를 한 줄로 접을 때 쓴다.
 - `note` — `try`, `know` 만. 20자 안팎, 해요체. 화살표는 붙이지 않는다(화면이 붙인다).
 - **`line` 과 `note` 의 사실은 그 후보의 `title`, `desc`, `gn.desc`, `body` 에 글자로 적힌 것만 쓴다.** 숫자(배수, 퍼센트, 가격)도 마찬가지다.
@@ -58,14 +59,14 @@
 - `w` — 무게 1~3. 3 은 새 모델이나 새 제품, 2 는 기능, 1 은 그 밖.
 - `s` — 3줄 요약. `try`, `know`, `buzz` 만(`skip`, `event`, 묶음 하위 항목은 비운다). 소식 줄을 누르면 펼쳐져, 주인이 원문을 열기 전에 읽는다.
   - 3줄, 해요체. 한 줄에 25~55자, 한 줄에 사실 하나.
-  - 1줄 무엇인지(누가 무엇을 냈나, 무슨 글인가), 2줄 핵심 내용이나 숫자, 3줄 조건, 한계, 가격, 언제부터 같은 실용 정보.
+  - 1줄 무엇인지(누가 무엇을 냈나, 무슨 글인가), 2줄 핵심 내용이나 숫자(목록에 이 줄이 바로 보인다 — 이 줄만 읽어도 통하게 쓴다), 3줄 조건, 한계, 가격, 언제부터 같은 실용 정보.
   - **`body` 에 글자로 적힌 사실만 쓴다.** `body` 가 없으면 `desc`, `gn.desc` 로 쓰고, 그것도 없으면 `[]`. 평가와 수사(「놀랍게도」, 「~뿐만 아니라」)는 쓰지 않는다. 가운뎃점(·)도 쓰지 않는다.
   - 고유명사, 모델과 제품 이름, 업계에서 영어로 쓰는 용어(effort, benchmark 이름, agent)는 원문 그대로.
 - `thread` — 줄기 이름. 위 「주인」의 AI 업계 흐름에 드는 글만 단다. 비어 있어도 된다(대부분 비어 있다).
-  - `news.json` 에 이미 있는 줄기면 **그 이름을 글자 그대로** 쓴다(「의사결정 모델」, 「오픈 웨이트 경쟁」, 「음성 모델 경쟁」, 「늘 켜 두는 에이전트」, 「에이전트 보안 사고」, 「AI 연구소 감시」, 「AI 와 개발자의 일」).
+  - `news.json` 에 이미 있는 줄기면 **그 이름을 글자 그대로** 쓴다(「Decision model」, 「Open weight 경쟁」, 「Voice model 경쟁」, 「Always-on agent」, 「Agent 보안 사고」, 「AI lab 감시」, 「AI와 개발자의 일」).
   - 새 줄기는 같은 흐름의 글이 `news.json` 과 이번 후보를 합쳐 둘 이상일 때만 연다. 이름은 12자 안팎의 명사구, 그 분야에서 쓰는 말로. 은유로 지어내지 않는다.
   - 한 제품의 버전업(GPT-6 Sol 다음 GPT-6.1 Sol)은 줄기가 아니다 — 모델 출시는 「모델」 탭이 따로 그린다.
-  - 묶음 글의 `all` 항목에도 단다(예: DevDay 의 Decisions API 는 「의사결정 모델」). 화면은 같은 줄기의 글을 날짜순으로 이어 보여 준다.
+  - 묶음 글의 `all` 항목에도 단다(예: DevDay 의 Decisions API 는 「Decision model」). 화면은 같은 줄기의 글을 날짜순으로 이어 보여 준다.
 
 ## 쓸 것
 
@@ -73,9 +74,9 @@
 
 ```json
 [
-  {"key": "openai.com/index/introducing-dots", "group": "know", "line": "dots — 늘 켜 두는 에이전트", "short": "dots", "note": "Pro, Business Premium 전용이라 Plus 는 아직이에요", "w": 3, "event": "OpenAI DevDay", "thread": "늘 켜 두는 에이전트",
+  {"key": "openai.com/index/introducing-dots", "group": "know", "line": "dots — Always-on agent", "short": "dots", "note": "Pro, Business Premium 전용이라 Plus 는 아직이에요", "w": 3, "event": "OpenAI DevDay", "thread": "Always-on agent",
    "s": ["OpenAI가 항상 켜져 있는 에이전트 dots를 선보였어요.", "GPT-6 Astra가 구동하고, 자기 클라우드 컴퓨터와 4,000개 넘는 앱 연동을 가져요.", "Pro, Business Premium, 일부 지역 Enterprise에 오늘부터 순차 공개돼요."]},
-  {"key": "openai.com/index/devday-2026-recap", "group": "event", "line": "OpenAI DevDay — 발표 25개", "short": "DevDay", "note": "", "w": 3, "all": [{"cat": "모델", "name": "GPT-6.1 Sol", "line": "Astra 에 가까운 성능을 5분의 1 가격에", "url": "https://openai.com/index/gpt-6-1-sol/"}, {"cat": "API", "name": "Decisions API", "line": "문장 대신 판단과 확률을 돌려주는 API", "url": "https://openai.com/index/devday-2026-recap/", "thread": "의사결정 모델"}]},
+  {"key": "openai.com/index/devday-2026-recap", "group": "event", "line": "OpenAI DevDay — 발표 25개", "short": "DevDay", "note": "", "w": 3, "all": [{"cat": "모델", "name": "GPT-6.1 Sol", "line": "Astra 에 가까운 성능을 5분의 1 가격에", "url": "https://openai.com/index/gpt-6-1-sol/"}, {"cat": "API", "name": "Decisions API", "line": "문장 대신 판단과 확률을 돌려주는 API", "url": "https://openai.com/index/devday-2026-recap/", "thread": "Decision model"}]},
   {"key": "openai.com/index/devday-2026-recap#1", "of": "openai.com/index/devday-2026-recap", "group": "try", "line": "Codex 어디서나 — 폰과 클라우드에서 Codex 돌리기", "short": "Codex 어디서나", "note": "Plus 에도 열렸어요", "w": 2, "url": "https://learn.chatgpt.com/docs/cloud"},
   {"key": "elevenlabs.io/blog/eleven-v4", "group": "know", "line": "Eleven v4 — 감정 표현이 풍부해진 음성 모델", "short": "Eleven v4", "note": "…", "w": 3, "demo": "https://elevenlabs.io/v4", "demo_as": "듣기"}
 ]

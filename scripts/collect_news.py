@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """소식 후보 수집 — 지난 8일 동안 문턱을 넘은 글 중 아직 판단 안 한 것만 news_new.json 으로.
-토큰 0. 판단은 news_prompt.md(claude -p), 그리기는 render_news.py 가 한다.
+토큰 0. 판단은 news_prompt.md(claude -p), 쌓기는 save_news.py 가 한다.
 
 문턱
   - Hacker News 300점 이상 (세 회사 이름이 제목이나 주소에 든 글)
