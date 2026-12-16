@@ -2,7 +2,7 @@
 
 ## 읽을 것
 
-- `news_new.json` — 이번에 새로 문턱을 넘은 후보. 항목마다 `key, title, url, co, official, pts(HN 점수), date, desc, gn(긱뉴스 한국어 제목과 요약), bundle, body(원문 본문, 묶음 글은 6만 자, 나머지는 1만 2천 자까지), links(글 안 링크 `[주소, 글자]`), media(글에 박힌 영상과 소리 파일 수) — 이 둘은 ElevenLabs 와 claude.dev 글에만`.
+- `news_new.json` — 이번에 새로 문턱을 넘은 후보. 항목마다 `key, title, url, co, official, pts(HN 점수), date, desc, gn(긱뉴스 한국어 제목과 요약), bundle, body(원문 본문, 묶음 글은 6만 자, 공식 글은 1만 2천 자, 그 밖은 6천 자, 비서 기사는 3천 자까지), links(글 안 링크 `[주소, 글자]`), media(글에 박힌 영상과 소리 파일 수) — 이 둘은 ElevenLabs 와 claude.dev 글에만`.
 - `news.json` — 이미 가른 것(`items`). 겹치는 소식을 찾고, 이미 있는 줄기 이름(`thread`, 묶음 글은 `all` 안에도)을 읽는 데만 쓴다. 고치지 않는다.
 
 ## 주인

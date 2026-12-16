@@ -74,8 +74,11 @@ def fetch():
     s = get(URL)
     chunks = re.findall(r'self\.__next_f\.push\(\[1,"(.*?)"\]\)</script>', s, re.S)
     big = ''.join(json.loads('"' + c + '"') for c in chunks)
-    # 모델 객체 하나 안에서 name 뒤에 releaseDate 가 온다(사이에 shortName 등). 괄호 붙은 effort 변형은 뺀다
+    # 모델 이름과 출시일. 2026-12 부터는 effort 변형마다 "release":{"name": 기본 이름} 이 releaseDate 바로 앞에 붙는다.
+    # 그전 구조(name 뒤에 releaseDate, 괄호 붙은 effort 변형은 뺀다)도 같이 읽는다
     rel = {}
+    for m in re.finditer(r'"release":\{"slug":"[^"]*","name":"([^"]+)"\},"releaseDate":"(\d{4}-\d\d-\d\d)"', big):
+        rel.setdefault(m.group(1).strip(), m.group(2))
     for m in re.finditer(r'"name":"([^"(]+?)"[^{}]{0,300}?"releaseDate":"(\d{4}-\d\d-\d\d)"', big):
         rel.setdefault(m.group(1).strip(), m.group(2))
     tb, cost, opened = {}, {}, []
@@ -106,7 +109,7 @@ store.pop('tb4', None)      # 4.0 점수와 섞지 않는다
 store.setdefault('tb41', {})
 try:
     rel, tb, cost, opened = fetch()
-    if len(rel) < 50: raise ValueError(f'출시일이 {len(rel)}개뿐 — 페이지 구조가 바뀐 듯')
+    if len(rel) < 20: raise ValueError(f'출시일이 {len(rel)}개뿐 — 페이지 구조가 바뀐 듯')   # 4.1 페이지는 모델이 30개 안팎이다
     store['release'].update(rel)
     for k, v in tb.items(): store['tb41'][k] = v
     if tb: store.update(cost41=cost, opened=[n for n, _ in opened], open41=best_open(tb, cost, opened))
