@@ -177,6 +177,18 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .m{position:relative;min-width:0;padding-top:var(--g)}
 /* 본 글 체크 — 누르는 자리는 칸 전체, 보이는 네모는 14px */
 #news .ck{display:flex;justify-content:center;align-items:center;height:calc(var(--h) + var(--g));padding-top:var(--g)}#news .ck i{display:grid;place-items:center;width:14px;height:14px;border-radius:4px;box-shadow:inset 0 0 0 1.5px #b9bfc9;color:transparent}#news .ck svg{display:block}#news .ck:hover i{box-shadow:inset 0 0 0 1.5px var(--acc)}
+#news .cg{display:grid;grid-template-columns:84px repeat(4,minmax(0,1fr));column-gap:22px;margin-top:14px}
+#news .cg h3{font-size:15px;font-weight:700;margin:0;padding:0 0 10px;display:flex;align-items:center;gap:7px}#news .cg h3::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c)}
+#news .gd{font-size:13px;color:var(--sub);padding:14px 0 12px;border-top:1px solid #eceef1;line-height:20px}
+#news .gc{padding:10px 0 12px;border-top:1px solid #eceef1;display:flex;flex-direction:column;gap:4px;min-width:0}
+#news .gi{display:flex;gap:8px;align-items:flex-start;padding:3px 6px;border-radius:7px;font-size:14px;line-height:20px}
+#news .gi .ck{flex:none;height:20px;padding:0}#news .gi .m{min-width:0;flex:1;padding:0}#news .gi .m>a{display:block;white-space:normal;overflow-wrap:anywhere;color:inherit;text-decoration:none}#news .gi .m>a:hover b{text-decoration:underline}
+#news .gi b{font-weight:600}#news .gi .m>a>span:not(.tt){color:var(--sub)}
+#news .gi.v3{background:#dce6ff}#news .gi.v3 b{font-weight:800}#news .gi.v2{background:#f5f6f8}#news .gi.v1{opacity:.55}
+#news .gi .op{margin-right:0}#news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}
+#news .tt{display:inline-block;color:#fff;font-size:11px;font-weight:700;line-height:16px;padding:0 5px;border-radius:4px;margin-right:6px;vertical-align:1px}
+@media (max-width:700px){#news .cg{display:block}#news .cg>h3,#news .cg>span:first-child{display:none}#news .gd{display:block;font-weight:600;color:var(--ink)}
+ #news .gc{border:0;padding:2px 0 8px}#news .gc.em{display:none}#news .gc::before{content:attr(data-co);font-size:12px;color:var(--sub)}}
 #news .dn .ck i{background:#b9bfc9;color:#fff}#news .dn .m>a,#news .dn .sc{opacity:.45}#news .uc{font-weight:600;color:var(--acc2);line-height:20px}
 #news .m>a{color:inherit;text-decoration:none;display:flex;gap:10px;width:100%;align-items:baseline;white-space:nowrap;border-radius:5px}#news .m>a:hover b{color:var(--acc2)}
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:#3a3d44}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
@@ -458,9 +470,25 @@ if (location.hash === '#!news') goTab('news');
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
   const HUE = {'Always-on agent': '#2453c9', 'Open weight 경쟁': '#0a7ea4', 'AI lab 감시': '#a85a0c', 'Voice model 경쟁': '#b0315f', 'AI와 개발자의 일': '#6d3fd1', 'Decision model': '#7b6a00', 'Agent 보안 사고': '#5f646d'};
   const col = t => `--c:${HUE[t] || '#1c1e23'}`;
-  let I = null, SUB = {}, TH = {}, ALL = [], sel = null, ord = 'time', span = 14, open = null, cardOf, CK = null, undo = null, bad = false;  // CK 는 본 것으로 체크한 글. 서버가 안 닿으면 null 이고 체크 칸이 안 보인다
+  let I = null, SUB = {}, TH = {}, ALL = [], TL = [], view = 'co', sel = null, ord = 'time', span = 14, open = null, cardOf, openOf, CK = null, undo = null, bad = false;  // CK 는 본 것으로 체크한 글. 서버가 안 닿으면 null 이고 체크 칸이 안 보인다
   const V = '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">';
 
+  /* 회사별 — 날짜 줄 × 회사 칸. 칸 안은 중요도(imp, scripts/rate_prompt.md 가 매김) 순이고 3 은 파랑, 2 는 회색 바탕, 1 은 옅은 글씨.
+     세 도구의 새 기능(tools.json)도 그 회사 칸에 도구 이름표를 달고 섞는다. 해 본 것은 본 글 체크와 같은 칸이다 */
+  const COS = [['Anthropic', '#d0501e'], ['OpenAI', '#1c1e23'], ['Google', '#2560d6'], ['그 밖', '#8a8d93']];
+  const TOOL = {CC: ['Claude Code', '#d0501e'], CX: ['Codex', '#1c1e23'], AG: ['Antigravity', '#2560d6']}, TCO = {CC: 'Anthropic', CX: 'OpenAI', AG: 'Google'};
+  function grid(x) {  // 도구 노트는 판단이 한국어 이름(line)을 붙인 것만 보인다
+    const tl = sel ? [] : TL.filter(t => t.line && T - t.n < span), all = [...x.map(i => ({...i, c: COS.some(c => c[0] === i.co) ? i.co : '그 밖'})), ...tl.map(t => ({...t, c: TCO[t.tool]}))];
+    const days = [...new Set(all.map(i => i.n))].sort((a, b) => b - a), lv = i => i.imp || 2;
+    const ck = i => CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${CK.has(i.key)}" aria-label="${esc(i.line || i.en)} 해 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '';
+    const name = i => { const [a, ...b] = (i.line || i.en || '').split(' — '); return `<b>${esc(a)}</b>${b.length ? ` <span>${esc(b.join(' — '))}</span>` : ''}` };
+    const it = i => `<div class="gi v${lv(i)}${CK && CK.has(i.key) ? ' dn' : ''}"${i.why ? ` title="${esc(i.why)}"` : ''}>${ck(i)}<div class="m">${i.tool
+      ? `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer"><span class="tt" style="background:${TOOL[i.tool][1]}">${TOOL[i.tool][0]}</span>${name(i)}</a>`
+      : `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}">${name(i)}</a>${i.key === open ? `<div class="op">${openOf(i)}</div>` : ''}`}</div></div>`;
+    return `<div class="cg"><span></span>${COS.map(([c, h]) => `<h3 style="--c:${h}">${c}</h3>`).join('')}${days.map(n => `<span class="gd">${when(n)}</span>` + COS.map(([c]) => {
+      const v = all.filter(i => i.n === n && i.c === c).sort((a, b) => lv(b) - lv(a) || !!a.tool - !!b.tool);
+      return `<div class="gc${v.length ? '' : ' em'}" data-co="${c}">${v.map(it).join('')}</div>` }).join('')).join('')}</div>`;
+  }
   function draw() {
     const time = ord === 'time', in_ = I.filter(i => T - i.n < span), x = in_.filter(i => !sel || i.thread === sel)
       .sort((a, b) => time ? b.n - a.n || (a.group === 'buzz') - (b.group === 'buzz') || b.pts - a.pts : b.pts - a.pts || b.n - a.n);
@@ -483,22 +511,23 @@ if (location.hash === '#!news') goTab('news');
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + `<p class="mt">${esc(meta(i))}</p>` + (i.all.length ? bundle(i) : `<ul class="ls">${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${bold(t, i.b || [])}</li>`).join('')}</ul>`) +
       (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') + talk(i) +
       `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}</div>`;
-    cardOf = i => panel(i, 1);
+    cardOf = i => panel(i, 1); openOf = i => panel(i);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
       return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && CK.has(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${CK.has(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' && !o ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
     const left = CK ? x.filter(i => !CK.has(i.key)).length : 0;
     const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>모두 체크 되돌리기</button>' : left ? `<span class="uc">안 본 글 ${left}개</span><button type="button" class="all" data-all>모두 체크</button>` : '';
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
-    box.innerHTML = `<div class="top"><h1>소식</h1>${seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${note}</div>
+    const co = view === 'co';
+    box.innerHTML = `<div class="top"><h1>소식</h1>${seg('v', view, [['co', '회사별'], ['list', '목록']])}${co ? '' : seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${note}</div>
       <div class="ths">${(sel && !ths.includes(sel) ? [sel, ...ths] : ths).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" ${t === sel ? 'class="on" title="전체 보기"' : `title="${esc(t)}만 보기"`}>${esc(t)}${t === sel ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>`).join('')}</div>
-      <p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`;
+      ${co ? grid(x) : `<p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`}`;
     const w = $('#news .fxw'); if (w) poll(w);
   }
   box.addEventListener('click', e => {
-    const b = e.target.closest('[data-k],[data-t],[data-o],[data-s]'); if (!b || b.matches('.fxw')) return;
+    const b = e.target.closest('[data-k],[data-t],[data-o],[data-s],[data-v]'); if (!b || b.matches('.fxw')) return;
     const d = b.dataset, y = scrollY;
     if (d.k) { if (MOUSE.matches) return; e.preventDefault() }  // 마우스면 링크 그대로 원문이 열린다
-    if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) ord = d.o; else span = +d.s;
+    if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) ord = d.o; else if (d.v) view = d.v; else span = +d.s;
     undo = null; draw(); scrollTo(0, d.t ? 0 : y);
   });
   /* 올리면 뜨는 요약 — 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
@@ -508,6 +537,7 @@ if (location.hash === '#!news') goTab('news');
   function pop(m, x) {
     hide();
     const i = I.find(i => i.key === m.firstElementChild.dataset.k), r = m.getBoundingClientRect();
+    if (!i) return;  // 회사별 칸의 도구 노트는 카드가 없다
     hc = document.createElement('div'); hc.className = 'hc' + (i.all.length ? ' w' : ''); hc.innerHTML = cardOf(i); m.append(hc);
     const w = hc.offsetWidth, end = document.documentElement.clientWidth - 12, l = x + 24 + w <= end ? x + 24 : Math.max(12, Math.min(x - 24, end) - w);
     hc.style.left = l - r.left + 'px'; hc.style.top = Math.max(12, Math.min(r.top - 4, innerHeight - 12 - hc.offsetHeight)) - r.top + 'px';
@@ -537,7 +567,7 @@ if (location.hash === '#!news') goTab('news');
     const k = b.dataset.c, y = scrollY;
     if (k) { undo = null; mark([k], !CK.has(k)); box.querySelector(`[data-c="${CSS.escape(k)}"]`).focus({preventScroll: true}) }
     else if (undo) { const ks = undo; undo = null; mark(ks, false) }
-    else { undo = [...box.querySelectorAll('.nr:not(.dn) [data-c]')].map(b => b.dataset.c); mark(undo, true) }
+    else { undo = [...box.querySelectorAll('.nr:not(.dn) [data-c],.gi:not(.dn) [data-c]')].map(b => b.dataset.c); mark(undo, true) }
     scrollTo(0, y);
   });
   // 다른 기기에서 체크하고 돌아오면 이 화면도 따라간다. 날이 바뀌었으면 「며칠 전」도 다시 센다
@@ -549,6 +579,7 @@ if (location.hash === '#!news') goTab('news');
       const v = d.items.filter(i => i.group !== 'skip').map(i => ({...i, n: Date.parse(i.date) / 864e5, s: i.s || [], all: i.all || []}));
       v.forEach(i => { if (i.of) (SUB[i.of] = SUB[i.of] || []).push(i) });
       I = v.filter(i => !i.of); I.forEach(i => { if (i.thread) (TH[i.thread] = TH[i.thread] || []).push(i) });
+      fetch('tools.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { TL = d.items.map(t => ({...t, n: Date.parse(t.date) / 864e5})); if (view === 'co') draw() }).catch(() => {});
       const last = t => Math.max(...TH[t].map(i => i.n)); ALL = Object.keys(TH).sort((a, b) => last(b) - last(a) || TH[b].length - TH[a].length);
       draw(); pull();
     }).catch(() => { I = null; box.innerHTML = '<p>소식을 못 불러왔어요. 새로 고침해 주세요.</p>' });

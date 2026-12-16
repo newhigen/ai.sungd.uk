@@ -18,6 +18,7 @@ news.json     소식 탭 원본. 6주치. save_news.py 만 고친다. 탭을 열
 scripts/      update_models.py — Artificial Analysis 출시일과 점수, 세 도구의 노트와 모델 목록을 읽어 `#mstat` JSON 을 다시 쓴다
               소식 — collect_news.py(수집) → news_prompt.md(claude -p 가 가름) → save_news.py(news.json 에 쌓음). 그리기는 index.html
               HN 반응 — hn_talk.py(모으기) → talk_prompt.md(claude -p) → hn_talk.py save(news.json 의 talk)
+              도구 노트와 중요도 — tools.py(세 도구 새 기능을 tools.json 에) → rate_prompt.md(claude -p, 소식과 노트에 imp 1~3) → tools.py save
 ```
 
 ## 배포
@@ -49,4 +50,6 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 펼친 판의 「그림 설명 만들기」는 그 기기의 Now(`/aiexplain`, 맥 8900, 윈도우 8950, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「설명 프롬프트 복사」가 대신 뜬다.
 - 「데모 영상 보기」(`video`)는 `scripts/find_video.py` 가 공식 글에 박힌 첫 영상을 찾은 것이다. 토큰 0. 언론 기사와 개인 블로그는 안 본다. 지난 것까지 채우려면 `VIDEO_ALL=1 python scripts/save_news.py`.
 - 모든 카드에 「바로 써 보기」와 「그림 설명 만들기」가 나란히 있다. 「바로 써 보기」는 같은 Now 의 `/personal.html#new?eng=…&say=…` 를 새 탭으로 연다. 프롬프트를 채우기만 하고 보내는 것은 사람이 누른다. Now 는 8900(맥)과 8950(윈도우)에서 찾고, 안 닿으면 프롬프트를 복사한다.
+- 소식 탭의 첫 보기는 「회사별」이다. 날짜 줄 × 회사 칸(Anthropic, OpenAI, Google, 그 밖)에 소식과 세 도구의 새 기능(`tools.json`)을 섞고, 칸 안은 중요도(`imp`) 순이다. 3 은 옅은 파랑 바탕에 굵게, 2 는 회색 바탕, 1 은 옅은 글씨(2026-12-16 시안 다3 으로 정함). 「목록」은 예전 시간순 목록이다.
+- 중요도는 `rate_prompt.md` 가 주인이 실제로 쓰는 것(auto mode, workflow, 훅)에 맞춰 매긴다. 판단 전인 도구 노트는 영어 원문뿐이라 화면에 안 보인다. 도구 노트는 Claude Code 「Added」 줄, Codex 정식 릴리스의 New Features, Antigravity 「Added」 줄만 받고 관리자, gateway, 클라우드 공급자 줄은 `tools.py` 의 `SKIP` 이 뺀다. 해 본 것 체크는 본 글 체크와 같은 칸(`seen.sungd.uk`)이다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.
