@@ -12,6 +12,8 @@
   - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 공식 소식 창구가 없어 뉴스 검색에서 제목에 이름이 든 기사만, 한 번에 넷까지.
     같은 소식을 여러 매체가 쓰니 제목 낱말이 절반 넘게 겹치는 기사는 뺀다
   - claude.dev 블로그(Anthropic 엔지니어의 Claude Code 사용 글)도 점수와 상관없이 다 받는다
+  - Claude Code 릴리스(GitHub releases)는 버전마다 하나. 본문이 곧 변경 목록이라 따로 안 받는다.
+    거의 날마다 나와서 공식 발표처럼 바로 판단을 부르지 않고, 다른 소식과 같이(3시간 창) 간다
 후보마다 본문을 r.jina.ai 로 받아 둔다 — 판단이 3줄 요약을 쓴다. openai.com 은 봇을 막고, github.com 은 jina 가 막혀 원 페이지를 푼다."""
 import re, json, os, time, subprocess, datetime, urllib.parse, html
 from email.utils import parsedate_to_datetime
@@ -130,6 +132,17 @@ for m in re.finditer(r'href="(/news/[a-z0-9-]+)".{0,1500}?([A-Z][a-z]{2} \d{1,2}
     t = re.search(r'og:title" content="([^"]*)"', fetch(url))
     add(norm(url), url=url, title=html.unescape(t.group(1)) if t else m.group(1).split('/')[-1], co='Anthropic', official=True, date=kst(ts), src='news')
 
+# ── Claude Code 릴리스: 버전마다 후보 하나, 본문은 변경 목록 그대로 ──
+try: rel = json.loads(fetch('https://api.github.com/repos/anthropics/claude-code/releases?per_page=20'))
+except Exception: rel = []
+for r in rel if isinstance(rel, list) else []:
+    try: ts = int(datetime.datetime.fromisoformat(r['published_at'].replace('Z', '+00:00')).timestamp())
+    except Exception: continue
+    if ts < T0 or r.get('draft') or r.get('prerelease'): continue
+    url, v = r['html_url'], r['tag_name'].lstrip('v')
+    add(norm(url), url=url, title=f'Claude Code {v}', co='Anthropic', official=True, date=kst(ts), src='cc',
+        body=(r.get('body') or '')[:12000])
+
 # ── 관심 블로그(ElevenLabs, claude.dev): 목록에서 최근 글만 골라 글 페이지에서 제목, 날짜, 글 안 링크를 받는다 ──
 MEDIA = [('ElevenLabs', 'https://elevenlabs.io', '/blog', r'/blog/(?!category/|authors/)[a-z0-9-]+'),
          ('Anthropic', 'https://claude.dev', '/blog/', r'/blog/[a-z0-9-]+/'),
@@ -217,7 +230,7 @@ def body(u):
     return re.sub(r'\]\(https?://[^)]*\.(?:png|jpe?g|webp|gif)[^)]*\)', ']', b)  # 이미지 주소는 걷어 낸다(설명만 남게)
 new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
 # 판단(claude -p)은 3시간에 한 번 — 공식 발표나 1000점 넘는 글이 오면 바로
-big = any(c['official'] or c['pts'] >= 1000 for c in new)
+big = any((c['official'] and c['src'] != 'cc') or c['pts'] >= 1000 for c in new)
 if new and not big and NOW - state.get('judged_at', 0) < 3 * 3600:
     print(f'소식 후보 {len(new)}개 — 3시간 안에 판단했으니 다음에'); new = []
 # 비서 서비스 기사만 있으면 하루에 한 번 — 다른 소식을 판단할 때 얹혀 간다
@@ -225,7 +238,7 @@ if new and all(c['src'] == 'svc' for c in new) and NOW - state.get('judged_at', 
     print(f'비서 서비스 기사 {len(new)}개뿐 — 다른 소식과 같이'); new = []
 for c in new:  # 본문은 이번에 판단할 후보만 받는다
     c['bundle'] = bool(c['official'] and BUNDLE.search(c['title'] + ' ' + c.get('desc', '')))
-    if 'ycombinator.com' in c['url']: continue  # HN 글 자체(Ask HN 등)는 본문이 없다
+    if 'ycombinator.com' in c['url'] or c.get('body'): continue  # HN 글 자체(Ask HN 등)는 본문이 없고, 릴리스는 이미 받았다
     # 묶음은 받을 때마다 길이가 달라 넉넉히. 공식 글이 아니면 앞 6천 자, 비서 기사는 3천 자로 요약한다
     c['body'] = body(c['url'])[:60000 if c['bundle'] else 12000 if c['official'] else 3000 if c['src'] == 'svc' else 6000]
 json.dump(new, open('news_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
