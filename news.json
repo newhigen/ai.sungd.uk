@@ -30,7 +30,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "MCP 이벤트 구독, beta 라 볼 만한 정도예요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
@@ -61,7 +63,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "파트너 전용이라 못 써요"
   },
   {
    "key": "sports.donga.com/it/article/all/20261216/135210421/1",
@@ -147,7 +151,9 @@
     "81.4%에 중대한 오류"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "의료 판독 benchmark 라 먼 화제예요"
   },
   {
    "key": "openintelligence.foundation/protect-open-models",
@@ -554,7 +560,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "훅에서 첨부 이미지 경로를 읽을 수 있어요"
   },
   {
    "key": "fnnews.com/news/202612161821025161",
@@ -655,7 +663,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "/doctor prompt-audit 로 CLAUDE.md 를 바로 정리해요"
   },
   {
    "key": "claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
@@ -687,7 +697,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "스케줄 작업과 artifact 활용 사례예요"
   },
   {
    "key": "claude.com/resources/articles/connect-plugins-with-claude-account",
@@ -1020,7 +1032,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "물리 기기 표준이라 당장 쓸 일 없어요"
   },
   {
    "key": "zdnet.co.kr/view/?no=20261215150808",
@@ -1439,7 +1453,9 @@
       "t": "리뷰하기 전에는 slop 인지 알 수 없어 리뷰 방식이 바뀌어야 한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Go 기여 정책이라 주인과 멀어요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.347",
@@ -1471,7 +1487,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "auto mode 가 막은 명령을 바로 허용해요"
   },
   {
    "key": "gemini.google/overview/agent",
@@ -1610,7 +1628,9 @@
    ],
    "thread": "Voice model 경쟁",
    "all": [],
-   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4",
+   "imp": 1,
+   "why": "더빙 모델이라 안 쓰는 영역이에요"
   },
   {
    "key": "ddaily.co.kr/page/view/2026121514592293031",
@@ -4020,7 +4040,9 @@
     "끝난 agent는 다시 돌지 않아요"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 3,
+   "why": "멈춘 workflow 를 처음부터 안 돌려도 돼요"
   },
   {
    "key": "cryptography-letter.ai",

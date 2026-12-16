@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "key": "cc-2.1.349-1",
+   "tool": "CC",
+   "ver": "2.1.349",
+   "date": "2026-12-17",
+   "en": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "MCP 이벤트를 받지만 beta 라 급하진 않아요",
+   "line": "MCP 서버 이벤트 구독 — Pro, Max, Ultra 에서 opt-in beta",
+   "same": "github.com/anthropics/claude-code/releases/tag/v2.1.349"
+  },
+  {
+   "key": "cc-2.1.349-2",
+   "tool": "CC",
+   "ver": "2.1.349",
+   "date": "2026-12-17",
+   "en": "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in `/plugin`",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "API 문서 검색 플러그인이라 주인과 거리가 있어요",
+   "line": "Claude Platform 플러그인 — API 문서 검색, /plugin 에서 끄기"
+  },
+  {
+   "key": "cc-2.1.349-3",
+   "tool": "CC",
+   "ver": "2.1.349",
+   "date": "2026-12-17",
+   "en": "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "로그인 안내 잔손질이에요",
+   "line": "MCP 인증 로그인 프롬프트 — 도구 호출 중 인증 요청 시 표시"
+  },
+  {
+   "key": "cc-2.1.349-4",
+   "tool": "CC",
+   "ver": "2.1.349",
+   "date": "2026-12-17",
+   "en": "Added `CLAUDE_CODE_WEB_SEARCH_MODEL` to choose the model that runs web searches and summarizes the results",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "웹 검색 모델을 골라 비용을 줄일 수 있어요",
+   "line": "CLAUDE_CODE_WEB_SEARCH_MODEL — 웹 검색을 돌릴 모델 선택"
+  },
+  {
    "key": "cc-2.1.348-1",
    "tool": "CC",
    "ver": "2.1.348",
