@@ -6,8 +6,8 @@
 
 HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
 반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.
-순위가 자리를 잡은 뒤에 한 번만 붙인다 — 글이 올라오고 12시간이 지났고 댓글이 100개를 넘은 글, 지난 4일 것만 본다."""
-import json, os, re, sys, html, time, subprocess, datetime
+HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 순위가 자리를 잡은 뒤에 한 번만 붙인다 — 글이 올라오고 12시간이 지났고 댓글이 100개를 넘은 글, 지난 4일 것만 본다."""
+import json, os, re, sys, html, time, subprocess, datetime, urllib.parse
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/140 Safari/537.36'
 KST = datetime.timezone(datetime.timedelta(hours=9))
@@ -30,15 +30,27 @@ def text(t, n):
 def size(c): return sum(1 + size(k) for k in c.get('children') or [] if k.get('text'))
 
 
+def norm(u): return re.sub(r'^https?://(www\.)?', '', u or '').split('#')[0].split('?')[0].rstrip('/').lower()
+
+
+def by_url(u):
+    """HN 이 아닌 곳(공식 블로그, 긱뉴스, 뉴스)에서 들어온 글도 HN 에서 따로 토론됐으면 그 글을 쓴다. 주소가 같은 것 중 댓글이 가장 많은 것"""
+    q = 'https://hn.algolia.com/api/v1/search?' + urllib.parse.urlencode({'query': norm(u), 'restrictSearchableAttributes': 'url', 'tags': 'story', 'hitsPerPage': 10})
+    h = [x for x in (get(q) or {}).get('hits', []) if norm(x.get('url')) == norm(u) and (x.get('num_comments') or 0) >= MIN_CMT]
+    return int(max(h, key=lambda x: x['num_comments'])['objectID']) if h else None
+
+
 def collect():
     state = json.load(open('news.json', encoding='utf-8'))
     cut = (datetime.datetime.now(KST).date() - datetime.timedelta(days=DAYS)).isoformat()
     out = []
     for i in state['items']:
-        if not i.get('hn') or 'talk' in i or i['date'] < cut: continue
-        f = get(f"https://hacker-news.firebaseio.com/v0/item/{i['hn']}.json")
+        if 'talk' in i or i['date'] < cut or i.get('of'): continue
+        hn = i.get('hn') or by_url(i['url'])
+        if not hn: continue
+        f = get(f"https://hacker-news.firebaseio.com/v0/item/{hn}.json")
         if not f or NOW - f.get('time', NOW) < AGE or f.get('descendants', 0) < MIN_CMT: continue
-        a = get(f"https://hn.algolia.com/api/v1/items/{i['hn']}")
+        a = get(f"https://hn.algolia.com/api/v1/items/{hn}")
         if not a: continue
         tops = {c['id']: c for c in a.get('children') or [] if c.get('text')}
         order = [k for k in f.get('kids') or [] if k in tops]
@@ -51,7 +63,7 @@ def collect():
             re_ = sorted((x for x in c.get('children') or [] if x.get('text')), key=lambda x: -size(x))[:2]
             rows.append(dict(id=k, who=c.get('author'), rank=rank[k], n=n[k], text=text(c['text'], 600),
                              re=[dict(who=x.get('author'), n=size(x), text=text(x['text'], 300)) for x in re_]))
-        out.append(dict(key=i['key'], title=i.get('title') or i['line'], line=i['line'], s=i.get('s') or [], cmt=f['descendants'], rows=len(order), c=rows))
+        out.append(dict(key=i['key'], hn=hn, title=i.get('title') or i['line'], line=i['line'], s=i.get('s') or [], cmt=f['descendants'], rows=len(order), c=rows))
     json.dump(out, open('talk_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 붙일 글 {len(out)}개')
     if os.environ.get('GITHUB_OUTPUT'):
@@ -86,7 +98,8 @@ def save():
     got = 0
     for i in state['items']:
         if i['key'] not in cands: continue
-        i['talk'] = build(cands[i['key']], judged.get(i['key']) or {})   # 판단이 비었거나 틀리면 {} — 다시 부르지 않는다(시간마다 토큰이 새지 않게)
+        i['talk'] = build(cands[i['key']], judged.get(i['key']) or {})
+        if i['talk'] and not i.get('hn'): i['hn'] = cands[i['key']]['hn']   # 카드에 「Hacker News 댓글」 링크가 생긴다   # 판단이 비었거나 틀리면 {} — 다시 부르지 않는다(시간마다 토큰이 새지 않게)
         got += bool(i['talk'])
     json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 {got}/{len(cands)}개 붙임')
