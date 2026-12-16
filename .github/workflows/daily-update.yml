@@ -75,3 +75,30 @@ jobs:
             git commit -m "chore(news): 소식 갱신 (Claude)"
             git push
           fi
+
+      # ── HN 반응: 12시간이 지나 댓글이 100개를 넘은 HN 글에 한 번만. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
+      - name: Collect HN talk
+        id: talk
+        run: python scripts/hn_talk.py || echo "talk_has_new=false" >> "$GITHUB_OUTPUT"
+
+      - name: Judge and save HN talk
+        if: steps.talk.outputs.talk_has_new == 'true'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          command -v claude >/dev/null || npm install -g @anthropic-ai/claude-code
+          claude -p "$(cat scripts/talk_prompt.md)" \
+            --model claude-sonnet-5-5 \
+            --max-turns 20 \
+            --permission-mode acceptEdits \
+            --allowedTools "Read,Write" \
+            --output-format json \
+          || echo "::warning::HN talk judging returned non-zero"
+          python scripts/hn_talk.py save
+          git config user.name "ai-pick-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet news.json; then
+            git add news.json
+            git commit -m "chore(news): HN 반응 붙임 (Claude)"
+            git pull -q --rebase && git push
+          fi

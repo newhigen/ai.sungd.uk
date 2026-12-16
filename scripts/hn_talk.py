@@ -1,0 +1,96 @@
+# -*- coding: utf-8 -*-
+"""HN 반응 — 소식 중 Hacker News 댓글이 많은 글에 「입장이 어떻게 갈렸나, 무엇이 공감받고 무엇이 갈렸나」를 붙인다.
+
+  python scripts/hn_talk.py         모으기(토큰 0). 붙일 글이 있으면 talk_new.json 을 쓰고 talk_has_new=true
+  python scripts/hn_talk.py save    talk_judged.json(claude -p 가 쓴 것)을 news.json 의 talk 로 붙인다(토큰 0)
+
+HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
+반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.
+순위가 자리를 잡은 뒤에 한 번만 붙인다 — 글이 올라오고 12시간이 지났고 댓글이 100개를 넘은 글, 지난 4일 것만 본다."""
+import json, os, re, sys, html, time, subprocess, datetime
+
+UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/140 Safari/537.36'
+KST = datetime.timezone(datetime.timedelta(hours=9))
+NOW = int(time.time())
+MIN_CMT, AGE, DAYS = 100, 12 * 3600, 4
+TOP = 10        # 순위 위에서 몇, 답글 많은 쪽에서 몇을 판단에 넘기나
+SPLIT_N, SPLIT_R = 8, 30   # 갈림: 답글이 8개 넘게 달렸는데 순위가 30위 밖으로 내려앉은 줄기
+
+
+def get(u):
+    try: return json.loads(subprocess.run(['curl', '-sL', '--max-time', '30', '-A', UA, u], capture_output=True, encoding='utf-8', errors='replace', timeout=40).stdout)
+    except Exception: return None
+
+
+def text(t, n):
+    t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t or ''))).strip()
+    return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + ' …'
+
+
+def size(c): return sum(1 + size(k) for k in c.get('children') or [] if k.get('text'))
+
+
+def collect():
+    state = json.load(open('news.json', encoding='utf-8'))
+    cut = (datetime.datetime.now(KST).date() - datetime.timedelta(days=DAYS)).isoformat()
+    out = []
+    for i in state['items']:
+        if not i.get('hn') or 'talk' in i or i['date'] < cut: continue
+        f = get(f"https://hacker-news.firebaseio.com/v0/item/{i['hn']}.json")
+        if not f or NOW - f.get('time', NOW) < AGE or f.get('descendants', 0) < MIN_CMT: continue
+        a = get(f"https://hn.algolia.com/api/v1/items/{i['hn']}")
+        if not a: continue
+        tops = {c['id']: c for c in a.get('children') or [] if c.get('text')}
+        order = [k for k in f.get('kids') or [] if k in tops]
+        rank = {k: r for r, k in enumerate(order, 1)}
+        n = {k: size(tops[k]) for k in order}
+        pick = order[:TOP] + sorted(order, key=lambda k: -n[k])[:TOP] + sorted((k for k in order if n[k] > SPLIT_N and rank[k] > SPLIT_R), key=lambda k: -n[k])[:3]
+        rows = []
+        for k in dict.fromkeys(pick):
+            c = tops[k]
+            re_ = sorted((x for x in c.get('children') or [] if x.get('text')), key=lambda x: -size(x))[:2]
+            rows.append(dict(id=k, who=c.get('author'), rank=rank[k], n=n[k], text=text(c['text'], 600),
+                             re=[dict(who=x.get('author'), n=size(x), text=text(x['text'], 300)) for x in re_]))
+        out.append(dict(key=i['key'], title=i.get('title') or i['line'], line=i['line'], s=i.get('s') or [], cmt=f['descendants'], rows=len(order), c=rows))
+    json.dump(out, open('talk_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'HN 반응 붙일 글 {len(out)}개')
+    if os.environ.get('GITHUB_OUTPUT'):
+        open(os.environ['GITHUB_OUTPUT'], 'a').write(f"talk_has_new={'true' if out else 'false'}\n")
+
+
+def build(cand, j):
+    rows = {r['id']: r for r in cand['c']}
+    sides = [s for s in j.get('sides') or [] if isinstance(s, dict) and s.get('name') and s.get('line')][:3]
+    c = {}
+    for k, v in (j.get('c') or {}).items():
+        if str(k).isdigit() and int(k) in rows and isinstance(v, list) and len(v) == 2 and str(v[1]).strip():
+            c[int(k)] = (v[0] if isinstance(v[0], int) and 0 <= v[0] < len(sides) else -1, str(v[1]).strip())
+    if len(sides) < 2 or not c: return {}
+    vol = [sum(rows[k]['n'] + 1 for k, (s, _) in c.items() if s == x) for x in range(len(sides))]
+    keep = [x for x in range(len(sides)) if vol[x]]
+    if len(keep) < 2: return {}
+    p = lambda kind, k: dict(k=kind, id=k, r=rows[k]['rank'], n=rows[k]['n'], t=c[k][1])
+    big = max(c, key=lambda k: rows[k]['n'])
+    up = [k for k in sorted(c, key=lambda k: rows[k]['rank']) if k != big and rows[k]['rank'] <= 10][:2]
+    split = [k for k in sorted(c, key=lambda k: -rows[k]['n']) if k != big and rows[k]['n'] > SPLIT_N and rows[k]['rank'] > SPLIT_R][:2]
+    return dict(cmt=cand['cmt'], rows=cand['rows'], sides=[dict(name=sides[x]['name'].strip(), line=sides[x]['line'].strip(), v=vol[x]) for x in sorted(keep, key=lambda x: -vol[x])],
+                picks=[p('up', k) for k in up] + [p('split', k) for k in split] + [p('big', big)])
+
+
+def save():
+    try: cands = {c['key']: c for c in json.load(open('talk_new.json', encoding='utf-8'))}
+    except (OSError, ValueError): return print('talk_new.json 이 없어요')
+    try: judged = {j['key']: j for j in json.load(open('talk_judged.json', encoding='utf-8')) if isinstance(j, dict) and j.get('key')}
+    except (OSError, ValueError): judged = {}
+    state = json.load(open('news.json', encoding='utf-8'))
+    got = 0
+    for i in state['items']:
+        if i['key'] not in cands: continue
+        i['talk'] = build(cands[i['key']], judged.get(i['key']) or {})   # 판단이 비었거나 틀리면 {} — 다시 부르지 않는다(시간마다 토큰이 새지 않게)
+        got += bool(i['talk'])
+    json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'HN 반응 {got}/{len(cands)}개 붙임')
+
+
+if __name__ == '__main__':
+    save() if sys.argv[1:] == ['save'] else collect()

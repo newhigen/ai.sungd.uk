@@ -189,6 +189,13 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .hc h2{font-size:15px;line-height:1.4;font-weight:400}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
 #news .op{padding:2px 0 12px;line-height:1.55;color:#3a3d44}#news .ls li{position:relative;padding:2px 0 2px 13px}#news .ls li::before{content:"";position:absolute;left:1px;top:10px;width:4px;height:4px;border-radius:50%;background:var(--acc)}#news .ls b{font-weight:600;color:var(--ink)}
 #news .mt{font-size:12px;line-height:18px;color:var(--sub);margin-bottom:8px}
+#news .tk{margin-top:12px;font-size:13.5px;line-height:1.45}#news .tkh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--sub)}#news .tkh span+span{font-weight:400;color:#9aa0a8}
+#news .tkb{display:flex;gap:2px;height:6px;margin:5px 0 7px;border-radius:3px;overflow:hidden}#news .tkb i{opacity:.55}
+#news .tks{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 8px;align-items:baseline}#news .tk .tg{font-size:12px;font-weight:600;line-height:19px;padding:0 6px;border-radius:5px;text-align:center;white-space:nowrap}
+#news .tkp{margin-top:10px;padding:7px 10px 8px;border-radius:8px;background:#f5f6f8}#news .tkp .tkh{margin-bottom:3px}
+#news .tkp a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:baseline;padding:2px 0;color:#3a3d44;text-decoration:none}#news .tkp a:hover>span+span{color:var(--ink);text-decoration:underline}
+#news .tkp em{font-style:normal;font-size:12px;color:#9aa0a8;margin-left:6px;white-space:nowrap}
+#news .tkp .up .tg{background:#ddf3e6;color:#1e7a48}#news .tkp .split .tg{background:#ffe6cf;color:#a85a0c}#news .tkp .big .tg{background:#e6e8eb;color:#3a3d44}
 #news .me{display:flex;gap:8px;margin-top:10px;padding:7px 12px;border-radius:8px;line-height:20px;font-weight:600;color:var(--good);background:#eef8f2}#news .me svg{display:block;flex:none;margin-top:2px}
 #news .bs{columns:3 300px;column-gap:40px}#news .bs div{break-inside:avoid;margin-bottom:10px}#news .bs h3{font-size:13px;font-weight:700;color:var(--ink)}#news .bs a{margin-right:4px;font-weight:600;color:var(--ink);text-decoration:none}#news .bs a:hover{color:var(--acc2)}
 #news .sa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}#news .fxw{display:contents}
@@ -467,8 +474,14 @@ if (location.hash === '#!news') goTab('news');
     // 굵은 말(b)은 s 에 글자 그대로 있는 구절이다
     const bold = (t, b) => b.reduce((h, p) => h.replace(esc(p), m => `<b>${m}</b>`), esc(t));
     const meta = i => [/^https?:/.test(i.url) ? new URL(i.url).hostname.replace(/^www\./, '') : '', `${md(i.n)} ${ago(i.n)}`, i.pts ? `Hacker News ${i.pts}점` : ''].filter(Boolean).join(', ');
+    /* HN 반응 — 입장이 갈린 비율과 공감, 갈림, 큰 논쟁. scripts/hn_talk.py 가 붙인다. 공감은 HN 이 위에 놓은 순서, 갈림은 순위가 내려앉았는데 답글이 많은 줄기 */
+    const TC = [['#dce7ff', '#2453c9'], ['#fbdde8', '#b0315f'], ['#d3f3ea', '#0b7d68']], TK = {up: '공감', split: '갈림', big: '큰 논쟁'};
+    const talk = i => { const t = i.talk; if (!t || !t.sides) return '';
+      return `<div class="tk"><p class="tkh"><span>HN 반응</span><span>댓글 ${t.cmt}개</span></p><div class="tkb">${t.sides.map((s, k) => `<i style="flex:${s.v};background:${TC[k][1]}"></i>`).join('')}</div>
+        <div class="tks">${t.sides.map((s, k) => `<span class="tg" style="background:${TC[k][0]};color:${TC[k][1]}">${esc(s.name)}</span><span>${esc(s.line)}</span>`).join('')}</div>
+        ${t.picks.length ? `<div class="tkp"><p class="tkh"><span>공감과 갈림</span><span>맨 위 댓글 ${t.rows}개의 HN 순위와 답글 수로</span></p>${t.picks.map(p => `<a class="${p.k}" href="https://news.ycombinator.com/item?id=${+p.id}" target="_blank" rel="noopener noreferrer"><span class="tg">${TK[p.k]}</span><span>${esc(p.t)}<em>${p.r}위${p.k === 'split' ? '인데' : ','} 답글 ${p.n}</em></span></a>`).join('')}</div>` : ''}</div>` };
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + `<p class="mt">${esc(meta(i))}</p>` + (i.all.length ? bundle(i) : `<ul class="ls">${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${bold(t, i.b || [])}</li>`).join('')}</ul>`) +
-      (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') +
+      (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') + talk(i) +
       `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}</div>`;
     cardOf = i => panel(i, 1);
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
