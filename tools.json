@@ -64,7 +64,8 @@
    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
    "imp": 1,
    "why": "Codex 는 가끔만 써서 알아만 두면 돼요",
-   "line": "기본 모델 GPT-6.3 Astra — 설정 안 한 계정의 새 대화"
+   "line": "기본 모델 GPT-6.3 Astra — 설정 안 한 계정의 새 대화",
+   "same": "openai.com/index/introducing-gpt-6-3-astra"
   },
   {
    "key": "cx-0.178.0-2",
@@ -251,7 +252,8 @@
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
    "imp": 1,
    "why": "암호 해독 작업은 하지 않아요",
-   "line": "모델 자동 전환 — 암호 해독으로 걸리면 이전 모델로"
+   "line": "모델 자동 전환 — 암호 해독으로 걸리면 이전 모델로",
+   "same": "claude.com/changelog/cyber-safeguards-cryptanalysis"
   },
   {
    "key": "cc-2.1.345-8",
@@ -757,7 +759,8 @@
    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
    "imp": 3,
    "why": "내 훅과 skill 의 낡은 군더더기를 찾아요",
-   "line": "harness 점검 — /claude-api harness-audit"
+   "line": "harness 점검 — /claude-api harness-audit",
+   "same": "claude.dev/blog/unhobbling-agent-harnesses"
   },
   {
    "key": "cc-2.1.335-8",

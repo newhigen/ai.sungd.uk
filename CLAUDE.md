@@ -33,7 +33,7 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 ## ⚠ 경고
 
 - 구간 표식(`<!--MODELS-STATUS-->`)은 스크립트가 경계로 쓴다. 그대로 둔다.
-- 탭은 모델과 소식 둘이다. 첫 화면은 모델이다.
+- 탭은 모델, 소식, 회사별 셋이다. 첫 화면은 모델이다.
 - 「모델」 탭의 차트 값(MD)과 색(MC)은 손으로 갱신한다. 색은 도구마다 하나(Claude Code 주황, Codex 검정, Antigravity 파랑)이고 작은 모델일수록 흰색을 조금씩 섞는다(주황과 파랑은 10%, 검정은 14%씩). 모델은 선 모양(`dash`)으로 가르고 순서는 MC 에 적은 순서다(도구마다 네 자리). 오픈 웨이트 선(보라)과 「그 밖」의 회색 점은 손대지 않는다 — `update_models.py` 가 매시 점수, 비용, 공개 여부를 읽어 `#mstat` 에 넣는다. 점 크기는 effort 이고 크기표는 `EF` 다(새 effort 이름이 나오면 여기 넣는다). 공개 여부는 회사로 짐작하지 말고 Artificial Analysis 의 `isOpenWeights` 를 따른다. 세 회사 최신 모델이 차트에 없으면 목록에 「차트에 없어요」로 뜨고, 30일 안에 나온 것이면 `update_models.py` 가 실행 기록에 경고를 남긴다. 값은 Artificial Analysis 「Score vs. Cost per Task」 점 툴팁으로 읽는다(데이터 내려받기는 유료).
 - `update_models.py` 는 값만 쓴다. 목록, 달마다 나온 모델, 「어제 (금)」 같은 날짜는 `index.html` 이 여는 때 그린다 — 예약이 건너뛰어도 날짜가 안 틀린다.
 - 「모델」 탭 스타일은 모두 `#models` 로 시작한다. 짧은 클래스 이름이 소식 탭과 겹치지 않게 하려는 것이다.
@@ -50,6 +50,6 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 펼친 판의 「그림 설명 만들기」는 그 기기의 Now(`/aiexplain`, 맥 8900, 윈도우 8950, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「설명 프롬프트 복사」가 대신 뜬다.
 - 「데모 영상 보기」(`video`)는 `scripts/find_video.py` 가 공식 글에 박힌 첫 영상을 찾은 것이다. 토큰 0. 언론 기사와 개인 블로그는 안 본다. 지난 것까지 채우려면 `VIDEO_ALL=1 python scripts/save_news.py`.
 - 모든 카드에 「바로 써 보기」와 「그림 설명 만들기」가 나란히 있다. 「바로 써 보기」는 같은 Now 의 `/personal.html#new?eng=…&say=…` 를 새 탭으로 연다. 프롬프트를 채우기만 하고 보내는 것은 사람이 누른다. Now 는 8900(맥)과 8950(윈도우)에서 찾고, 안 닿으면 프롬프트를 복사한다.
-- 소식 탭의 첫 보기는 「회사별」이다. 날짜 줄 × 회사 칸(Anthropic, OpenAI, Google, 그 밖)에 소식과 세 도구의 새 기능(`tools.json`)을 섞고, 칸 안은 중요도(`imp`) 순이다. 3 은 옅은 파랑 바탕에 굵게, 2 는 회색 바탕, 1 은 옅은 글씨(2026-12-16 시안 다3 으로 정함). 「목록」은 예전 시간순 목록이다.
-- 중요도는 `rate_prompt.md` 가 주인이 실제로 쓰는 것(auto mode, workflow, 훅)에 맞춰 매긴다. 판단 전인 도구 노트는 영어 원문뿐이라 화면에 안 보인다. 도구 노트는 Claude Code 「Added」 줄, Codex 정식 릴리스의 New Features, Antigravity 「Added」 줄만 받고 관리자, gateway, 클라우드 공급자 줄은 `tools.py` 의 `SKIP` 이 뺀다. 해 본 것 체크는 본 글 체크와 같은 칸(`seen.sungd.uk`)이다.
+- 「회사별」 탭(`#!co`)은 소식과 같은 판(`#news`)을 칸으로 그린다. 날짜 줄 × 회사 칸(Anthropic, OpenAI, Google, 그 밖)에 소식과 세 도구의 새 기능(`tools.json`)을 섞고, 칸 안은 중요도(`imp`) 순이다. 3 은 옅은 파랑 바탕에 굵게, 2 는 회색 바탕, 1 은 옅은 글씨(2026-12-16 시안 다3 으로 정함). 소식 탭은 시간순 목록 그대로다.
+- 중요도는 `rate_prompt.md` 가 주인이 실제로 쓰는 것(auto mode, workflow, 훅)에 맞춰 매긴다. 판단 전인 도구 노트는 영어 원문뿐이라 화면에 안 보인다. 도구 노트는 Claude Code 「Added」 줄, Codex 정식 릴리스의 New Features, Antigravity 「Added」 줄만 받고 관리자, gateway, 클라우드 공급자 줄은 `tools.py` 의 `SKIP` 이 뺀다. 해 본 것 체크는 본 글 체크와 같은 칸(`seen.sungd.uk`)이라 두 탭이 같이 움직인다. 같은 기능이나 모델 출시를 다룬 도구 노트와 소식은 판단이 `same` 으로 짝을 지어 함께 체크된다.
 - 홈, 「새로 나온 것」, 용도별과 주 1회 큐레이션은 2026-12-12 에 없앴다. 되살리려면 그 커밋 앞의 `index.html`, `scripts/curate_prompt.md`, `daily-update.yml` 을 본다.

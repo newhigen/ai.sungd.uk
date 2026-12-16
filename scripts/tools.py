@@ -116,6 +116,7 @@ def save():
             if not r: continue
             i['imp'], i['why'] = r['imp'], str(r.get('why', ''))[:60]
             if p == 'tools.json' and r.get('line'): i['line'] = str(r['line'])[:80]
+            if p == 'tools.json' and r.get('same'): i['same'] = str(r['same'])  # 같은 것을 다룬 소식 key — 화면이 둘을 함께 체크한다
             n += 1
         dump(p, D)
     print(f'중요도 {n}개 넣음')
