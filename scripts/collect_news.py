@@ -9,7 +9,8 @@
   - 긱뉴스에만 있는 AI 글은 20점 이상
   - ElevenLabs 는 HN 점수가 안 나와 공식 블로그 글을 다 받는다(주인이 직접 고른 관심 회사).
     글 안 링크를 붙여 두면 판단이 그중 샘플 페이지를 demo 로 고른다
-  - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 공식 소식 창구가 없어 뉴스 검색에서 제목에 이름이 든 기사만, 한 번에 여섯까지
+  - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 공식 소식 창구가 없어 뉴스 검색에서 제목에 이름이 든 기사만, 한 번에 넷까지.
+    같은 소식을 여러 매체가 쓰니 제목 낱말이 절반 넘게 겹치는 기사는 뺀다
   - claude.dev 블로그(Anthropic 엔지니어의 Claude Code 사용 글)도 점수와 상관없이 다 받는다
 후보마다 본문을 r.jina.ai 로 받아 둔다 — 판단이 3줄 요약을 쓴다. openai.com 은 봇을 막고, github.com 은 jina 가 막혀 원 페이지를 푼다."""
 import re, json, os, time, subprocess, datetime, urllib.parse, html
@@ -131,7 +132,8 @@ for m in re.finditer(r'href="(/news/[a-z0-9-]+)".{0,1500}?([A-Z][a-z]{2} \d{1,2}
 
 # ── 관심 블로그(ElevenLabs, claude.dev): 목록에서 최근 글만 골라 글 페이지에서 제목, 날짜, 글 안 링크를 받는다 ──
 MEDIA = [('ElevenLabs', 'https://elevenlabs.io', '/blog', r'/blog/(?!category/|authors/)[a-z0-9-]+'),
-         ('Anthropic', 'https://claude.dev', '/blog/', r'/blog/[a-z0-9-]+/')]
+         ('Anthropic', 'https://claude.dev', '/blog/', r'/blog/[a-z0-9-]+/'),
+         ('Anthropic', 'https://claude.com', '/resources/articles', r'/resources/articles/[a-z0-9-]+')]   # Claude 제품 글(위젯, 기능 출시). anthropic.com/news 에는 안 올라온다
 DATE = r'(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2},? 20\d\d'
 def day(s):
     s = s.replace('.', '').replace(',', '')
@@ -176,7 +178,15 @@ for q, mkt in [('피클 AI 에이전트', 'ko-KR'), ('Instinct AI assistant Noah
         if ts < T0 or not co or not re.search(r'AI|에이전트|비서', title) or 'msn.com' in url: continue  # msn 은 본문이 안 온다
         # 국내 기사는 기사 번호가 ? 뒤에 있어 주소를 통째로 key 로 쓴다
         svc[re.sub(r'^https?://(www\.|m\.)?', '', url)] = dict(url=url, title=title, co=co, official=False, date=kst(ts), src='svc', desc=g(r'<description>(.*?)</description>')[:300])
-for k, v in sorted(((k, v) for k, v in svc.items() if k not in judged), key=lambda x: x[1]['date'], reverse=True)[:6]: add(k, **v)
+# 같은 소식을 여러 매체가 쓴다 — 지난 3일에 가른 기사나 이번 후보와 제목 낱말이 절반 넘게 겹치면 뺀다
+words = lambda t: {w for w in re.findall(r'\w+', t.lower()) if len(w) > 1}
+seen = [words(i['title']) for i in state['items'] if i.get('co') in dict(SVC) and i.get('date', '') >= kst(NOW - 3 * 86400)]
+def dup(t): w = words(t); return any(len(w & s) / max(1, len(w | s)) >= .5 for s in seen)
+picked = 0
+for k, v in sorted(((k, v) for k, v in svc.items() if k not in judged), key=lambda x: x[1]['date'], reverse=True):
+    if picked == 4: break
+    if dup(v['title']): continue
+    seen.append(words(v['title'])); add(k, **v); picked += 1
 
 # ── 긱뉴스: 한국어 제목과 요약을 붙이고, 긱뉴스에만 있는 글도 줍는다 ──
 R = (r"<a href='([^']+)' rel='nofollow' id='tr\d+' class='topic-title-link'><h2 class='topic-title-heading'>(.*?)</h2>"
@@ -216,7 +226,8 @@ if new and all(c['src'] == 'svc' for c in new) and NOW - state.get('judged_at', 
 for c in new:  # 본문은 이번에 판단할 후보만 받는다
     c['bundle'] = bool(c['official'] and BUNDLE.search(c['title'] + ' ' + c.get('desc', '')))
     if 'ycombinator.com' in c['url']: continue  # HN 글 자체(Ask HN 등)는 본문이 없다
-    c['body'] = body(c['url'])[:60000 if c['bundle'] else 5000 if c['src'] == 'svc' else 12000]  # 묶음은 받을 때마다 길이가 달라 넉넉히
+    # 묶음은 받을 때마다 길이가 달라 넉넉히. 공식 글이 아니면 앞 6천 자, 비서 기사는 3천 자로 요약한다
+    c['body'] = body(c['url'])[:60000 if c['bundle'] else 12000 if c['official'] else 3000 if c['src'] == 'svc' else 6000]
 json.dump(new, open('news_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 gh = os.environ.get('GITHUB_OUTPUT')
 if gh: open(gh, 'a').write(f'news_has_new={"true" if new else "false"}\n')

@@ -38,7 +38,8 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 「모델」 탭 스타일은 모두 `#models` 로 시작한다. 짧은 클래스 이름이 소식 탭과 겹치지 않게 하려는 것이다.
 - 모델 현황의 라인은 `update_models.py` 의 `LINES` 정규식으로 묶는다. 규칙에 안 걸리는 세 회사의 새 이름은 「새 이름」 줄로 뜨니, 보이면 `LINES` 에 넣는다.
 - 「소식」 탭은 누구에게나 보인다. 본 글 체크와 이 기기 Now 로 여는 그림 설명은 주인(`sd_owner` 쿠키, 어느 sungd.uk 사이트든 `?me=1` 로 한 번 열면 심긴다)에게만 보인다. 주인 구독이 바뀌면 `scripts/news_prompt.md` 의 표를 고친다.
-- AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 빙 뉴스 검색에서 제목에 이름이 든 기사만 받는다(`collect_news.py` 의 `SVC`). 이것만 새로 있으면 하루에 한 번만 판단한다. 무엇을 남길지는 `news_prompt.md` 에 있다.
+- AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 빙 뉴스 검색에서 제목에 이름이 든 기사만 받는다(`collect_news.py` 의 `SVC`). 한 번에 넷까지, 지난 3일에 가른 기사와 제목 낱말이 절반 넘게 겹치면 뺀다. 이것만 새로 있으면 하루에 한 번만 판단한다. 제목 규칙(인터뷰, 이용자 수)으로 미리 거르는 건 시험해 보고 버렸다 — 「써 볼 것」까지 걸렸다.
+- Anthropic 공식 글은 anthropic.com/news 와 claude.com/resources/articles(제품 글) 두 곳에서 받는다. 본문은 공식 글 1만 2천 자, 그 밖 6천 자, 비서 기사 3천 자까지 판단에 넘긴다. 무엇을 남길지는 `news_prompt.md` 에 있다.
 - 소식은 시간순 목록이고, 같은 흐름(`thread`)의 글을 제목 앞 세로선으로 잇는다. 흐름 색은 `index.html` 의 `HUE` 에 이름으로 붙여 둔다. 새 흐름이 생기면 먹색으로 나오니 색을 하나 넣는다.
 - 목록에는 요약(`s`)의 둘째 줄이 바로 보인다. 올리면 세 줄이 카드로 뜨고 누르면 원문이 열린다. 폰은 호버가 없어 누르면 펼쳐진다. 요약과 흐름은 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다. 흐름 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
 - 본 글 체크는 글 `key` 로 `seen.sungd.uk`(`seen/`, Cloudflare Worker + Durable Object)에 있다. 비밀이 아니라 공개된 글의 key 뿐이다. `key` 를 바꾸면 체크가 풀린다. 올리기는 `cd seen && npx wrangler deploy`, 로그인은 `--scopes` 로 좁힌다(`account:read user:read workers_scripts:write workers_kv:write workers_routes:write zone:read`).
