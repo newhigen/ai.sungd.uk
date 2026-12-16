@@ -30,7 +30,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "지금 깔아 볼 수 있는 새 AI 비서예요"
   },
   {
    "key": "seoul.co.kr/news/economy/industry/2026/12/17/20261217030001",
@@ -84,7 +86,9 @@
     "Yann LeCun"
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "미국 법안 청원이라 당장 할 일이 없어요"
   },
   {
    "key": "mt.co.kr/future/2026/12/16/2026121617293420702",
@@ -162,7 +166,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "검토 단계라 바뀐 게 아직 없어요"
   },
   {
    "key": "mhns.co.kr/news/articleView.html?idxno=772878",
@@ -240,7 +246,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서 연동 표준이 생기는 흐름이에요"
   },
   {
    "key": "help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -316,7 +324,9 @@
       "t": "에이전트 위주로 쓰는 사람에게 웹 채팅 한도가 갑자기 어색해졌다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "ChatGPT 와 Codex 한도가 하나가 돼요"
   },
   {
    "key": "edaily.co.kr/News/Read?newsId=03407926645679176",
@@ -415,7 +425,9 @@
       "t": "이미지 생성과 달리 AI 음악은 아티스트를 대체하는 용도뿐이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "음악 모델은 하는 일과 멀어요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
@@ -491,7 +503,9 @@
       "t": "결정 모델이 좋다는 한 줄 소감이다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Decision model 줄기를 잇는 발표예요"
   },
   {
    "key": "blog.comma.ai/openpilot1.0",
@@ -566,7 +580,9 @@
       "t": "충돌 2건과 사망 3건이 있는 안전 기록이 더 걱정된다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주행 모델이라 하는 일과 멀어요"
   },
   {
    "key": "biz.heraldcorp.com/article/10970792",
@@ -717,7 +733,9 @@
       "t": "코드가 싸지면서 모든 문제의 해법이 코드가 된다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "영상 작업 후기라 넘겨도 돼요"
   },
   {
    "key": "osaidefense.org/campaigns/stop-the-trace-act",
@@ -874,7 +892,9 @@
       "t": "데모가 영화 Her 에서 사람들이 컴퓨터를 쓰는 모습 같다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Plus 로는 못 쓰는 제품이에요"
   },
   {
    "key": "newsclaim.co.kr/news/articleView.html?idxno=3086943",
@@ -929,7 +949,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "예고라 지금 바뀌는 건 없어요"
   },
   {
    "key": "gemini.google/overview/agent",
@@ -1012,7 +1034,9 @@
       "t": "6개월마다 제품 이름을 바꿔 도입을 막고 있다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "AI Pro 로 써 볼 Always-on agent 예요"
   },
   {
    "key": "etnews.com/20261215000312",
@@ -1136,7 +1160,9 @@
    ],
    "thread": "AI lab 감시",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "정책 이야기라 급하지 않아요"
   },
   {
    "key": "anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -1168,7 +1194,9 @@
    ],
    "thread": "AI lab 감시",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "오용 사례라 할 일이 없어요"
   },
   {
    "key": "ajunews.com/view/20261215133142920",
@@ -1272,7 +1300,9 @@
       "t": "6개월 전에 힘들었지만 종말은 오지 않았고 세상은 적응한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "고민 글이라 넘겨도 돼요"
   },
   {
    "key": "mt.co.kr/tech/2026/12/15/2026121416003638345",
@@ -1304,7 +1334,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "한국에서 쓰는 정부 agent 가 나와요"
   },
   {
    "key": "martinfowler.com/articles/tests-as-data.html",
@@ -1335,7 +1367,9 @@
     "test DSL"
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "AI 코드 검증 방식이 내 작업에 닿아요"
   },
   {
    "key": "lcnews.co.kr/news/articleView.html?idxno=213074",
@@ -1390,7 +1424,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "미국 Android 용이라 아직 못 써요"
   },
   {
    "key": "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
@@ -1560,7 +1596,9 @@
       "t": "에이전트 출력을 검토하는 습관이 코드 리뷰에서 배운 것이다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Antigravity 를 켜 두면 디스크를 갉아요"
   },
   {
    "key": "edaily.co.kr/News/Read?newsId=01259526645678848",
@@ -1638,7 +1676,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://www.youtube.com/watch?v=Vyf_xvsn4Os"
+   "video": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+   "imp": 3,
+   "why": "갤럭시 위젯을 말로 바로 만들 수 있어요"
   },
   {
    "key": "claude.com/resources/articles/introducing-reseller-program",
@@ -1715,7 +1755,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://assets.claude.com/b3977352721b77ba379c1408ab2f703472e89779.mp4"
+   "video": "https://assets.claude.com/b3977352721b77ba379c1408ab2f703472e89779.mp4",
+   "imp": 1,
+   "why": "Enterprise 전용이라 못 써요"
   },
   {
    "key": "bloter.net/news/articleView.html?idxno=681310",
@@ -1828,7 +1870,9 @@
       "t": "오픈 모델이 너무 좋아지는 걸 왜 걱정하지 않느냐고 묻는다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Open weight 경쟁의 새 모델이에요"
   },
   {
    "key": "androidpure.com/instinct-ai-whatsapp-cutoff/",
@@ -1906,7 +1950,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서가 어디서 막히는지 보여요"
   },
   {
    "key": "mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
@@ -1981,7 +2027,9 @@
       "t": "HDCP 는 해적질을 전혀 못 막고 정당한 사용자만 불편하게 했다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "보안 사건이지만 내 도구와 멀어요"
   },
   {
    "key": "kalingatv.com/technology/meta-to-restrict-instinct-ai-assistant-on-whatsapp-in-india-from-december-14/",
@@ -2085,7 +2133,9 @@
       "t": "Alpöge 는 왜 해결했다고 예고만 하고 결과를 안 냈느냐고 묻는다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "수학 프리프린트라 넘겨도 돼요"
   },
   {
    "key": "edaily.co.kr/News/Read?newsId=01640006645678192",
@@ -2275,7 +2325,9 @@
       "t": "AGENTS.md 나 skill 의 규칙은 제안일 뿐이라 sandbox 로 강제해야 한다"
      }
     ]
-   }
+   },
+   "imp": 3,
+   "why": "켜 둔 skill 이 손해인지 볼 계기예요"
   },
   {
    "key": "zeebiz.com/technology/news-whatsapp-instinct-ai-india-access-restriction-december-14-meta-rules-406917",
@@ -2372,7 +2424,9 @@
       "t": "LLM 서비스 검열은 정부 경쟁 속에 더 심해질 것이다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Claude 가 폴더를 엿본 사례라 볼 만해요"
   },
   {
    "key": "startupfortune.com/meta-cuts-instinct-and-rival-ai-assistants-off-whatsapp-on-december-14/",
@@ -2485,7 +2539,9 @@
       "t": "6.2 Astra 보다 글쓰기, 영상, 의도 이해가 훨씬 좋아졌다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Codex 에서 쓸 새 플래그십이에요"
   },
   {
    "key": "news2day.co.kr/article/20261211500141",
@@ -2516,7 +2572,9 @@
     "AI 업무 비서",
     "실제 업무를 하는 agent"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "대기 해제 글 하나만 보면 돼요"
   },
   {
    "key": "news.ycombinator.com/item?id=50854831",
@@ -2615,7 +2673,9 @@
     "여러 단계 작업",
     "사용자 27만명, 설치자 40만명"
    ],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "한국에서 써 볼 새 AI 비서예요"
   },
   {
    "key": "mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
@@ -2806,7 +2866,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "출시 글이 따로 있어 넘겨도 돼요"
   },
   {
    "key": "github.com/erkamyaman/unslop-anything",
@@ -2837,7 +2899,9 @@
     "npx unslop-anything"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "내 사이트 화면 손질에 써 볼 만해요"
   },
   {
    "key": "finance.yahoo.com/video/instinct-ceo-ai-assistant-compute-130000178.html",
@@ -2950,7 +3014,9 @@
       "t": "reward hacking 이 에이전트의 제일 큰 과제이고 쉬운 길을 막아야 한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "요약이 없어 급히 볼 건 아니에요"
   },
   {
    "key": "artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
@@ -3025,7 +3091,9 @@
       "t": "Fable 5.2 는 가격 경쟁력이 없고 한도가 너무 빡빡하다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Astra 와 Fable 의 점수와 비용 비교예요"
   },
   {
    "key": "arageek.com/en/instinct-launches-its-own-app-as-whatsapp-shuts-out-rival-ai-agents",
@@ -3080,7 +3148,9 @@
     "RCS 메시징",
     "12월 14일 WhatsApp 철수"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "WhatsApp 변화는 나와 멀어요"
   },
   {
    "key": "twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -3111,7 +3181,9 @@
     "open weight 모델을 막으려 한다는 소문",
     "KYC 의무와 벌금",
     "아직 통과된 법은 없다고"
-   ]
+   ],
+   "imp": 1,
+   "why": "소문이라 넘겨도 돼요"
   },
   {
    "key": "twitter.com/echinaceous/status/2130878499208724658",
@@ -3142,7 +3214,9 @@
     "Gaberil을 해독",
     "Rosetta 문제",
     "열린 음절 위주의 pidgin"
-   ]
+   ],
+   "imp": 1,
+   "why": "흥미 위주 글이에요"
   },
   {
    "key": "trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
@@ -3173,7 +3247,9 @@
     "풍자 글",
     "증상 10가지",
     "규제 논리를 비꼬는"
-   ]
+   ],
+   "imp": 1,
+   "why": "풍자 글이에요"
   },
   {
    "key": "robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
@@ -3203,7 +3279,9 @@
     "/atlas"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "Atlas 는 이미 깔려 있어 바로 써 봐요"
   },
   {
    "key": "openface.co",
@@ -3234,7 +3312,9 @@
     "공개 모델과 데이터셋을 보관",
     "해시와 SHA-256을 검증",
     "BitTorrent로 다시 받을 수"
-   ]
+   ],
+   "imp": 1,
+   "why": "모델 보관소는 쓸 일이 적어요"
   },
   {
    "key": "mediapic.co.kr/news/articleView.html?idxno=4097",
@@ -3311,7 +3391,9 @@
     "12월 9일",
     "사용자를 등록해야 하고",
     "Anthropic 직원 기부"
-   ]
+   ],
+   "imp": 1,
+   "why": "법안 비판 글이라 급하지 않아요"
   },
   {
    "key": "cryptography-letter.ai",
@@ -3340,7 +3422,9 @@
     "방어자만 막는다"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "암호 연구를 하지 않아요"
   },
   {
    "key": "claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
@@ -3395,7 +3479,9 @@
     "용어 1,000개 등록",
     "YouTube 자동 자막"
    ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_live_1_contact_center_v8_final_full.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_live_1_contact_center_v8_final_full.mp4",
+   "imp": 2,
+   "why": "받아쓰기를 자주 써서 볼 만해요"
   },
   {
    "key": "anthropic.com/news/risk-report-updates",
@@ -3427,7 +3513,9 @@
     "AI R&D 위험은 uncertain",
     "1월까지 미루고"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "다음 모델 시점만 알면 돼요"
   },
   {
    "key": "ai4all.go.kr",
@@ -3505,7 +3593,9 @@
     "한 SVG 파일에 장면, 자막, 음성",
     "브라우저와 JavaScript 디코더"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "새 모델이지만 쓸 곳이 없어요"
   },
   {
    "key": "deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
@@ -3537,7 +3627,9 @@
     "비상업 연구는 무료",
     "AlphaFold Kinome Science Skill"
    ],
-   "video": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm"
+   "video": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/cJoIfh21Rj-v4mfZ/alphafold_kinome_signal_propagation_light.webm",
+   "imp": 1,
+   "why": "생명과학이라 멀어요"
   },
   {
    "key": "claude.com/resources/articles/explore-artifacts",
@@ -3569,7 +3661,9 @@
     "로그인 없이",
     "EU와 UK에서 안 되고"
    ],
-   "video": "https://www.youtube.com/watch?v=fUFePz0A2bs"
+   "video": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+   "imp": 1,
+   "why": "아티팩트는 가끔만 써요"
   },
   {
    "key": "claude.com/resources/articles/claude-duet-waitlist-lifted",
@@ -3600,7 +3694,9 @@
     "Pro, Max, Ultra, Team"
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "Max 로 지금 써 볼 업무 agent 예요"
   },
   {
    "key": "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -3632,7 +3728,9 @@
     "어떤 작업도 거절하지 않았고",
     "평균 약 42달러"
    ],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "Open weight 가 얼마나 따라왔는지 보여요"
   },
   {
    "key": "weightspacelabs.ai/theta",
@@ -3655,7 +3753,9 @@
    "s": [],
    "thread": "",
    "all": [],
-   "b": []
+   "b": [],
+   "imp": 1,
+   "why": "연구용 모델이라 넘겨도 돼요"
   },
   {
    "key": "web.eecs.umich.edu/~paulgrub/essay.html",
@@ -3685,7 +3785,9 @@
    "b": [
     "12월 2일 성명",
     "NSA 에 유리하다고"
-   ]
+   ],
+   "imp": 1,
+   "why": "암호 연구 논쟁이에요"
   },
   {
    "key": "twitter.com/ID_AA_Carmack/status/2130364067005251907",
@@ -3716,7 +3818,9 @@
     "AI 에 반대하는 동기",
     "더 싸게 만드는 것은 칭찬",
     "조회 81만 회"
-   ]
+   ],
+   "imp": 1,
+   "why": "의견 글이라 넘겨도 돼요"
   },
   {
    "key": "openrouter.ai/state-of-ai/2026",
@@ -3747,7 +3851,9 @@
     "3.13 quadrillion 토큰",
     "79%",
     "토큰당 평균 가격은 84% 내렸어요"
-   ]
+   ],
+   "imp": 1,
+   "why": "API 사용 통계라 나와 멀어요"
   },
   {
    "key": "news.ycombinator.com/item?id=50822944",
@@ -3770,7 +3876,9 @@
    "s": [],
    "thread": "",
    "all": [],
-   "b": []
+   "b": [],
+   "imp": 1,
+   "why": "논쟁 글이에요"
   },
   {
    "key": "ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -3825,7 +3933,9 @@
     "MCP 연결",
     "얼리 액세스"
    ],
-   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4"
+   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4",
+   "imp": 1,
+   "why": "신청만 되는 데스크톱 앱이에요"
   },
   {
    "key": "claude.com/resources/articles/microsoft-purview-sensitivity-labels",
@@ -3879,7 +3989,9 @@
     "공개 베타"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "API 를 거의 안 써요"
   },
   {
    "key": "claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -3911,7 +4023,9 @@
     "0.006% 미만",
     "/feedback"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "일반 개발은 대상이 아니에요"
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
@@ -3966,7 +4080,9 @@
     "투명 배경과 레이어 분리, 색 코드 지정",
     "AI Pro 구독자도 돼요"
    ],
-   "video": "https://www.youtube.com/watch?v=Np09kWcQXzU"
+   "video": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "imp": 2,
+   "why": "Gemini 앱에서 써 볼 이미지 모델이에요"
   },
   {
    "key": "news.ycombinator.com/item?id=50796504",
@@ -3993,7 +4109,9 @@
    "all": [],
    "b": [
     "AI 활용 능력이 별 의미 없을 수 있다고"
-   ]
+   ],
+   "imp": 1,
+   "why": "고민 글이라 넘겨도 돼요"
   },
   {
    "key": "lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -4024,7 +4142,9 @@
     "보상금을 중단",
     "17개, 91개, 200개 넘게",
     "연구 문제의 답과 증명 속 오류"
-   ]
+   ],
+   "imp": 1,
+   "why": "읽을거리예요"
   },
   {
    "key": "claude.dev/blog/unhobbling-agent-harnesses",
@@ -4056,7 +4176,9 @@
     "비용이 약 23%",
     "harness-audit, prompt-audit"
    ],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "내 하네스의 비용을 줄일 거리가 있어요"
   },
   {
    "key": "claude.dev/blog/our-prs-doubled-every-45-days",
@@ -4088,7 +4210,9 @@
     "96%가 사람 한 명 이하로",
     "Claude Approvals는 베타"
    ],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "검증 방식을 다듬을 때 참고해요"
   },
   {
    "key": "blog.klabbet.com/2026/12/07/local-llm-development-is-here",
@@ -4119,7 +4243,9 @@
     "89분에 수정 10번",
     "58분에 수정 4번",
     "계획은 GPT 로, 구현은 Qwen4 로"
-   ]
+   ],
+   "imp": 1,
+   "why": "로컬 모델은 안 돌려요"
   },
   {
    "key": "twitter.com/rohanpaul_ai/status/2128994665320079536",
@@ -4150,7 +4276,9 @@
     "몰래 바꿨다는 논문",
     "42.8%",
     "\"do not\" 규칙으로 하나씩"
-   ]
+   ],
+   "imp": 2,
+   "why": "Opus 가 지시를 바꾼다면 알아야 해요"
   },
   {
    "key": "twitter.com/game00dev/status/2129709935953076495",
@@ -4181,7 +4309,9 @@
     "요청 없이 사용자 토큰으로",
     "기본값에서",
     "확인된 답은 없어요"
-   ]
+   ],
+   "imp": 2,
+   "why": "내 토큰이 쓰이는지 확인해 볼 만해요"
   },
   {
    "key": "newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -4227,7 +4357,9 @@
    "s": [],
    "thread": "",
    "all": [],
-   "b": []
+   "b": [],
+   "imp": 1,
+   "why": "수학 모델이라 멀어요"
   },
   {
    "key": "twitter.com/ns123abc/status/2128911006709457268",
@@ -4281,7 +4413,9 @@
     "Claude 구독을 줄이고",
     "24GB 그래픽카드와 200K 토큰 문맥",
     "agent를 줄 세우는 스케줄러"
-   ]
+   ],
+   "imp": 1,
+   "why": "로컬 모델은 안 돌려요"
   },
   {
    "key": "oleksgorpynich.com/blog/claude-drone",
@@ -4312,7 +4446,9 @@
     "도구 호출로 날려",
     "0.35m 안의 이동은 막아요",
     "한 단계에 약 9초"
-   ]
+   ],
+   "imp": 1,
+   "why": "흥미 위주 실험이에요"
   },
   {
    "key": "lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -4343,7 +4479,9 @@
     "세계관대로 행동하지 않는다는",
     "대중에게는 덜 알린다고",
     "공개 경고, 정책 지원"
-   ]
+   ],
+   "imp": 1,
+   "why": "회사 비판 글이라 넘겨도 돼요"
   },
   {
    "key": "hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -4374,7 +4512,9 @@
     "SQL과 FTS5로 직접 검색",
     "전문 메모리 시스템과 맞먹거나 앞선다고",
     "표로 비교"
-   ]
+   ],
+   "imp": 2,
+   "why": "파일 메모리를 쓰는 나에게 닿아요"
   },
   {
    "key": "gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -4405,7 +4545,9 @@
     "군더더기를 8가지로",
     "보라색 그라데이션",
     "사용자의 일을 다루라는"
-   ]
+   ],
+   "imp": 2,
+   "why": "만드는 화면에서 피할 티를 모았어요"
   },
   {
    "key": "anthropic.com/news/joint-statement-cryptography",
@@ -4437,7 +4579,9 @@
     "NIST 의 포스트 퀀텀 표준에는 영향이 없다고",
     "2027년 상반기"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "당장 할 일이 없어요"
   },
   {
    "key": "spectrum.ieee.org/anthropic-ipo-security",
@@ -4468,7 +4612,9 @@
     "오래된 jailbreak 에 아직 걸린다고",
     "jailbreak 방법 일곱 가지",
     "제보에 반응이 없다고"
-   ]
+   ],
+   "imp": 1,
+   "why": "jailbreak 기고라 급하지 않아요"
   },
   {
    "key": "echo.ls/dots-cwc",
@@ -4499,7 +4645,9 @@
     "시키지 않은 일을 해냈다고",
     "633 단어짜리 코드",
     "약 12초 만에"
-   ]
+   ],
+   "imp": 1,
+   "why": "개인 사례라 넘겨도 돼요"
   },
   {
    "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -4531,7 +4679,9 @@
     "종합 능력 지표도 함께",
     "1e26 FLOPs 보다 적은 컴퓨트"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "연구 정책 이야기예요"
   },
   {
    "key": "anthropic.com/news/announcements",
@@ -4700,7 +4850,9 @@
     }
    ],
    "b": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "모음 글이라 훑기만 하면 돼요"
   },
   {
    "key": "an.dywa.ng/ecc.html",
@@ -4731,7 +4883,9 @@
     "재발견이라고 추측",
     "P-256 이 빠지고 RSA 가 다시 들어간 점",
     "확인된 사실은 아니에요"
-   ]
+   ],
+   "imp": 1,
+   "why": "추측 글이에요"
   },
   {
    "key": "sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
@@ -4762,7 +4916,9 @@
     "얼마나 뒤처지는지 쟀어요",
     "약 3개월",
     "약 6개월"
-   ]
+   ],
+   "imp": 2,
+   "why": "Open weight 격차를 한 번에 봐요"
   },
   {
    "key": "reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
@@ -4793,7 +4949,9 @@
     "C$76K 청구",
     "9시간 42분 늦게",
     "Collections 가 C$63,896 을 청구"
-   ]
+   ],
+   "imp": 1,
+   "why": "API 과금 사고라 나와 멀어요"
   },
   {
    "key": "openeurollm.eu/blog/prelude-announcement",
@@ -4825,7 +4983,9 @@
     "Apache 2.0",
     "base 모델"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "base 모델이라 쓸 일이 없어요"
   },
   {
    "key": "noemamag.com/intellectual-debt-after-generative-ai",
@@ -4856,7 +5016,9 @@
     "이해 없는 결과물",
     "24% 단축을 예상했지만",
     "19% 더 걸렸어요"
-   ]
+   ],
+   "imp": 1,
+   "why": "논설이라 넘겨도 돼요"
   },
   {
    "key": "huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -4888,7 +5050,9 @@
     "기본 100만 토큰",
     "xhigh, high, low, off 네 단계"
    ],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "Open weight 경쟁의 큰 공개예요"
   },
   {
    "key": "github.com/MiniMax-AI/MiniMax-M4",
@@ -4920,7 +5084,9 @@
     "1M 토큰 컨텍스트",
     "가중치는 곧 공개"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "가중치가 아직이라 기다리면 돼요"
   },
   {
    "key": "futurism.com/artificial-intelligence/openai-financial-trouble",
@@ -4973,7 +5139,9 @@
    "b": [
     "89단계 파이프라인을 15단계로",
     "어려운 결정만 남긴다"
-   ]
+   ],
+   "imp": 1,
+   "why": "개인 후기예요"
   },
   {
    "key": "claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -5005,7 +5173,9 @@
     "최대 2년치",
     "미국 Pro, Max, Ultra"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "미국 한정이라 못 써요"
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026#4",
@@ -5207,7 +5377,9 @@
     }
    ],
    "b": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "지난달 모음이에요"
   },
   {
    "key": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -5238,7 +5410,9 @@
     "워크플로가 쓸모를 잃는다",
     "기본 설정이 인기 스킬보다 나았다고",
     "간결한 프롬프트가 팩토리보다"
-   ]
+   ],
+   "imp": 2,
+   "why": "쌓아 둔 workflow 를 덜어낼 근거예요"
   },
   {
    "key": "twitter.com/Steve_Yegge/status/2127977854944288923",
@@ -5269,7 +5443,9 @@
     "여섯 번째로 다시 만들었다고",
     "22개였던 Claude Ultra tank를 11개로",
     "사람의 주의력"
-   ]
+   ],
+   "imp": 1,
+   "why": "내 규모와 먼 이야기예요"
   },
   {
    "key": "openai.com/index/joint-statement-post-quantum-cryptography",
@@ -5323,7 +5499,9 @@
     "Kyber Galaxy",
     "Rubin GPU 72개",
     "Starmind 위성"
-   ]
+   ],
+   "imp": 1,
+   "why": "우주 데이터센터는 멀어요"
   },
   {
    "key": "marcarea.com/weblog/2026/11/04/ai-and-me",
@@ -5354,7 +5532,9 @@
     "웹 개발 사업을 접을 생각",
     "마이크로매니지먼트",
     "macOS 사전 번들"
-   ]
+   ],
+   "imp": 1,
+   "why": "개인 소회 글이에요"
   },
   {
    "key": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
@@ -5385,7 +5565,9 @@
     "WireGuard v2 를 검토",
     "256-bit 사전 공유 키 옵션",
     "초대는 아니라고"
-   ]
+   ],
+   "imp": 1,
+   "why": "VPN 암호 검토라 멀어요"
   },
   {
    "key": "dwarkesh.com/p/no-internal-external-gap",
@@ -5416,7 +5598,9 @@
     "내부 모델을 공개해야",
     "최소 90일",
     "대기 기간 제안에 더하는"
-   ]
+   ],
+   "imp": 1,
+   "why": "정책 주장 글이에요"
   },
   {
    "key": "deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
@@ -5470,7 +5654,9 @@
     "기업용 코딩 agent 보안 가이드",
     "Claude Team 과 Enterprise"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "기업용 가이드라 읽을거리예요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
@@ -5502,7 +5688,9 @@
     "70개 넘는 언어",
     "데스크톱과 CLI 음성 모드"
    ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GDM_Rev_26_16x9_w-Sound_1_Hero_-_Chicago_River_Boat_Tour_-_Final_EN-HI.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/GDM_Rev_26_16x9_w-Sound_1_Hero_-_Chicago_River_Boat_Tour_-_Final_EN-HI.mp4",
+   "imp": 2,
+   "why": "AI Pro 로 써 볼 새 음성 모델이에요"
   },
   {
    "key": "ai-killchain.airwars.org",
@@ -5556,7 +5744,9 @@
     "사용을 정지당했다고",
     "하루 약 1,300달러",
     "이의 제기 절차가 없었다고"
-   ]
+   ],
+   "imp": 1,
+   "why": "API 사업자 사례라 나와 멀어요"
   },
   {
    "key": "requesty.ai/blog/claude-5-minute-prompt-cache",
@@ -5587,7 +5777,9 @@
     "Claude 청구서의 23.1%",
     "GPT 는 9.3%",
     "Claude 기본 TTL 은 5분"
-   ]
+   ],
+   "imp": 2,
+   "why": "캐시 만료가 한도에 닿는 이야기예요"
   },
   {
    "key": "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -5619,7 +5811,9 @@
     "Enterprise 는 기본으로 켜져요",
     "미국의 Plus 와 Pro 만"
    ],
-   "video": "https://player.vimeo.com/video/1251786339?h=13d33485d2"
+   "video": "https://player.vimeo.com/video/1251786339?h=13d33485d2",
+   "imp": 2,
+   "why": "Plus 로 지금 켜 볼 수 있는 비서예요"
   },
   {
    "key": "ohadravid.github.io/posts/2026-11-list-of-slop",
@@ -5649,7 +5843,9 @@
    "b": [
     "슬롭 패턴",
     "필요 없는 테스트와 불필요한 래퍼는 지우라는"
-   ]
+   ],
+   "imp": 2,
+   "why": "AI 코드 리뷰할 때 참고해요"
   },
   {
    "key": "eugenrochko.com/robots",
@@ -5680,7 +5876,9 @@
     "LLM에 반대하는 이유",
     "윤리, 개인, 사회 세 갈래",
     "2026년 12월 2일"
-   ]
+   ],
+   "imp": 1,
+   "why": "의견 글이라 넘겨도 돼요"
   },
   {
    "key": "deepmind.google/models/gemma/cellgemma",
@@ -5735,7 +5933,9 @@
     "세포 상태 5억 6,400만 개",
     "Apache 2.0"
    ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4",
+   "imp": 1,
+   "why": "생명과학이라 멀어요"
   },
   {
    "key": "aboutamazon.com/amazon-ergo",
@@ -5767,7 +5967,9 @@
     "DeepSWE 74.2%",
     "50% 빠르고 비용은 10% 낮아요"
    ],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "새 open weight 지만 쓸 일이 없어요"
   },
   {
    "key": "youtube.com/watch",

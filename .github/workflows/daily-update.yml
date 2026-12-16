@@ -102,3 +102,30 @@ jobs:
             git commit -m "chore(news): HN 반응 붙임 (Claude)"
             git pull -q --rebase && git push
           fi
+
+      - name: Collect tool notes
+        id: rate
+        run: python scripts/tools.py || echo "rate_has_new=false" >> "$GITHUB_OUTPUT"
+
+      - name: Rate news and tool notes
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ "${{ steps.rate.outputs.rate_has_new }}" = "true" ]; then
+            command -v claude >/dev/null || npm install -g @anthropic-ai/claude-code
+            claude -p "$(cat scripts/rate_prompt.md)" \
+              --model claude-sonnet-5-5 \
+              --max-turns 20 \
+              --permission-mode acceptEdits \
+              --allowedTools "Read,Write" \
+              --output-format json \
+            || echo "::warning::rating returned non-zero"
+            python scripts/tools.py save
+          fi
+          git config user.name "ai-pick-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tools.json news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(news): 도구 노트와 중요도 (Claude)"
+            git pull -q --rebase && git push
+          fi
