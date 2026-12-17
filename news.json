@@ -63,7 +63,9 @@
    ],
    "thread": "Open weight 경쟁",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "Open weight 경쟁 줄기의 새 발표예요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -2616,7 +2618,9 @@
       "t": "30년 전부터 듣던 말이고 품질에 신경 쓰던 팀은 LLM 으로도 그럴 것이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "의견 글이라 급하지 않아요"
   },
   {
    "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast",

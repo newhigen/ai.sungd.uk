@@ -156,6 +156,72 @@
    "line": "Business 계정 음성 받아쓰기 — /record, F5"
   },
   {
+   "key": "cx-0.179.0-1",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex TUI 단축키라 거의 안 써요",
+   "line": "사이드바 숨기기 — Ctrl+X 다음 o"
+  },
+  {
+   "key": "cx-0.179.0-2",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex 화면 조작 잔손질이에요",
+   "line": "Vim 식 복사 — 대화 기록에서 모션으로 복사, Enter 로 링크 열기"
+  },
+  {
+   "key": "cx-0.179.0-3",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex Cloud 쓰지 않아요",
+   "line": "Cloud tasks 고정 — agents 개요에 pin"
+  },
+  {
+   "key": "cx-0.179.0-4",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex 사이드바 잔손질이에요",
+   "line": "사이드바에서 파일 열기 — 파일 관리자에서 위치 보기"
+  },
+  {
+   "key": "cx-0.179.0-5",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Expand individual commands within grouped transcript entries. (#68270)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex 화면 표시 잔손질이에요",
+   "line": "묶인 명령 펼치기 — 대화 기록에서 명령 하나씩 펼침"
+  },
+  {
+   "key": "cx-0.179.0-6",
+   "tool": "CX",
+   "ver": "0.179.0",
+   "date": "2026-12-18",
+   "en": "Autocomplete MCP server names when using /mcp login. (#67641)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+   "imp": 1,
+   "why": "Codex 자동완성 잔손질이에요",
+   "line": "MCP 이름 자동완성 — /mcp login 에서 서버 이름"
+  },
+  {
    "key": "cc-2.1.349-1",
    "tool": "CC",
    "ver": "2.1.349",
