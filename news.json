@@ -29,7 +29,9 @@
     "subagent 중첩이 기본 2단계"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "안 쓰는 도구의 개편이에요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -61,7 +63,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "쌓은 브랜치 리뷰가 한 번에 돼요"
   },
   {
    "key": "canarics.com/blog/google-suspended-our-gcp-project",
@@ -117,7 +121,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4"
+   "video": "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4",
+   "imp": 1,
+   "why": "생물학 연구라 주인과 멀어요"
   },
   {
    "key": "zdnet.co.kr/view/?no=20261217155614",
@@ -149,7 +155,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "주인 작업과 먼 비서 서비스 소식이에요"
   },
   {
    "key": "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
@@ -264,7 +272,9 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "Huawei GPU 질문 얘기라 먼 화제예요"
   },
   {
    "key": "news.ycombinator.com/item?id=50927814",
@@ -547,7 +557,9 @@
       "t": "AI 가 알아서 못 해도, 사람이 이끌면 문제 찾기에 훌륭한 도구다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "읽을거리일 뿐 쓰는 흐름은 안 바뀌어요"
   },
   {
    "key": "etnews.com/20261217000287",
@@ -602,7 +614,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "사전 신청자만 쓰는 카카오 서비스예요"
   },
   {
    "key": "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
@@ -681,7 +695,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "맥 앱 전용 음성 입력이라 터미널과 달라요"
   },
   {
    "key": "claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -736,7 +752,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "모델 바뀔 때 effort 비교에 참고돼요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
@@ -914,7 +932,9 @@
       "t": "모든 큰 회사가 같은 공격을 받고, Allstate 는 솔직했을 뿐이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주인과 먼 화제예요"
   },
   {
    "key": "vcpost.com/articles/131335/20261215/meta-cuts-instinct-ai-off-whatsapp-most-markets.htm",

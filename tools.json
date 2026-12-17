@@ -1,6 +1,161 @@
 {
  "items": [
   {
+   "key": "cc-2.1.352-1",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 3,
+   "why": "쌓은 브랜치를 한 번에 리뷰해요",
+   "line": "쌓은 브랜치 한 번에 리뷰 — /code-review --stack",
+   "same": "github.com/anthropics/claude-code/releases/tag/v2.1.352"
+  },
+  {
+   "key": "cc-2.1.352-2",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as `mcp__github__create_pull_request(repo:acme*)`",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "MCP 도구 인자별로 권한을 걸 수 있어요",
+   "line": "MCP 인자별 deny, ask 규칙 — settings 에 mcp__github__create_pull_request(repo:acme*)"
+  },
+  {
+   "key": "cc-2.1.352-4",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added tabs to `/diff` for your session's repositories, such as one added with `/add-dir`, and `/diff` support for sessions started in a folder that holds several repositories",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "여러 저장소 세션의 diff 를 탭으로 봐요",
+   "line": "저장소별 /diff 탭 — /add-dir 로 붙인 저장소도 보여요"
+  },
+  {
+   "key": "cc-2.1.352-5",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added `sandbox.network.allowLocalPorts` to let sandboxed commands on macOS connect to specific localhost ports",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "맥 샌드박스의 localhost 포트 예외예요",
+   "line": "샌드박스 localhost 포트 허용 — sandbox.network.allowLocalPorts"
+  },
+  {
+   "key": "cc-2.1.352-6",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added fast mode (`/fast`) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "Google Cloud 경유 fast mode 라 안 써요",
+   "line": "Google Cloud 에서도 fast mode — /fast"
+  },
+  {
+   "key": "cc-2.1.352-8",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added Rust to the `/claude-api` skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "Rust 프로젝트가 아니면 상관없어요",
+   "line": "Rust 프로젝트에서 SDK 사용 — /claude-api 스킬에 Rust 추가"
+  },
+  {
+   "key": "cc-2.1.352-9",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added a warning at startup when `CLAUDE_CONFIG_DIR` starts with `~`: it isn't expanded, so each project gets its own config folder",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "설정 경로 실수 경고일 뿐이에요",
+   "line": "CLAUDE_CONFIG_DIR 가 ~ 로 시작하면 시작 때 경고"
+  },
+  {
+   "key": "cc-2.1.352-10",
+   "tool": "CC",
+   "ver": "2.1.352",
+   "date": "2026-12-18",
+   "en": "Added warnings to `/doctor` and `claude doctor` when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "맥 진단 경고 두 가지가 늘었어요",
+   "line": "doctor 진단 추가 — 파일 감시 메모리, 셸 시작 지연 경고"
+  },
+  {
+   "key": "ag-1.6.0-1",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added Agent View (agy agentview with optional --needs-you and search query, or Alt+[ in an interactive session, with Alt+[ and Alt+] stepping between list-only, split, and conversation-only layouts, plus the opt-in Agent View on Start setting in /config), a full-screen split view that lists your conversations in Pinned, Needs you, Working, Unread, Recent, and Older sections beside the live convers",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "Antigravity 를 거의 안 써요",
+   "line": "Agent View — agy agentview 로 대화 목록과 화면 분할"
+  },
+  {
+   "key": "ag-1.6.0-2",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added the shared local CLI server (agy server with start, status, stop, restart, and run, the --server and --no-server flags, the /detach slash command, and the Shared Server setting in /config with off, attach, and auto-start), letting you detach from interactive sessions while active turns keep running in the background and share one local server across terminals; bare agy launches remain standa",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "Antigravity 를 거의 안 써요",
+   "line": "공유 로컬 서버 — agy server, /detach 로 떼어도 계속 돌아요"
+  },
+  {
+   "key": "ag-1.6.0-3",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added the --hub and --hub-port flags to serve the embedded Web UI on a local port (default 4400) instead of the terminal UI, supporting --add-dir workspace folders and combining with --remote-control to serve local browser access and Remote Control from the same session, with a local-only startup notice and ssh -L forwarding hint (plus a warning when bound to 0.0.0.0 outside managed cloud environm",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "Antigravity 를 거의 안 써요",
+   "line": "웹 UI 로 열기 — --hub, --hub-port 4400"
+  },
+  {
+   "key": "ag-1.6.0-4",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added user-defined custom color schemes stored under ~/.gemini/antigravity-cli/themes/ (supporting Base16/Base24 YAML, Ghostty, Windows Terminal JSON, iTerm2 .itermcolors, and native JSON with adaptive light/dark themes and live auto-reload), manageable through /theme import, /theme new, /theme delete, and in-picker creation and deletion in /theme and /config.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "색 테마 취향 문제예요",
+   "line": "사용자 색 테마 — /theme import, /theme new"
+  },
+  {
+   "key": "ag-1.6.0-5",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added /btw side questions to --remote-agent sessions on consumer accounts, providing single-shot answers without tool calls after the first message.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "원격 에이전트 세션 전용이에요",
+   "line": "원격 세션 곁질문 — /btw"
+  },
+  {
+   "key": "ag-1.6.0-6",
+   "tool": "AG",
+   "ver": "1.6.0",
+   "date": "2026-12-18",
+   "en": "Added voice dictation support for Business-licensed CLI accounts, automatically hiding /record, F5, and dictation hints when an account has no dictation models enabled instead of failing only after recording begins.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+   "imp": 1,
+   "why": "Business 계정 전용이에요",
+   "line": "Business 계정 음성 받아쓰기 — /record, F5"
+  },
+  {
    "key": "cc-2.1.349-1",
    "tool": "CC",
    "ver": "2.1.349",
