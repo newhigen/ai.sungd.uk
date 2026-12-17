@@ -34,6 +34,38 @@
    "why": "안 쓰는 도구의 개편이에요"
   },
   {
+   "key": "mistral.ai/news/mistral-5",
+   "of": null,
+   "title": "Mistral 5 Nano and Flash",
+   "group": "know",
+   "line": "Mistral 5 Nano and Flash",
+   "short": "Mistral 5",
+   "note": "Open weight 경쟁에 유럽과 미국이 합류해요",
+   "w": 3,
+   "event": "",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "co": "기타",
+   "date": "2026-12-18",
+   "pts": 798,
+   "hn": "50940325",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Mistral이 NVIDIA와 함께 open weight 모델 Mistral 5 Nano와 Flash 프리뷰를 냈어요.",
+    "Nano는 95B(활성 7B), Flash는 422B(활성 24B)이고 Flash는 AA Intelligence Index 40.4예요.",
+    "Hugging Face, OpenRouter, Mistral Vibe 유료 사용자에게 열렸고 큰 수익을 내는 곳은 라이선스 제한이 있어요."
+   ],
+   "b": [
+    "95B(활성 7B)",
+    "AA Intelligence Index 40.4",
+    "큰 수익을 내는 곳은 라이선스 제한"
+   ],
+   "thread": "Open weight 경쟁",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "of": null,
    "title": "Claude Code 2.1.352",
@@ -229,6 +261,29 @@
    }
   },
   {
+   "key": "proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+   "of": null,
+   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "group": "skip",
+   "line": "Alpöge와 Anthropic 비판 — 블로그 글",
+   "short": "Alpöge 비판",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "co": "Anthropic",
+   "date": "2026-12-17",
+   "pts": 308,
+   "hn": "50930674",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "newsis.com/view/NISX20261217_0003913696",
    "of": null,
    "title": "피클이 쏘아올린 AI 에이전트 접근권 논쟁…정부 \"경쟁 배제 수단은 안 돼\"",
@@ -323,6 +378,29 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "itbiznews.com/news/articleView.html?idxno=235008",
+   "of": null,
+   "title": "피클, 에이전트 프로토콜 ‘포피’ 설계 파트너로 참여",
+   "group": "skip",
+   "line": "피클 — 포피 설계 파트너 중복",
+   "short": "피클 포피",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.itbiznews.com/news/articleView.html?idxno=235008",
+   "co": "피클",
+   "date": "2026-12-17",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
    "all": []
   },
   {
@@ -2378,6 +2456,37 @@
    "why": "Always-on agent 흐름의 규제 소식이에요"
   },
   {
+   "key": "slissner.com/posts/has-the-tech-industry-just-gone-mad",
+   "of": null,
+   "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+   "group": "buzz",
+   "line": "기술 업계가 소프트웨어 공학의 지혜를 버린다",
+   "short": "공학 지혜",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+   "co": "기타",
+   "date": "2026-12-15",
+   "pts": 0,
+   "hn": null,
+   "gn": "39038",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "LLM 시대에 업계가 50년 쌓은 소프트웨어 공학 관행을 버리고 있다는 의견 글이에요.",
+    "LLM 덕에 기술 부채를 대규모로 해소할 수 있는데도 많은 회사가 slop을 더 쌓는다고 해요.",
+    "agent fleets와 자동 코드 리뷰도 속도만 좇으면 위협이라고 주장해요."
+   ],
+   "b": [
+    "기술 부채를 대규모로 해소",
+    "slop을 더 쌓는다",
+    "속도만 좇으면 위협"
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": []
+  },
+  {
    "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast",
    "of": null,
    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
@@ -3238,6 +3347,29 @@
    "why": "AI 코드 검증 방식이 내 작업에 닿아요"
   },
   {
+   "key": "letsdatascience.com/news/instinct-ai-leaves-whatsapp-in-india-as-meta-restricts-assis-d5081750",
+   "of": null,
+   "title": "Instinct AI Leaves WhatsApp in India as Meta Restricts Assistants",
+   "group": "skip",
+   "line": "Instinct — 인도 WhatsApp 차단 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://letsdatascience.com/news/instinct-ai-leaves-whatsapp-in-india-as-meta-restricts-assis-d5081750",
+   "co": "Instinct",
+   "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "lcnews.co.kr/news/articleView.html?idxno=213074",
    "of": null,
    "title": "AI 에이전트 시대, 100만 명 홀린 ‘피클’에 이어 ‘모두의 AI’ 출격...명암과 미래는?",
@@ -3374,6 +3506,29 @@
      }
     ]
    }
+  },
+  {
+   "key": "gizbot.com/apps/meta-blocks-instinct-ai-assistant-whatsapp-india-130309.html",
+   "of": null,
+   "title": "Meta Blocks Instinct AI Assistant On WhatsApp In India From Today: What Users Need To Know",
+   "group": "skip",
+   "line": "Instinct — 인도 WhatsApp 차단 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.gizbot.com/apps/meta-blocks-instinct-ai-assistant-whatsapp-india-130309.html",
+   "co": "Instinct",
+   "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "github.com/google-antigravity/antigravity-cli/issues/1641",
@@ -3752,6 +3907,29 @@
    "event": "",
    "url": "https://www.androidpure.com/instinct-ai-whatsapp-cutoff/",
    "co": "Instinct",
+   "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "adexchanger.com/daily-news-roundup/monday-14122026/",
+   "of": null,
+   "title": "AI Agent Startups Face The Muse-ic; Can AI Finally Make Meta’s Message-Based Marketing Dreams Reality?",
+   "group": "skip",
+   "line": "Muse — 광고 업계 뉴스 훑기",
+   "short": "Muse",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.adexchanger.com/daily-news-roundup/monday-14122026/",
+   "co": "Meta",
    "date": "2026-12-14",
    "pts": 0,
    "hn": null,
@@ -12620,5 +12798,5 @@
    "b": []
   }
  ],
- "judged_at": 1797536436
+ "judged_at": 1797550255
 }
