@@ -759,7 +759,9 @@
    ],
    "thread": "Agent 보안 사고",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "보안 연구 글이라 주인 도구와 멀어요"
   },
   {
    "key": "newsis.com/view/NISX20261216_0003912099",
@@ -1842,7 +1844,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "Always-on agent 흐름의 규제 소식이에요"
   },
   {
    "key": "simonwillison.net/2026/Dec/13/astra-is-a-beast",
