@@ -92,7 +92,8 @@
    "thread": "",
    "all": [],
    "imp": 2,
-   "why": "Claude 출력을 둘러싼 논쟁이라 알아 둘 만해요"
+   "why": "Claude 출력을 둘러싼 논쟁이라 알아 둘 만해요",
+   "talk": {}
   },
   {
    "key": "github.com/saadkamal/opensky",
@@ -405,7 +406,8 @@
    "all": [],
    "video": "https://www.youtube.com/watch?v=fUG4HaMqnek",
    "imp": 2,
-   "why": "Voice model 경쟁 줄기의 새 발표예요"
+   "why": "Voice model 경쟁 줄기의 새 발표예요",
+   "talk": {}
   },
   {
    "key": "vcpost.com/articles/131335/20261215/meta-cuts-instinct-ai-off-whatsapp-most-markets.htm",
