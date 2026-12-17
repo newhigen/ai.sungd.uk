@@ -21,7 +21,9 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "학교 설정이라 주인과 거리가 멀어요"
   },
   {
    "key": "news.ycombinator.com/item?id=50927814",
@@ -44,7 +46,9 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "Claude 출력을 둘러싼 논쟁이라 알아 둘 만해요"
   },
   {
    "key": "github.com/saadkamal/opensky",
@@ -75,7 +79,9 @@
     "MIT 라이선스"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "데스크톱 조작 agent라 쓰는 도구와 멀어요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.349",
@@ -173,7 +179,9 @@
    ],
    "thread": "Voice model 경쟁",
    "all": [],
-   "video": "https://www.youtube.com/watch?v=fUG4HaMqnek"
+   "video": "https://www.youtube.com/watch?v=fUG4HaMqnek",
+   "imp": 2,
+   "why": "Voice model 경쟁 줄기의 새 발표예요"
   },
   {
    "key": "v.daum.net/v/XH0cZEwayC",
@@ -539,7 +547,9 @@
       "t": "IsaacL 의 예측이 가장 잘 맞았고 WoW 예측이 가장 빗나갔다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "일반 토론이라 급하지 않아요"
   },
   {
    "key": "news.kbs.co.kr/news/pc/view/view.do?ncd=8740774",
@@ -832,7 +842,9 @@
       "t": "AI 공격이 늘면 인터넷 노출을 줄이는 것 말고 장기 해법이 있는지 묻는다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Agent 보안 줄기라 알아 두면 좋아요"
   },
   {
    "key": "inews24.com/view/2038065",
