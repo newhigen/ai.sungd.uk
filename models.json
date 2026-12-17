@@ -22,7 +22,7 @@
 "Kimi K3.1 Pro": 5.27,
 "Ling 3.2 Flash": 1.45,
 "MiniMax-M4": 3.65,
-"Mistral Large 4": 4.59,
+"Mistral 5 Flash": 0.9,
 "Muse Ember 1.1": 0.14,
 "Muse Wonder": 12.21,
 "Nemotron 3.5 Super VL": 0.72,
@@ -33,10 +33,10 @@
 },
 "open41": [
 [
-"Qwen4 35B A3B",
-"2026-12-04",
-21.2,
-1.01
+"Mistral 5 Flash",
+"2026-12-17",
+44.4,
+0.9
 ],
 [
 "DeepSeek V4.1 Flash",
@@ -54,11 +54,11 @@
 "opened": [
 "Kimi K3.1 Pro",
 "DeepSeek V4.1 Flash 1214",
+"Mistral 5 Flash",
 "Amazon Ergo",
 "Tencent Hy4",
 "Ling 3.2 Flash",
 "Inkling 2 Small",
-"Mistral Large 4",
 "Qwen4 35B A3B",
 "K2 Horizon 375B A23B",
 "Beam 1.0",
@@ -388,6 +388,7 @@
 "Ministral 3 14B": "2025-12-02",
 "Ministral 3 3B": "2025-12-02",
 "Ministral 3 8B": "2025-12-02",
+"Mistral 5 Flash": "2026-12-17",
 "Mistral 7B Instruct": "2023-09-27",
 "Mistral Large 3": "2025-12-02",
 "Mistral Large 4": "2026-10-29",
@@ -582,6 +583,7 @@
 "Kimi K3.1 Pro": 68.2,
 "Ling 3.2 Flash": 35.4,
 "MiniMax-M4": 56.1,
+"Mistral 5 Flash": 44.4,
 "Mistral Large 4": 24.7,
 "Muse Ember 1.1": 54.0,
 "Muse Wonder": 53.5,
