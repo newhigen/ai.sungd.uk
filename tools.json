@@ -1,6 +1,84 @@
 {
  "items": [
   {
+   "key": "cc-2.1.353-1",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 3,
+   "why": "claude -p 가 앞선 턴 답까지 돌려줘요",
+   "line": "claude -p 결과에 앞선 답 담기 — earlier_results"
+  },
+  {
+   "key": "cc-2.1.353-2",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added `ctrl+x d` to deny a blocked site or command and go on to the next prompt",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 3,
+   "why": "막힌 명령을 바로 거부하고 넘어가요",
+   "line": "막힌 요청 거부하고 다음으로 — ctrl+x d",
+   "same": "github.com/anthropics/claude-code/releases/tag/v2.1.353"
+  },
+  {
+   "key": "cc-2.1.353-3",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set `CLAUDE_CODE_IMAGE_THUMBNAILS=0` to turn them off",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "Ghostty, kitty 쓸 때만 닿는 잔손질이에요",
+   "line": "전체화면 기록에 이미지 썸네일 — Ghostty, kitty"
+  },
+  {
+   "key": "cc-2.1.353-4",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added tooltips that show a link's address on hover in fullscreen, except on third-party providers",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "링크 주소 툴팁이라 급하지 않아요",
+   "line": "전체화면에서 링크 주소 툴팁 보기"
+  },
+  {
+   "key": "cc-2.1.353-5",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added a hand pointer over buttons and links in fullscreen in Ghostty, kitty and foot, except on third-party providers",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "손가락 포인터 표시뿐이에요",
+   "line": "전체화면 버튼과 링크에 손 포인터"
+  },
+  {
+   "key": "cc-2.1.353-8",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added `claude doctor` warnings on macOS and Linux for Windows-style sandbox paths in your own settings, and for a managed `sandbox.enabled: false` that turns off your own sandbox setting",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "관리자 설정과 sandbox 경고라 먼 얘기예요",
+   "line": "claude doctor 의 sandbox 경로 경고 추가"
+  },
+  {
+   "key": "cc-2.1.353-9",
+   "tool": "CC",
+   "ver": "2.1.353",
+   "date": "2026-12-19",
+   "en": "Added an `{ asApp: true }` option to `$.mcp.call`, to call MCP tools marked app-only (`_meta.ui.visibility: [\"app\"]`), which stay hidden from the model",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "MCP 를 만지면 알아 둘 만해요",
+   "line": "앱 전용 MCP 도구 부르기 — $.mcp.call 의 asApp"
+  },
+  {
    "key": "cc-2.1.352-1",
    "tool": "CC",
    "ver": "2.1.352",

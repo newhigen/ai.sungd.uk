@@ -62,7 +62,9 @@
     "기여도 안 받으며"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "흥미롭지만 내 도구와 먼 연구예요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.353",
@@ -94,7 +96,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "MCP 스킬과 ctrl+x d 를 바로 써 봐요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
@@ -557,7 +561,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "보안팀용 글이라 주인과 멀어요"
   },
   {
    "key": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
@@ -953,7 +959,9 @@
       "t": "pmarreck, 54세에 Astra 6.3 으로 Penn Station 둘러보기를 하루 만에 만들었다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "화제일 뿐 주인 일과 멀어요"
   },
   {
    "key": "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
