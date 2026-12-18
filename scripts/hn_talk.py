@@ -97,9 +97,10 @@ def save():
     state = json.load(open('news.json', encoding='utf-8'))
     got = 0
     for i in state['items']:
-        if i['key'] not in cands: continue
-        i['talk'] = build(cands[i['key']], judged.get(i['key']) or {})
-        if i['talk'] and not i.get('hn'): i['hn'] = cands[i['key']]['hn']   # 카드에 「Hacker News 댓글」 링크가 생긴다   # 판단이 비었거나 틀리면 {} — 다시 부르지 않는다(시간마다 토큰이 새지 않게)
+        # 판단이 아예 안 돌았으면(한도, 오류) 비워 두고 다음 실행에서 다시 묻는다. 돌았는데 틀린 답이면 {} — 다시 부르지 않는다
+        if i['key'] not in cands or i['key'] not in judged: continue
+        i['talk'] = build(cands[i['key']], judged[i['key']])
+        if i['talk'] and not i.get('hn'): i['hn'] = cands[i['key']]['hn']   # 카드에 「Hacker News 댓글」 링크가 생긴다
         got += bool(i['talk'])
     json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 {got}/{len(cands)}개 붙임')
