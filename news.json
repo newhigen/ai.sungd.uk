@@ -34,6 +34,69 @@
    "why": "Voice model 경쟁 줄기의 새 발표예요"
   },
   {
+   "key": "github.com/anthropics/rattle",
+   "of": null,
+   "title": "Anthropic's Rattle Language",
+   "group": "buzz",
+   "line": "Rattle — Anthropic 의 verified 언어",
+   "short": "Rattle",
+   "note": "",
+   "w": 2,
+   "event": "",
+   "url": "https://github.com/anthropics/rattle",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 465,
+   "hn": "50953345",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic이 Rust 같은 dependently-typed 언어 Rattle을 research preview로 공개했어요.",
+    "requires와 ensures 계약으로 프로그램을 x86 실행 파일 바이트까지 검증해요.",
+    "관리하지 않고 기여도 안 받으며, 보안 감사도 안 받아서 배포용은 아니에요."
+   ],
+   "b": [
+    "dependently-typed 언어",
+    "x86 실행 파일 바이트까지 검증",
+    "기여도 안 받으며"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "of": null,
+   "title": "Claude Code 2.1.353",
+   "group": "try",
+   "line": "Claude Code 2.1.353 — MCP 서버 스킬 정식 출시",
+   "short": "CC 2.1.353",
+   "note": "MCP 서버에 든 스킬을 써 봐요",
+   "w": 2,
+   "event": "",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Skills from MCP servers가 정식 출시됐어요.",
+    "ctrl+x d로 막힌 사이트나 명령을 거부하고 다음 프롬프트로 넘어가요.",
+    "claude -p JSON 출력에 earlier_results가 더해졌어요."
+   ],
+   "b": [
+    "정식 출시",
+    "ctrl+x d",
+    "earlier_results"
+   ],
+   "thread": "",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
    "of": null,
    "title": "Gemini Helium",
@@ -339,6 +402,29 @@
    }
   },
   {
+   "key": "it.chosun.com/news/articleView.html?idxno=3000000003754",
+   "of": null,
+   "title": "박채근 피클 대표 “AI 위임 능력이 1년 내 생산성 10배 격차 만들 것”",
+   "group": "skip",
+   "line": "피클 — 대표 강연 생산성 격차 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003754",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "insnews.co.kr/news/articleView.html?idxno=94513",
    "of": null,
    "title": "라이나생명, AI 비서 ‘피클’과 협력… 보험서비스 접점 넓힌다",
@@ -396,6 +482,29 @@
    "why": "쌓은 브랜치 리뷰가 한 번에 돼요"
   },
   {
+   "key": "ebn.co.kr/news/articleView.html?idxno=1734829",
+   "of": null,
+   "title": "[현장] 박채근 피클 대표 \"AI 골든타임은 몇 달뿐…국민 '위임 근육' 길러야\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 이용자 수 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734829",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "ddaily.co.kr/page/view/2026121815513326948",
    "of": null,
    "title": "박채근 피클 대표 \"韓, AI 에이전트 활용 늘려 경쟁력 키워야\"",
@@ -417,6 +526,38 @@
    "b": [],
    "thread": "Always-on agent",
    "all": []
+  },
+  {
+   "key": "claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "of": null,
+   "title": "Seven security projects for defenders to start now",
+   "group": "know",
+   "line": "방어자를 위한 보안 프로젝트 7가지",
+   "short": "보안 프로젝트 7",
+   "note": "Claude 로 보안 일하는 팀용 글이에요",
+   "w": 1,
+   "event": "",
+   "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+   "co": "Anthropic",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 보안 책임자가 방어팀이 지금 시작할 장기 프로젝트 일곱 가지를 정리했어요.",
+    "agent가 쓸 observability, 자산 지도, 복구 가능한 infrastructure, 빠른 패치 일정 등을 다뤄요.",
+    "프로젝트마다 지금 해 볼 첫 단계가 붙어 있어요."
+   ],
+   "b": [
+    "장기 프로젝트 일곱 가지",
+    "agent가 쓸 observability",
+    "첫 단계"
+   ],
+   "thread": "",
+   "all": [],
+   "video": ""
   },
   {
    "key": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
@@ -507,6 +648,52 @@
      }
     ]
    }
+  },
+  {
+   "key": "bloter.net/news/articleView.html?idxno=681864",
+   "of": null,
+   "title": "AI 에이전트 '위임근육' 키우자는 피클…\"인프라 구축 과제\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 위임근육 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681864",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "asiae.co.kr/article/2026121813595641266",
+   "of": null,
+   "title": "'1000만' 노리는 피클…박채근 대표 \"독파모 도입 검토, AI 비서 표준 마련 시급\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 1000만 목표 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.asiae.co.kr/article/2026121813595641266",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "anthropic.com/conjectures",
@@ -693,6 +880,29 @@
    "date": "2026-12-17",
    "pts": 0,
    "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "wisdomtable.ai",
+   "of": null,
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "group": "buzz",
+   "line": "Wisdom Table — 80세가 AI 로 만든 사이트",
+   "short": "Wisdom Table",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://wisdomtable.ai/",
+   "co": "기타",
+   "date": "2026-12-17",
+   "pts": 502,
+   "hn": "50927560",
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
@@ -21704,5 +21914,5 @@
    }
   }
  ],
- "judged_at": 1797615565
+ "judged_at": 1797631021
 }
