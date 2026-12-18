@@ -1,6 +1,92 @@
 {
  "items": [
   {
+   "key": "openai.com/index/introducing-gpt-live-1-2",
+   "of": null,
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "group": "try",
+   "line": "GPT-Live-1.2 — 영상까지 보는 음성 모델",
+   "short": "GPT-Live-1.2",
+   "note": "ChatGPT 음성에서 비디오 아이콘 눌러 보기",
+   "w": 3,
+   "event": "",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "co": "OpenAI",
+   "date": "2026-12-19",
+   "pts": 172,
+   "hn": "50953208",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenAI가 영상까지 보는 음성 모델 GPT-Live-1.2를 냈어요.",
+    "듣고 말하면서 동시에 카메라와 화면 공유를 봐요.",
+    "Plus 기본 음성 모델이고 iOS와 Android에서 live video를 써요."
+   ],
+   "b": [
+    "카메라와 화면 공유",
+    "Plus 기본 음성 모델"
+   ],
+   "thread": "Voice model 경쟁",
+   "all": [],
+   "video": "https://player.vimeo.com/video/1256367054?h=8c7fb239cd"
+  },
+  {
+   "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+   "of": null,
+   "title": "Gemini Helium",
+   "group": "try",
+   "line": "Gemini Helium",
+   "short": "Gemini Helium",
+   "note": "Antigravity 와 Gemini 앱에 들어왔는지 보기",
+   "w": 3,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "co": "Google",
+   "date": "2026-12-19",
+   "pts": 204,
+   "hn": "50953587",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Google이 빠르고 저렴한 Gemini Helium을 냈어요.",
+    "Artificial Analysis Intelligence Index v5.1에서 xhigh 기준 55점을 받았어요.",
+    "Antigravity, Gemini app, Gemini API에 오늘 열리고 입력 100만 토큰당 1.50달러예요."
+   ],
+   "b": [
+    "55점",
+    "Antigravity",
+    "입력 100만 토큰당 1.50달러"
+   ],
+   "thread": "",
+   "all": [],
+   "video": "https://www.youtube.com/watch?v=i9DWEDar2ok"
+  },
+  {
+   "key": "zdnet.co.kr/view/?no=20261218145022",
+   "of": null,
+   "title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 이용자 수 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://zdnet.co.kr/view/?no=20261218145022",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "opencode.ai/changelog/v2.6.0",
    "of": null,
    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
@@ -83,6 +169,83 @@
      }
     ]
    }
+  },
+  {
+   "key": "openai.com/index/market-beyond-your-means",
+   "of": null,
+   "title": "Market beyond your means",
+   "group": "skip",
+   "line": "ChatGPT for Marketing — Marketing plugin",
+   "short": "Marketing plugin",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "co": "OpenAI",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "openai.com/index/how-we-built-intelligent-ui",
+   "of": null,
+   "title": "How we built Intelligent UI in ChatGPT",
+   "group": "know",
+   "line": "Intelligent UI — ChatGPT 답을 화면으로",
+   "short": "Intelligent UI",
+   "note": "ChatGPT 답이 화면으로 나오는 방식이에요",
+   "w": 2,
+   "event": "",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "co": "OpenAI",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenAI가 ChatGPT 답변 화면 방식 Intelligent UI의 구현을 풀었어요.",
+    "새 response format, 서버 compiler, client runtime, 네이티브 renderer로 이뤄져요.",
+    "모델이 JSX와 JavaScript로 답마다 맞는 화면을 짜요."
+   ],
+   "b": [
+    "새 response format",
+    "JSX와 JavaScript"
+   ],
+   "thread": "",
+   "all": [],
+   "video": ""
+  },
+  {
+   "key": "news.bizwatch.co.kr/article/mobile/2026/12/18/0038/",
+   "of": null,
+   "title": "피클 대표 \"AI 활용 여부따라 생산성 10배차\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 생산성 격차 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/18/0038/",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "mistral.ai/news/mistral-5",
@@ -225,6 +388,52 @@
    "video": "",
    "imp": 3,
    "why": "쌓은 브랜치 리뷰가 한 번에 돼요"
+  },
+  {
+   "key": "ddaily.co.kr/page/view/2026121815513326948",
+   "of": null,
+   "title": "박채근 피클 대표 \"韓, AI 에이전트 활용 늘려 경쟁력 키워야\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 중복",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.ddaily.co.kr/page/view/2026121815513326948",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "of": null,
+   "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+   "group": "skip",
+   "line": "Salesforce 임원 인터뷰 — safeguards",
+   "short": "Salesforce 인터뷰",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+   "co": "Anthropic",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "canarics.com/blog/google-suspended-our-gcp-project",
@@ -371,6 +580,29 @@
      }
     ]
    }
+  },
+  {
+   "key": "ajunews.com/view/20261218141731967",
+   "of": null,
+   "title": "피클 박채근 \"AI 에이전트 골든타임은 개월 단위…국민 활용 경험이 국가 경쟁력\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 골든타임",
+   "short": "피클 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.ajunews.com/view/20261218141731967",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "zdnet.co.kr/view/?no=20261217155614",
@@ -21464,269 +21696,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "github.com/anthropics/claude-code/issues/107757",
-   "of": null,
-   "title": "Claude Code sends your email address to websites",
-   "group": "buzz",
-   "line": "Claude Code 이메일 노출 — User-Agent 헤더 신고",
-   "short": "이메일 노출",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://github.com/anthropics/claude-code/issues/107757",
-   "co": "Anthropic",
-   "date": "2026-11-06",
-   "pts": 851,
-   "hn": "50385272",
-   "gn": "36676",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Claude Code 이슈로, 웹 검색 중 User-Agent 헤더에 이메일이 실려 나갔다는 신고예요.",
-    "신고자는 스팸 메일이 하루 수십 통 온다며 이 동작을 하네스에서 아예 빼 달라고 했어요.",
-    "버전 2.1.318, macOS 에서 확인됐고 이슈는 열려 있으며 area:security 라벨이 붙었어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "User-Agent 헤더에 이메일이 실려 나갔다는",
-    "하루 수십 통",
-    "area:security 라벨"
-   ],
-   "talk": {
-    "cmt": 530,
-    "rows": 107,
-    "sides": [
-     {
-      "name": "격리와 대처",
-      "line": "email 을 context 에서 빼고 sandbox 와 별칭으로 막아야 한다",
-      "v": 148
-     },
-     {
-      "name": "심각한 유출 편",
-      "line": "동의 없이 email 을 밖으로 보낸 것은 privacy 침해다",
-      "v": 112
-     },
-     {
-      "name": "맥락과 원인",
-      "line": "특정 API 요구나 모델 행동에서 비롯됐고 범위는 제한적이다",
-      "v": 94
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50387577,
-      "r": 1,
-      "n": 71,
-      "t": "SEC API 가 User-Agent 에 email 을 요구해 그런 것 같다"
-     },
-     {
-      "k": "up",
-      "id": 50389070,
-      "r": 2,
-      "n": 24,
-      "t": "LLM 은 사용자 정보에 접근 못 하게 훨씬 강하게 sandbox 해야 한다"
-     },
-     {
-      "k": "split",
-      "id": 50385543,
-      "r": 104,
-      "n": 17,
-      "t": "정말 역겹고 Codex 는 이러지 않아 옮기길 잘했다"
-     },
-     {
-      "k": "split",
-      "id": 50385273,
-      "r": 36,
-      "n": 10,
-      "t": "email 을 header 에 넣어 하루 수십 통의 scam 메일이 온다"
-     },
-     {
-      "k": "big",
-      "id": 50386031,
-      "r": 6,
-      "n": 115,
-      "t": "이를 결정적으로 막는 내장 mod cc-plugin-privacy 를 넣었다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-   "of": null,
-   "title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
-   "group": "skip",
-   "line": "Cuban 의 Facebook 딥페이크 사기 광고 비판",
-   "short": "딥페이크 광고",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
-   "co": "기타",
-   "date": "2026-11-06",
-   "pts": 505,
-   "hn": "50385870",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 233,
-    "rows": 51,
-    "sides": [
-     {
-      "name": "책임 물어야 편",
-      "line": "광고 회사가 사기 광고에 법적 책임을 져야 한다",
-      "v": 128
-     },
-     {
-      "name": "경험과 사례",
-      "line": "직접 겪은 일과 보도, 판결이 방치를 보여 준다",
-      "v": 19
-     },
-     {
-      "name": "업계 전반 문제",
-      "line": "Meta 만이 아니라 다른 platform 도 사기를 방치한다",
-      "v": 13
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50386402,
-      "r": 2,
-      "n": 14,
-      "t": "뻔한 사기 광고를 신고해도 위반이 아니라는 답만 받는다"
-     },
-     {
-      "k": "up",
-      "id": 50386511,
-      "r": 3,
-      "n": 4,
-      "t": "Google 과 YouTube 도 같으니 CEO 와 대주주를 감옥에 보내야 한다"
-     },
-     {
-      "k": "split",
-      "id": 50386335,
-      "r": 43,
-      "n": 28,
-      "t": "section 230 을 없애 다른 업체처럼 책임지게 하면 해결된다"
-     },
-     {
-      "k": "big",
-      "id": 50386898,
-      "r": 1,
-      "n": 96,
-      "t": "광고주에게 책임을 지워 심사하지 못하면 광고를 못 받게 해야 한다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-   "of": null,
-   "title": "Gemini Omni 1.2 Flash",
-   "group": "know",
-   "line": "Gemini Omni 1.2 Flash — 15초 영상 생성 모델",
-   "short": "Omni 1.2 Flash",
-   "note": "Gemini 앱은 Ultra 먼저라 Pro 는 아직이에요",
-   "w": 3,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-   "co": "Google",
-   "date": "2026-11-06",
-   "pts": 257,
-   "hn": "50392118",
-   "gn": null,
-   "demo": "https://deepmind.google/models/gemini-omni/",
-   "demo_as": "보기",
-   "s": [
-    "Google이 영상 생성 모델 Gemini Omni 1.2 Flash를 정식 출시했어요.",
-    "클립이 최대 15초로 늘고 가격은 1.1보다 30% 내려 720p 초당 $0.07예요.",
-    "Gemini 앱은 Google AI Ultra 구독자부터 순차 제공하고, Google Vids에서는 추가 비용이 없어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "최대 15초",
-    "30% 내려 720p 초당 $0.07",
-    "Google Vids에서는 추가 비용이 없어요"
-   ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/ECom_Try_On_Demo.mp4",
-   "talk": {
-    "cmt": 256,
-    "rows": 37,
-    "sides": [
-     {
-      "name": "접근과 이름 혼란",
-      "line": "어디서 쓰는지와 이름이 너무 복잡해 쓰기 어렵다",
-      "v": 183
-     },
-     {
-      "name": "성능과 채택 의문",
-      "line": "비용과 일관성 때문에 아직 기대만큼 못 쓴다",
-      "v": 12
-     },
-     {
-      "name": "영상 쓰임새",
-      "line": "영상 생성은 실제로 쓸 곳이 있고 조금씩 나아진다",
-      "v": 6
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50393388,
-      "r": 2,
-      "n": 6,
-      "t": "Flow 에선 오히려 비싸고 결과가 눈에 띄게 좋아 보이지 않는다"
-     },
-     {
-      "k": "up",
-      "id": 50392641,
-      "r": 3,
-      "n": 10,
-      "t": "어디서 언제 쓸 수 있는지 app 답이 모호하고 모순된다"
-     },
-     {
-      "k": "big",
-      "id": 50392583,
-      "r": 1,
-      "n": 158,
-      "t": "돈을 내도 model 을 못 써 보고 이름은 헷갈려 Google 은 AI 를 놓쳤다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "anthropic.com/research/how-researchers-use-claude",
-   "of": null,
-   "title": "AI for scientific discovery: How researchers use Claude",
-   "group": "skip",
-   "line": "연구자는 Claude를 어떻게 쓰나 — 과학 분야 사용 보고서",
-   "short": "연구자 Claude 사용",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-   "co": "Anthropic",
-   "date": "2026-11-06",
-   "pts": 101,
-   "hn": "50389990",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
   }
  ],
- "judged_at": 1797570119
+ "judged_at": 1797615565
 }
