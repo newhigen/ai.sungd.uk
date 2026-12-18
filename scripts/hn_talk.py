@@ -6,13 +6,17 @@
 
 HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
 반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.
-HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 순위가 자리를 잡은 뒤에 한 번만 붙인다 — 글이 올라오고 12시간이 지났고 댓글이 100개를 넘은 글, 지난 4일 것만 본다."""
+HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 순위가 자리를 잡은 뒤에 한 번만 붙인다 — 글이 올라오고 12시간이 지났고 댓글이 100개를 넘은 글, 지난 7일 것만 본다."""
 import json, os, re, sys, html, time, subprocess, datetime, urllib.parse
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/140 Safari/537.36'
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = int(time.time())
-MIN_CMT, AGE, DAYS = 100, 12 * 3600, 4
+MIN_CMT, AGE = 100, 12 * 3600
+# 예약이 반나절씩 건너뛰거나 한도에 걸려도 놓치지 않게 7일까지 본다(글마다 한 번만 판단해 비용은 같다).
+# 한 번에 15개까지 — 밀린 게 많아도 한도를 한꺼번에 쓰지 않고 다음 실행으로 넘긴다. 지난 글을 채울 땐 TALK_DAYS=45 TALK_MAX=30
+DAYS = int(os.environ.get('TALK_DAYS', 7))
+MAX = int(os.environ.get('TALK_MAX', 15))
 TOP = 10        # 순위 위에서 몇, 답글 많은 쪽에서 몇을 판단에 넘기나
 SPLIT_N, SPLIT_R = 8, 30   # 갈림: 답글이 8개 넘게 달렸는데 순위가 30위 밖으로 내려앉은 줄기
 
@@ -48,6 +52,7 @@ def collect():
         if 'talk' in i or i['date'] < cut or i.get('of'): continue
         hn = i.get('hn') or by_url(i['url'])
         if not hn: continue
+        if MAX and len(out) >= MAX: break
         f = get(f"https://hacker-news.firebaseio.com/v0/item/{hn}.json")
         if not f or NOW - f.get('time', NOW) < AGE or f.get('descendants', 0) < MIN_CMT: continue
         a = get(f"https://hn.algolia.com/api/v1/items/{hn}")
