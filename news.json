@@ -68,6 +68,29 @@
    "why": "Open weight 경쟁 줄기의 새 발표예요"
   },
   {
+   "key": "insnews.co.kr/news/articleView.html?idxno=94513",
+   "of": null,
+   "title": "라이나생명, AI 비서 ‘피클’과 협력… 보험서비스 접점 넓힌다",
+   "group": "skip",
+   "line": "피클 — 라이나생명 협력 중복",
+   "short": "피클",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94513",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "of": null,
    "title": "Claude Code 2.1.352",
@@ -192,6 +215,61 @@
    "video": "",
    "imp": 1,
    "why": "주인 작업과 먼 비서 서비스 소식이에요"
+  },
+  {
+   "key": "yna.co.kr/view/AKR20261218062200002",
+   "of": null,
+   "title": "[경제스냅] 라이나생명, AI비서 '피클'과 협력…\"국내 보험사 최초\"",
+   "group": "know",
+   "line": "피클 — 라이나생명과 협력",
+   "short": "피클 라이나",
+   "note": "보험 쪽으로 접점이 넓어져요",
+   "w": 1,
+   "event": "",
+   "url": "https://www.yna.co.kr/view/AKR20261218062200002",
+   "co": "피클",
+   "date": "2026-12-17",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "라이나생명이 AI 비서 피클 운영사와 협력한다고 18일 밝혔어요.",
+    "국내 보험사 중 처음으로 피클과 손잡고 고객 접점을 발굴할 계획이에요.",
+    "피클은 월간 활성 이용자가 약 100만명 수준이에요."
+   ],
+   "b": [
+    "국내 보험사 중 처음",
+    "고객 접점을 발굴",
+    "약 100만명"
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "video": ""
+  },
+  {
+   "key": "wolyo.co.kr/news/articleView.html?idxno=322371",
+   "of": null,
+   "title": "가장 안전한 AI 에이전트, 네이버의 준비된 '버드'",
+   "group": "skip",
+   "line": "버드 — 네이버 AI agent 안전성 강조",
+   "short": "버드",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322371",
+   "co": "버드",
+   "date": "2026-12-17",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
@@ -481,6 +559,29 @@
    "w": 1,
    "event": "",
    "url": "https://www.itbiznews.com/news/articleView.html?idxno=235008",
+   "co": "피클",
+   "date": "2026-12-17",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "insjournal.co.kr/news/articleView.html?idxno=34544",
+   "of": null,
+   "title": "'보험도 AI 비서가 챙긴다'…라이나생명, 국내 보험사 첫 '피클'과 손잡았다",
+   "group": "skip",
+   "line": "피클 — 라이나생명 협력 중복",
+   "short": "피클",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.insjournal.co.kr/news/articleView.html?idxno=34544",
    "co": "피클",
    "date": "2026-12-17",
    "pts": 0,
@@ -2921,6 +3022,37 @@
    "video": "",
    "imp": 1,
    "why": "예고라 지금 바뀌는 건 없어요"
+  },
+  {
+   "key": "jonathannen.com/principles-of-loop-engineering",
+   "of": null,
+   "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
+   "group": "buzz",
+   "line": "Loop Engineering 9가지 원칙",
+   "short": "Loop Engineering",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "co": "기타",
+   "date": "2026-12-15",
+   "pts": 0,
+   "hn": null,
+   "gn": "39053",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "AI가 자율적으로 일하고 스스로 고치는 loop 설계 원칙 9가지를 정리한 글이에요.",
+    "backpressure, cycles 피하기, codebase 가 harness 라는 원칙 등이 들어 있어요.",
+    "열린 PR 수에 한도를 두고, stop trigger 와 kill switch 를 두라고 해요."
+   ],
+   "b": [
+    "loop 설계 원칙 9가지",
+    "열린 PR 수에 한도",
+    "stop trigger 와 kill switch"
+   ],
+   "thread": "",
+   "all": []
   },
   {
    "key": "go.dev/blog/llm-era",
@@ -12934,5 +13066,5 @@
    "b": []
   }
  ],
- "judged_at": 1797550255
+ "judged_at": 1797570119
 }
