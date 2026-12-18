@@ -29,7 +29,9 @@
    ],
    "thread": "Voice model 경쟁",
    "all": [],
-   "video": "https://player.vimeo.com/video/1256367054?h=8c7fb239cd"
+   "video": "https://player.vimeo.com/video/1256367054?h=8c7fb239cd",
+   "imp": 2,
+   "why": "Voice model 경쟁 줄기의 새 발표예요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
@@ -61,7 +63,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://www.youtube.com/watch?v=i9DWEDar2ok"
+   "video": "https://www.youtube.com/watch?v=i9DWEDar2ok",
+   "imp": 2,
+   "why": "Antigravity 모델이 바뀔 수 있어요"
   },
   {
    "key": "zdnet.co.kr/view/?no=20261218145022",
@@ -222,7 +226,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "ChatGPT 화면 구현 이야기라 먼 화제예요"
   },
   {
    "key": "news.bizwatch.co.kr/article/mobile/2026/12/18/0038/",
