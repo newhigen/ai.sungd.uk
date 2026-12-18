@@ -341,7 +341,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "보험사 협력 소식이라 쓰는 흐름과 멀어요"
   },
   {
    "key": "wolyo.co.kr/news/articleView.html?idxno=322371",
@@ -3205,7 +3207,9 @@
       "t": "Geof25, 소프트웨어가 1950년대 제조업의 Kaizen 같은 피드백을 재발견한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "harness 와 자율 loop 설계에 참고돼요"
   },
   {
    "key": "go.dev/blog/llm-era",
