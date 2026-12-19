@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "key": "news.ycombinator.com/item?id=50968353",
+   "of": null,
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "group": "buzz",
+   "line": "Opus 5.5 — biology 코드 작업 거부",
+   "short": "Opus 5.5 거부",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "co": "기타",
+   "date": "2026-12-20",
+   "pts": 715,
+   "hn": "50968353",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/the-shop/mitnc",
    "of": null,
    "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -223,6 +246,60 @@
      }
     ]
    }
+  },
+  {
+   "key": "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "of": null,
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "group": "buzz",
+   "line": "전직 직원들 — 안전보다 경쟁 우선",
+   "short": "안전보다 경쟁",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 315,
+   "hn": "50964854",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "전직 OpenAI, Anthropic 직원들이 안전 약속이 느슨해졌다고 소송 서류에서 밝혔어요.",
+    "Anthropic 은 모델 출시 8일 전 보안 기준 일부를 완화했다고 한 전직 직원이 진술했어요.",
+    "미국 4개 주 법무장관이 12월 중순 AI 기업들을 상대로 낸 소송에 진술서가 들어 있어요."
+   ],
+   "b": [
+    "안전 약속이 느슨해졌다",
+    "출시 8일 전",
+    "4개 주 법무장관"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
+   "key": "newsis.com/view/NISX20261217_0003913919",
+   "of": null,
+   "title": "'제2의 피클' 노려라…부이·클릭·키링 등 K-스타트업 AI 비서 전쟁 합류",
+   "group": "skip",
+   "line": "K-스타트업 AI 비서 — 시장 합류",
+   "short": "K-AI 비서",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913919",
+   "co": "피클",
+   "date": "2026-12-19",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "modulovalue.com/blog/bugs-in-a-verified-parser",
@@ -22467,5 +22544,5 @@
    }
   }
  ],
- "judged_at": 1797704019
+ "judged_at": 1797717545
 }
