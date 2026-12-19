@@ -362,7 +362,9 @@
       "t": "Mistral 5 Nano 와 점수가 비슷하고 open weight 가 뜨고 있다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "안 쓰는 Meta 모델이라 급하지 않아요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
@@ -5524,7 +5526,9 @@
     "5분의 1"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "투자 보고서라 쓰는 흐름과 멀어요"
   },
   {
    "key": "api-docs.deepseek.com/zh-cn/updates",
