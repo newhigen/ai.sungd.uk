@@ -76,7 +76,7 @@ jobs:
             git push
           fi
 
-      # ── HN 반응: 12시간이 지나 댓글이 100개를 넘은 HN 글에 한 번만. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
+      # ── HN 반응: 3시간이 지나 댓글이 100개를 넘은 HN 글에 한 번만. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
       - name: Collect HN talk
         id: talk
         run: python scripts/hn_talk.py || echo "talk_has_new=false" >> "$GITHUB_OUTPUT"
@@ -100,7 +100,7 @@ jobs:
           if ! git diff --quiet news.json; then
             git add news.json
             git commit -m "chore(news): HN 반응 붙임 (Claude)"
-            git pull -q --rebase && git push
+            git pull -q --rebase --autostash && git push
           fi
 
       - name: Collect tool notes
@@ -127,5 +127,5 @@ jobs:
           git add tools.json news.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(news): 도구 노트와 중요도 (Claude)"
-            git pull -q --rebase && git push
+            git pull -q --rebase --autostash && git push
           fi
