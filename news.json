@@ -75,7 +75,9 @@
       "t": "Anthropic 을 공공 utility 처럼 규제해 고객을 가리지 못하게 해야 한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "쓰는 Opus 가 코드를 거부해요"
   },
   {
    "key": "github.com/the-shop/mitnc",
@@ -415,7 +417,9 @@
       "t": "AI safety 가 왜 중요한지 모르겠다고 묻는다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "쓰는 방식과 먼 업계 논란이에요"
   },
   {
    "key": "newsis.com/view/NISX20261217_0003913919",
