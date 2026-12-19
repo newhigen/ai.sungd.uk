@@ -29,7 +29,9 @@
     "source-available"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "license 화제일 뿐 쓰는 흐름과 멀어요"
   },
   {
    "key": "ua.news/en/dovkolo-svitu/shi-startap-instinct-zaluchiv-1-mlrd-za-otsinki-10-mlrd-fortune",
@@ -141,7 +143,9 @@
       "t": "1501년 교황, 인쇄술은 해로운 책이 퍼지면 위험하니 인쇄소를 통제해야 한다고 했다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "X 의 비판 글이라 해 볼 일이 없어요"
   },
   {
    "key": "openai.com/index/introducing-gpt-live-1-2",
