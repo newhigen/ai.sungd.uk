@@ -34,6 +34,37 @@
    "why": "Voice model 경쟁 줄기의 새 발표예요"
   },
   {
+   "key": "modulovalue.com/blog/bugs-in-a-verified-parser",
+   "of": null,
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "group": "buzz",
+   "line": "Rattle 파서 버그 셋 — verified 파서의 명세 오류",
+   "short": "Rattle 버그",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 436,
+   "hn": "50958822",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "modulovalue 가 Anthropic 의 Rattle 파서에서 버그 셋을 찾았어요.",
+    "char 리터럴 앞 attribute, spec 이름 trait, for 대상 절이 잘못 거부돼요.",
+    "증명은 맞지만 명세가 의도와 달랐다는 게 글의 주장이에요."
+   ],
+   "b": [
+    "버그 셋",
+    "잘못 거부",
+    "명세가 의도와 달랐다"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/anthropics/rattle",
    "of": null,
    "title": "Anthropic's Rattle Language",
@@ -133,6 +164,38 @@
    "video": "https://www.youtube.com/watch?v=i9DWEDar2ok",
    "imp": 2,
    "why": "Antigravity 모델이 바뀔 수 있어요"
+  },
+  {
+   "key": "anthropic.com/news/expanding-safeguards-ai-research",
+   "of": null,
+   "title": "Expanding our safeguards on AI research",
+   "group": "know",
+   "line": "AI research 안전장치 확대",
+   "short": "AI research 차단",
+   "note": "다음 Opus 부터 LLM 학습 작업이 막혀요",
+   "w": 3,
+   "event": "",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 448,
+   "hn": "50960304",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 이 Claude 의 AI research 안전장치를 넓힌다고 밝혔어요.",
+    "다음 Opus 부터 LLM pretraining 데이터, tokenizer, 아키텍처, optimizer 작업을 막아요.",
+    "막히면 앱에서 이전 Claude 모델로 자동 전환되고, API 는 opt-in 이에요."
+   ],
+   "b": [
+    "다음 Opus",
+    "LLM pretraining",
+    "이전 Claude 모델로 자동 전환"
+   ],
+   "thread": "",
+   "all": [],
+   "video": ""
   },
   {
    "key": "zdnet.co.kr/view/?no=20261218145022",
@@ -452,6 +515,37 @@
    "all": []
   },
   {
+   "key": "hamel.dev/blog/posts/benchmarks",
+   "of": null,
+   "title": "Lies, damned lies, and AI benchmarks",
+   "group": "buzz",
+   "line": "Lies, damned lies, and AI benchmarks",
+   "short": "benchmark 비판",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "co": "기타",
+   "date": "2026-12-18",
+   "pts": 520,
+   "hn": "50948647",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Hamel 이 공개 AI benchmark 의 결함을 trace 로 파헤친 글이에요.",
+    "DeepSWE, OSWorld, RTEB 에서 grader 오류와 정답지 유출 사례를 보여 줘요.",
+    "Terminal-Bench 4 에서 숨은 요구를 밝히자 63%가 89%로 올랐다고 인용해요."
+   ],
+   "b": [
+    "공개 AI benchmark 의 결함",
+    "grader 오류와 정답지 유출",
+    "63%가 89%로"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "of": null,
    "title": "Claude Code 2.1.352",
@@ -509,6 +603,29 @@
    "all": []
   },
   {
+   "key": "digitaltoday.co.kr/news/articleView.html?idxno=723800",
+   "of": null,
+   "title": "피클 \"AI 에이전트는 컴퓨팅 패러다임 전환…독파모 도입 적극 검토\"",
+   "group": "skip",
+   "line": "피클 — 대표 강연 중복",
+   "short": "대표 강연",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723800",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "ddaily.co.kr/page/view/2026121815513326948",
    "of": null,
    "title": "박채근 피클 대표 \"韓, AI 에이전트 활용 늘려 경쟁력 키워야\"",
@@ -530,6 +647,38 @@
    "b": [],
    "thread": "Always-on agent",
    "all": []
+  },
+  {
+   "key": "dailysecu.com/news/articleView.html?idxno=210357",
+   "of": null,
+   "title": "[단독] AI 비서 ‘피클’, 이용자 금융거래 문서 평문 저장 의혹…개인정보 보호체계 검증 필요",
+   "group": "know",
+   "line": "피클 — 금융 문서 평문 저장 의혹",
+   "short": "피클 개인정보",
+   "note": "금융 문서를 맡기기 전에 확인할 거리예요",
+   "w": 2,
+   "event": "",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "이용자가 피클 작업 공간에 금융거래 문서가 그대로 보인다고 제보했어요.",
+    "피클은 전송과 저장 모두 암호화하고, 비밀번호와 카드번호는 별도 금고에 둔다고 답했어요.",
+    "운영자가 문서를 열람했다는 사실은 확인되지 않았어요."
+   ],
+   "b": [
+    "금융거래 문서",
+    "전송과 저장 모두 암호화",
+    "열람했다는 사실은 확인되지 않았어요"
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "video": ""
   },
   {
    "key": "claude.com/resources/articles/seven-security-projects-defenders-start-now",
@@ -791,6 +940,29 @@
    "w": 1,
    "event": "",
    "url": "https://www.ajunews.com/view/20261218141731967",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "ajunews.com/view/20261218102004324",
+   "of": null,
+   "title": "라이나생명, 국내 보험사 최초 AI 비서 '피클'과 맞손",
+   "group": "skip",
+   "line": "피클 — 라이나생명 협력 중복",
+   "short": "라이나 협력",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.ajunews.com/view/20261218102004324",
    "co": "피클",
    "date": "2026-12-18",
    "pts": 0,
@@ -21966,5 +22138,5 @@
    }
   }
  ],
- "judged_at": 1797631021
+ "judged_at": 1797666139
 }
