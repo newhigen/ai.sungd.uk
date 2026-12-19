@@ -76,7 +76,7 @@ jobs:
             git push
           fi
 
-      # ── HN 반응: 3시간이 지나 댓글이 100개를 넘은 HN 글에 한 번만. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
+      # ── HN 반응: 3시간이 지나 댓글이 100개를 넘은 HN 글에. 일찍 붙인 것은 하루 뒤 한 번 더. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
       - name: Collect HN talk
         id: talk
         run: python scripts/hn_talk.py || echo "talk_has_new=false" >> "$GITHUB_OUTPUT"
