@@ -280,6 +280,39 @@
    "why": "MCP 스킬과 ctrl+x d 를 바로 써 봐요"
   },
   {
+   "key": "dev.meta.ai/models/muse-glimmer",
+   "of": null,
+   "title": "Muse Glimmer 1.5",
+   "group": "know",
+   "line": "Muse Glimmer 1.5 — Meta 의 local open weight 모델",
+   "short": "Muse Glimmer 1.5",
+   "note": "Qwen 에 맞서는 Meta 의 open weight 모델이에요",
+   "w": 3,
+   "event": "",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "co": "기타",
+   "date": "2026-12-19",
+   "pts": 624,
+   "hn": "50957517",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Meta 가 30B dense multimodal 모델 Muse Glimmer 1.5를 냈어요.",
+    "DeepSWE v1.1 74.1, Terminal-Bench 4.1-AA 34.9로 Qwen4-35B-A3B(63.0, 21.2)보다 높아요.",
+    "Apache 2.0 weights 를 받아 GPU 한 장이나 Mac 에서 돌려요."
+   ],
+   "b": [
+    "30B dense multimodal",
+    "DeepSWE v1.1 74.1",
+    "Apache 2.0",
+    "GPU 한 장이나 Mac"
+   ],
+   "thread": "Open weight 경쟁",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
    "of": null,
    "title": "Gemini Helium",
@@ -1118,6 +1151,29 @@
    "s": [],
    "b": [],
    "thread": "",
+   "all": []
+  },
+  {
+   "key": "biz.chosun.com/it-science/ict/2026/12/18/QEOIMJTJWRCFTLNKWFRJ7IOWEI/",
+   "of": null,
+   "title": "박채근 피클 대표 \"컴퓨터 직접 써야 에이전트\"… 정부 행사서 '모두의 AI'와 다른 전략 강조",
+   "group": "skip",
+   "line": "피클 — 대표 강연 중복",
+   "short": "피클",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/18/QEOIMJTJWRCFTLNKWFRJ7IOWEI/",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -5389,6 +5445,36 @@
    "all": []
   },
   {
+   "key": "battery.com/wp-content/uploads/2026/12/2026-State-of-AI-Report_Battery-Ventures.pdf",
+   "of": null,
+   "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+   "group": "buzz",
+   "line": "Battery Ventures — 2026 State of AI 보고서",
+   "short": "State of AI",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.battery.com/wp-content/uploads/2026/12/2026-State-of-AI-Report_Battery-Ventures.pdf",
+   "co": "기타",
+   "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": "39275",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Battery Ventures 가 2026 State of AI 보고서(48쪽)를 냈어요.",
+    "AI-native 선도 기업은 매출 10억 달러까지 인터넷과 클라우드 기업의 3분의 1 시간이 걸렸어요.",
+    "그때 직원 수는 5분의 1 이에요."
+   ],
+   "b": [
+    "3분의 1 시간",
+    "5분의 1"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "api-docs.deepseek.com/zh-cn/updates",
    "of": null,
    "title": "DeepSeek-v4.1-Flash-1214",
@@ -5527,6 +5613,29 @@
    "all": []
   },
   {
+   "key": "91mobiles.com/hub/whatsapp-stop-supporting-instinct-ai-india-december-14/",
+   "of": null,
+   "title": "WhatsApp to stop supporting Instinct AI in India from December 14; here’s where users can access it",
+   "group": "skip",
+   "line": "Instinct — 인도 WhatsApp 차단 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.91mobiles.com/hub/whatsapp-stop-supporting-instinct-ai-india-december-14/",
+   "co": "Instinct",
+   "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "slist.kr/news/articleView.html?idxno=789656",
    "of": null,
    "title": "AI 에이전트 시장 경쟁 본격화…피클 일간 사용자 120만명, 메타 뮤즈 46만명",
@@ -5659,6 +5768,29 @@
    },
    "imp": 1,
    "why": "보안 사건이지만 내 도구와 멀어요"
+  },
+  {
+   "key": "martincid.com/technology-sv/whatsapp-cuts-off-instinct-ai-agents-except-europe/",
+   "of": null,
+   "title": "WhatsApp cuts off Instinct and other AI agents outside the EU, Brazil and Turkey",
+   "group": "skip",
+   "line": "Instinct — WhatsApp 차단 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.martincid.com/technology-sv/whatsapp-cuts-off-instinct-ai-agents-except-europe/",
+   "co": "Instinct",
+   "date": "2026-12-13",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "kalingatv.com/technology/meta-to-restrict-instinct-ai-assistant-on-whatsapp-in-india-from-december-14/",
@@ -22431,5 +22563,5 @@
    }
   }
  ],
- "judged_at": 1797666139
+ "judged_at": 1797688851
 }
