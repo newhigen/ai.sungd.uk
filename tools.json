@@ -79,6 +79,39 @@
    "line": "앱 전용 MCP 도구 부르기 — $.mcp.call 의 asApp"
   },
   {
+   "key": "ag-1.6.1-1",
+   "tool": "AG",
+   "ver": "1.6.1",
+   "date": "2026-12-19",
+   "en": "Added support for loading Agent Plugins 1.1.0 plugins and their portable hooks.json files (previously rejected as an unsupported version), running SessionStart, PreToolUse, PostToolUse, and Stop hooks as well as UserPromptSubmit in local sessions (not --remote-agent); spec-format hooks.json entries are not listed in /hooks.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1",
+   "imp": 1,
+   "why": "Antigravity 는 거의 안 써서 넘겨도 돼요",
+   "line": "Agent Plugins 1.1.0 지원 — hooks.json 의 hook 도 실행"
+  },
+  {
+   "key": "ag-1.6.1-2",
+   "tool": "AG",
+   "ver": "1.6.1",
+   "date": "2026-12-19",
+   "en": "Added support for submitting and rendering image-only and other media-only prompts without text in interactive conversations, restoring attached media when recalling queued or undelivered mid-turn messages with Up or Esc, labeling them \"(attached media)\" in queued rows, /rewind, and sticky prompt headers, and including media-only turns in transcript rewind.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1",
+   "imp": 1,
+   "why": "Antigravity 입력 잔손질이라 넘겨도 돼요",
+   "line": "이미지만 보내는 프롬프트 지원 — 첨부 복원과 rewind 포함"
+  },
+  {
+   "key": "ag-1.6.1-3",
+   "tool": "AG",
+   "ver": "1.6.1",
+   "date": "2026-12-19",
+   "en": "Added Shift+Backspace backward deletion in the prompt editor (including active selections and Vim Visual mode) and MCP auth code input on terminals using the Kitty keyboard protocol (such as Windows Terminal), while preserving custom Shift+Backspace keybindings.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1",
+   "imp": 1,
+   "why": "편집기 키 입력 잔손질이에요",
+   "line": "Shift+Backspace 뒤로 지우기 — Kitty 키보드 터미널"
+  },
+  {
    "key": "cc-2.1.352-1",
    "tool": "CC",
    "ver": "2.1.352",

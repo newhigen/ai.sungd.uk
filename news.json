@@ -150,7 +150,9 @@
       "t": "소프트웨어는 수학과 달리 명세 자체에 버그가 생기기 쉽다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "파서 버그 글이라 주인 일과 멀어요"
   },
   {
    "key": "github.com/anthropics/rattle",
@@ -436,7 +438,9 @@
       "t": "후발 업체가 경쟁 모델을 못 만들게 사다리를 걷어차는 것 같다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "다음 Opus 에서 막히는 작업을 알아 둬요"
   },
   {
    "key": "zdnet.co.kr/view/?no=20261218145022",
@@ -828,7 +832,9 @@
       "t": "요즘 모델은 들쭉날쭉해 벤치마크보다 직접 써 보고 골라야 한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "benchmark 점수를 믿을지 가늠하게 해요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
@@ -963,7 +969,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서 서비스 보안 논란이라 알아 둬요"
   },
   {
    "key": "claude.com/resources/articles/seven-security-projects-defenders-start-now",
