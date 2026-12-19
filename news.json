@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "key": "github.com/the-shop/mitnc",
+   "of": null,
+   "title": "Mitnc – MIT for everyone except Anthropic license",
+   "group": "buzz",
+   "line": "Mitnc — Anthropic 만 뺀 MIT license",
+   "short": "Mitnc",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/the-shop/mitnc",
+   "co": "Anthropic",
+   "date": "2026-12-20",
+   "pts": 558,
+   "hn": "50966598",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "The Shop 이 Anthropic 만 제외하고 MIT 식 권한을 주는 license MITNC-1.0 을 GitHub 에 올렸어요.",
+    "Anthropic 의 crawler, 학습과 평가 pipeline, 내부 research model 까지 모든 권리에서 뺐어요.",
+    "OSD 가 특정 조직 제한을 금지해서 OSI open source 가 아니라 source-available 이에요."
+   ],
+   "b": [
+    "Anthropic 만 제외",
+    "crawler, 학습과 평가 pipeline",
+    "source-available"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "ua.news/en/dovkolo-svitu/shi-startap-instinct-zaluchiv-1-mlrd-za-otsinki-10-mlrd-fortune",
+   "of": null,
+   "title": "AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune",
+   "group": "skip",
+   "line": "Instinct — 10억 달러 투자",
+   "short": "Instinct 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://ua.news/en/dovkolo-svitu/shi-startap-instinct-zaluchiv-1-mlrd-za-otsinki-10-mlrd-fortune",
+   "co": "Instinct",
+   "date": "2026-12-19",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "twitter.com/mark_k/status/2134189805395120497",
+   "of": null,
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "group": "buzz",
+   "line": "Anthropic 의 AI research 차단 비판",
+   "short": "research 차단 비판",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "co": "Anthropic",
+   "date": "2026-12-19",
+   "pts": 911,
+   "hn": "50965083",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Mark Kretschmann 이 Anthropic 의 AI research 안전장치 확대를 비판하는 글을 X 에 올렸어요.",
+    "공개 모델은 pretraining 연구를 막으면서 internal research model 은 제한이 없다고 짚어요.",
+    "정부가 training run 과 모델 출시를 막을 권한을 갖게 로비한다고도 주장해요."
+   ],
+   "b": [
+    "pretraining 연구를 막으면서",
+    "로비한다고도 주장"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "openai.com/index/introducing-gpt-live-1-2",
    "of": null,
    "title": "GPT‑Live‑1.2 with full-duplex video",
@@ -1059,6 +1143,29 @@
    "video": "",
    "imp": 2,
    "why": "AI 비서 서비스 보안 논란이라 알아 둬요"
+  },
+  {
+   "key": "dailian.co.kr/news/view/1729165/%ED%98%84%EC%9E%A5-%EB%B0%95%EC%B1%84%EA%B7%BC-%ED%94%BC%ED%81%B4-%EB%8C%80%ED%91%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-AI-2026",
+   "of": null,
+   "title": "[현장] 박채근 피클 대표 \"에이전트 AI, 국민 모두 빨리 경험해야…생산성 격차 10배\"",
+   "group": "skip",
+   "line": "피클 대표 인터뷰 — 생산성 격차 전망",
+   "short": "피클 인터뷰",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.dailian.co.kr/news/view/1729165/%ED%98%84%EC%9E%A5-%EB%B0%95%EC%B1%84%EA%B7%BC-%ED%94%BC%ED%81%B4-%EB%8C%80%ED%91%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-AI-2026",
+   "co": "피클",
+   "date": "2026-12-18",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "claude.com/resources/articles/seven-security-projects-defenders-start-now",
@@ -22295,329 +22402,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "hightouch.com/blog/llm-judges-identity-resolution",
-   "of": null,
-   "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
-   "group": "know",
-   "line": "Hightouch — Jev와 Opus 합친 판정",
-   "short": "Jev+Opus 판정",
-   "note": "Jev, Decisions API 를 실제로 잰 글이에요",
-   "w": 1,
-   "event": "",
-   "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
-   "co": "기타",
-   "date": "2026-11-07",
-   "pts": 304,
-   "hn": "50397429",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Hightouch가 Jev와 GPT-6 Luna로 신원 통합 결과를 채점해 봤어요.",
-    "Jev와 Opus를 합친 방식이 Opus 수준 정확도를 4배 넘게 싼 비용으로 냈어요.",
-    "의사결정 모델은 1,000건에 0.05~0.10달러지만 어려운 문제에선 Opus보다 약 6%p 낮아요."
-   ],
-   "thread": "Decision model",
-   "all": [],
-   "b": [
-    "Jev와 Opus를 합친 방식",
-    "4배 넘게 싼 비용",
-    "Opus보다 약 6%p 낮아요"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 156,
-    "rows": 43,
-    "sides": [
-     {
-      "name": "model 조합 호평",
-      "line": "싼 model 이 거르고 어려운 것만 넘기는 방식이 잘 통한다",
-      "v": 76
-     },
-     {
-      "name": "한계와 지적",
-      "line": "특정 task 의 결과라 과제 정의와 일반화에 따져 볼 점이 있다",
-      "v": 24
-     },
-     {
-      "name": "privacy 우려",
-      "line": "AI 로 신원 연결이 싸지면 사생활 침해가 쉬워진다",
-      "v": 13
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50402239,
-      "r": 2,
-      "n": 9,
-      "t": "실제 사람에게 data 를 잇기 쉽게 만든 것이니 시킨다고 다 만들지 마라"
-     },
-     {
-      "k": "up",
-      "id": 50399491,
-      "r": 3,
-      "n": 1,
-      "t": "Jev 는 넘길 때를 잘 판단했지만 Haiku 5.5 뒤엔 비용 차이가 사라졌다"
-     },
-     {
-      "k": "big",
-      "id": 50397921,
-      "r": 1,
-      "n": 56,
-      "t": "Qwen3.8 27B 가 지휘하며 Claude 에게 물으면 훨씬 싸게 좋은 답이 나온다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-   "of": null,
-   "title": "Anthropic IPO buyers see valuation as low as $1.1T",
-   "group": "skip",
-   "line": "Anthropic IPO — 기업가치 전망 하락",
-   "short": "Anthropic IPO",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
-   "co": "Anthropic",
-   "date": "2026-11-07",
-   "pts": 306,
-   "hn": "50394906",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 629,
-    "rows": 71,
-    "sides": [
-     {
-      "name": "고평가 편",
-      "line": "local model 과 가격 경쟁을 보면 이 값은 너무 높다",
-      "v": 265
-     },
-     {
-      "name": "성장 신뢰 편",
-      "line": "매출 성장과 추론 마진을 보면 가치가 있다",
-      "v": 91
-     },
-     {
-      "name": "IPO 절차 관측",
-      "line": "lockup, 규제, 공모 방식이 상장 가격을 좌우한다",
-      "v": 50
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50399607,
-      "r": 2,
-      "n": 55,
-      "t": "추가 credit 15달러가 30분에 끝나니 구독 가격은 유지 못 한다"
-     },
-     {
-      "k": "up",
-      "id": 50396186,
-      "r": 3,
-      "n": 28,
-      "t": "AI 규제 법안 시기에 lockup 물량이 풀려 IPO 는 암울해 보인다"
-     },
-     {
-      "k": "split",
-      "id": 50395663,
-      "r": 42,
-      "n": 17,
-      "t": "고객도 업력도 훨씬 적은데 Meta 만 한 값이면 상승 여력이 어디 있나"
-     },
-     {
-      "k": "split",
-      "id": 50397590,
-      "r": 43,
-      "n": 12,
-      "t": "초지능을 이뤘다더니 이 문제는 prompt 를 잘못 넣었나 보다"
-     },
-     {
-      "k": "big",
-      "id": 50396670,
-      "r": 1,
-      "n": 142,
-      "t": "local Qwen 덕에 Claude Pro 사용이 확 줄어 갱신하지 않을 것이다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "anthropic.com/research/components-of-agent-memory",
-   "of": null,
-   "title": "The Components of Agent Memory",
-   "group": "know",
-   "line": "Agent 메모리의 구성 요소 — Anthropic 연구 글",
-   "short": "Agent 메모리",
-   "note": "하네스 메모리 노트 설계에 참고해요",
-   "w": 1,
-   "event": "",
-   "url": "https://www.anthropic.com/research/components-of-agent-memory",
-   "co": "Anthropic",
-   "date": "2026-11-07",
-   "pts": 123,
-   "hn": "50402212",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Anthropic이 Claude에 메모리를 붙이는 방식과 평가를 정리한 글을 냈어요.",
-    "강한 모델은 고정 규칙보다 무엇을 적을지 스스로 판단할 때 성능이 더 좋았어요.",
-    "dreaming은 쉬는 동안 기록을 돌아보며 틀린 메모를 고치는 방식이에요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "무엇을 적을지 스스로 판단할 때",
-    "dreaming",
-    "틀린 메모를 고치는"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 105,
-    "rows": 24,
-    "sides": [
-     {
-      "name": "memory 회의론",
-      "line": "자동 memory 는 쓸모없는 메모가 쌓여 지워야 한다",
-      "v": 26
-     },
-     {
-      "name": "용어 과장 비판",
-      "line": "파일에 적는 일을 기억이나 꿈으로 부르는 건 과장이다",
-      "v": 25
-     },
-     {
-      "name": "개선 방향 제안",
-      "line": "검색, 출처, 정리 방식을 다듬으면 memory 가 나아진다",
-      "v": 6
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50404875,
-      "r": 1,
-      "n": 17,
-      "t": "memory 를 예측으로 정의해 weight 를 못 바꾸는 진짜 문제를 비켜 간다"
-     },
-     {
-      "k": "up",
-      "id": 50402344,
-      "r": 2,
-      "n": 8,
-      "t": "내가 구상만 하던 것들이 훨씬 잘 검증돼 나와 아쉽고도 반갑다"
-     },
-     {
-      "k": "big",
-      "id": 50402919,
-      "r": 3,
-      "n": 18,
-      "t": "자동 memory 는 끄고, 생긴 것도 95%는 현재 task 용이라 지운다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-   "of": null,
-   "title": "Every Mac comes with an (undocumented) family member classifier",
-   "group": "buzz",
-   "line": "Apple 개인 지식 그래프 — 맥에 숨은 분류기",
-   "short": "Apple 지식 그래프",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
-   "co": "기타",
-   "date": "2026-11-07",
-   "pts": 543,
-   "hn": "50403097",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "8rank.ai가 맥에 들어 있는 Apple 개인 지식 그래프를 분석한 글이에요.",
-    "knowledgeconstructiond 등 데몬 둘이 연락처, 사진, 캘린더, 가족 공유 정보로 그래프를 만들어요.",
-    "SQLite 51개가 평문으로 저장되고, 읽어 볼 대시보드 iKnow를 오픈소스로 냈어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Apple 개인 지식 그래프",
-    "SQLite 51개가 평문으로 저장",
-    "iKnow"
-   ],
-   "talk": {
-    "cmt": 469,
-    "rows": 66,
-    "sides": [
-     {
-      "name": "동의 없음 비판",
-      "line": "끄지도 못하고 알리지도 않은 채 모으는 건 문제다",
-      "v": 180
-     },
-     {
-      "name": "local 이면 괜찮다",
-      "line": "기기 안에서만 쓰면 Siri 에 필요한 정상 기능이다",
-      "v": 93
-     },
-     {
-      "name": "확인과 대처",
-      "line": "직접 들여다보고 잠그거나 끄는 방법을 찾는다",
-      "v": 17
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50404620,
-      "r": 2,
-      "n": 49,
-      "t": "Photos 와 Calendar 를 보면 놀랍지 않고 유용하지만 opt-in 이어야 한다"
-     },
-     {
-      "k": "up",
-      "id": 50407982,
-      "r": 3,
-      "n": 2,
-      "t": "iOS 권한 체계는 Jobs 의 privacy 철학을 잘 따르고 있다"
-     },
-     {
-      "k": "split",
-      "id": 50403593,
-      "r": 57,
-      "n": 9,
-      "t": "동의 없이 다른 목적으로 graph 를 만드는 건 GDPR 위반이다"
-     },
-     {
-      "k": "split",
-      "id": 50403491,
-      "r": 60,
-      "n": 9,
-      "t": "class action 소송을 할 수 있는지 묻는다"
-     },
-     {
-      "k": "big",
-      "id": 50403714,
-      "r": 1,
-      "n": 100,
-      "t": "대화가 다 기록되고 요약되면 사람 사이의 맥락이 사라져 지친다"
-     }
-    ]
-   }
   }
  ],
- "judged_at": 1797688851
+ "judged_at": 1797704019
 }
