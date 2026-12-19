@@ -310,7 +310,59 @@
    ],
    "thread": "Open weight 경쟁",
    "all": [],
-   "video": ""
+   "video": "",
+   "talk": {
+    "h": 17,
+    "cmt": 183,
+    "rows": 36,
+    "sides": [
+     {
+      "name": "써 보니 좋다 편",
+      "line": "직접 돌려 보니 코딩과 토큰 효율이 Qwen4 보다 낫다",
+      "v": 68
+     },
+     {
+      "name": "속도와 VRAM 편",
+      "line": "dense 라 느리고 16 GB GPU 에는 들어가지 않는다",
+      "v": 23
+     },
+     {
+      "name": "신뢰 우려 편",
+      "line": "다운로드 로그인과 backdoor 가능성이 마음에 걸린다",
+      "v": 19
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50960161,
+      "r": 1,
+      "n": 2,
+      "t": "dofm, 낮은 reasoning 에서도 Qwen 4 35B 가 못 낸 해법을 바로 냈다"
+     },
+     {
+      "k": "up",
+      "id": 50959305,
+      "r": 3,
+      "n": 7,
+      "t": "Image to HTML 평가에서 1.0 보다 크게 나아졌지만 아직 쓰기엔 아쉽다"
+     },
+     {
+      "k": "split",
+      "id": 50957969,
+      "r": 32,
+      "n": 17,
+      "t": "작은 모델이 하필 16 GB VRAM 을 넘는 17 GB 라 성가시다"
+     },
+     {
+      "k": "big",
+      "id": 50958026,
+      "r": 2,
+      "n": 35,
+      "t": "Mistral 5 Nano 와 점수가 비슷하고 open weight 가 뜨고 있다"
+     }
+    ]
+   }
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
