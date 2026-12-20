@@ -18,6 +18,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 TODAY = dt.datetime.now(KST).date()
 FROM = TODAY - dt.timedelta(days=185)
 RECENT, NEWNAME = 14, 30
+GOOD = 45   # 「그 밖」에서 라인 규칙에 없어도 이 점수를 넘으면 제 이름으로 한 줄 세운다
 
 # (회사, 색, 목록 이름, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
 LINES = [
@@ -38,6 +39,7 @@ LINES = [
     ('Carbon', r'^Gemini ([\d.]+) Carbon(?: Preview)?$'),
     ('Neon', r'^Gemini ([\d.]+ (?:Pro|Argon|Ultra|Neon))(?: Preview)?$'),
     ('Hydrogen', r'^Gemini (?:([\d.]+) Flash|([\d.]+ Hydrogen))$'),
+    ('Helium', r'^Gemini ((?:[\d.]+ )?Helium)(?: Preview)?$'),
   ]),
   ('그 밖', '#8a8d93', None, None, None, [
     ('xAI Grok', r'^Grok ([\d.]+)$'),
@@ -45,8 +47,13 @@ LINES = [
     ('Qwen', r'^Qwen([\d.]+) (?:Max|Plus)$'),
     ('DeepSeek', r'^DeepSeek (V[\d.]+)(?: Pro| Flash)?(?: \d{4})?$'),
     ('Kimi', r'^Kimi (K[\d.]+)(?: Code| Pro)?$'),
-    # Meta 는 Spark(작은 줄)와 Wonder(큰 줄)를 한 줄에 — Wonder 는 Full 만, Spark Open 과 Glimmer 는 뺀다
+    # Meta 는 Spark(작은 줄)와 Wonder(큰 줄)를 한 줄에 — Wonder 는 Full 만, Spark Open 은 뺀다
     ('Meta Muse', r'^Muse (Spark [\d.]+|Wonder(?= Full$))'),
+    ('Meta Ember', r'^Muse (Ember(?: [\d.]+)?)$'),
+    ('Meta Glimmer', r'^Muse (Glimmer(?: [\d.]+)?)$'),
+    ('MiniMax', r'^MiniMax-(M[\d.]+)$'),
+    ('Mistral', r'^Mistral ([\d.]+ Flash)$'),
+    ('Amazon', r'^Amazon (Ergo(?: [\d.]+)?)$'),
   ]),
 ]
 # 「내 도구에 들어왔나」를 매번 바로 보는 곳. Codex 는 릴리스 노트에 안 적고 모델 목록에만 넣기도 한다(GPT-6.2 가 그랬다)
@@ -165,6 +172,10 @@ for co, col, tk, tool, head, lines in LINES:
         new = sorted((D(d), n[len(head):], n) for n, d in REL.items()
                      if n.startswith(head) and n not in taken and (TODAY - D(d)).days <= NEWNAME and '(' not in n)
         if new: groups.append(('새 이름', new, {}))
+    else:
+        heads = tuple(l[4] for l in LINES if l[4])
+        groups += [(n, [(D(REL[n]), n, n)], {}) for n, v in sorted(TB.items(), key=lambda x: -x[1])
+                   if v >= GOOD and n in REL and D(REL[n]) >= FROM and n not in taken and not n.startswith(heads)]
     if not groups: continue
     rows = []
     for ln, pts, same in groups:
