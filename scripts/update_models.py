@@ -88,7 +88,7 @@ def fetch():
         rel.setdefault(m.group(1).strip(), m.group(2))
     for m in re.finditer(r'"name":"([^"(]+?)"[^{}]{0,300}?"releaseDate":"(\d{4}-\d\d-\d\d)"', big):
         rel.setdefault(m.group(1).strip(), m.group(2))
-    tb, cost, opened = {}, {}, []
+    tb, cost, eff, opened = {}, {}, {}, []
     i = big.find('"initialModels":')
     if i >= 0:
         arr, _ = json.JSONDecoder().raw_decode(big[i + len('"initialModels":'):])
@@ -97,10 +97,11 @@ def fetch():
             if isinstance(v, (int, float)):
                 base = re.sub(r'\s*\(.*\)$', '', m['name']).strip()
                 tb[base] = max(tb.get(base, 0), round(v * 100, 1))
+                if isinstance(m.get('effort'), dict): eff[base] = m['effort'].get('slug', '')
                 c = m.get('evalCost'); c = c.get('total') if isinstance(c, dict) else c
                 if isinstance(c, (int, float)): cost[base] = round(c / TASKS, 2)
                 if m.get('isOpenWeights'): opened.append((base, m['releaseDate']))
-    return rel, tb, cost, opened
+    return rel, tb, cost, eff, opened
 
 
 def best_open(tb, cost, opened):
@@ -115,11 +116,11 @@ store = json.load(open(STORE, encoding='utf-8')) if os.path.exists(STORE) else {
 store.pop('tb4', None)      # 4.0 점수와 섞지 않는다
 store.setdefault('tb41', {})
 try:
-    rel, tb, cost, opened = fetch()
+    rel, tb, cost, eff, opened = fetch()
     if len(rel) < 20: raise ValueError(f'출시일이 {len(rel)}개뿐 — 페이지 구조가 바뀐 듯')   # 4.1 페이지는 모델이 30개 안팎이다
     store['release'].update(rel)
     for k, v in tb.items(): store['tb41'][k] = v
-    if tb: store.update(cost41=cost, opened=[n for n, _ in opened], open41=best_open(tb, cost, opened))
+    if tb: store.update(cost41=cost, effort41=eff, opened=[n for n, _ in opened], open41=best_open(tb, cost, opened))
     if not tb: print('::warning::Artificial Analysis 에서 점수를 하나도 못 읽었다 — 항목 이름이 바뀐 듯')
 except Exception as e:
     print(f'::warning::Artificial Analysis 를 못 읽어 지금 models.json 으로 그린다 — {e}')
@@ -194,7 +195,9 @@ for co, col, tk, tool, head, lines in LINES:
             else: state = 'no'; missing.append((nm, tool))
         row = {'ln': ln, 'nm': nm.replace('Claude ', ''), 'd': d.isoformat(), 'sc': sc, 'tool': state,
                'dots': [[dd.isoformat(), s_, n] for dd, s_, n in pts]}
-        if not tk: row['c'] = next((COST[n] for n in names if n in COST and TB.get(n) == sc), None)
+        best = next((n for n in names if n in COST and TB.get(n) == sc), None)
+        row['c'] = COST.get(best)
+        if tk: row['e'] = store.get('effort41', {}).get(best, '')   # 차트 값(MD)을 손으로 넣기 전에는 이 점 하나로 그린다
         rows.append(row)
     out_groups.append({'co': co, 'tool': tool, 'c': col, 'rows': rows})
 
