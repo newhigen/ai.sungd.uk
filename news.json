@@ -80,6 +80,29 @@
    "why": "쓰는 Opus 가 코드를 거부해요"
   },
   {
+   "key": "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "of": null,
+   "title": "Don't pay Claude API rates",
+   "group": "buzz",
+   "line": "Don't pay Claude API rates",
+   "short": "API 요금 글",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "co": "Anthropic",
+   "date": "2026-12-20",
+   "pts": 628,
+   "hn": "50971112",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/the-shop/mitnc",
    "of": null,
    "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -22687,5 +22710,5 @@
    }
   }
  ],
- "judged_at": 1797717545
+ "judged_at": 1797746643
 }
