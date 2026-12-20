@@ -152,7 +152,9 @@
       "t": "반경쟁적이고 비윤리적이라 Anthropic 서비스를 아예 안 쓴다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "구독으로 Claude 를 아끼는 방법이라 읽어 둘 만해요"
   },
   {
    "key": "github.com/the-shop/mitnc",
