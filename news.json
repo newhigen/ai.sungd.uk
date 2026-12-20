@@ -80,6 +80,38 @@
    "why": "쓰는 Opus 가 코드를 거부해요"
   },
   {
+   "key": "news.jkn.co.kr/post/1181281",
+   "of": null,
+   "title": "피클 AI, 메타·시에라 주도 개인용 AI 표준에 합류",
+   "group": "know",
+   "line": "피클 — Poppy 표준 설계 파트너 합류",
+   "short": "피클 Poppy",
+   "note": "한국 서비스가 글로벌 agent 규격에 들어갔어요",
+   "w": 2,
+   "event": "",
+   "url": "https://news.jkn.co.kr/post/1181281",
+   "co": "피클",
+   "date": "2026-12-20",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "피클 AI 가 개인용 AI agent 표준 Poppy 의 설계 파트너로 합류했어요.",
+    "Poppy 는 메타와 시에라가 주도하는 퍼스널 에이전트 프로토콜이에요.",
+    "예약, 주문, 전화를 대신하던 서비스가 기업과 agent 를 잇는 규격 개발에 참여해요."
+   ],
+   "b": [
+    "Poppy",
+    "설계 파트너",
+    "기업과 agent 를 잇는 규격"
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
    "of": null,
    "title": "Don't pay Claude API rates",
@@ -233,6 +265,60 @@
      }
     ]
    }
+  },
+  {
+   "key": "github.com/LEXUGE/robotic",
+   "of": null,
+   "title": "Block Anthropic traffic from your websites",
+   "group": "buzz",
+   "line": "robotic — Anthropic 접속 차단 목록",
+   "short": "robotic",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/LEXUGE/robotic",
+   "co": "Anthropic",
+   "date": "2026-12-20",
+   "pts": 947,
+   "hn": "50976255",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 의 네트워크 대역을 막는 nftables 와 Cloudflare 규칙 모음이에요.",
+    "12월 18일 Anthropic 의 AI research 안전장치 확대 발표에 항의해 만들었어요.",
+    "data/update.py 로 주소 목록을 새로 받고, 적용 전에 diff 를 확인하라고 해요."
+   ],
+   "b": [
+    "nftables 와 Cloudflare",
+    "AI research 안전장치 확대",
+    "data/update.py"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "asiae.co.kr/article/2026121717442653187",
+   "of": null,
+   "title": "하루 150만명 쓰는 '피클' 이길 수 있다는 'AI비서' 나왔다고? [주末머니]",
+   "group": "skip",
+   "line": "피클 — 이용자 수 비교 기사",
+   "short": "피클 이용자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.asiae.co.kr/article/2026121717442653187",
+   "co": "피클",
+   "date": "2026-12-20",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "ua.news/en/dovkolo-svitu/shi-startap-instinct-zaluchiv-1-mlrd-za-otsinki-10-mlrd-fortune",
@@ -6148,6 +6234,29 @@
    "url": "https://www.91mobiles.com/hub/whatsapp-stop-supporting-instinct-ai-india-december-14/",
    "co": "Instinct",
    "date": "2026-12-14",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms",
+   "of": null,
+   "title": "AI agent Instinct gets its own app ahead of WhatsApp ban; CEO Noah Shinn says: It's so important for us to be able to allow users to choose...",
+   "group": "skip",
+   "line": "Instinct — 자체 앱 출시 중복",
+   "short": "Instinct 앱",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms",
+   "co": "Instinct",
+   "date": "2026-12-13",
    "pts": 0,
    "hn": null,
    "gn": null,
@@ -22441,328 +22550,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "simonwillison.net/2026/Nov/9/mysterious-beeps",
-   "of": null,
-   "title": "정체불명의 삐 소리가 나는 위치 찾기",
-   "group": "buzz",
-   "line": "Beep Locator — 삐 소리 위치 찾기",
-   "short": "Beep Locator",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-   "co": "기타",
-   "date": "2026-11-08",
-   "pts": 0,
-   "hn": 50434310,
-   "gn": "36936",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Simon Willison 이 Claude Code 로 Beep Locator 를 만든 과정을 썼어요.",
-    "여러 기기의 마이크로 소리를 모아 삼각측량해 약 40cm 안으로 위치를 짚었어요.",
-    "WebSocket 으로 listener 에 새 코드를 보내는 hot-swap 으로 Claude 가 스스로 고쳐 가며 일했어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "약 40cm 안으로 위치를 짚었어요",
-    "스스로 고쳐 가며"
-   ],
-   "talk": {
-    "cmt": 173,
-    "rows": 44,
-    "sides": [
-     {
-      "name": "다른 방법 제안",
-      "line": "이분 탐색이나 전용 장비 같은 더 간단한 길도 있다",
-      "v": 55
-     },
-     {
-      "name": "나만의 삐 소리",
-      "line": "다들 정체 모를 삐 소리에 시달리고 찾은 경험이 있다",
-      "v": 40
-     },
-     {
-      "name": "AI 작업 소감",
-      "line": "agent 에게 맡긴 문제 풀이가 무엇을 주는지는 생각이 갈린다",
-      "v": 14
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50437990,
-      "r": 1,
-      "n": 21,
-      "t": "'05년에 헤드폰 둘을 mic 삼아 위상차로 삐 소리를 찾았다"
-     },
-     {
-      "k": "up",
-      "id": 50436044,
-      "r": 2,
-      "n": 17,
-      "t": "개까지 숨는 삐 소리를 이번에 영원히 해결하고 싶었다"
-     },
-     {
-      "k": "big",
-      "id": 50435186,
-      "r": 3,
-      "n": 37,
-      "t": "상자를 절반씩 옮겨 가며 들으면 O(logn) 으로 찾는다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "hunch.net/",
-   "of": null,
-   "title": "The end of Microsoft Research's AI Frontiers group",
-   "group": "buzz",
-   "line": "AI Frontiers 해체 — MS 연구 조직의 끝",
-   "short": "AI Frontiers",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://hunch.net/?p=13764006",
-   "co": "기타",
-   "date": "2026-11-08",
-   "pts": 501,
-   "hn": "50406563",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Microsoft Research의 AI Frontiers 조직이 끝났다는 전 리더의 글이에요.",
-    "9월에 Microsoft AI로 재편됐고, 그쪽은 연구보다 스케일링 중심이라 맞지 않았다고 해요.",
-    "AI Frontiers는 약 50명 규모였고 Autogen, Fara 같은 agent 작업을 했어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "AI Frontiers 조직이 끝났다는",
-    "Microsoft AI로 재편",
-    "약 50명 규모"
-   ],
-   "talk": {
-    "cmt": 307,
-    "rows": 42,
-    "sides": [
-     {
-      "name": "탐색 연구 아쉬움",
-      "line": "transformer 확장에만 몰려 다른 길을 탐색하지 못한다",
-      "v": 216
-     },
-     {
-      "name": "과장 경계",
-      "line": "50명 팀의 해체이고 산업 흐름상 놀랄 일은 아니다",
-      "v": 23
-     },
-     {
-      "name": "회사 사정 비판",
-      "line": "Microsoft 의 조직 정치와 경영 문제가 본질이다",
-      "v": 12
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50406763,
-      "r": 2,
-      "n": 6,
-      "t": "연구 팀 이름이 AI Frontiers 일 뿐이니 제목을 분명히 해야 한다"
-     },
-     {
-      "k": "up",
-      "id": 50408676,
-      "r": 3,
-      "n": 2,
-      "t": "거의 한 아이디어에 수십억이 몰려 안 가 본 연구가 너무 많아 아쉽다"
-     },
-     {
-      "k": "big",
-      "id": 50406862,
-      "r": 1,
-      "n": 197,
-      "t": "큰 회사마다 transformer 확장만 밀고 다른 탐색 연구는 막고 있다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "caleb.software/posts/claude-to-pi.html",
-   "of": null,
-   "title": "Goodbye Claude, Hello Pi",
-   "group": "buzz",
-   "line": "Goodbye Claude, Hello Pi",
-   "short": "Claude에서 Pi로",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://caleb.software/posts/claude-to-pi.html",
-   "co": "Anthropic",
-   "date": "2026-11-08",
-   "pts": 303,
-   "hn": "50410107",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Claude Code를 오래 쓴 개발자가 주 하네스를 Pi로 옮겼다는 글이에요.",
-    "IDE 연결이 세션 하나뿐인 점, 올해 릴리스 244개 중 3/4이 시스템 프롬프트를 바꾼 점을 이유로 들어요.",
-    "Pi는 오픈 소스 하네스이고, 글쓴이는 확장을 직접 짜서 쓰고 있어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "주 하네스를 Pi로 옮겼다는",
-    "IDE 연결이 세션 하나뿐인 점",
-    "시스템 프롬프트를 바꾼"
-   ],
-   "talk": {
-    "cmt": 493,
-    "rows": 86,
-    "sides": [
-     {
-      "name": "다른 harness 경험",
-      "line": "desktop app, OpenCode 등 각자 맞는 도구가 따로 있다",
-      "v": 190
-     },
-     {
-      "name": "기본 도구 편",
-      "line": "Claude Code 나 공식 app 이 안전하고 편해 남을 만하다",
-      "v": 83
-     },
-     {
-      "name": "Pi 호평 편",
-      "line": "Pi 는 원하는 대로 고쳐 쓰는 통제권이 큰 장점이다",
-      "v": 58
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50410950,
-      "r": 2,
-      "n": 48,
-      "t": "Pi 는 좋지만 Anthropic 구독과 쓰면 ban 위험과 cache 문제가 있다"
-     },
-     {
-      "k": "up",
-      "id": 50414680,
-      "r": 3,
-      "n": 4,
-      "t": "남의 harness 에서 model 을 쓰면 token 이 5배까지 들고 결과도 나쁘다"
-     },
-     {
-      "k": "big",
-      "id": 50410853,
-      "r": 1,
-      "n": 178,
-      "t": "session 이 늘어 TUI 를 벗어나 desktop app 을 쓰니 훨씬 보기 편하다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "blog.nota.ai/kr/insights/local-llm-ternary-quantization",
-   "of": null,
-   "title": "1.58비트 터너리 양자화로 30B LLM을 맥북에서 돌리기: 0점에서 89.4%까지 복원한 기록",
-   "group": "skip",
-   "line": "30B LLM 1.58비트 양자화",
-   "short": "터너리 양자화",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://blog.nota.ai/kr/insights/local-llm-ternary-quantization",
-   "co": "기타",
-   "date": "2026-11-08",
-   "pts": 0,
-   "hn": null,
-   "gn": "36924",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-   "of": null,
-   "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-   "group": "buzz",
-   "line": "Claude Code \"Don't Ask Again\" 비밀번호 노출",
-   "short": "권한 허용 노출",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-   "co": "Anthropic",
-   "date": "2026-11-08",
-   "pts": 393,
-   "hn": "50407882",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "Agent 보안 사고",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 433,
-    "rows": 43,
-    "sides": [
-     {
-      "name": "사용자 부주의 편",
-      "line": "local 설정 파일을 commit 한 습관이 원인이고 관리하면 된다",
-      "v": 332
-     },
-     {
-      "name": "방어책 공유",
-      "line": "secret 을 command 에서 빼고 agent 를 격리하면 막을 수 있다",
-      "v": 15
-     },
-     {
-      "name": "도구 책임 편",
-      "line": "Claude Code 의 설계가 유출을 막아 주지 못한다",
-      "v": 9
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50408084,
-      "r": 2,
-      "n": 15,
-      "t": "제목이 헷갈린다, .claude 폴더를 직접 commit 해야 노출된다"
-     },
-     {
-      "k": "up",
-      "id": 50409507,
-      "r": 3,
-      "n": 4,
-      "t": "task 마다 임시 VM 과 API proxy 로 agent 권한을 제한한다"
-     },
-     {
-      "k": "split",
-      "id": 50409250,
-      "r": 36,
-      "n": 13,
-      "t": "vibe coding 결과물을 왜 GitHub 에 올리는지 이해가 안 된다"
-     },
-     {
-      "k": "big",
-      "id": 50408126,
-      "r": 1,
-      "n": 299,
-      "t": "Claude Code 팀, local 설정은 commit 하면 안 되고 auto mode 를 권한다"
-     }
-    ]
-   }
   }
  ],
- "judged_at": 1797746643
+ "judged_at": 1797786619
 }
