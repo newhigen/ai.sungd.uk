@@ -109,7 +109,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서 agent 표준 흐름이라 알아 둘 만해요"
   },
   {
    "key": "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -354,7 +356,9 @@
       "t": "AI 로 웹을 찾는데 막히면 그 사이트가 있는 줄도 모른다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "항의용 차단 목록이라 주인 일과 멀어요"
   },
   {
    "key": "asiae.co.kr/article/2026121717442653187",
