@@ -120,7 +120,9 @@
       "t": "Shank, 파급력에 비해 $31,337 보상은 시대에 맞게 올려야 한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Gemini 웹 취약점이라 주인 도구와 멀어요"
   },
   {
    "key": "news.ycombinator.com/item?id=50968353",
@@ -516,7 +518,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서 흐름에서 규제 사례라 알아 둘 만해요"
   },
   {
    "key": "asiae.co.kr/article/2026121717442653187",
@@ -1753,7 +1757,9 @@
       "t": "LinXitoW, 매 프레임 버튼을 보는 것보다 앱이 MCP 나 API 를 지원하는 편이 훨씬 효율적이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Skydive 대안 앱이라 주인과 먼 화제예요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
