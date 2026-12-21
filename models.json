@@ -1,11 +1,11 @@
 {
 "cost41": {
 "Amazon Ergo": 2.78,
-"Beam 1.0": 0.63,
+"Beam 1.0": 0.77,
 "Claude Fable 5.2": 31.59,
 "Claude Haiku 5.5": 2.99,
-"Claude Opus 5.5": 14.22,
-"Claude Sonnet 5.5": 12.65,
+"Claude Opus 5.6": 9.97,
+"Claude Sonnet 5.6": 6.82,
 "DeepSeek V4.1 Flash 1214": 1.26,
 "GLM-5.4": 5.77,
 "GPT-6 Luna": 0.31,
@@ -32,8 +32,8 @@
 "effort41": {
 "Claude Fable 5.2": "max",
 "Claude Haiku 5.5": "max",
-"Claude Opus 5.5": "max",
-"Claude Sonnet 5.5": "max",
+"Claude Opus 5.6": "max",
+"Claude Sonnet 5.6": "max",
 "DeepSeek V4.1 Flash 1214": "max",
 "GLM-5.4": "max",
 "GPT-6 Luna": "max",
@@ -126,9 +126,11 @@
 "Claude Opus 4.8": "2026-05-28",
 "Claude Opus 5": "2026-07-24",
 "Claude Opus 5.5": "2026-09-22",
+"Claude Opus 5.6": "2026-12-21",
 "Claude Sonnet 4.6": "2026-02-17",
 "Claude Sonnet 5": "2026-06-30",
 "Claude Sonnet 5.5": "2026-09-28",
+"Claude Sonnet 5.6": "2026-12-21",
 "Cogito v2.1": "2025-11-18",
 "Command A": "2025-03-13",
 "Command A+": "2026-05-20",
@@ -592,7 +594,9 @@
 "Claude Fable 5.2": 61.6,
 "Claude Haiku 5.5": 33.3,
 "Claude Opus 5.5": 59.1,
+"Claude Opus 5.6": 73.2,
 "Claude Sonnet 5.5": 65.2,
+"Claude Sonnet 5.6": 62.6,
 "DeepSeek V4.1 Flash 1017": 32.3,
 "DeepSeek V4.1 Flash 1214": 53.0,
 "GLM-5.4": 46.5,
@@ -633,7 +637,9 @@
 "Claude Fable 5.2",
 "Claude Haiku 5.5",
 "Claude Opus 5.5",
-"Claude Sonnet 5.5"
+"Claude Opus 5.6",
+"Claude Sonnet 5.5",
+"Claude Sonnet 5.6"
 ],
 "CX": [
 "GPT-6 Luna",
