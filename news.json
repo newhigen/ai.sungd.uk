@@ -1,6 +1,83 @@
 {
  "items": [
   {
+   "key": "tech42.co.kr/https-www-tech42-co-kr-pickle-dots-muse-ai-agent-battle-2027/",
+   "of": null,
+   "title": "피클·닷츠·뮤즈가 노리는 ‘고객의 첫 부탁’… AI 에이전트, 2027년 승부처는?",
+   "group": "skip",
+   "line": "AI 에이전트 2027년 승부처 — 비교 기사",
+   "short": "에이전트 비교",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.tech42.co.kr/https-www-tech42-co-kr-pickle-dots-muse-ai-agent-battle-2027/",
+   "co": "피클",
+   "date": "2026-12-21",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "pinpointnews.co.kr/news/articleView.html?idxno=515992",
+   "of": null,
+   "title": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다",
+   "group": "skip",
+   "line": "AI 에이전트 경쟁 — 증권가 시장 전망",
+   "short": "에이전트 경쟁",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992",
+   "co": "피클",
+   "date": "2026-12-21",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "paul.koeck.dev/writeups/gemini-chat-titles",
+   "of": null,
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "group": "buzz",
+   "line": "Gemini 채팅 제목 실시간 노출 — 보안 취약점",
+   "short": "Gemini 제목 노출",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "co": "Google",
+   "date": "2026-12-21",
+   "pts": 424,
+   "hn": "50980867",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Gemini 웹의 알림 구독이 로그인 없이 다른 사람의 채팅 제목을 흘려보냈다는 폭로 글이에요.",
+    "알림 경로에 채팅 제목이 들어 있고, 소유자가 is_public 으로 설정돼 있었어요.",
+    "글쓴이는 이벤트 수만 세고 남의 채팅은 열지 않았다고 밝혔어요."
+   ],
+   "b": [
+    "로그인 없이",
+    "채팅 제목",
+    "is_public"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "news.ycombinator.com/item?id=50968353",
    "of": null,
    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -364,6 +441,37 @@
    },
    "imp": 1,
    "why": "항의용 차단 목록이라 주인 일과 멀어요"
+  },
+  {
+   "key": "fnnews.com/news/202612210916513956",
+   "of": null,
+   "title": "[단독]서울시 '피클' 등 AI 대리예약 차단, 예약 기회 불균형 방지",
+   "group": "know",
+   "line": "피클 — 서울시 대리 예약 차단",
+   "short": "피클 서울시 차단",
+   "note": "공공서비스 예약은 AI 비서로 못 맡길 수 있어요",
+   "w": 2,
+   "event": "",
+   "url": "https://www.fnnews.com/news/202612210916513956",
+   "co": "피클",
+   "date": "2026-12-20",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "서울시가 민간 AI 에이전트를 통한 공공서비스 대리 예약을 차단하기로 했어요.",
+    "피클 등이 대상이고, 예약 기회 불균형 같은 부작용을 막으려는 조치예요.",
+    "정부가 대국민 서비스 모두의 AI 를 내놓는 가운데 나온 단독 보도예요."
+   ],
+   "b": [
+    "예약 기회 불균형",
+    "모두의 AI"
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "video": ""
   },
   {
    "key": "asiae.co.kr/article/2026121717442653187",
@@ -1527,6 +1635,37 @@
    "why": "benchmark 점수를 믿을지 가늠하게 해요"
   },
   {
+   "key": "github.com/web-casa/divemakeup",
+   "of": null,
+   "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+   "group": "buzz",
+   "line": "Dive Makeup — Skydive 오픈소스 대안",
+   "short": "Dive Makeup",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/web-casa/divemakeup",
+   "co": "OpenAI",
+   "date": "2026-12-18",
+   "pts": 300,
+   "hn": "50947359",
+   "gn": "39246",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenAI Skydive 의 대안을 표방한 Go 오픈소스 데스크톱 튜터 앱이에요.",
+    "macOS 14+, Windows, Linux 를 지원하고 메모리는 약 30MB 라고 해요.",
+    "기본은 읽기 전용이고 Qwen, Gemini Live, OpenAI, Ollama 를 직접 연결해 써요."
+   ],
+   "b": [
+    "Go 오픈소스",
+    "약 30MB",
+    "기본은 읽기 전용"
+   ],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.352",
    "of": null,
    "title": "Claude Code 2.1.352",
@@ -1627,6 +1766,29 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "dcaulfield.com/memorisation-chatgpt",
+   "of": null,
+   "title": "We Still Need to Memorise",
+   "group": "skip",
+   "line": "We Still Need to Memorise — 암기 에세이",
+   "short": "암기 에세이",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "co": "OpenAI",
+   "date": "2026-12-18",
+   "pts": 304,
+   "hn": "50945257",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
    "all": []
   },
   {
@@ -22625,5 +22787,5 @@
    }
   }
  ],
- "judged_at": 1797786619
+ "judged_at": 1797815278
 }
