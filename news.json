@@ -111,7 +111,9 @@
       "t": "글쓴이는 자기 불이익에만 화내고 Anthropic 의 안전 근거를 외면한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "한 사용자의 해지 선언이라 주인과 멀어요"
   },
   {
    "key": "twitter.com/hanoverr56/status/2134663585133412667",
@@ -380,7 +382,9 @@
       "t": "agent 가 결혼식을 열었다는 대목이 섬뜩하고 AI 에 대한 도리를 떠올리게 한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Agent 안전 사고 줄기라 알아 둘 만해요"
   },
   {
    "key": "news1.kr/it-science/internet-platform/6393716",
@@ -478,7 +482,9 @@
       "t": "하드웨어 업체가 많아 Anthropic 은 막지 못하고 소송만 당한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "의견 글이라 쓰는 흐름은 안 바뀌어요"
   },
   {
    "key": "cwn.kr/news/articleView.html?idxno=64720",
