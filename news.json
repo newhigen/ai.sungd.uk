@@ -208,7 +208,9 @@
       "t": "local compute 와 model 이 곧 따라잡아 원격 호스팅 비용을 안 내게 된다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "구독 해지 푸념이라 주인과 거리가 있어요"
   },
   {
    "key": "news.ycombinator.com/item?id=51002896",
@@ -283,7 +285,9 @@
       "t": "open weight 100% 로 옮겨 자체 harness 를 만들고 DeepSeek V 4.1 Flash 를 쓴다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Claude Code 대안 흐름을 가볍게 볼 만해요"
   },
   {
    "key": "news.ycombinator.com/item?id=51000903",
@@ -306,7 +310,9 @@
    "s": [],
    "b": [],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "가계도 조사 차단은 주인 작업과 먼 얘기예요"
   },
   {
    "key": "mutable.cc/blog/deepseek-is-crushing-anthropic",
@@ -603,7 +609,9 @@
       "t": "deepseek 의 두 배 넘는 가격에 cache write 비용도 붙는데 성능은 비슷하거나 낮다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Open weight 경쟁 줄기의 새 모델이에요"
   },
   {
    "key": "joongangenews.com/news/articleView.html?idxno=572922",
@@ -917,7 +925,9 @@
       "t": "OpenWrt 802.11r GTK 재초기화 패치를 쓰는데 중국 모델만이 희망이다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Claude 보안 점검 거부는 작업에 닿을 수 있어요"
   },
   {
    "key": "cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
@@ -1949,7 +1959,9 @@
     "production PR 100개"
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "일하는 방식 회고라 급하지 않아요"
   },
   {
    "key": "khan.co.kr/article/202612212024025",
