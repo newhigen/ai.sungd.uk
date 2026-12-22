@@ -30,7 +30,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://player.vimeo.com/video/1255347020?h=94bb90f643"
+   "video": "https://player.vimeo.com/video/1255347020?h=94bb90f643",
+   "imp": 1,
+   "why": "금융기관용이라 주인과 거리가 멀어요"
   },
   {
    "key": "news.ycombinator.com/item?id=51010756",
@@ -105,7 +107,9 @@
       "t": "대부분 개발자는 이런 제한에 찬성하고, open weight 모델의 악용을 더 걱정한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "회사 사용 고민 토론이라 주인과 먼 화제예요"
   },
   {
    "key": "mistral.ai/news/mistral-discovery",
@@ -183,7 +187,9 @@
       "t": "methodologies, datasets, thinking traces 를 공개하는 Mistral 이 점점 가장 좋은 연구소가 된다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Open weight 경쟁 줄기의 새 소식이에요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.356",
@@ -285,7 +291,9 @@
       "t": "모델은 나아졌지만 반응은 90% 부정적이고, Midjourney 때처럼 이번에 떠난다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "API ZDR 계정 얘기라 구독 쓰는 주인과 무관해요"
   },
   {
    "key": "twitter.com/littmath/status/2135122318204526837",
@@ -7434,7 +7442,9 @@
     "sandboxing이 없어"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "셀프호스팅 agent 공간이라 알아 둘 만해요"
   },
   {
    "key": "claude.dev/blog/rethinking-claude-code-best-practices",
