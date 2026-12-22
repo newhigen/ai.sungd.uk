@@ -248,7 +248,7 @@ body{font-kerning:none}
 <div class="hd"><h1>성능 대비 비용</h1><p>왼쪽 위일수록 싸게 잘 풀어요</p><label class="base">기준 <select id="ref"></select></label></div>
 <div class="two">
   <div><div class="eff" role="group" aria-label="effort 고르기"></div><div class="fig"></div><div class="strip"></div>
-  <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요. 오픈 웨이트 선은 값마다 점수가 가장 높은 모델을 이었어요.</p></div>
+  <p class="src">점수와 비용은 <a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1" target="_blank" rel="noopener noreferrer">Artificial Analysis 의 Terminal-Bench 4.1</a>, 비용은 과제 하나를 API 정가로 푼 값이에요. 구독이면 한도를 쓰는 속도로 읽어요. $0.1 아래인 점은 그림에 없어요. 선은 회사마다 그 값에서 점수가 가장 높은 모델을 이었고, 옅은 점은 선에 못 든 모델이에요. 세로축은 40점 위를 넓게 그렸어요.</p></div>
   <div class="list"></div>
 </div>
 <section class="sec"><div class="hd"><h2>달마다 나온 모델</h2></div><div class="mt"></div></section>
@@ -304,7 +304,7 @@ document.querySelectorAll('.ptabs a').forEach(function (a) {
 });
 if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.slice(2));
 
-/* ── 모델 — 차트와 목록과 달마다 나온 모델. 차트 값(MD)과 색(MC)은 새 모델이 나올 때 손으로, 출시일과 나머지는 #mstat ── */
+/* ── 모델 — 차트와 목록과 달마다 나온 모델. 차트 값(MD)은 새 모델이 나올 때 손으로, 출시일과 나머지는 #mstat ── */
 (function () {
   // [모델, effort, 점수, 과제당 비용 $] — Terminal-Bench 4.1, Artificial Analysis, 2026-12-22 에 읽음
   const MD = [
@@ -321,23 +321,23 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     ["Gemini 4 Hydrogen","low",6.6,0.66],["Gemini 4 Hydrogen","medium",28.3,1.58],["Gemini 4 Hydrogen","high",56.1,2.80],["Gemini 4 Hydrogen","xhigh",55.1,3.66],
     ["Gemini Helium","minimal",7.1,0.16],["Gemini Helium","low",9.6,0.24],["Gemini Helium","medium",39.4,1.30],["Gemini Helium","high",58.1,2.44],["Gemini Helium","xhigh",61.6,3.85],
   ].map(([m, e, s, c]) => ({m, e, s, c}));
-  // 도구마다 한 색, 작은 모델일수록 아주 조금 옅게. 모델은 선 모양으로 가른다(순서대로 실선, 긴 점선, 점선, 섞은 점선)
-  const MC = {"Fable 5.2":"#d0501e","Opus 5.6":"#d56234","Sonnet 5.6":"#d9734b","Haiku 5.5":"#de8462",
-              "GPT-6.3 Astra":"#1c1e23","GPT-6.2 Sol":"#3c3e42","GPT-6.1 Terra":"#5c5d61","GPT-6 Luna":"#7b7c7f",
-              "Gemini 4 Carbon":"#2560d6","Gemini 4 Neon":"#3b70da","Gemini 4 Hydrogen":"#5180de","Gemini Helium":"#6690e2"};
-  const OW = '오픈 웨이트', ETC = {};   // 오픈 웨이트는 여러 모델을 한 줄로 잇는다(effort 자리에 모델 이름). ETC 는 점 하나뿐인 나머지 모델
-  const dash = m => m === OW || ETC[m] ? '' : ['', '7 5', '1 5', '7 4 1 4'][Object.keys(MC).indexOf(m) % 4];
-  const line = m => ETC[m] ? `<i class="dot one" style="background:${MC[m]}"></i>` : `<svg class="ls" viewBox="0 0 22 8" aria-hidden="true"><path d="M1.5 4H20.5" fill="none" stroke="${MC[m]}" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="${dash(m)}"/></svg>`;
+  // 회사마다 한 색 한 줄. 줄은 값마다 그 회사에서 점수가 가장 높은 모델을 잇는다(LINE). ETC 는 점 하나뿐인 모델
+  const OW = '오픈 웨이트', REST = '그 밖', CC = {Claude: '#d0501e', Codex: '#1c1e23', Gemini: '#2560d6', [OW]: '#7a4fc4', [REST]: '#8a9099'}, ETC = {}, OF = {}, LINE = {};
+  for (const p of MD) OF[p.m] = /^GPT/.test(p.m) ? 'Codex' : /^Gemini/.test(p.m) ? 'Gemini' : 'Claude';
+  OF[OW] = OW;
+  const CO = m => OF[m], colour = m => CC[CO(m)];
+  const line = m => LINE[CO(m)].some(p => p.m === m) ? `<svg class="ls" viewBox="0 0 22 8" aria-hidden="true"><path d="M1.5 4H20.5" fill="none" stroke="${colour(m)}" stroke-width="2.6" stroke-linecap="round"/></svg>` : `<i class="dot one" style="background:${colour(m)}${CO(m) === REST ? '' : ';opacity:.4'}"></i>`;
   $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
   const money = c => '$' + c.toFixed(2);
   const short = m => m.replace(/^GPT-|^Gemini (4 )?/, '');
 
   /* 모델 현황 — update_models.py 가 쌓은 출시일. 「어제」, 어느 달 칸인지는 여는 때 계산한다 */
   const ST = JSON.parse($('#mstat').textContent), day = t => Date.parse(t) / 864e5;
-  for (const [n, , s, c] of ST.open || []) { MC[OW] = '#7a4fc4'; MD.push({m: OW, e: n, s, c}) }
-  for (const r of ST.groups.filter(g => !g.tool).flatMap(g => g.rows)) if (r.c && r.tool !== 'line') { ETC[r.nm] = 1; MC[r.nm] = '#8a9099'; MD.push({m: r.nm, e: '', s: r.sc, c: r.c}) }
+  for (const [n, , s, c] of ST.open || []) MD.push({m: OW, e: n, s, c});
+  for (const r of ST.groups.filter(g => !g.tool).flatMap(g => g.rows)) if (r.c && r.tool !== 'line') { ETC[r.nm] = 1; OF[r.nm] = REST; MD.push({m: r.nm, e: '', s: r.sc, c: r.c}) }
   // 세 회사의 새 모델은 effort 별 값(MD)을 넣기 전까지 가장 높은 effort 의 점 하나로 먼저 보인다
-  for (const g of ST.groups.filter(g => g.tool)) for (const r of g.rows) if (!MC[r.nm] && r.c && r.sc) { ETC[r.nm] = 1; MC[r.nm] = g.c; MD.push({m: r.nm, e: r.e || '', s: r.sc, c: r.c}) }
+  for (const g of ST.groups.filter(g => g.tool)) for (const r of g.rows) if (!OF[r.nm] && r.c && r.sc) { ETC[r.nm] = 1; OF[r.nm] = {'Claude Code': 'Claude', Codex: 'Codex', Antigravity: 'Gemini'}[g.tool]; MD.push({m: r.nm, e: r.e || '', s: r.sc, c: r.c}) }
+  for (const co in CC) LINE[co] = co === REST ? [] : MD.filter(p => CO(p.m) === co && p.c >= .1).sort((a, b) => a.c - b.c || b.s - a.s).reduce((o, p) => (o.length && p.s <= o[o.length - 1].s || o.push(p), o), []);
   const TODAY = Math.floor((Date.now() + 9 * 36e5) / 864e5), RECENT = 14;
   const md = n => { const d = new Date(n * 864e5); return `${d.getUTCMonth() + 1}/${d.getUTCDate()} (${'일월화수목금토'[d.getUTCDay()]})` };
   const when = n => { const k = TODAY - n, w = md(n).slice(-3); return k === 0 ? '오늘' : k === 1 ? '어제 ' + w : k > 1 && k <= 7 ? `${k}일 전 ${w}` : md(n) };
@@ -363,16 +363,16 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   }
   const tip = p => `<p class="ct">${line(p.m)}${esc(p.m)} <small>${esc(p.e)}</small></p><p class="cval"><b>${p.s.toFixed(1)}점</b><b>${money(p.c)}</b></p><p class="cc">${versus(p)}</p>${same(p, ref) ? '' : '<p class="cc hint">누르면 기준이 돼요</p>'}`;
 
-  const options = () => Object.keys(MC).map(m => `<optgroup label="${esc(m)}">${MD.filter(p => p.m === m).map(p => `<option value="${esc(m + '|' + p.e)}"${same(p, ref) ? ' selected' : ''}>${esc(m === OW ? p.e : (m + ' ' + p.e).trim())}</option>`).join('')}</optgroup>`).join('');
+  const options = () => Object.keys(OF).map(m => `<optgroup label="${esc(m)}">${MD.filter(p => p.m === m).map(p => `<option value="${esc(m + '|' + p.e)}"${same(p, ref) ? ' selected' : ''}>${esc(m === OW ? p.e : (m + ' ' + p.e).trim())}</option>`).join('')}</optgroup>`).join('');
 
   const score = r => r.sc ? r.sc.toFixed(1) : '—';
   function list() {
     const rest = ST.groups.filter(g => !g.tool).flatMap(g => g.rows).filter(r => r.tool !== 'line');
-    const gs = [...ST.groups.filter(g => g.tool).map(g => ({...g, name: g.tool, rows: g.rows.map(r => MC[r.nm] ? {...r, sc: top(r.nm)} : r)})),
+    const gs = [...ST.groups.filter(g => g.tool).map(g => ({...g, name: g.tool, rows: g.rows.map(r => OF[r.nm] ? {...r, sc: top(r.nm)} : r)})),
       {name: OW, rows: (ST.open || []).map(([nm, d, sc, c]) => ({nm, d, sc, c, m: OW})).sort((a, b) => b.sc - a.sc)}, {name: '그 밖', rows: rest}];
     return '<div class="lh"><span>모델</span><span>나온 날</span><span>점수</span><span>기준만큼 하려면</span></div>' + gs.filter(g => g.rows.length).map(g => `<p class="lg">${g.name}</p>` + g.rows.map(r => {
       const n = day(r.d), m = r.m || r.nm, d = r.tool === 'no' ? `<span class="no2" title="${g.tool} 에 아직 없어요">아직 없어요</span>` : `<span class="ld${fresh(n) ? ' new' : ''}">${when(n)}</span>`;
-      if (!MC[m]) return `<div class="lr x"><span class="ln"><i class="dot one" style="background:#d5d8dd"></i>${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc no">${g.tool ? '차트에 없어요' : '비용을 몰라요'}</span></div>`;
+      if (!OF[m]) return `<div class="lr x"><span class="ln"><i class="dot one" style="background:#d5d8dd"></i>${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc no">${g.tool ? '차트에 없어요' : '비용을 몰라요'}</span></div>`;
       const q = r.m ? (r.sc >= R().s ? r : null) : reach(m), cls = !q ? 'no' : q.c < R().c ? 'g' : '';
       return `<button type="button" class="lr" data-m="${esc(m)}"><span class="ln">${line(m)}${esc(r.nm)}</span>${d}<span>${score(r)}</span><span class="lc ${cls}">${q ? `${q.e ? `<small>${q.e}</small> ` : ''}<b>${money(q.c)}</b>` : '못 미쳐요'}</span></button>`;
     }).join('')).join('');
@@ -395,48 +395,59 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   let pts = [];
   function draw() {
     const W = fig.clientWidth; if (!W) return;
-    const ph = W < 620, H = ph ? 284 : Math.max(480, Math.min(660, innerHeight - 190));
-    const mg = {l: ph ? 22 : 30, r: ph ? 8 : 16, t: ph ? 20 : 14, b: ph ? 36 : 44}, X0 = .1, X1 = 35;
+    const ph = W < 620, H = ph ? 340 : Math.max(480, Math.min(660, innerHeight - 190));
+    const mg = {l: ph ? 22 : 30, r: ph ? 8 : 16, t: 14, b: ph ? 36 : 44}, X0 = .1, X1 = 35;
     const Y1 = Math.ceil((Math.max(...MD.map(p => p.s)) + 3) / 10) * 10;   // 새 모델이 최고점을 넘어도 그림 밖으로 나가지 않게
-    const X = v => mg.l + Math.log(v / X0) / Math.log(X1 / X0) * (W - mg.l - mg.r), Y = v => mg.t + (1 - v / Y1) * (H - mg.t - mg.b);
-    const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', '모델마다 effort 별 점수와 과제당 비용');
+    const up = v => v < 40 ? v / 40 * .2 : .2 + (v - 40) / (Y1 - 40) * .8;   // 모델이 몰린 40점 위를 넓게, 아래는 다섯에 하나로 누른다
+    const X = v => mg.l + Math.log(v / X0) / Math.log(X1 / X0) * (W - mg.l - mg.r), Y = v => mg.t + (1 - up(v)) * (H - mg.t - mg.b);
+    const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', '회사마다 값에 따라 가장 잘 푸는 모델의 점수와 과제당 비용');
     const add = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; s.appendChild(e); return e };
-    const r = R(), placed = [], on = [], hit = (l, b) => l.some(q => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0);
+    const r = R(), placed = [], on = [], hits = (l, b) => l.filter(q => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0).length;
     add('rect', {class: 'zone', x: mg.l, y: mg.t, width: Math.max(0, X(Math.max(r.c, X0)) - mg.l), height: Math.max(0, Y(r.s) - mg.t), rx: 8});
-    for (let v = 0; v < Y1; v += 10) { add('line', {class: 'ax', x1: mg.l, x2: W - mg.r, y1: Y(v), y2: Y(v)}); add('text', {x: mg.l - 8, y: Y(v) + 4.5, 'text-anchor': 'end'}, v) }
+    for (let v = 0; v <= Y1; v += v < 40 ? 20 : 10) { add('line', {class: 'ax', x1: mg.l, x2: W - mg.r, y1: Y(v), y2: Y(v)}); add('text', {x: mg.l - 8, y: Y(v) + 4.5, 'text-anchor': 'end'}, v) }
     for (const v of ph ? [.1, .3, 1, 3, 10, 30] : [.1, .2, .5, 1, 2, 5, 10, 20, 30]) add('text', {x: X(v), y: H - mg.b + (ph ? 17 : 20), 'text-anchor': 'middle'}, '$' + v);
     add('text', {x: W - mg.r, y: H - (ph ? 4 : 5), 'text-anchor': 'end'}, '과제 하나의 비용');
     const zl = '기준보다 잘하고 싼 쪽', zw = wide(zl, '500 13px');
     if (X(r.c) - mg.l > zw + 24 && Y(r.s) - mg.t > 30) { add('text', {class: 'zl', x: mg.l + 12, y: mg.t + 21}, zl); placed.push({x0: mg.l + 8, x1: mg.l + zw + 16, y0: mg.t + 6, y1: mg.t + 26}) }
-    const foc = eff ? null : (over && over.m) || hover || pin, ms = Object.keys(MC), labs = [], dots = [], rad = p => (EF[p.e] || 4) * (ph ? .8 : 1); pts = [];
-    for (const m of foc ? [...ms.filter(x => x !== foc), foc] : ms) {
-      const ps = MD.filter(p => p.m === m && p.c >= X0), lit = !eff && (!foc || m === foc), c = lit || eff ? MC[m] : '#d5d8dd';
-      add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', stroke: c, opacity: eff ? .16 : 1, 'stroke-width': lit ? (foc ? 2.8 : 2.2) : eff ? 2.2 : 1.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round', 'stroke-dasharray': lit || eff ? dash(m) : ''});
-      ps.forEach((p, i) => {
-        const x = X(p.c), y = Y(p.s), hit = eff && p.e === eff, k = hit ? (ph ? 5.2 : 6.5) : lit || eff ? rad(p) : 2.6;
-        if (!eff || hit) pts.push({p, x, y});
-        dots.push({x, y, r: same(p, over) ? k + 2 : k, c, w: lit || hit ? 1.5 : 0, o: eff && !hit ? .13 : 1, z: (hit || (foc && lit) ? 100 : 0) - k});
-        if (lit || hit) placed.push({x0: x - k - 2, x1: x + k + 2, y0: y - k - 2, y1: y + k + 2});
-        if (lit && i) { const a = ps[i - 1], n = Math.ceil(Math.hypot(x - X(a.c), y - Y(a.s)) / 6); for (let k = 0; k <= n; k++) { const xx = X(a.c) + (x - X(a.c)) * k / n, yy = Y(a.s) + (y - Y(a.s)) * k / n; on.push({x0: xx - 2, x1: xx + 2, y0: yy - 2, y1: yy + 2}) } }
-        if (hit) labs.push({m, at: [p], name: 1});
-      });
-      if (lit) { labs.push({m, at: ps.slice(-2).reverse(), name: 1}); if (foc) ps.forEach(p => labs.push({m, at: [p], txt: p.e})) }
-    }
-    // 큰 점이 작은 점을 덮지 않게 큰 것부터 그린다
-    dots.sort((a, b) => a.z - b.z).forEach(d => add('circle', {cx: d.x, cy: d.y, r: d.r, fill: d.c, stroke: '#fff', 'stroke-width': d.w, opacity: d.o, class: 'dotg'}));
-    // 기준 점 — 고리
-    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: rad(r) + (ph ? 4 : 5), fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 9, x1: X(r.c) + 9, y0: Y(r.s) - 9, y1: Y(r.s) + 9}); if (!foc && !eff) labs.push({m: ref.m, at: [r], txt: ph ? '기준' : '기준 ' + ref.e, ref: 1}) }
-    labs.sort((a, b) => (b.ref || 0) - (a.ref || 0) || !!b.name - !!a.name || b.at[0].s - a.at[0].s);
-    const near = [[0, -13, 'middle'], [0, 23, 'middle'], [12, 5, 'start'], [-12, 5, 'end'], [12, 20, 'start'], [-12, 20, 'end'], [12, -10, 'start'], [-12, -10, 'end']];
-    const far = [[10, 5, 'start'], [0, -12, 'middle'], [-10, 5, 'end'], [0, 20, 'middle'], [10, -9, 'start'], [-10, -9, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -27, 'middle'], [10, -24, 'start'], [-10, -24, 'end'], [0, 35, 'middle'], [10, 32, 'start'], [-10, 32, 'end'], [0, -42, 'middle'], [12, 48, 'start'], [-12, 48, 'end']];
-    for (const L of labs) {
-      const t = L.name ? short(L.m) : L.txt, w = wide(t, (L.name ? '600 ' : '') + (ph ? 12 : L.name ? 14 : 13) + 'px');
-      out: for (const loose of L.name || L.ref ? [0, 1] : [0]) for (const q of L.at) for (const [dx, dy, a] of L.name ? (ph || eff ? far.slice(0, 8) : far) : near) {
-        const g = Math.max(0, (eff ? (ph ? 5.2 : 6.5) : rad(q)) - 4), x = X(q.c) + dx + Math.sign(dx) * g, y = Y(q.s) + dy + (dx ? 0 : Math.sign(dy) * g), x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 4, x1: x0 + w + 4, y0: y - 12, y1: y + 4};
-        if (b.x0 < mg.l || b.x1 > W + 4 || b.y0 < 0 || b.y1 > H - mg.b || hit(placed, b) || (!loose && hit(on, b))) continue;
-        const e = add('text', {class: L.name ? 'nm' : 'ef', x, y, 'text-anchor': a}, t); if (L.name) { e.style.fill = MC[L.m]; e.dataset.m = L.m } if (L.ref) { e.style.fill = '#1e4fd8'; e.style.fontWeight = 600 }
-        placed.push(b); break out;
+    const foc = eff ? null : (over && over.m) || hover || pin, labs = [], dots = [], rad = p => (EF[p.e] || 4) * (ph ? .8 : 1); pts = [];
+    const way = (ps, a) => add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', ...a});
+    // o — 불투명도, w — 흰 테두리(있으면 앞에 놓고 이름표가 피한다)
+    const dot = (p, c, k, o, w) => { const x = X(p.c), y = Y(p.s); dots.push({x, y, r: same(p, over) ? k + 2 : k, c, o, w}); pts.push({p, x, y}); if (w) placed.push({x0: x - k - 2, x1: x + k + 2, y0: y - k - 2, y1: y + k + 2}) };
+    const block = ps => ps.forEach((p, i) => { if (!i) return; const a = ps[i - 1], xa = X(a.c), ya = Y(a.s), dx = X(p.c) - xa, dy = Y(p.s) - ya, n = Math.ceil(Math.hypot(dx, dy) / 6); for (let k = 0; k <= n; k++) on.push({x0: xa + dx * k / n - 2, x1: xa + dx * k / n + 2, y0: ya + dy * k / n - 2, y1: ya + dy * k / n + 2}) });
+    for (const co of Object.keys(CC).reverse()) {   // 세 회사가 맨 위에 오게
+      const all = MD.filter(p => p.c >= X0 && CO(p.m) === co), rest = co === REST, F = rest ? all : LINE[co], c = CC[co];
+      if (eff) {   // 고른 effort 의 점만 이름과 함께
+        if (!rest) way(F, {stroke: c, 'stroke-width': 2.2, opacity: .16});
+        all.filter(p => p.e === eff).forEach(p => { dot(p, c, ph ? 5.2 : 6.5, 1, 1.5); labs.push({m: p.m, at: [p], txt: short(p.m), c, z: 2}) });
+        continue;
       }
+      const dim = foc && CO(foc) !== co, k = dim ? '#d5d8dd' : c, mine = all.filter(p => p.m === foc), one = !dim && !rest && foc && foc !== OW;
+      if (!rest) { way(F, {stroke: k, 'stroke-width': dim ? 1.6 : 2.6, opacity: one ? .3 : 1}); if (!foc) block(F) }
+      if (one) { way(mine, {stroke: c, 'stroke-width': 2.6}); block(mine) }   // 고른 모델은 제 effort 를 잇는다
+      for (const p of all) {
+        const me = one && p.m === foc, front = F.includes(p);
+        if (me) dot(p, c, rad(p), 1, 1.5);
+        else if (front) dot(p, k, rest ? (ph ? 3 : 4) : ph ? 4 : 5.2, one || (rest && !dim && foc && p.m !== foc) ? .3 : 1, 1.5);
+        else dot(p, k, ph ? 2.4 : 3, dim ? .5 : .28, 0);
+      }
+      if (one) { labs.push({m: foc, at: mine.slice(-2).reverse(), txt: short(foc), c, z: 3}); if (mine[0].e) mine.forEach(p => labs.push({m: foc, at: [p], txt: p.e})) }
+      else if (rest) { if (!dim) all.filter(p => !foc || p.m === foc).forEach(p => labs.push({m: p.m, at: [p], txt: short(p.m), z: foc ? 3 : 0})) }
+      else if (co === OW) { if (!dim) F.forEach(p => labs.push({m: OW, at: [p], txt: p.e, c, z: 2})) }
+      else if (!dim) for (const m of new Set(F.map(p => p.m))) labs.push({m, at: F.filter(p => p.m === m).reverse(), txt: short(m), c, z: 2});   // 이름은 그 모델이 가장 잘 푼 자리부터 찾는다
+    }
+    dots.sort((a, b) => a.w - b.w || b.r - a.r).forEach(d => add('circle', {cx: d.x, cy: d.y, r: d.r, fill: d.c, stroke: '#fff', 'stroke-width': d.w, opacity: d.o, class: 'dotg'}));
+    // 기준 점 — 고리
+    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: rad(r) + (ph ? 4 : 5), fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 10, x1: X(r.c) + 10, y0: Y(r.s) - 10, y1: Y(r.s) + 10}) }
+    const spots = [[0, -12, 'middle'], [11, 5, 'start'], [-11, 5, 'end'], [0, 21, 'middle'], [10, -8, 'start'], [-10, -8, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -26, 'middle'], [-14, -20, 'end'], [14, -20, 'start'], [0, 35, 'middle'], [14, 30, 'start'], [-14, 30, 'end']];
+    for (const L of labs.sort((a, b) => (b.z || 0) - (a.z || 0) || b.at[0].s - a.at[0].s)) {
+      const f = ph ? 11 : L.c ? 14 : 13, w = wide(L.txt, (L.c ? '600 ' : '') + f + 'px'), can = [];
+      for (const q of L.at) for (const [dx, dy, a] of ph && !L.c ? spots.slice(0, 8) : spots) {
+        const g = Math.max(0, (foc && q.m === foc ? rad(q) : 5) - 5), x = X(q.c) + dx + Math.sign(dx) * g, y = Y(q.s) + dy + (dx ? 0 : Math.sign(dy) * g), x0 = a === 'start' ? x : a === 'end' ? x - w : x - w / 2, b = {x0: x0 - 3, x1: x0 + w + 3, y0: y - f * .82 - 1, y1: y + 3, x, y, a};
+        if (b.x0 < mg.l || b.x1 > W + 2 || b.y0 < 0 || b.y1 > H - mg.b || hits(placed, b)) continue;
+        b.n = hits(on, b); can.push(b); if (!b.n) break;
+      }
+      const b = can.sort((a, b) => a.n - b.n)[0]; if (!b || (b.n && !L.c)) continue;   // 선을 피할 수 없으면 가장 덜 겹치는 자리
+      const e = add('text', {class: L.c ? 'nm' : 'ef', x: b.x, y: b.y, 'text-anchor': b.a}, L.txt); if (L.c) { e.style.fill = L.c; e.dataset.m = L.m } placed.push(b);
     }
     $$('svg', fig).forEach(x => x.remove()); fig.prepend(s);
     let c = $('.card'); if (!c) { c = document.createElement('div'); c.className = 'card'; fig.appendChild(c) }
