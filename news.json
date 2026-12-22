@@ -30,7 +30,52 @@
    "thread": "AI lab 감시",
    "all": [],
    "imp": 2,
-   "why": "Opus 5.6 라우팅 문제라 쓰는 모델과 닿아요"
+   "why": "Opus 5.6 라우팅 문제라 쓰는 모델과 닿아요",
+   "talk": {
+    "h": 12,
+    "cmt": 112,
+    "rows": 35,
+    "sides": [
+     {
+      "name": "과한 차단 불만 편",
+      "line": "수학 질문까지 막는 과한 필터는 쓸 수 없는 제품 결함이다",
+      "v": 42
+     },
+     {
+      "name": "숨은 의도 편",
+      "line": "차단의 진짜 이유는 경쟁과 발견을 막으려는 데 있다",
+      "v": 28
+     },
+     {
+      "name": "갈아타자 편",
+      "line": "OpenAI 와 Google 이 따라잡으면 Anthropic 을 버리겠다",
+      "v": 9
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51003252,
+      "r": 1,
+      "n": 1,
+      "t": "오탐 데이터를 보관하는 이유가 누군가의 돌파구를 챙기려는 것일 수 있다"
+     },
+     {
+      "k": "up",
+      "id": 51001539,
+      "r": 3,
+      "n": 0,
+      "t": "number theory 에 뚜렷한 경계가 없는데 diophantine 방정식까지 다 막을 거냐"
+     },
+     {
+      "k": "big",
+      "id": 51000958,
+      "r": 2,
+      "n": 22,
+      "t": "5.6 만의 문제가 아니다, 5.5 에서도 2^x mod n 질문으로 계정이 flagged 된다"
+     }
+    ]
+   }
   },
   {
    "key": "simonwillison.net/2026/Dec/21/claude-5-6",
@@ -118,7 +163,52 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 4,
+    "cmt": 118,
+    "rows": 31,
+    "sides": [
+     {
+      "name": "open model 편",
+      "line": "다른 closed 업체로 가면 교훈을 못 배운 것, open model 이 답이다",
+      "v": 43
+     },
+     {
+      "name": "해지와 이탈 편",
+      "line": "품질과 가드레일에 실망해 Claude 를 끊고 다른 곳으로 옮겼다",
+      "v": 16
+     },
+     {
+      "name": "분노가 과하다 편",
+      "line": "위험한 기술을 막는 건 회사의 권리이고 분노는 과하다",
+      "v": 15
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51003955,
+      "r": 2,
+      "n": 2,
+      "t": "ML 작업에 진전이 없어 몇 주 전 해지, Gemini 와 GLM 5.3 으로 옮겼다"
+     },
+     {
+      "k": "up",
+      "id": 51004248,
+      "r": 3,
+      "n": 0,
+      "t": "Ultra 계정 다섯 개를 모두 해지, Opus 5.6 은 model theory 에서도 막힌다"
+     },
+     {
+      "k": "big",
+      "id": 51004317,
+      "r": 1,
+      "n": 30,
+      "t": "local compute 와 model 이 곧 따라잡아 원격 호스팅 비용을 안 내게 된다"
+     }
+    ]
+   }
   },
   {
    "key": "news.ycombinator.com/item?id=51002896",
@@ -141,7 +231,59 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 4,
+    "cmt": 223,
+    "rows": 130,
+    "sides": [
+     {
+      "name": "open weight 편",
+      "line": "open weight 모델과 직접 만든 harness 로 옮기는 게 최선이다",
+      "v": 28
+     },
+     {
+      "name": "Google Neon 편",
+      "line": "Google Neon 과 Antigravity 가 말투도 자연스럽고 가장 낫다",
+      "v": 17
+     },
+     {
+      "name": "harness 갈아끼우기 편",
+      "line": "가벼운 harness 에 모델을 골라 꽂아 비용을 줄인다",
+      "v": 17
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51004809,
+      "r": 2,
+      "n": 0,
+      "t": "회사에선 Pi 에 확장 몇 개, token 단위로 결제하며 모델을 바꿔 쓴다"
+     },
+     {
+      "k": "up",
+      "id": 51003866,
+      "r": 3,
+      "n": 1,
+      "t": "Google Neon 과 Antigravity 를 쓰고 회사에선 Snowflake Cortex CLI 를 쓴다"
+     },
+     {
+      "k": "split",
+      "id": 51002997,
+      "r": 130,
+      "n": 9,
+      "t": "AI 에 돈을 안 내고 검색 결과의 AI 요약으로 95% 충분하다"
+     },
+     {
+      "k": "big",
+      "id": 51003632,
+      "r": 1,
+      "n": 21,
+      "t": "open weight 100% 로 옮겨 자체 harness 를 만들고 DeepSeek V 4.1 Flash 를 쓴다"
+     }
+    ]
+   }
   },
   {
    "key": "news.ycombinator.com/item?id=51000903",
@@ -416,7 +558,52 @@
    ],
    "thread": "Open weight 경쟁",
    "all": [],
-   "video": ""
+   "video": "",
+   "talk": {
+    "h": 10,
+    "cmt": 129,
+    "rows": 19,
+    "sides": [
+     {
+      "name": "open weight 논쟁",
+      "line": "open weight 를 풀면 위험하다는 쪽과 closed 를 피하려는 쪽이 맞선다",
+      "v": 57
+     },
+     {
+      "name": "가격 의문 편",
+      "line": "DeepSeek 보다 두 배 넘게 비싼데 성능은 비슷해 고를 이유가 없다",
+      "v": 30
+     },
+     {
+      "name": "투명성 호평 편",
+      "line": "한계를 솔직히 적은 발표와 빠른 속도가 믿음을 준다",
+      "v": 13
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51003499,
+      "r": 1,
+      "n": 3,
+      "t": "성능 격차가 남아 있다고 발표에 쓴 투명성이 놀랍다"
+     },
+     {
+      "k": "up",
+      "id": 51002795,
+      "r": 2,
+      "n": 0,
+      "t": "kimi code 에서 high reasoning 으로 돌려 보니 157.4 tok/s 로 빠르다"
+     },
+     {
+      "k": "big",
+      "id": 51001253,
+      "r": 4,
+      "n": 29,
+      "t": "deepseek 의 두 배 넘는 가격에 cache write 비용도 붙는데 성능은 비슷하거나 낮다"
+     }
+    ]
+   }
   },
   {
    "key": "joongangenews.com/news/articleView.html?idxno=572922",
@@ -685,7 +872,52 @@
    "s": [],
    "b": [],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 6,
+    "cmt": 195,
+    "rows": 67,
+    "sides": [
+     {
+      "name": "다른 모델로 편",
+      "line": "DeepSeek 이나 Kimi 같은 다른 모델로 옮기면 된다",
+      "v": 68
+     },
+     {
+      "name": "방어자만 불리 편",
+      "line": "보안 점검을 막는 safeguard 는 방어하는 쪽만 불리하게 만든다",
+      "v": 50
+     },
+     {
+      "name": "막힌 적 없다 편",
+      "line": "repo 를 주고 맥락을 말하면 거부 없이 점검해 준다",
+      "v": 7
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51002659,
+      "r": 1,
+      "n": 24,
+      "t": "Opus 5.5 는 일부 subagent 가 막혔지만 Daybreak 은 새 취약점과 exploit 까지 찾았다"
+     },
+     {
+      "k": "up",
+      "id": 51003891,
+      "r": 3,
+      "n": 0,
+      "t": "자기 코드의 무해한 sql injection 도 고쳐 주지 않고 세션이 망가졌다"
+     },
+     {
+      "k": "big",
+      "id": 51002807,
+      "r": 2,
+      "n": 25,
+      "t": "OpenWrt 802.11r GTK 재초기화 패치를 쓰는데 중국 모델만이 희망이다"
+     }
+    ]
+   }
   },
   {
    "key": "cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
