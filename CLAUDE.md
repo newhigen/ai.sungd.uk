@@ -16,19 +16,21 @@ index.html    전부 (화면, 스타일, 스크립트)
 models.json   모델 출시일, Terminal-Bench 4.1 점수, 내 도구에 들어온 모델. update_models.py 가 쌓는다
 news.json     소식 탭 원본. 6주치. save_news.py 만 고친다. 탭을 열 때 브라우저가 받는다
 scripts/      update_models.py — Artificial Analysis 출시일과 점수, 세 도구의 노트와 모델 목록을 읽어 `#mstat` JSON 을 다시 쓴다
-              소식 — collect_news.py(수집) → news_prompt.md(claude -p 가 가름) → save_news.py(news.json 에 쌓음). 그리기는 index.html
-              HN 반응 — hn_talk.py(모으기) → talk_prompt.md(claude -p) → hn_talk.py save(news.json 의 talk)
-              도구 노트와 중요도 — tools.py(세 도구 새 기능을 tools.json 에) → rate_prompt.md(claude -p, 소식과 노트에 imp 1~3) → tools.py save
+              소식 — collect_news.py(수집) → judge.py news(news_prompt.md) → save_news.py(news.json 에 쌓음). 그리기는 index.html
+              HN 반응 — hn_talk.py(모으기) → judge.py talk(talk_prompt.md) → hn_talk.py save(news.json 의 talk)
+              도구 노트와 중요도 — tools.py(세 도구 새 기능을 tools.json 에) → judge.py rate(rate_prompt.md, 소식과 노트에 imp 1~3) → tools.py save
 ```
 
 ## 배포
 
 GitHub Pages 가 main 루트를 그대로 서빙한다.
 
-- `daily-update.yml` — 매시 5분. 모델 현황과 소식. 새 글이 문턱을 넘었을 때만 `claude -p` 를 부른다.
+- `daily-update.yml` — 매시 5분. 모델 현황과 소식. 새 글이 문턱을 넘었을 때만 Claude API 를 부른다(`scripts/judge.py`).
 - `models.yml` — 시간마다 세 번. 모델 현황만. GitHub 이 예약을 많이 건너뛰어 걸릴 기회를 늘린 것이다.
 
-인증은 repo Secrets 의 `CLAUDE_CODE_OAUTH_TOKEN` (구독 토큰, API 키 아님).
+판단은 `scripts/judge.py` 가 Claude API 를 바로 부른다. 돈은 Claude Max 에 딸린 API 크레딧(달마다 100달러, 이월 없음)에서 나가고 구독 한도는 안 쓴다. 이 크레딧은 `claude -p` 에는 못 쓴다.
+인증은 키 없이 Workload Identity Federation — Claude Console 의 규칙 `ai-sungd-uk` 가 이 저장소 `main` 에서 도는 실행만 받는다. 그래서 다른 브랜치에서 `workflow_dispatch` 로 돌리면 판단만 실패한다. ID 넷은 repo Secrets `ANTHROPIC_*` 에 있다(비밀값은 아니다).
+한 번에 든 토큰과 돈은 실행 기록에 `news: …, $0.05` 꼴로 찍힌다.
 
 ## ⚠ 경고
 
@@ -44,7 +46,7 @@ GitHub Pages 가 main 루트를 그대로 서빙한다.
 - 소식은 시간순 목록이고, 같은 흐름(`thread`)의 글을 제목 앞 세로선으로 잇는다. 흐름 색은 `index.html` 의 `HUE` 에 이름으로 붙여 둔다. 새 흐름이 생기면 먹색으로 나오니 색을 하나 넣는다.
 - 목록에는 요약(`s`)의 둘째 줄이 바로 보인다. 올리면 세 줄이 카드로 뜨고 누르면 원문이 열린다. 폰은 호버가 없어 누르면 펼쳐진다. 요약과 흐름은 판단(`news_prompt.md`)이 원문 본문을 읽고 쓴다. 흐름 이름은 `news.json` 에 있는 것을 글자 그대로 다시 쓴다.
 - 본 글 체크는 글 `key` 로 `seen.sungd.uk`(`seen/`, Cloudflare Worker + Durable Object)에 있다. 비밀이 아니라 공개된 글의 key 뿐이다. `key` 를 바꾸면 체크가 풀린다. 올리기는 `cd seen && npx wrangler deploy`, 로그인은 `--scopes` 로 좁힌다(`account:read user:read workers_scripts:write workers_kv:write workers_routes:write zone:read`).
-- 카드의 「HN 반응」(`talk`)은 `scripts/hn_talk.py` 가 붙인다. 글이 올라오고 3시간이 지나 댓글이 100개를 넘은 HN 글(지난 7일)에, 18시간 전에 붙인 것은 하루가 지나면 한 번 더(댓글은 3시간에 28%, 12시간에 76%, 24시간에 94% 쌓인다), 한 실행에 15개까지. 예약이 반나절씩 건너뛰어(실측 5~18시간 간격) 4일이면 놓칠 수 있어 7일로 늘렸다. HN 에서 들어오지 않은 글(공식 블로그, 긱뉴스)도 같은 주소의 HN 토론을 찾아 붙이고 `hn` 을 채운다. 판단(`talk_prompt.md`, `claude -p`)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감(HN 이 위에 놓은 순서), 갈림(30위 밖인데 답글 8개 넘음), 큰 논쟁(답글이 가장 많은 줄기)과 비율은 스크립트가 센다. HN 은 댓글 점수를 공개하지 않아 순서를 대신 쓴다. 판단이 돌았는데 답이 틀리면 `talk: {}` 로 두고 다시 부르지 않는다. 한도나 오류로 판단이 아예 안 돌았으면 비워 두고 다음 실행에서 다시 묻는다(2026-12-17 한도에 걸린 둘이 빈 반응으로 굳었다).
+- 카드의 「HN 반응」(`talk`)은 `scripts/hn_talk.py` 가 붙인다. 글이 올라오고 3시간이 지나 댓글이 100개를 넘은 HN 글(지난 7일)에, 18시간 전에 붙인 것은 하루가 지나면 한 번 더(댓글은 3시간에 28%, 12시간에 76%, 24시간에 94% 쌓인다), 한 실행에 15개까지. 예약이 반나절씩 건너뛰어(실측 5~18시간 간격) 4일이면 놓칠 수 있어 7일로 늘렸다. HN 에서 들어오지 않은 글(공식 블로그, 긱뉴스)도 같은 주소의 HN 토론을 찾아 붙이고 `hn` 을 채운다. 판단(`talk_prompt.md`, `judge.py`)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감(HN 이 위에 놓은 순서), 갈림(30위 밖인데 답글 8개 넘음), 큰 논쟁(답글이 가장 많은 줄기)과 비율은 스크립트가 센다. HN 은 댓글 점수를 공개하지 않아 순서를 대신 쓴다. 판단이 돌았는데 답이 틀리면 `talk: {}` 로 두고 다시 부르지 않는다. 한도나 오류로 판단이 아예 안 돌았으면 비워 두고 다음 실행에서 다시 묻는다(2026-12-17 한도에 걸린 둘이 빈 반응으로 굳었다).
 - 흐름은 위 이름 단추로만 거른다. 왼쪽 선은 안 눌린다.
 - `line` 은 「이름 — 설명」으로 쌓는다. 화면은 대시를 빼고 이름만 굵게 그린다.
 - 펼친 판의 「그림 설명 만들기」는 그 기기의 Now(`/aiexplain`, 맥 8900, 윈도우 8950, now-web `ai_explain.py`)가 원문을 그림 페이지로 만든다. Now 는 `https://ai.sungd.uk` 출처의 JSON 요청만 받는다. Now 가 안 닿으면(폰, 다른 기기, Chrome 로컬 네트워크 권한 없음) 「설명 프롬프트 복사」가 대신 뜬다.

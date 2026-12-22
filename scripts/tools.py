@@ -8,7 +8,7 @@
       - 지난 2주의 도구 새 기능과 소식(버림 빼고) 중 중요도(imp)가 없는 것을 rate_new.json 으로
   python scripts/tools.py save   rate_judged.json 의 중요도를 tools.json, news.json 에 넣는다
 
-중요도는 rate_prompt.md(claude -p)가 매긴다. 3 먼저 해 볼 것, 2 볼 만함, 1 넘겨도 됨.
+중요도는 judge.py(rate_prompt.md)가 매긴다. 3 먼저 해 볼 것, 2 볼 만함, 1 넘겨도 됨.
 판단이 실패해 값이 비면 다음 실행에서 다시 묻는다(이번 것만)."""
 import re, json, os, sys, time, html, datetime, urllib.request
 
