@@ -28,7 +28,9 @@
     "Opus 5.5 로 바뀌었다며"
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "Opus 5.6 라우팅 문제라 쓰는 모델과 닿아요"
   },
   {
    "key": "simonwillison.net/2026/Dec/21/claude-5-6",
@@ -59,7 +61,9 @@
     "pretraining 연구 차단"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "쓰는 Claude 5.6 의 한도와 가격 후기예요"
   },
   {
    "key": "nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
@@ -166,7 +170,9 @@
       "t": "Anthropic 마진은 크지만 2T 가치 때문에 낮추지 못한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "개인 블로그의 가격 논쟁이라 급하지 않아요"
   },
   {
    "key": "mt.co.kr/tech/2026/12/22/2026122215535361035",
@@ -198,7 +204,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "피클 통신사 제휴라 주인 도구와 멀어요"
   },
   {
    "key": "micjm.com/blog/fable-5-2-and-opus-5-5",
@@ -435,7 +443,9 @@
       "t": "Claude 와 ChatGPT 를 넘는 공공 모델 프로젝트가 필요하다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "로그 모음이라 바로 바뀌는 건 없어요"
   },
   {
    "key": "cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
@@ -559,7 +569,9 @@
       "t": "RAG 앱에서도 걸렸고 제공자가 코딩을 막는 건 터무니없다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "토크나이저 요청 차단 사례 하나예요"
   },
   {
    "key": "biz.heraldcorp.com/article/10977536",

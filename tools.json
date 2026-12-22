@@ -80,6 +80,39 @@
    "line": "iTerm2 fullscreen 기록에 이미지 썸네일"
   },
   {
+   "key": "ag-1.6.2-1",
+   "tool": "AG",
+   "ver": "1.6.2",
+   "date": "2026-12-22",
+   "en": "Added /rewind (and /undo) and double-Esc rewind to --remote-agent sessions, returning a remote conversation to an earlier message and restoring your prompt draft if the rewind fails.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+   "imp": 1,
+   "why": "Antigravity 원격 세션 기능이라 거의 안 써요",
+   "line": "원격 세션 되돌리기 — /rewind, /undo, Esc 두 번"
+  },
+  {
+   "key": "ag-1.6.2-2",
+   "tool": "AG",
+   "ver": "1.6.2",
+   "date": "2026-12-22",
+   "en": "Added a review step in /plugin that shows a plugin's hooks and the commands they run before you install it or enable one awaiting review, plus a needs review badge on plugins that stay off until you review them.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+   "imp": 1,
+   "why": "Antigravity 플러그인 검토 단계라 먼 얘기예요",
+   "line": "플러그인 설치 전 훅 검토 — /plugin 의 review 단계"
+  },
+  {
+   "key": "ag-1.6.2-3",
+   "tool": "AG",
+   "ver": "1.6.2",
+   "date": "2026-12-22",
+   "en": "Added support for subagents to run on any Gemini model enabled in your model picker, in addition to the built-in model tiers, when the main conversation uses a Gemini model on a personal Google Account.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+   "imp": 1,
+   "why": "Antigravity 서브에이전트 모델 선택이라 드물게 써요",
+   "line": "서브에이전트에 Gemini 모델 지정 — 모델 선택기에서 고르기"
+  },
+  {
    "key": "cc-2.1.353-1",
    "tool": "CC",
    "ver": "2.1.353",
