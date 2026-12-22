@@ -28,7 +28,9 @@
     "처음 있는 일"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "한 사람의 주장이라 확인이 안 됐어요"
   },
   {
    "key": "micjm.com/blog/fable-5-2-and-opus-5-5",
@@ -111,7 +113,9 @@
       "t": "Neon 의 가치가 엄청나서 Opus 도 Deepseek 도 쓸 이유가 없다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주인과 먼 모델 비교 글이에요"
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.354",
@@ -166,7 +170,9 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 비서 흐름에 닿는 소식이에요"
   },
   {
    "key": "anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -257,7 +263,9 @@
       "t": "신뢰가 깨졌으니 쓰지 않겠다"
      }
     ]
-   }
+   },
+   "imp": 3,
+   "why": "날마다 쓰는 기본 모델이 바뀌어요"
   },
   {
    "key": "yhtoday.co.kr/news/articleView.html?idxno=79856",
@@ -576,7 +584,9 @@
       "t": "CBN 무기 공포는 과장이고 개방적인 선구자들 덕에 지금이 있다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "짧은 에세이라 할 일이 없어요"
   },
   {
    "key": "pinpointnews.co.kr/news/articleView.html?idxno=515992",
@@ -854,7 +864,9 @@
       "t": "내부 모델이 먼저 쓰이는 두 단계 체계가 소비자에게 암울하다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주인이 쓸 수 없는 프로그램이에요"
   },
   {
    "key": "openai.com/index/introducing-gpt-6-2-cyber",
@@ -886,7 +898,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://player.vimeo.com/video/1256285471"
+   "video": "https://player.vimeo.com/video/1256285471",
+   "imp": 1,
+   "why": "전용 고객만 쓰는 보안 모델이에요"
   },
   {
    "key": "openai.com/index/gpt-ada-physics",
@@ -1008,7 +1022,9 @@
     "prompt"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "workflow 짤 때 참고할 만해요"
   },
   {
    "key": "khan.co.kr/article/202612212024025",
@@ -1254,7 +1270,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 3,
+   "why": "새 기본 모델을 잘 쓰는 법이에요"
   },
   {
    "key": "claude.com/resources/articles/claude-3d-builds",
@@ -1287,7 +1305,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4"
+   "video": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
+   "imp": 1,
+   "why": "주인 작업과 거리가 멀어요"
   },
   {
    "key": "biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150299.html",
@@ -1342,7 +1362,9 @@
    ],
    "thread": "",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 1,
+   "why": "일상 동작은 거의 안 바뀌어요"
   },
   {
    "key": "anthropic.com/news/policy",
@@ -1397,7 +1419,9 @@
    ],
    "thread": "AI lab 감시",
    "all": [],
-   "video": ""
+   "video": "",
+   "imp": 2,
+   "why": "AI 업계 흐름으로 알아 둘 만해요"
   },
   {
    "key": "ajunews.com/view/20261221151020502",
@@ -2662,7 +2686,9 @@
     "NVIDIA와 함께"
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "구조 해설이라 바로 쓸 일이 없어요"
   },
   {
    "key": "opencode.ai/changelog/v2.6.0",

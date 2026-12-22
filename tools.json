@@ -1,6 +1,85 @@
 {
  "items": [
   {
+   "key": "cc-2.1.354-1",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 3,
+   "why": "Claude Code 기본 Opus 가 5.6 으로 바뀌어요",
+   "line": "Opus 5.6 추가 — 기본 Opus 모델, 1M context",
+   "same": "anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "key": "cc-2.1.354-2",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 3,
+   "why": "기본 Sonnet 이 5.6 으로 바뀌어요",
+   "line": "Sonnet 5.6 추가 — 기본 Sonnet 모델, 1M context",
+   "same": "anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "key": "cc-2.1.354-7",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added `sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "sandbox 쓰면 경로를 물어보게 할 수 있어요",
+   "line": "sandbox.filesystem.ask — 막힌 경로를 프롬프트로 허용"
+  },
+  {
+   "key": "cc-2.1.354-8",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added a notice when you resume a conversation in a terminal while it's still open in the desktop app or another terminal, because the two can't see each other's work",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "여러 터미널 세션 이어 열 때 알림만 늘어요",
+   "line": "다른 곳에서 열린 대화를 resume 하면 알림"
+  },
+  {
+   "key": "cc-2.1.354-9",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 2,
+   "why": "auto memory 가 잘리는 걸 미리 알 수 있어요",
+   "line": "MEMORY.md 한도 경고 — 200줄 25KB 넘으면 /status 에 표시"
+  },
+  {
+   "key": "cc-2.1.354-10",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added horizontal scrolling with the mouse for wide tables and code blocks in fullscreen, except on third-party providers; set `CLAUDE_CODE_HORIZONTAL_SCROLL=0` to wrap them instead",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "표와 코드 블록 보기만 편해져요",
+   "line": "fullscreen 가로 스크롤 — CLAUDE_CODE_HORIZONTAL_SCROLL=0 이면 줄바꿈"
+  },
+  {
+   "key": "cc-2.1.354-11",
+   "tool": "CC",
+   "ver": "2.1.354",
+   "date": "2026-12-22",
+   "en": "Added image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers",
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "imp": 1,
+   "why": "iTerm2 에서만 되는 잔손질이에요",
+   "line": "iTerm2 fullscreen 기록에 이미지 썸네일"
+  },
+  {
    "key": "cc-2.1.353-1",
    "tool": "CC",
    "ver": "2.1.353",
