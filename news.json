@@ -111,6 +111,29 @@
    "why": "쓰는 Claude 5.6 의 한도와 가격 후기예요"
   },
   {
+   "key": "senmoney.co.kr/news/articleView.html?idxno=39631",
+   "of": null,
+   "title": "LG유플러스, 피클과 손잡고 AI 에이전트 인프라·통신·커머스 협력 확대",
+   "group": "skip",
+   "line": "피클 — LG유플러스 업무협약 중복",
+   "short": "피클 LGU+",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39631",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
    "of": null,
    "title": "Claude sabotaged latest Strata release?",
@@ -141,6 +164,29 @@
    "all": [],
    "imp": 1,
    "why": "한 사람의 주장이라 확인이 안 됐어요"
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51004044",
+   "of": null,
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "group": "buzz",
+   "line": "Ask HN — AI 없는 프론트페이지 요청",
+   "short": "비AI 프론트페이지",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "co": "기타",
+   "date": "2026-12-22",
+   "pts": 886,
+   "hn": "51004044",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "news.ycombinator.com/item?id=51002983",
@@ -637,6 +683,29 @@
    "all": []
   },
   {
+   "key": "insight.co.kr/news/587120",
+   "of": null,
+   "title": "전화 받는 AI에서 쇼핑하는 AI까지...LG유플러스, '피클'과 손잡았다",
+   "group": "skip",
+   "line": "피클 — LG유플러스 업무협약 중복",
+   "short": "피클 LGU+",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.insight.co.kr/news/587120",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "hani.co.kr/arti/economy/it/1293101.html",
    "of": null,
    "title": "‘100만 돌파’ AI 비서 피클, KT·LG유플러스와 손잡았다",
@@ -703,6 +772,52 @@
    "s": [],
    "b": [],
    "thread": "",
+   "all": []
+  },
+  {
+   "key": "fnnews.com/news/202612221543336902",
+   "of": null,
+   "title": "식당·병원 대신 예약하는 AI 비서 '피클', 1000억 투자 유치",
+   "group": "skip",
+   "line": "피클 — 1000억원 투자 중복",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.fnnews.com/news/202612221543336902",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "enewstoday.co.kr/news/articleView.html?idxno=2507162",
+   "of": null,
+   "title": "KT·LGU+, 나란히 ‘피클’과 손잡았다···AI 에이전트 주도권 경쟁",
+   "group": "skip",
+   "line": "피클 — KT와 LG유플러스 제휴 중복",
+   "short": "피클 KT LGU+",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2507162",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -24077,586 +24192,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "twitter.com/shaharglazner/status/2119796029256032278",
-   "of": null,
-   "title": "2026년, 엔지니어로 살아간다는 것",
-   "group": "buzz",
-   "line": "2026년, 엔지니어로 살아간다는 것",
-   "short": "엔지니어의 2026",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://twitter.com/shaharglazner/status/2119796029256032278",
-   "co": "기타",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": "36945",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "엔지니어가 agent에 일을 넘기는 지금, 사람의 몫이 무엇인지 따져 본 글이에요.",
-    "같은 모델과 하네스를 써도 엔지니어마다 결과물 격차가 크다는 점을 근거로 들어요.",
-    "문제 정의, 난이도 감각, 2년 뒤를 보는 판단, 말로 못 하는 직관을 사람의 몫으로 꼽아요."
-   ],
-   "thread": "AI와 개발자의 일",
-   "all": [],
-   "b": [
-    "사람의 몫이 무엇인지",
-    "엔지니어마다 결과물 격차가 크다는",
-    "문제 정의, 난이도 감각"
-   ]
-  },
-  {
-   "key": "strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider",
-   "of": null,
-   "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-   "group": "know",
-   "line": "Strands Decider — Sonnet 4.6 대체",
-   "short": "Strands Decider",
-   "note": "Sonnet 4.6 를 바꿔 끼운 사례예요",
-   "w": 2,
-   "event": "",
-   "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider/",
-   "co": "기타",
-   "date": "2026-11-10",
-   "pts": 595,
-   "hn": "50436640",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Amazon이 Sonnet 4.6 대신 Strands Decider를 쓴다는 글이 올라왔어요.",
-    "제목에 수백만 달러를 아낀다고 적혀 있어요.",
-    "본문이 받아지지 않아 자세한 조건은 원문에서 확인해야 해요."
-   ],
-   "thread": "Decision model",
-   "all": [],
-   "b": [
-    "Strands Decider",
-    "수백만 달러를 아낀다고",
-    "본문이 받아지지 않아"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 262,
-    "rows": 57,
-    "sides": [
-     {
-      "name": "작은 모델 편",
-      "line": "분류 같은 일엔 작고 전문화된 모델이 맞다",
-      "v": 100
-     },
-     {
-      "name": "글 내용 따지기",
-      "line": "설명이 헷갈리고 절감 규모를 따져 봐야 한다",
-      "v": 53
-     },
-     {
-      "name": "LLM 남용 비판",
-      "line": "애초에 Sonnet 이나 LLM 을 쓴 것부터 과했다",
-      "v": 42
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50436881,
-      "r": 2,
-      "n": 39,
-      "t": "100만 건당 21,700달러 절감이면 연 9200만 건은 돼야 200만 달러다"
-     },
-     {
-      "k": "up",
-      "id": 50445666,
-      "r": 3,
-      "n": 5,
-      "t": "LLM 이 망치가 돼 더 단순한 NLP 와 규칙 해법이 잊혔다"
-     },
-     {
-      "k": "big",
-      "id": 50436847,
-      "r": 1,
-      "n": 86,
-      "t": "6년 전 SVM 분류기에서 LLM 으로 갔다가 다시 작은 분류기로 온다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "openai.com/index/introducing-businesses-chatgpt",
-   "of": null,
-   "title": "Introducing Businesses in ChatGPT",
-   "group": "know",
-   "line": "Businesses in ChatGPT — 기업용 Business Agents",
-   "short": "ChatGPT Businesses",
-   "note": "기업용 기능이라 당장 할 일은 없어요",
-   "w": 3,
-   "event": "",
-   "url": "https://openai.com/index/introducing-businesses-chatgpt",
-   "co": "OpenAI",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "OpenAI가 Businesses in ChatGPT를 베타로 내고 Business Hub와 Business Agents를 선보였어요.",
-    "기업이 자기 정보를 등록하고 ChatGPT 안 노출과 클릭 통계를 보며, 고객과 대화하는 Business Agent를 만들 수 있어요.",
-    "Business Agents는 미국의 이커머스와 온라인 서비스 기업부터 열렸고, 다른 시장은 앞으로 넓힌다고 해요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Business Hub와 Business Agents",
-    "ChatGPT 안 노출과 클릭 통계",
-    "미국의 이커머스와 온라인 서비스 기업부터"
-   ],
-   "video": "https://player.vimeo.com/video/1245272094?h=8cfae331f9"
-  },
-  {
-   "key": "openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "of": null,
-   "title": "ChatGPT Enterprise now available in AWS Marketplace",
-   "group": "skip",
-   "line": "ChatGPT Enterprise AWS Marketplace",
-   "short": "AWS Marketplace",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-   "co": "OpenAI",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "korea.kr/briefing/actuallyView.do",
-   "of": null,
-   "title": "로폼 운영사 해킹으로 2만여 명 개인정보 유출, ‘모두의 창업’ 참가자 818명 포함",
-   "group": "skip",
-   "line": "로폼 운영사 해킹 — 개인정보 2만여 명 유출",
-   "short": "로폼 해킹",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148975732",
-   "co": "기타",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": "37140",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "github.com/thisisme6598/gemini_files",
-   "of": null,
-   "title": "Google Gemini routes personal Drive files and emails to human annotators",
-   "group": "buzz",
-   "line": "Gemini 연결 앱 사람 검토 논란",
-   "short": "Gemini 사람 검토",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://github.com/thisisme6598/gemini_files/",
-   "co": "Google",
-   "date": "2026-11-10",
-   "pts": 414,
-   "hn": "50429426",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Gemini에 연결한 Drive 파일과 메일이 사람 검토로 갈 수 있다는 폭로 글이에요.",
-    "Google 도움말이 바뀌었고, 명시 태그 없이도 배경 대화에서 조회가 일어난다고 주장해요.",
-    "Gemini 앱에서 Connected Apps를 켜 둔 경우가 해당돼요. 기밀 정보는 연결하지 말라고 도움말에 적혀 있어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "사람 검토로 갈 수 있다는",
-    "명시 태그 없이도",
-    "기밀 정보는 연결하지 말라고"
-   ],
-   "talk": {
-    "cmt": 149,
-    "rows": 33,
-    "sides": [
-     {
-      "name": "신뢰 상실 편",
-      "line": "사적인 메일과 파일을 사람이 보는 건 용납 못 한다",
-      "v": 45
-     },
-     {
-      "name": "탈출과 대안",
-      "line": "self hosting 이나 local 로 옮기는 게 답이다",
-      "v": 33
-     },
-     {
-      "name": "범위와 배경",
-      "line": "적용 조건이 있고 원래 Google 이 해 오던 일이다",
-      "v": 19
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50432666,
-      "r": 1,
-      "n": 15,
-      "t": "소비자용 Gemini 에 Connected Apps 를 켠 경우이고 Workspace 는 아니다"
-     },
-     {
-      "k": "up",
-      "id": 50431419,
-      "r": 2,
-      "n": 5,
-      "t": "Gemini 답이 내 메일에 맞춰진 듯했던 이유가 이제 설명된다"
-     },
-     {
-      "k": "big",
-      "id": 50431686,
-      "r": 17,
-      "n": 26,
-      "t": "피가 끓지만 대안이 다 별로다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "github.com/OmniJev/Flide",
-   "of": null,
-   "title": "Flide - Jev같은 의사결정 모델을 최대 9.5배 빠르게 실행",
-   "group": "know",
-   "line": "Flide — Jev 계열 의사결정 모델 추론 엔진",
-   "short": "Flide",
-   "note": "의사결정 모델 생태계가 커지는 중이에요",
-   "w": 2,
-   "event": "",
-   "url": "https://github.com/OmniJev/Flide",
-   "co": "기타",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": "36894",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Flide 는 Jev 계열 의사결정 모델을 서빙하는 추론 인프라예요.",
-    "exact state forking 으로 vLLM 과 SGLang 보다 최대 9.5배 빠르다고 해요.",
-    "pip 로 설치하고 /v1/systemone API 를 열며, H200 한 장에서 메일 1만 통을 28초에 처리해요."
-   ],
-   "thread": "Decision model",
-   "all": [],
-   "b": [
-    "exact state forking",
-    "최대 9.5배 빠르다고",
-    "메일 1만 통을 28초에"
-   ],
-   "video": ""
-  },
-  {
-   "key": "evanxmerz.com/post/ai-usage-generates-a-fragile-codebase",
-   "of": null,
-   "title": "AI usage generates a fragile codebase",
-   "group": "buzz",
-   "line": "AI 사용은 취약한 코드베이스를 만든다",
-   "short": "취약한 코드베이스",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
-   "co": "기타",
-   "date": "2026-11-10",
-   "pts": 605,
-   "hn": "50438318",
-   "gn": "36955",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Meta 에서 해고된 개발자가 AI 코딩의 문제를 정리한 글이에요.",
-    "테스트가 얕고, 코드가 복잡하고, 사람의 이해가 줄고, 리뷰가 빠른 속도를 못 따라간다고 해요.",
-    "사고가 늘고 복구가 길어지는 것을 코드베이스가 약해졌다는 신호로 들어요."
-   ],
-   "thread": "AI와 개발자의 일",
-   "all": [],
-   "b": [
-    "테스트가 얕고, 코드가 복잡하고",
-    "사람의 이해가 줄고",
-    "코드베이스가 약해졌다는 신호"
-   ],
-   "talk": {
-    "cmt": 624,
-    "rows": 103,
-    "sides": [
-     {
-      "name": "문제없다 편",
-      "line": "모델이 좋아져 코드 품질 걱정은 줄거나 무의미하다",
-      "v": 373
-     },
-     {
-      "name": "품질 우려 편",
-      "line": "이해 없이 쌓인 AI 코드는 결국 유지하기 어렵다",
-      "v": 51
-     },
-     {
-      "name": "사람 책임 편",
-      "line": "검증 장치와 지도를 갖추면 다스릴 수 있다",
-      "v": 42
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50446216,
-      "r": 2,
-      "n": 46,
-      "t": "1년 전 이야기 같고 최신 모델은 얕은 test 문제가 없다"
-     },
-     {
-      "k": "up",
-      "id": 50444086,
-      "r": 3,
-      "n": 13,
-      "t": "잘 도는 동안은 괜찮다가 기능이 깨지기 시작하면 품질을 찾게 된다"
-     },
-     {
-      "k": "split",
-      "id": 50438752,
-      "r": 47,
-      "n": 9,
-      "t": "생각을 AI 에 맡기는 사람이 취약한 codebase 를 만든다"
-     },
-     {
-      "k": "split",
-      "id": 50438848,
-      "r": 59,
-      "n": 9,
-      "t": "junior 를 지도하듯 AI 를 이끌고 결과에 책임지면 된다"
-     },
-     {
-      "k": "big",
-      "id": 50444477,
-      "r": 1,
-      "n": 135,
-      "t": "20년 경력, 기업 코드는 원래 튼튼한 적이 드물었고 이제 AI 로 짠다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "deepmind.google/blog/introducing-alphaproof-code",
-   "of": null,
-   "title": "AlphaProof Code",
-   "group": "know",
-   "line": "AlphaProof Code — 소프트웨어 형식 검증",
-   "short": "AlphaProof Code",
-   "note": "Carbon 으로 코드 증명을 해요",
-   "w": 2,
-   "event": "",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "co": "Google",
-   "date": "2026-11-10",
-   "pts": 440,
-   "hn": "50439193",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google DeepMind가 복잡한 소프트웨어를 깊이 검증하는 AlphaProof Code를 냈어요.",
-    "Gemini 4 Carbon 글에 따르면 Signal 암호 프로토콜 코드의 보안 속성을 수 주 만에 증명했어요.",
-    "Lean 코드를 수백만 줄 생성해서 증명하고, 보통은 전문가 팀이 수년 걸리는 일이라고 해요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "소프트웨어를 깊이 검증",
-    "수 주 만에 증명",
-    "Lean 코드를 수백만 줄"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 197,
-    "rows": 39,
-    "sides": [
-     {
-      "name": "검증 시대 기대",
-      "line": "AI 증명 덕에 검증된 software 가 표준이 될 수 있다",
-      "v": 82
-     },
-     {
-      "name": "spec 한계론",
-      "line": "정리와 spec 이 틀리면 증명을 통과해도 bug 가 남는다",
-      "v": 49
-     },
-     {
-      "name": "써 본 경험",
-      "line": "Lean 과 형식 검증을 직접 돌려 보며 배운 것이 있다",
-      "v": 5
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50442002,
-      "r": 1,
-      "n": 25,
-      "t": "bug 가 0개라니 정리가 틀렸거나 좁은 속성만 증명했을 수 있다"
-     },
-     {
-      "k": "up",
-      "id": 50439773,
-      "r": 3,
-      "n": 26,
-      "t": "2~3년 안에 검증 안 된 software 를 돌린 일이 미친 짓처럼 보일 것이다"
-     },
-     {
-      "k": "big",
-      "id": 50439636,
-      "r": 2,
-      "n": 32,
-      "t": "좋은 AI 쓰임새지만 spec 은 의심하지 않고 구현만 검증하는 듯하다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "artificialanalysis.ai/models/claude-fable-5-2",
-   "of": null,
-   "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-   "group": "skip",
-   "line": "Claude Fable 5.2 — 지능 지수 평가 페이지",
-   "short": "Fable 5.2 평가",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-   "co": "Anthropic",
-   "date": "2026-11-10",
-   "pts": 344,
-   "hn": "50431144",
-   "gn": "36910",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 280,
-    "rows": 33,
-    "sides": [
-     {
-      "name": "비용 과하다 편",
-      "line": "점수는 조금 올랐는데 task 당 비용이 너무 크게 뛰었다",
-      "v": 189
-     },
-     {
-      "name": "값어치 한다 편",
-      "line": "effort 를 낮추거나 계획 용도로 쓰면 비싼 값을 한다",
-      "v": 19
-     },
-     {
-      "name": "점수 못 믿는 편",
-      "line": "benchmark 점수와 실제 써 본 느낌은 다를 수 있다",
-      "v": 18
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50432449,
-      "r": 2,
-      "n": 10,
-      "t": "low 와 medium 은 task 시간 대비 지능에서 pareto frontier 에 있다"
-     },
-     {
-      "k": "up",
-      "id": 50434051,
-      "r": 3,
-      "n": 20,
-      "t": "쓸 만한 DeepSeek-Flash 에 비해 Anthropic 가격은 100배라 결국 불리할 것이다"
-     },
-     {
-      "k": "big",
-      "id": 50432202,
-      "r": 1,
-      "n": 139,
-      "t": "점수보다 비용을 보라, task 당 출력 token 이 118k 에서 274k 로 폭증했다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "anthropic.com/news/roadshow-launch",
-   "of": null,
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "group": "skip",
-   "line": "Anthropic IPO — 로드쇼 시작",
-   "short": "IPO 로드쇼",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "co": "Anthropic",
-   "date": "2026-11-10",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "anthropic.com/claude-fable-and-mythos-5-2",
-   "of": null,
-   "title": "Claude Fable 5.2 and Mythos 5.2",
-   "group": "try",
-   "line": "Claude Fable 5.2",
-   "short": "Fable 5.2",
-   "note": "Claude Code 모델 목록에 떴는지 보기",
-   "w": 3,
-   "event": "",
-   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "co": "Anthropic",
-   "date": "2026-11-10",
-   "pts": 953,
-   "hn": "50429906",
-   "gn": "36896",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Anthropic이 Claude Fable 5.2와 Mythos 5.2를 냈어요. 같은 모델이고 Fable은 모든 사용자에게 열려요.",
-    "Fable 5.1보다 출력이 최대 30% 빨라지고, 입력 100만 토큰당 8달러 출력 40달러예요.",
-    "fast mode는 최대 2.5배 빠르고 입력 16달러 출력 80달러예요. 대부분의 작업은 Opus 5.5부터 쓰길 권해요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Mythos 5.2",
-    "출력이 최대 30% 빨라지고",
-    "Opus 5.5부터 쓰길 권해요"
-   ],
-   "video": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm"
   }
  ],
- "judged_at": 1797939966
+ "judged_at": 1797954387
 }
