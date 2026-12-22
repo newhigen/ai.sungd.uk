@@ -306,11 +306,11 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
 
 /* ── 모델 — 차트와 목록과 달마다 나온 모델. 차트 값(MD)과 색(MC)은 새 모델이 나올 때 손으로, 출시일과 나머지는 #mstat ── */
 (function () {
-  // [모델, effort, 점수, 과제당 비용 $] — Terminal-Bench 4.1, Artificial Analysis, 2026-12-20 에 읽음
+  // [모델, effort, 점수, 과제당 비용 $] — Terminal-Bench 4.1, Artificial Analysis, 2026-12-22 에 읽음
   const MD = [
     ["Fable 5.2","low",54.5,4.34],["Fable 5.2","medium",54.5,5.25],["Fable 5.2","high",60.1,13.47],["Fable 5.2","xhigh",61.6,20.81],["Fable 5.2","max",61.6,31.59],
-    ["Opus 5.5","low",31.3,2.48],["Opus 5.5","medium",53.0,4.50],["Opus 5.5","high",56.1,5.83],["Opus 5.5","xhigh",59.6,9.37],["Opus 5.5","max",59.1,14.22],
-    ["Sonnet 5.5","low",20.2,1.28],["Sonnet 5.5","medium",30.3,1.58],["Sonnet 5.5","high",43.9,2.19],["Sonnet 5.5","xhigh",56.6,6.08],["Sonnet 5.5","max",65.2,12.65],
+    ["Opus 5.6","low",64.6,1.46],["Opus 5.6","medium",66.2,1.55],["Opus 5.6","high",67.7,2.07],["Opus 5.6","xhigh",68.7,3.32],["Opus 5.6","max",73.2,10.31],
+    ["Sonnet 5.6","low",46.0,0.73],["Sonnet 5.6","medium",52.0,1.00],["Sonnet 5.6","high",57.1,1.63],["Sonnet 5.6","xhigh",61.6,2.81],["Sonnet 5.6","max",62.6,7.22],
     ["Haiku 5.5","low",12.6,0.41],["Haiku 5.5","medium",15.2,0.77],["Haiku 5.5","high",22.7,1.44],["Haiku 5.5","xhigh",28.8,2.06],["Haiku 5.5","max",33.3,2.99],
     ["GPT-6.3 Astra","low",48.5,0.55],["GPT-6.3 Astra","medium",60.6,1.26],["GPT-6.3 Astra","high",64.1,2.39],["GPT-6.3 Astra","xhigh",66.7,3.10],["GPT-6.3 Astra","max",66.2,5.30],
     ["GPT-6.2 Sol","low",37.9,0.35],["GPT-6.2 Sol","medium",53.5,0.68],["GPT-6.2 Sol","high",58.1,0.77],["GPT-6.2 Sol","xhigh",55.1,0.93],["GPT-6.2 Sol","max",60.1,1.29],
@@ -322,7 +322,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     ["Gemini Helium","minimal",7.1,0.16],["Gemini Helium","low",9.6,0.24],["Gemini Helium","medium",39.4,1.30],["Gemini Helium","high",58.1,2.44],["Gemini Helium","xhigh",61.6,3.85],
   ].map(([m, e, s, c]) => ({m, e, s, c}));
   // 도구마다 한 색, 작은 모델일수록 아주 조금 옅게. 모델은 선 모양으로 가른다(순서대로 실선, 긴 점선, 점선, 섞은 점선)
-  const MC = {"Fable 5.2":"#d0501e","Opus 5.5":"#d56234","Sonnet 5.5":"#d9734b","Haiku 5.5":"#de8462",
+  const MC = {"Fable 5.2":"#d0501e","Opus 5.6":"#d56234","Sonnet 5.6":"#d9734b","Haiku 5.5":"#de8462",
               "GPT-6.3 Astra":"#1c1e23","GPT-6.2 Sol":"#3c3e42","GPT-6.1 Terra":"#5c5d61","GPT-6 Luna":"#7b7c7f",
               "Gemini 4 Carbon":"#2560d6","Gemini 4 Neon":"#3b70da","Gemini 4 Hydrogen":"#5180de","Gemini Helium":"#6690e2"};
   const OW = '오픈 웨이트', ETC = {};   // 오픈 웨이트는 여러 모델을 한 줄로 잇는다(effort 자리에 모델 이름). ETC 는 점 하나뿐인 나머지 모델
@@ -346,7 +346,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   const fresh = n => TODAY - n <= RECENT;
   $('#at').textContent = md(day(ST.asof)) + ' 기준';
 
-  let ref = {m: 'Opus 5.5', e: 'high'}, hover = null, pin = null, over = null, eff = '';   // eff 는 고른 effort. 비면 전체
+  let ref = {m: 'Opus 5.6', e: 'medium'}, hover = null, pin = null, over = null, eff = '';   // eff 는 고른 effort. 비면 전체
   try { const s = JSON.parse(localStorage.getItem('ref')); if (s && MD.some(p => p.m === s.m && p.e === s.e)) ref = s } catch (e) {}
   const EF = {minimal: 2, low: 2.8, medium: 3.8, high: 4.9, xhigh: 6.1, max: 7.4};   // effort 가 높을수록 점이 크다
   const R = () => MD.find(p => p.m === ref.m && p.e === ref.e);
@@ -396,7 +396,8 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   function draw() {
     const W = fig.clientWidth; if (!W) return;
     const ph = W < 620, H = ph ? 284 : Math.max(480, Math.min(660, innerHeight - 190));
-    const mg = {l: ph ? 22 : 30, r: ph ? 8 : 16, t: ph ? 20 : 14, b: ph ? 36 : 44}, X0 = .1, X1 = 35, Y1 = 70;
+    const mg = {l: ph ? 22 : 30, r: ph ? 8 : 16, t: ph ? 20 : 14, b: ph ? 36 : 44}, X0 = .1, X1 = 35;
+    const Y1 = Math.ceil((Math.max(...MD.map(p => p.s)) + 3) / 10) * 10;   // 새 모델이 최고점을 넘어도 그림 밖으로 나가지 않게
     const X = v => mg.l + Math.log(v / X0) / Math.log(X1 / X0) * (W - mg.l - mg.r), Y = v => mg.t + (1 - v / Y1) * (H - mg.t - mg.b);
     const s = document.createElementNS(NS, 'svg'); s.setAttribute('width', W); s.setAttribute('height', H); s.setAttribute('viewBox', `0 0 ${W} ${H}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', '모델마다 effort 별 점수와 과제당 비용');
     const add = (t, a, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (x != null) e.textContent = x; s.appendChild(e); return e };
