@@ -3,6 +3,13 @@
 ai.sungd.uk (오늘 뭐 써볼까) 변천사. 최신이 맨 위.
 
 
+## 2026-12-22 — 자동 판단을 구독 한도에서 API 크레딧으로
+
+- **무엇**: 소식 가르기, HN 반응, 중요도 세 단계가 `claude -p` 대신 `scripts/judge.py` 로 Claude API 를 바로 부른다. 저장 스크립트와 프롬프트는 그대로다.
+- **왜**: Claude Max 에 달마다 API 크레딧 100달러가 딸려 오고 안 쓰면 사라진다. 자동 실행이 구독 한도를 같이 써서 12/17 에는 한도에 막혔다.
+- **결정**: 크레딧은 Claude Code 에 못 써서 호출을 바꿨다. 인증은 키를 만들지 않고 GitHub 신분 토큰(Workload Identity Federation)으로 하고 `main` 실행만 받는다. 모델은 그대로 Sonnet 5.5 다.
+- **결정**: 판단에 도구를 주지 않는다. 읽을 자료를 한 번에 넘기고 JSON 만 받아, 원문에 섞인 지시가 파일에 닿을 길이 없다.
+
 ## 2026-12-20 — 빠진 모델 채우기
 
 - **무엇**: Gemini Helium 을 차트에 넣고, Muse Ember, Muse Glimmer, Muse Wonder, MiniMax-M4, Amazon Ergo 를 「그 밖」에 더했다. Opus 5.5 의 비용을 새 값으로 고쳤다.

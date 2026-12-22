@@ -2,7 +2,7 @@
 """HN 반응 — 소식 중 Hacker News 댓글이 많은 글에 「입장이 어떻게 갈렸나, 무엇이 공감받고 무엇이 갈렸나」를 붙인다.
 
   python scripts/hn_talk.py         모으기(토큰 0). 붙일 글이 있으면 talk_new.json 을 쓰고 talk_has_new=true
-  python scripts/hn_talk.py save    talk_judged.json(claude -p 가 쓴 것)을 news.json 의 talk 로 붙인다(토큰 0)
+  python scripts/hn_talk.py save    talk_judged.json(judge.py 가 쓴 것)을 news.json 의 talk 로 붙인다(토큰 0)
 
 HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
 반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 입장 이름과 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""소식 쌓기 — news_judged.json(claude -p 가 가른 것)을 news.json 에 더하고 6주 지난 것을 뺀다. 토큰 0.
+"""소식 쌓기 — news_judged.json(judge.py 가 가른 것)을 news.json 에 더하고 6주 지난 것을 뺀다. 토큰 0.
 그리기는 index.html 이 여는 때 한다."""
 import json, os, re, datetime
 from find_video import find

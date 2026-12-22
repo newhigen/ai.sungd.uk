@@ -9,7 +9,7 @@ on:
 
 permissions:
   contents: write
-  id-token: write   # claude-code-action OIDC 토큰용
+  id-token: write   # 판단(scripts/judge.py)이 키 없이 Claude API 에 로그인하는 신분 토큰
 
 concurrency:
   group: daily-update
@@ -18,6 +18,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:   # Claude Console 의 Workload identity 규칙. 이 저장소 main 에서 도는 실행만 받는다
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ secrets.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ secrets.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ secrets.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -41,28 +46,19 @@ jobs:
           git push
 
       # ── 소식: 나에게 맞춘 AI 회사 소식 (주인에게만 보이는 탭) ──
-      # 수집은 토큰 0. 새로 문턱을 넘은 글이 있을 때만 claude -p 가 JSON 으로 가르고,
+      # 수집은 토큰 0. 새로 문턱을 넘은 글이 있을 때만 Claude API 가 JSON 으로 가르고,
       # save_news.py 가 news.json 에 쌓는다 — 판단이 페이지를 직접 고치지 않는다.
       - name: Collect news candidates
         id: news
         run: python scripts/collect_news.py || echo "news_has_new=false" >> "$GITHUB_OUTPUT"
 
-      - name: Install Claude Code CLI
-        if: steps.news.outputs.news_has_new == 'true'
-        run: npm install -g @anthropic-ai/claude-code
+      - name: Install Claude SDK
+        run: pip install -q 'anthropic>=2,<3'
 
       - name: Judge news (headless)
         if: steps.news.outputs.news_has_new == 'true'
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          claude -p "$(cat scripts/news_prompt.md)" \
-            --model claude-sonnet-5-5 \
-            --max-turns 30 \
-            --permission-mode acceptEdits \
-            --allowedTools "Read,Write" \
-            --output-format json \
-          || echo "::warning::news judging returned non-zero — previous news is kept"
+          python scripts/judge.py news || echo "::warning::news judging returned non-zero — previous news is kept"
 
       - name: Save and commit news
         if: steps.news.outputs.news_has_new == 'true'
@@ -76,24 +72,15 @@ jobs:
             git push
           fi
 
-      # ── HN 반응: 3시간이 지나 댓글이 100개를 넘은 HN 글에. 일찍 붙인 것은 하루 뒤 한 번 더. 모으기와 붙이기는 토큰 0, 판단만 claude -p ──
+      # ── HN 반응: 3시간이 지나 댓글이 100개를 넘은 HN 글에. 일찍 붙인 것은 하루 뒤 한 번 더. 모으기와 붙이기는 토큰 0, 판단만 Claude API ──
       - name: Collect HN talk
         id: talk
         run: python scripts/hn_talk.py || echo "talk_has_new=false" >> "$GITHUB_OUTPUT"
 
       - name: Judge and save HN talk
         if: steps.talk.outputs.talk_has_new == 'true'
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          command -v claude >/dev/null || npm install -g @anthropic-ai/claude-code
-          claude -p "$(cat scripts/talk_prompt.md)" \
-            --model claude-sonnet-5-5 \
-            --max-turns 20 \
-            --permission-mode acceptEdits \
-            --allowedTools "Read,Write" \
-            --output-format json \
-          || echo "::warning::HN talk judging returned non-zero"
+          python scripts/judge.py talk || echo "::warning::HN talk judging returned non-zero"
           python scripts/hn_talk.py save
           git config user.name "ai-pick-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -108,18 +95,9 @@ jobs:
         run: python scripts/tools.py || echo "rate_has_new=false" >> "$GITHUB_OUTPUT"
 
       - name: Rate news and tool notes
-        env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           if [ "${{ steps.rate.outputs.rate_has_new }}" = "true" ]; then
-            command -v claude >/dev/null || npm install -g @anthropic-ai/claude-code
-            claude -p "$(cat scripts/rate_prompt.md)" \
-              --model claude-sonnet-5-5 \
-              --max-turns 20 \
-              --permission-mode acceptEdits \
-              --allowedTools "Read,Write" \
-              --output-format json \
-            || echo "::warning::rating returned non-zero"
+            python scripts/judge.py rate || echo "::warning::rating returned non-zero"
             python scripts/tools.py save
           fi
           git config user.name "ai-pick-bot"

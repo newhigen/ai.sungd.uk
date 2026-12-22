@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """소식 후보 수집 — 지난 8일 동안 문턱을 넘은 글 중 아직 판단 안 한 것만 news_new.json 으로.
-토큰 0. 판단은 news_prompt.md(claude -p), 쌓기는 save_news.py 가 한다.
+토큰 0. 판단은 judge.py(news_prompt.md), 쌓기는 save_news.py 가 한다.
 
 문턱
   - Hacker News 300점 이상 (세 회사 이름이 제목이나 주소에 든 글)
@@ -229,7 +229,7 @@ def body(u):
         b = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style)[^>]*>.*?</\1>', '', m.group(0) if m else '', flags=re.S)))
     return re.sub(r'\]\(https?://[^)]*\.(?:png|jpe?g|webp|gif)[^)]*\)', ']', b)  # 이미지 주소는 걷어 낸다(설명만 남게)
 new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
-# 판단(claude -p)은 3시간에 한 번 — 공식 발표나 1000점 넘는 글이 오면 바로
+# 판단(judge.py)은 3시간에 한 번 — 공식 발표나 1000점 넘는 글이 오면 바로
 big = any((c['official'] and c['src'] != 'cc') or c['pts'] >= 1000 for c in new)
 if new and not big and NOW - state.get('judged_at', 0) < 3 * 3600:
     print(f'소식 후보 {len(new)}개 — 3시간 안에 판단했으니 다음에'); new = []
