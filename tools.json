@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "key": "cx-0.180.0-1",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "Codex 는 가끔만 써서 급하지 않아요",
+   "line": "codex exec 에서 --effort 지정 — review 에도 적용"
+  },
+  {
+   "key": "cx-0.180.0-2",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. (#68914, #68935, #68944, #68947)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "codex exec 를 거의 안 써서 넘겨도 돼요",
+   "line": "codex exec 에서 service tier, web search 제어"
+  },
+  {
+   "key": "cx-0.180.0-3",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies. (#68884)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "Codex 를 가끔 쓰는 주인과 거리가 있어요",
+   "line": "workspace-write 세션 자동 승인 검토 기본값"
+  },
+  {
+   "key": "cx-0.180.0-4",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Codex can follow long-running MCP tasks to completion and display live progress in the TUI and codex exec. (#68372, #68972)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "Codex 의 MCP 장기 작업은 안 쓰는 흐름이에요",
+   "line": "긴 MCP 작업 끝까지 추적 — TUI 에 진행 표시"
+  },
+  {
+   "key": "cx-0.180.0-5",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "Codex 세션 조작이라 잔손질에 가까워요",
+   "line": "turn 실행 중 새 세션, thread 재개, 설정 열기"
+  },
+  {
+   "key": "cx-0.180.0-6",
+   "tool": "CX",
+   "ver": "0.180.0",
+   "date": "2026-12-23",
+   "en": "Open file links from either chat in split view, with local documents and media opening in their desktop apps and source locations staying in the sidebar. (#68566, #68986, #68987)",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "imp": 1,
+   "why": "데스크탑 앱 전용 기능이라 안 써요",
+   "line": "split view 에서 파일 링크 열기 — 데스크탑 앱"
+  },
+  {
    "key": "cc-2.1.354-1",
    "tool": "CC",
    "ver": "2.1.354",
