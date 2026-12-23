@@ -67,6 +67,17 @@
    "line": "split view 에서 파일 링크 열기 — 데스크탑 앱"
   },
   {
+   "key": "ag-1.6.3-1",
+   "tool": "AG",
+   "ver": "1.6.3",
+   "date": "2026-12-23",
+   "en": "Added /diff to --remote-agent sessions, showing All Changes for remote Git repositories and Per Turn diffs without waking a stopped environment (Commit Tree is hidden). Custom status line scripts in --remote-agent sessions now also receive the remote workspace's vcs field (for Git repositories) instead of checking the local directory.",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.3",
+   "imp": 1,
+   "why": "Antigravity 원격 세션 기능이라 거의 안 닿아요",
+   "line": "원격 세션에 /diff 추가 — 중지된 환경도 변경 확인"
+  },
+  {
    "key": "cc-2.1.354-1",
    "tool": "CC",
    "ver": "2.1.354",

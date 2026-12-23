@@ -177,7 +177,9 @@
       "t": "Anthropic 은 창립 때부터 안전에 지나치게 신중했고 지금도 일관된다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Anthropic 신뢰 논쟁 글이라 쓰는 흐름과 멀어요"
   },
   {
    "key": "mistral.ai/news/mistral-discovery",
