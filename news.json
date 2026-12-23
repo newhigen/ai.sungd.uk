@@ -98,7 +98,9 @@
       "t": "nwlieb, 자동 CSAM 탐지 때문에 이 서비스는 ZDR 이 아니다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "API 라우팅 서비스라 구독으로 쓰는 주인과 멀어요"
   },
   {
    "key": "openai.com/index/chatgpt-financial-services-updates",
@@ -200,7 +202,9 @@
       "t": "abc123abc123, 남의 SaaS 에 의존하면 빼앗길 수 있으니 self-host 하라"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Claude 불만 글이고 새 정보는 적어요"
   },
   {
    "key": "news.ycombinator.com/item?id=51016411",
@@ -223,7 +227,9 @@
    "s": [],
    "b": [],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "Cloudflare 문구 변경이라 주인과 먼 화제예요"
   },
   {
    "key": "news.ycombinator.com/item?id=51010756",
