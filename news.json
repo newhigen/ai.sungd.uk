@@ -296,6 +296,60 @@
    "why": "API ZDR 계정 얘기라 구독 쓰는 주인과 무관해요"
   },
   {
+   "key": "blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+   "of": null,
+   "title": "Google got Gemini back to the frontier",
+   "group": "buzz",
+   "line": "Gemini frontier 복귀 — Melvin Johnson Q&A",
+   "short": "Gemini 복귀 Q&A",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "co": "Google",
+   "date": "2026-12-23",
+   "pts": 253,
+   "hn": "51012173",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Google DeepMind의 Melvin Johnson이 Gemini post-training을 Q&A로 풀었어요.",
+    "Helium은 기본 thinking 설정에서 Hydrogen과 같은 intelligence 점수에 출력 token은 40% 넘게 적어요.",
+    "Helium은 Gemini 앱 새 agent의 기본 모델이고 AI Mode는 Pro와 Ultra 구독자에게 열려 있어요."
+   ],
+   "b": [
+    "post-training",
+    "40% 넘게",
+    "Pro와 Ultra 구독자"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "zdnet.co.kr/view/?no=20261222155812",
+   "of": null,
+   "title": "피클, 1000억원 규모 투자 유치…개인 AI 시장 공략",
+   "group": "skip",
+   "line": "피클 — 1000억원 투자 중복",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://zdnet.co.kr/view/?no=20261222155812",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "twitter.com/littmath/status/2135122318204526837",
    "of": null,
    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
@@ -371,6 +425,52 @@
      }
     ]
    }
+  },
+  {
+   "key": "twig24.com/news/2026/12/22/20261222500247",
+   "of": null,
+   "title": "KT·LG유플러스, AI 에이전트 스타트업 피클과 맞손…통신·AI 인프라 결합",
+   "group": "skip",
+   "line": "피클 — KT와 LG유플러스 제휴 중복",
+   "short": "피클 제휴",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.twig24.com/news/2026/12/22/20261222500247",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "techm.kr/news/articleView.html?idxno=158611",
+   "of": null,
+   "title": "1000억원 규모 실탄 확보한 '피클'...AI 에이전트 대중화 넘어 글로벌 시장 정조준",
+   "group": "skip",
+   "line": "피클 — 1000억원 투자 유치",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158611",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "simonwillison.net/2026/Dec/21/claude-5-6",
@@ -504,6 +604,29 @@
    "all": [],
    "imp": 1,
    "why": "한 사람의 주장이라 확인이 안 됐어요"
+  },
+  {
+   "key": "newsis.com/view/NISX20261222_0003919491",
+   "of": null,
+   "title": "'천덕꾸러기'서 '귀하신 몸'으로…통신사도 손 내민 AI 비서 '피클'",
+   "group": "skip",
+   "line": "피클 — KT와 LG유플러스 제휴 중복",
+   "short": "피클 제휴",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.newsis.com/view/NISX20261222_0003919491",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "newsian.co.kr/news/articleView.html?idxno=103649",
@@ -24751,5 +24874,5 @@
    }
   }
  ],
- "judged_at": 1797974620
+ "judged_at": 1797991558
 }
