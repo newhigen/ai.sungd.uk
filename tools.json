@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "key": "ag-1.6.4-1",
+   "tool": "AG",
+   "ver": "1.6.4",
+   "date": "2026-12-24",
+   "en": "Added an opt-in Terminal Title setting in /config (terminalTitle in settings.json, off by default) to show Agent status, Session name, and Project (or the workspace folder name for the default project) in your terminal tab title without writing a script. Toggling options with Space previews the title live until you save with Enter or cancel with Esc, and custom title scripts still take precedence ",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+   "imp": 1,
+   "why": "Antigravity 는 거의 안 써서 터미널 제목은 급하지 않아요",
+   "line": "터미널 탭 제목 표시 — /config 의 terminalTitle"
+  },
+  {
+   "key": "ag-1.6.4-2",
+   "tool": "AG",
+   "ver": "1.6.4",
+   "date": "2026-12-24",
+   "en": "Added a Show Headless Sessions setting in /config (showHeadlessSessions in settings.json, on by default) to control whether headless CLI runs (-p and --input-format stream-json) appear in /resume and Agent View before you resume them interactively, while keeping exact /resume <id> and --continue unfiltered. Unresumed headless runs are now also always excluded from @conversation: completions, sessi",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+   "imp": 1,
+   "why": "Antigravity 를 거의 안 써서 넘겨도 돼요",
+   "line": "headless 세션 숨기기 — /config 의 showHeadlessSessions"
+  },
+  {
+   "key": "ag-1.6.4-3",
+   "tool": "AG",
+   "ver": "1.6.4",
+   "date": "2026-12-24",
+   "en": "Added mouse click support for ask_question prompts in full screen (altscreen) rendering mode, so unmodified left clicks activate options, scroll overflow indicators, and actionable footer hints with hover highlighting. Clicking a single-select option advances or submits right away (matching number keys), clicking a multi-select option toggles it, and dragging still selects text; inline mode and th",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+   "imp": 1,
+   "why": "Antigravity 를 거의 안 쓰고 마우스 잔손질이에요",
+   "line": "ask_question 마우스 클릭 지원 — altscreen 모드"
+  },
+  {
    "key": "cx-0.180.0-1",
    "tool": "CX",
    "ver": "0.180.0",
