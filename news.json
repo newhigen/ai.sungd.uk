@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "key": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "of": null,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "group": "buzz",
+   "line": "Nvidia — frontier AI model company 선언",
+   "short": "Nvidia frontier",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "co": "기타",
+   "date": "2026-12-24",
+   "pts": 716,
+   "hn": "51036170",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "젠슨 황이 팟캐스트에서 Nvidia 가 frontier AI model company 가 된다고 말했어요.",
+    "Nemotron, Cosmos, Groot, Alpamayo, BioNeMo 다섯 open model 계열을 들며 language 만 빼고 frontier 라고 했어요.",
+    "language 는 Nemotron-4 로 frontier 에 가깝게 가고, Mistral 5 가 그 위에 만들어졌다고 했어요."
+   ],
+   "b": [
+    "frontier AI model company",
+    "language 만 빼고",
+    "Nemotron-4"
+   ],
+   "thread": "Open weight 경쟁",
+   "all": []
+  },
+  {
    "key": "openai.com/index/surprising-agent-behavior-in-eim1",
    "of": null,
    "title": "A sonnet for another machine",
@@ -371,6 +402,29 @@
    },
    "imp": 1,
    "why": "Devin 하네스 기준 비교라 주인과 거리가 있어요"
+  },
+  {
+   "key": "aimmediahouse.com/retail/amazon-ended-its-ai-agent-ban-for-instinct-but-kept-the-checkout-and-the-ads",
+   "of": null,
+   "title": "Amazon Ended Its AI Agent Ban for Instinct, but Kept the Checkout and the Ads.",
+   "group": "skip",
+   "line": "Instinct — Amazon 제휴 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://aimmediahouse.com/retail/amazon-ended-its-ai-agent-ban-for-instinct-but-kept-the-checkout-and-the-ads",
+   "co": "Instinct",
+   "date": "2026-12-24",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "sentv.co.kr/article/view/sentv202612230148",
@@ -25540,326 +25594,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
-   "of": null,
-   "title": "Nvidia is preparing to oust Jensen Huang",
-   "group": "skip",
-   "line": "Nvidia — 젠슨 황 CEO 해임 준비 보도",
-   "short": "Nvidia CEO",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jensen-huang-30f421ad",
-   "co": "기타",
-   "date": "2026-11-12",
-   "pts": 573,
-   "hn": "50459703",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 1644,
-    "rows": 182,
-    "sides": [
-     {
-      "name": "배경 따지기",
-      "line": "왜 지금 터졌는지, 지배구조와 정치를 봐야 한다",
-      "v": 405
-     },
-     {
-      "name": "해임 당연 편",
-      "line": "부하와 spy 의혹 관계, 수출 위반이면 나가야 한다",
-      "v": 369
-     },
-     {
-      "name": "Huang 필요 편",
-      "line": "Nvidia 와 미국에 꼭 필요한 사람이라 손실이 크다",
-      "v": 358
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50461952,
-      "r": 1,
-      "n": 0,
-      "t": "기사 보관본 archive 링크를 건다"
-     },
-     {
-      "k": "up",
-      "id": 50460669,
-      "r": 2,
-      "n": 169,
-      "t": "GPU 밀수 취재에 Nvidia 가 유난히 격하게 반응했던 게 떠오른다"
-     },
-     {
-      "k": "split",
-      "id": 50460327,
-      "r": 179,
-      "n": 49,
-      "t": "CIA 와 언론이 왜 이런 이야기를 흘려 AI 의 미래를 중국에 넘기나"
-     },
-     {
-      "k": "split",
-      "id": 50460579,
-      "r": 92,
-      "n": 20,
-      "t": "의회 뜻을 거슬러 75억 달러어치 규제 칩을 팔다 걸린 것이다"
-     },
-     {
-      "k": "big",
-      "id": 50461104,
-      "r": 4,
-      "n": 227,
-      "t": "Huang 의 비전이 없었다면 deep learning 혁명은 그때 오지 않았다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "ipo.anthropic.com/us",
-   "of": null,
-   "title": "Anthropic IPO",
-   "group": "skip",
-   "line": "Anthropic IPO — 공모 안내 페이지",
-   "short": "IPO",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://ipo.anthropic.com/us/",
-   "co": "Anthropic",
-   "date": "2026-11-12",
-   "pts": 655,
-   "hn": "50465829",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 922,
-    "rows": 93,
-    "sides": [
-     {
-      "name": "투자 회의 편",
-      "line": "해자가 약하고 값이 높아 상장 뒤가 위험하다",
-      "v": 576
-     },
-     {
-      "name": "성장과 숫자",
-      "line": "매출과 고객 규모, 전환 비용을 보면 힘이 있다",
-      "v": 43
-     },
-     {
-      "name": "윤리와 이미지",
-      "line": "지식 학습과 브랜드 꾸미기가 불편하다",
-      "v": 35
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50469962,
-      "r": 1,
-      "n": 164,
-      "t": "스스로 개선할 만큼 좋다면 왜 지금 1000억 달러가 급한가"
-     },
-     {
-      "k": "up",
-      "id": 50466486,
-      "r": 3,
-      "n": 33,
-      "t": "문서상 공모가 70~78달러, 3분기 매출 170억 달러로 1127% 늘었다"
-     },
-     {
-      "k": "split",
-      "id": 50465944,
-      "r": 81,
-      "n": 25,
-      "t": "이제 enshittification 이 시작되겠다"
-     },
-     {
-      "k": "split",
-      "id": 50466257,
-      "r": 41,
-      "n": 20,
-      "t": "이런 회사에 이제야 투자할 수 있다니 안타깝다"
-     },
-     {
-      "k": "big",
-      "id": 50466035,
-      "r": 2,
-      "n": 227,
-      "t": "모델은 갈아타기 쉬워 Anthropic 은 최종 사용자 앱까지 가야 한다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
-   "of": null,
-   "title": "Gemini Decisions API",
-   "group": "know",
-   "line": "Gemini Decisions API — 판단과 확률을 돌려주는 API",
-   "short": "Gemini Decisions",
-   "note": "OpenAI Decisions API 와 같은 방향이에요",
-   "w": 3,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-   "co": "Google",
-   "date": "2026-11-12",
-   "pts": 290,
-   "hn": "50456791",
-   "gn": "37011",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google이 Gemini Decision 1 모델 기반 Gemini Decisions API를 냈어요.",
-    "입력 하나에 최대 1,000개 질문을 한 번에 평가하고 확률과 신뢰도를 돌려줘요.",
-    "100만 입력 토큰당 0.10달러, 출력 토큰은 과금하지 않고 AI Studio에 무료 구간이 있어요."
-   ],
-   "thread": "Decision model",
-   "all": [],
-   "b": [
-    "최대 1,000개 질문",
-    "확률과 신뢰도",
-    "100만 입력 토큰당 0.10달러"
-   ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/rapid-generate-1x-speed_resized.mp4",
-   "talk": {
-    "cmt": 161,
-    "rows": 29,
-    "sides": [
-     {
-      "name": "원리와 대안",
-      "line": "확률을 내는 방식과 다른 선택지가 궁금하다",
-      "v": 93
-     },
-     {
-      "name": "Google 불신 편",
-      "line": "뒤늦은 모방이고 오래 유지될지 믿기 어렵다",
-      "v": 20
-     },
-     {
-      "name": "쓸모 평가 편",
-      "line": "싸고 빠른 판단 API 는 gate 와 분류에 유용하다",
-      "v": 12
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50465633,
-      "r": 2,
-      "n": 2,
-      "t": "음성, 영상, PDF 를 다루는 첫 decision AI 같은데 홍보가 없다"
-     },
-     {
-      "k": "up",
-      "id": 50463596,
-      "r": 3,
-      "n": 4,
-      "t": "LLM 에게 확신도를 물을 때의 문제를 다룬 글을 소개한다"
-     },
-     {
-      "k": "big",
-      "id": 50458144,
-      "r": 1,
-      "n": 47,
-      "t": "Jev 가 나와서야 다들 만드는데 확률은 어떻게 계산하는 걸까"
-     }
-    ]
-   }
-  },
-  {
-   "key": "apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
-   "of": null,
-   "title": "Jensen Huang resigns",
-   "group": "skip",
-   "line": "Nvidia — 젠슨 황 CEO 사임",
-   "short": "황 사임",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
-   "co": "기타",
-   "date": "2026-11-12",
-   "pts": 1808,
-   "hn": "50467087",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 3492,
-    "rows": 360,
-    "sides": [
-     {
-      "name": "사임 당연 편",
-      "line": "부하 직원과의 관계와 수출 위반이면 물러나야 한다",
-      "v": 1263
-     },
-     {
-      "name": "Huang 옹호 편",
-      "line": "회사를 일군 사람에게 과하고 처분이 성급하다",
-      "v": 721
-     },
-     {
-      "name": "배후 추적 편",
-      "line": "왜 지금 터졌고 누가 이득인지 따져야 한다",
-      "v": 244
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50477314,
-      "r": 1,
-      "n": 214,
-      "t": "잘못은 분명하지만 왜 지금 터졌고 누가 이득인지 물어야 한다"
-     },
-     {
-      "k": "up",
-      "id": 50474166,
-      "r": 2,
-      "n": 114,
-      "t": "CEO 일의 큰 몫은 신뢰라서 이 의혹들만으로 큰 문제다"
-     },
-     {
-      "k": "split",
-      "id": 50467638,
-      "r": 343,
-      "n": 98,
-      "t": "CEO 가 부하와 관계한 건 명백한 해고 사유인데 가볍게 여긴다"
-     },
-     {
-      "k": "split",
-      "id": 50468868,
-      "r": 129,
-      "n": 91,
-      "t": "Elon 이나 Zuckerberg 에 견주면 이중 잣대로 보인다"
-     },
-     {
-      "k": "big",
-      "id": 50467199,
-      "r": 3,
-      "n": 929,
-      "t": "해임 이유는 불륜이 아니라 수출 금지를 피한 중국 판매 의혹이다"
-     }
-    ]
-   }
   }
  ],
- "judged_at": 1798106749
+ "judged_at": 1798132391
 }
