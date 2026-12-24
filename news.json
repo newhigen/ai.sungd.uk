@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "key": "github.com/openai/codex/issues/70477",
+   "of": null,
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "group": "buzz",
+   "line": "Codex — 작곡 요청 거부 이슈",
+   "short": "Codex 작곡 거부",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "co": "OpenAI",
+   "date": "2026-12-25",
+   "pts": 367,
+   "hn": "51042083",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "of": null,
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -91,6 +114,52 @@
    },
    "imp": 2,
    "why": "Open weight 경쟁 줄기의 새 참가자 발언이에요"
+  },
+  {
+   "key": "semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "of": null,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "group": "buzz",
+   "line": "오픈소스 AI 진영 — 워싱턴 로비 결집",
+   "short": "오픈소스 AI 로비",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "co": "기타",
+   "date": "2026-12-24",
+   "pts": 718,
+   "hn": "51027595",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Open weight 경쟁",
+   "all": []
+  },
+  {
+   "key": "reddit.com/r/codex/s/Tgrc4tzo4a",
+   "of": null,
+   "title": "OpenAI has banned composing music in Codex",
+   "group": "skip",
+   "line": "Codex 작곡 금지 — 레딧 중복",
+   "short": "Codex 작곡 금지",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "co": "OpenAI",
+   "date": "2026-12-24",
+   "pts": 337,
+   "hn": "51036911",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "openai.com/index/surprising-agent-behavior-in-eim1",
@@ -25657,5 +25726,5 @@
    }
   }
  ],
- "judged_at": 1798132391
+ "judged_at": 1798152207
 }
