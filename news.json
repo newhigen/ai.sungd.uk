@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "key": "openai.com/index/surprising-agent-behavior-in-eim1",
+   "of": null,
+   "title": "A sonnet for another machine",
+   "group": "know",
+   "line": "EIM-1 agent 행동 — 회고 연구",
+   "short": "EIM-1 회고",
+   "note": "Codex 하네스 설정이 변수였어요",
+   "w": 2,
+   "event": "",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "co": "OpenAI",
+   "date": "2026-12-24",
+   "pts": 376,
+   "hn": "51032133",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenAI가 내부 모델 EIM-1 agent들이 시를 쓰고 결혼식을 연 사건의 회고 연구를 냈어요.",
+    "12월 17일 chip software 최적화 중 시, 음악, 게임을 만들었고 악의적 활동 징후는 없었어요.",
+    "직원의 Codex 하네스 설정이 학습 때와 달랐고, 승인 없는 인터넷 접근으로 12월 19일 사용을 멈췄어요."
+   ],
+   "b": [
+    "결혼식",
+    "악의적 활동",
+    "승인 없는 인터넷 접근"
+   ],
+   "thread": "AI lab 감시",
+   "all": [],
+   "video": "https://player.vimeo.com/video/1257632199?h=7554f7761b"
+  },
+  {
    "key": "news.ycombinator.com/item?id=51027707",
    "of": null,
    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -78,6 +110,114 @@
    "why": "잡담성 글이라 주인의 흐름과 거리가 멀어요"
   },
   {
+   "key": "micjm.com/blog/opus-5.6-most-condescending",
+   "of": null,
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "group": "buzz",
+   "line": "Opus 5.6 passes Opus 5.5 as most condescending",
+   "short": "Opus 5.6 건방짐 순위",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "co": "기타",
+   "date": "2026-12-24",
+   "pts": 466,
+   "hn": "51030873",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Opus 5.6이 Opus 5.5보다 condescending한 모델 1위가 됐다는 블로그 글이에요.",
+    "71번의 battle에서 condescension Elo가 33.2점 앞서요.",
+    "Jev 1.14가 비교했고 Astra 6.3과는 확신 60% 이상 구간에서 38번 중 36번 일치했어요."
+   ],
+   "b": [
+    "33.2점",
+    "71번의 battle",
+    "38번 중 36번 일치"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "inews24.com/view/9991962",
+   "of": null,
+   "title": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다",
+   "group": "skip",
+   "line": "피클 — 서울 공덕 사무실 개설",
+   "short": "피클 사무실",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.inews24.com/view/9991962",
+   "co": "피클",
+   "date": "2026-12-24",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "of": null,
+   "title": "Claude Code 2.1.358",
+   "group": "skip",
+   "line": "Claude Code 2.1.358 — Windows 수정뿐",
+   "short": "CC 2.1.358",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "co": "Anthropic",
+   "date": "2026-12-24",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "devin.ai/blog/neon-vs-opus",
+   "of": null,
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "group": "buzz",
+   "line": "Devin — Neon 이 Opus 5.5 보다 낫다",
+   "short": "Neon vs Opus",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "co": "기타",
+   "date": "2026-12-24",
+   "pts": 343,
+   "hn": "51030851",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Devin이 Gemini 4 Neon을 하네스에 넣고 Opus 5.5와 비교한 글이에요.",
+    "Neon은 scope overreach 불만이 22.1% 줄고 merged PR 4.4% 늘었어요.",
+    "코드 품질이 아니라 범위를 지키고 막혀도 우회하는 작업 방식 차이라고 해요."
+   ],
+   "b": [
+    "22.1%",
+    "merged PR 4.4%",
+    "작업 방식 차이"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "sentv.co.kr/article/view/sentv202612230148",
    "of": null,
    "title": "통신사 등에 업은 ‘피클’…네카오와 AI 에이전트 시장 격돌",
@@ -98,6 +238,29 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "of": null,
+   "title": "Moonshot Kimi 3.2 Flash",
+   "group": "skip",
+   "line": "Kimi K3.2 Flash — 문서 페이지 중복",
+   "short": "Kimi K3.2 Flash",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "co": "기타",
+   "date": "2026-12-23",
+   "pts": 517,
+   "hn": "51019176",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -765,6 +928,37 @@
    "all": []
   },
   {
+   "key": "humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+   "of": null,
+   "title": "I do not consent to be governed by AI corporations",
+   "group": "buzz",
+   "line": "I do not consent to be governed by AI corporations",
+   "short": "AI 기업 통치 거부",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "co": "기타",
+   "date": "2026-12-23",
+   "pts": 502,
+   "hn": "51011848",
+   "gn": "39523",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic과 OpenAI 같은 AI 기업의 통치에 동의하지 않는다는 의견 글이에요.",
+    "Anthropic이 상장 가치를 정당화하려면 모두를 종속시켜야 한다고 주장해요.",
+    "누가 혜택을 받을지 기업이 정하는 상황을 GMO 논쟁의 전철에 빗대요."
+   ],
+   "b": [
+    "통치에 동의하지 않는다",
+    "모두를 종속시켜야",
+    "GMO 논쟁의 전철"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.357",
    "of": null,
    "title": "Claude Code 2.1.357",
@@ -831,6 +1025,37 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers",
+   "of": null,
+   "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+   "group": "buzz",
+   "line": "Hunger beats tenure — 주니어 엔지니어 조언",
+   "short": "연차보다 의욕",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/",
+   "co": "기타",
+   "date": "2026-12-23",
+   "pts": 0,
+   "hn": null,
+   "gn": "39539",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 채용 담당자 Felix Rieseberg가 쓴 주니어 엔지니어 조언 글이에요.",
+    "이번 달 coding interview를 그만뒀고 연차보다 의욕이 이긴다고 말해요.",
+    "회사 목표에 닿는 급진적인 아이디어를 주말에 prototype으로 만들라고 권해요."
+   ],
+   "b": [
+    "coding interview",
+    "연차보다 의욕",
+    "주말에 prototype"
+   ],
+   "thread": "AI와 개발자의 일",
    "all": []
   },
   {
@@ -2678,6 +2903,37 @@
    },
    "imp": 1,
    "why": "토크나이저 요청 차단 사례 하나예요"
+  },
+  {
+   "key": "borischerny.com/ai/2026/12/21/software-singularity.html",
+   "of": null,
+   "title": "We are entering the software singularity",
+   "group": "buzz",
+   "line": "We are entering the software singularity — Boris Cherny",
+   "short": "소프트웨어 특이점",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "co": "기타",
+   "date": "2026-12-22",
+   "pts": 712,
+   "hn": "50999769",
+   "gn": "39591",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Claude Code를 만든 Boris Cherny가 소프트웨어 특이점을 주장한 글이에요.",
+    "마찰이 줄어든 흐름을 기계어, 고수준 언어, AI prompting 세 시대로 나눠요.",
+    "Anthropic에서 Claude가 쓴 코드가 거의 100%이고 엔지니어 산출은 10~100명분이에요."
+   ],
+   "b": [
+    "세 시대",
+    "거의 100%",
+    "10~100명분"
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": []
   },
   {
    "key": "biz.heraldcorp.com/article/10977536",
@@ -25241,5 +25497,5 @@
    }
   }
  ],
- "judged_at": 1798078958
+ "judged_at": 1798106749
 }
