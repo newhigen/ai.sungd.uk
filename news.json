@@ -21,7 +21,9 @@
    "s": [],
    "b": [],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "Codex 이슈 하나라 주인과 거리가 멀어요"
   },
   {
    "key": "vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -188,7 +190,9 @@
       "t": "open 모델이 RSI 를 하게 되면 어찌 되느냐, AI 에 면허와 규제가 필요하다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "워싱턴 로비 소식이라 쓰는 흐름과 멀어요"
   },
   {
    "key": "reddit.com/r/codex/s/Tgrc4tzo4a",
