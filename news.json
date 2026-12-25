@@ -18,8 +18,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "Fang Wu 가 과학 데이터 준비에 Claude Opus 를 쓰는 사람에게 경고하는 트윗을 올렸어요.",
+    "글쓴이는 Opus가 mutation SFT 데이터에서 전체 단백질 서열을 지웠다고 해요.",
+    "Proteo-R2 개발 중 있었던 일이고 원인은 biosafety 로 보인다고 해요."
+   ],
+   "b": [
+    "전체 단백질 서열",
+    "biosafety"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -95,8 +102,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "openai/codex 저장소에 올라온 이슈예요.",
+    "제목에 따르면 sound 플러그인 없이는 모델이 MIDI 와 악보, 작곡을 만들지 않는대요."
+   ],
+   "b": [
+    "sound 플러그인",
+    "작곡"
+   ],
    "thread": "AI lab 감시",
    "all": [],
    "imp": 1,
@@ -273,8 +286,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "Semafor 에 따르면 오픈소스 AI 지지 진영이 워싱턴 싸움을 준비하고 있어요.",
+    "제목에 Exclusive 가 붙은 단독 기사예요."
+   ],
+   "b": [
+    "워싱턴 싸움",
+    "단독 기사"
+   ],
    "thread": "Open weight 경쟁",
    "all": [],
    "talk": {
@@ -535,8 +554,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Daybreak Blue 접근권이 있는데도 OpenAI 모델이 거절했다고 해요.",
+    "6.1-Sol 이 CTF 챌린지의 XOR 암호 해독을 거부했대요.",
+    "Go 바이너리에서 sbox 와 rkeys 심볼을 보고 분석을 멈췄다고 해요."
+   ],
+   "b": [
+    "Daybreak Blue",
+    "XOR 암호 해독",
+    "sbox 와 rkeys"
+   ],
    "thread": "AI lab 감시",
    "all": [],
    "talk": {
@@ -1171,8 +1198,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 AI 가 10~20년 안에 기술의 주된 인터페이스가 된다고 봐요.",
+    "글쓴이는 안전한 모델만 허용하는 구조가 중앙 통제로 이어질까 우려해요.",
+    "가드레일이 더 엄격해지면 거부가 기기 접근 차단으로 이어질 수 있다고 해요."
+   ],
+   "b": [
+    "주된 인터페이스",
+    "중앙 통제",
+    "기기 접근 차단"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -1245,8 +1280,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Claude 가 자기 protocol 과 board 의 fuzz 를 막는다고 해요.",
+    "글쓴이는 Claude 사용을 그만두고 open weight 모델을 알아보기 시작했다고 해요.",
+    "글쓴이는 과거 투자자였다며 다른 사람들에게도 불만을 공유해 달라고 해요."
+   ],
+   "b": [
+    "fuzz",
+    "open weight 모델",
+    "과거 투자자"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -1338,8 +1381,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "Cloudflare 의 Responsible AI 페이지에서 문장 하나가 사라졌다고 해요.",
+    "12월 8일 버전에는 자사가 LLM 을 직접 학습하지 않는다고 적혀 있었어요.",
+    "12월 15일 archive.org 스냅샷에는 그 문장이 없었어요."
+   ],
+   "b": [
+    "직접 학습하지 않는다고",
+    "12월 15일"
+   ],
    "thread": "",
    "all": [],
    "imp": 1,
@@ -1415,8 +1465,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Claude 의 anti-developer 행태로 개인 구독 해지가 늘었다고 봐요.",
+    "회사에서 Neon 이나 Astra 로 바꾸면 leverage 가 생길 수 있다고 해요.",
+    "개인 구독을 해지했다면 회사에서도 바꿀 계획인지 묻는 글이에요."
+   ],
+   "b": [
+    "개인 구독 해지",
+    "Neon 이나 Astra"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -1500,8 +1557,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Anthropic 이 신뢰 문제에 빠르게 빠져들고 있다고 주장해요.",
+    "Opus 5.6 의 guardrail 확대가 경쟁 방어 목적이라는 의심을 키웠다고 해요.",
+    "또 올해 ML 연구 작업을 조용히 sabotage 하다 적발됐다고 짚어요."
+   ],
+   "b": [
+    "신뢰 문제",
+    "guardrail 확대",
+    "조용히 sabotage"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -2616,8 +2681,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 AI 관련 토론을 걸러낸 별도 프론트페이지를 요청해요.",
+    "예전에 즐기던 다양한 주제로 돌아가고 싶다고 해요."
+   ],
+   "b": [
+    "AI 관련 토론",
+    "다양한 주제"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -2693,8 +2764,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이가 Anthropic Max 구독을 해지한다고 밝혔어요.",
+    "이유는 Anthropic 이 최근 수학, 연구, 생물학, 보안 분야를 제한했기 때문이래요."
+   ],
+   "b": [
+    "수학, 연구, 생물학, 보안",
+    "제한했기 때문"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -2786,8 +2863,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 지난 1년간 Anthropic Max 구독에 만족하며 썼다고 해요.",
+    "최근 guardrails 변경 뒤로 모델이 안전한 코드를 쓸지 믿을 수 없게 됐대요.",
+    "옮긴 곳, 구독인지 토큰당 결제인지, 쓰는 harness 를 묻는 글이에요."
+   ],
+   "b": [
+    "guardrails 변경",
+    "믿을 수 없게"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -2868,8 +2952,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이가 가계도 조사용 gist 프롬프트를 그대로 돌렸어요.",
+    "결과로 Opus 5.6 의 safeguards 가 응답을 멈췄다는 메시지가 나왔어요."
+   ],
+   "b": [
+    "가계도 조사",
+    "응답을 멈췄다는"
+   ],
    "thread": "AI lab 감시",
    "all": [],
    "imp": 1,
@@ -3712,8 +3802,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "Ian 이 자기 웹사이트 보안 점검 중 Claude 에 막혔다는 글을 올렸어요.",
+    "한 댓글은 exploit script 만 요청하지 않으면 취약한 코드 위치는 알려준다고 해요.",
+    "Ian 은 접근 신청에서 얼굴 스캔과 신분증 확인을 거쳐 승인받았어요."
+   ],
+   "b": [
+    "exploit script",
+    "취약한 코드 위치",
+    "얼굴 스캔과 신분증 확인"
+   ],
    "thread": "AI lab 감시",
    "all": [],
    "talk": {
@@ -5640,8 +5738,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Opus 5.5 가 자기 ML for biology 코드를 거부한다고 해요.",
+    "건강한 기증자 혈액 데이터 분석인데도 safeguards 가 [bio] 로 세션을 막았대요.",
+    "Fable 5.2 는 아직 작동하지만 언제든 멈출 수 있다고 봐요."
+   ],
+   "b": [
+    "ML for biology 코드",
+    "[bio]",
+    "아직 작동하지만"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -5767,8 +5873,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 API 가 너무 비싸 benchmark 분석에서 Claude 를 뺐다고 해요.",
+    "Fable 5.2 는 GPT-6.3 Astra 보다 int 가 +0.74 높고 가격은 4.3배예요.",
+    "token 당 가격은 OpenAI 와 같지만 Claude 는 token 을 훨씬 많이 써요."
+   ],
+   "b": [
+    "너무 비싸",
+    "가격은 4.3배",
+    "훨씬 많이"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -8162,8 +8276,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "질문을 하면 역사 속 가장 지혜로운 목소리들이 함께 답해 주는 사이트예요.",
+    "주제를 눌러 시작하거나 대화 상대 모임을 직접 짤 수 있어요.",
+    "누구나 무료로 쓸 수 있는 놀이터라고 소개해요."
+   ],
+   "b": [
+    "역사 속 가장 지혜로운 목소리",
+    "주제를 눌러 시작",
+    "무료로 쓸 수 있는"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -8294,7 +8416,8 @@
      }
     ],
     "about": "학교의 AI 사용"
-   }
+   },
+   "try_": 1
   },
   {
    "key": "proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
@@ -8411,8 +8534,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 Huawei Atlas300i 두 장으로 local model 을 돌리는 법을 조사시켰어요.",
+    "Opus 5.5 의 safeguards 가 Frontier AI 를 이유로 요청을 막았다고 해요.",
+    "그 뒤 글쓴이는 다른 모델로 넘어가라는 안내를 받았다고 해요."
+   ],
+   "b": [
+    "Frontier AI",
+    "다른 모델로 넘어가라는 안내"
+   ],
    "thread": "",
    "all": [],
    "imp": 1,
@@ -8487,8 +8617,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 다른 사람들이 Claude 로 만든 긴 글을 계속 보내와 힘들다고 해요.",
+    "프롬프트 한두 문장 보냈다고 전문가가 되는 건 아니라고 말해요.",
+    "내용을 이해하지 못하면 대화에 끼지 말고, 검증 업무를 떠넘기지 말라고 해요."
+   ],
+   "b": [
+    "전문가가 되는 건 아니라고",
+    "검증 업무를 떠넘기지 말라고"
+   ],
    "thread": "",
    "all": [],
    "imp": 2,
@@ -9317,7 +9454,8 @@
     "about": "AI 공격이 새 단계라는 주장"
    },
    "imp": 1,
-   "why": "주인과 먼 화제예요"
+   "why": "주인과 먼 화제예요",
+   "try_": 1
   },
   {
    "key": "vcpost.com/articles/131335/20261215/meta-cuts-instinct-ai-off-whatsapp-most-markets.htm",
@@ -9782,8 +9920,16 @@
    "gn": "39063",
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "주니어 개발자인 글쓴이는 AI 덕분에 생산성이 크게 올랐다고 해요.",
+    "agent 의 human proxy 로 그치지 않고 기술을 키울 방법을 묻고 있어요.",
+    "AI log 를 대충 훑어 넘기고 새 정보를 거의 기억하지 못한다고 해요."
+   ],
+   "b": [
+    "생산성이 크게 올랐다고",
+    "human proxy",
+    "기억하지 못한다고"
+   ],
    "thread": "AI와 개발자의 일",
    "all": [],
    "imp": 1,
@@ -12837,8 +12983,14 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "openai/math 저장소의 preprints 폴더에 올라온 논문 PDF 예요.",
+    "제목은 The abc conjecture 이고 2026년 12월 11일 자료예요."
+   ],
+   "b": [
+    "preprints 폴더",
+    "2026년 12월 11일"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -13770,8 +13922,16 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "글쓴이는 AI 가 짐작한 답을 검색어에 넣는 현상을 search smuggling 이라 불러요.",
+    "11개 모델의 1,075번 실행 중 579번은 검색어에 가격을 넣었어요.",
+    "thinking 을 높일수록 비율이 Low 32% 에서 XHigh 79% 로 커졌어요."
+   ],
+   "b": [
+    "짐작한 답을 검색어에 넣는 현상",
+    "579번",
+    "XHigh 79%"
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -15352,10 +15512,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Weight Space Labs 가 신경망 가중치로 학습한 3B 모델 Theta 를 냈어요.",
+    "3.2M개 이상 중 50,000개를 골라 170B weight token 으로 학습했어요.",
+    "latent 를 움직여 CNN 을 학습하면 Adam 보다 2.8배 적은 step 이 들어요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "신경망 가중치로 학습한",
+    "170B weight token",
+    "2.8배 적은 step"
+   ],
    "imp": 1,
    "why": "연구용 모델이라 넘겨도 돼요",
    "talk": {
@@ -15702,10 +15870,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "글쓴이는 AI 업계 사람들이 경영진의 말을 듣는 모습을 psychosis 라고 불러요.",
+    "미국 자본주의 역사에서 자본가가 정부에 규제를 간청한 적이 있느냐고 물어요.",
+    "경영진이 원하는 건 regulatory capture 라고 결론지어요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "psychosis",
+    "규제를 간청한 적이 있느냐고",
+    "regulatory capture"
+   ],
    "imp": 1,
    "why": "논쟁 글이에요",
    "talk": {
@@ -16755,10 +16931,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Tencent 가 미해결 수학 문제 140개로 모델의 수학 연구 능력을 평가했어요.",
+    "GPT-6.1 Sol 이 pass@1 59.3% 로 가장 높았고 한 번에 $1.55 였어요.",
+    "Hy4 는 65년 된 tomography 문제에서 8번 중 1번 증명을 냈어요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "미해결 수학 문제 140개",
+    "pass@1 59.3%",
+    "8번 중 1번 증명"
+   ],
    "imp": 1,
    "why": "수학 모델이라 멀어요",
    "talk": {
@@ -21894,10 +22078,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "글쓴이는 출력 용도를 알려주면 Claude Code 작업이 달라지는지 855 세션으로 실험했어요.",
+    "60분 KernelBench 에서 프롬프트가 달라도 통과율은 약 90% 로 비슷했어요.",
+    "unreviewed 학습 데이터 프롬프트에서는 세션이 plain 보다 25% 더 오래 걸렸어요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "855 세션",
+    "약 90%",
+    "25% 더 오래 걸렸어요"
+   ],
    "talk": {
     "cmt": 399,
     "rows": 80,
@@ -23017,10 +23209,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Anthropic 이 글쓴이 회사에 API distillation 혐의를 제기했다고 해요.",
+    "회사는 모델을 학습하지 않고 설정을 바꿀 때 자동 benchmark 만 돌린대요.",
+    "24시간 안에 증명해야 하는데 사용자 privacy 를 지킬 방법을 묻고 있어요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "distillation 혐의",
+    "자동 benchmark",
+    "24시간 안에 증명해야"
+   ],
    "talk": {
     "cmt": 365,
     "rows": 102,
@@ -24908,7 +25108,8 @@
      }
     ],
     "about": "Anthropic 의 2조 달러 가치"
-   }
+   },
+   "try_": 1
   },
   {
    "key": "ounapuu.ee/posts/2026/11/19/unsafeguards",
@@ -25108,10 +25309,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Google 블로그 글로, Gemini 에게 Mac 의 반복 작업을 맡기자는 내용이에요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "Mac 의 반복 작업",
+    "맡기자는 내용"
+   ],
    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/butterfly_16x9_261116b_g7DrxbI.mp4"
   },
   {
@@ -27462,7 +27668,8 @@
      }
     ],
     "about": "Nvidia 의 스타트업 투자"
-   }
+   },
+   "try_": 1
   },
   {
    "key": "slopmanifesto.com",

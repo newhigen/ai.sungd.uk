@@ -1992,10 +1992,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Apiiro 는 공개 저장소 1,994곳에서 실제 secret 2,539개를 찾았어요.",
+    "Don't Ask Again 을 고르면 비밀이 든 명령이 프로젝트 설정 파일에 저장돼요.",
+    "공개된 설정 파일 사본 104,185개 중 1,122개에 실제 secret 이 있어요."
+   ],
    "thread": "Agent 보안 사고",
    "all": [],
-   "b": [],
+   "b": [
+    "실제 secret 2,539개",
+    "Don't Ask Again",
+    "1,122개"
+   ],
    "talk": {
     "h": 1145,
     "cmt": 433,
@@ -3079,10 +3087,15 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "NYT 보도로, Google 이 AI 를 거부하는 학교의 검색을 끈다는 내용이에요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "AI 를 거부하는 학교",
+    "검색을 끈다는"
+   ],
    "talk": {
     "h": 1247,
     "cmt": 471,
@@ -3257,10 +3270,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "글쓴이는 개인 Google AI 구독자도 Gemini 대화 기록이 학습에 쓰일 수 있다고 해요.",
+    "끄려면 Keep Activity 를 꺼야 하고, 그러면 대화가 72시간 뒤 사라져요.",
+    "Google 지원 문서에 따르면 사람 검토자가 일부 대화를 보고, 검토본은 최대 3년 보관돼요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "학습에 쓰일 수 있다고",
+    "Keep Activity",
+    "최대 3년 보관돼요"
+   ],
    "talk": {
     "h": 1228,
     "cmt": 202,
@@ -3707,10 +3728,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "글쓴이 회사에서 Codex 의 데이터 공유 설정이 어느새 다시 켜져 있었다고 해요.",
+    "글쓴이와 동료들 모두 의도적으로 다시 켠 적이 없다고 해요.",
+    "chatgpt.com 의 data controls 설정에서 확인하라고 해요."
+   ],
    "thread": "",
    "all": [],
-   "b": [],
+   "b": [
+    "다시 켜져 있었다고",
+    "켠 적이 없다고",
+    "data controls 설정"
+   ],
    "talk": {
     "h": 1247,
     "cmt": 162,
@@ -5081,7 +5110,9 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "DeepMind 가 Genie 4 를 새 세대 world simulation 이라고 소개해요."
+   ],
    "thread": "",
    "all": [],
    "talk": {
@@ -5151,7 +5182,11 @@
       "t": "이 기술이 결국 어디로 갈지 10년 뒤를 미리 보고 싶다"
      }
     ]
-   }
+   },
+   "b": [
+    "world simulation",
+    "새 세대"
+   ]
   },
   {
    "key": "d2.naver.com/helloworld/1975819",
@@ -7499,7 +7534,8 @@
       "t": "open weight 를 직접 호스팅하면 무슨 위험이 있나, 규제 포획에 가깝지 않나"
      }
     ]
-   }
+   },
+   "try_": 1
   },
   {
    "key": "redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
@@ -7856,7 +7892,11 @@
    "gn": "35662",
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
+   "s": [
+    "Meta 엔지니어의 LinkedIn 글에 공감해 올린 질문이에요.",
+    "그 엔지니어는 AI 로 빨리 배포하느라 코드가 black box 처럼 느껴진다고 썼어요.",
+    "고수준만 이해하고 세부는 모르는 채 얼마나 알아야 진행할지 어떻게 정하는지 물어요."
+   ],
    "thread": "AI와 개발자의 일",
    "all": [],
    "talk": {
@@ -7918,7 +7958,12 @@
       "t": "설계는 UML 수준까지 직접 정하고 구현만 LLM 에 맡기면 코드가 어떻게 도는지 안다"
      }
     ]
-   }
+   },
+   "b": [
+    "black box",
+    "세부는 모르는 채",
+    "얼마나 알아야 진행할지"
+   ]
   },
   {
    "key": "mistral.ai/news/timestral",
@@ -10508,7 +10553,8 @@
       "t": "신고를 받아 내용이 가려진 댓글이다"
      }
     ]
-   }
+   },
+   "try_": 1
   },
   {
    "key": "quesma.com/blog/invisible-cities-one-shot",
