@@ -44,12 +44,15 @@ def norm(u):
 
 
 def by_url(u):
-    """HN 이 아닌 곳(공식 블로그, 긱뉴스, 뉴스)에서 들어온 글도 HN 에서 따로 토론됐으면 그 글을 쓴다. 주소가 같은 것 중 댓글이 가장 많은 것"""
+    """HN 이 아닌 곳(공식 블로그, 긱뉴스, 뉴스)에서 들어온 글도 HN 에서 따로 토론됐으면 그 글을 쓴다. 주소가 같은 것 중 댓글이 가장 많은 것의
+    (번호, 댓글 수). 없으면 (None, -1), HN 이 답하지 않으면 None"""
     m = re.search(r'news\.ycombinator\.com/item\?id=(\d+)', u)
-    if m: return int(m.group(1))
+    if m: return int(m.group(1)), FEW
     q = 'https://hn.algolia.com/api/v1/search?' + urllib.parse.urlencode({'query': norm(u), 'restrictSearchableAttributes': 'url', 'tags': 'story', 'hitsPerPage': 10})
-    h = [x for x in (get(q) or {}).get('hits', []) if norm(x.get('url')) == norm(u) and (x.get('num_comments') or 0) >= FEW]
-    return int(max(h, key=lambda x: x['num_comments'])['objectID']) if h else None
+    r = get(q)
+    if not r or 'hits' not in r: return None
+    h = max((x for x in r['hits'] if norm(x.get('url')) == norm(u)), key=lambda x: x.get('num_comments') or 0, default=None)
+    return (int(h['objectID']), h.get('num_comments') or 0) if h else (None, -1)
 
 
 def collect():
@@ -59,10 +62,15 @@ def collect():
     for i in state['items']:
         again = (i.get('talk') or {}).get('h', EARLY) < EARLY
         if 'talk' in i and not again or i['date'] < cut or i.get('of') or i['group'] == 'skip': continue   # 버린 소식은 화면에 안 나온다
-        hn = i.get('hn') or by_url(i['url'])
-        if not hn: continue
+        r = (i['hn'], FEW) if i.get('hn') else by_url(i['url'])
+        if not r: continue
+        hn, n = r
+        if n < FEW:
+            if 'talk' not in i: i['hnc'] = n   # 반응이 없는 까닭 — 카드가 「댓글이 n개뿐」, 「토론을 못 찾았어요」(-1)를 적는다
+            continue
         if MAX and len(out) >= MAX: break
         f = get(f"https://hacker-news.firebaseio.com/v0/item/{hn}.json")
+        if f and 'talk' not in i: i['hnc'] = f.get('descendants', 0)
         if not f or NOW - f.get('time', NOW) < AGE: continue
         h = round((NOW - f['time']) / 3600)
         if f.get('descendants', 0) < (MIN_CMT if h < FULL else FEW): continue
@@ -83,6 +91,7 @@ def collect():
         for r in show(rows).values():
             for x in r: x['one'] = True   # 화면에 나오는 줄기만 한 줄을 쓰게 한다
         out.append(dict(key=i['key'], hn=hn, h=h, title=i.get('title') or i['line'], line=i['line'], s=i.get('s') or [], cmt=f['descendants'], rows=len(order), c=rows))
+    json.dump(state, open(FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(out, open('talk_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 붙일 글 {len(out)}개')
     if os.environ.get('GITHUB_OUTPUT'):
@@ -136,6 +145,7 @@ def save():
         if i['key'] not in cands or i['key'] not in judged: continue
         i['talk'] = build(cands[i['key']], judged[i['key']]) or i.get('talk') and {**i['talk'], 'h': EARLY} or {}   # 두 번째가 틀리면 첫 판단을 남긴다
         if i['talk'] and not i.get('hn'): i['hn'] = cands[i['key']]['hn']   # 카드에 「Hacker News 댓글」 링크가 생긴다
+        if i['talk']: i.pop('hnc', None)
         got += bool(i['talk'])
     json.dump(state, open(FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 {got}/{len(cands)}개 붙임')

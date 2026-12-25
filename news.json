@@ -1092,7 +1092,8 @@
    "all": [],
    "video": "https://player.vimeo.com/video/1255347020?h=94bb90f643",
    "imp": 1,
-   "why": "금융기관용이라 주인과 거리가 멀어요"
+   "why": "금융기관용이라 주인과 거리가 멀어요",
+   "hnc": -1
   },
   {
    "key": "notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
@@ -3141,7 +3142,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "피클 통신사 제휴라 주인 도구와 멀어요"
+   "why": "피클 통신사 제휴라 주인 도구와 멀어요",
+   "hnc": -1
   },
   {
    "key": "micjm.com/blog/fable-5-2-and-opus-5-5",
@@ -3917,7 +3919,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서 흐름에 닿는 소식이에요"
+   "why": "AI 비서 흐름에 닿는 소식이에요",
+   "hnc": -1
   },
   {
    "key": "claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
@@ -4994,7 +4997,8 @@
    "all": [],
    "video": "https://player.vimeo.com/video/1256285471",
    "imp": 1,
-   "why": "전용 고객만 쓰는 보안 모델이에요"
+   "why": "전용 고객만 쓰는 보안 모델이에요",
+   "hnc": 0
   },
   {
    "key": "openai.com/index/gpt-ada-physics",
@@ -5122,7 +5126,8 @@
    "thread": "",
    "all": [],
    "imp": 2,
-   "why": "workflow 짤 때 참고할 만해요"
+   "why": "workflow 짤 때 참고할 만해요",
+   "hnc": -1
   },
   {
    "key": "lethain.com/everything-that-hasnt-changed",
@@ -5155,7 +5160,8 @@
    "thread": "AI와 개발자의 일",
    "all": [],
    "imp": 1,
-   "why": "일하는 방식 회고라 급하지 않아요"
+   "why": "일하는 방식 회고라 급하지 않아요",
+   "hnc": 0
   },
   {
    "key": "khan.co.kr/article/202612212024025",
@@ -5546,7 +5552,8 @@
    "all": [],
    "video": "",
    "imp": 3,
-   "why": "새 기본 모델을 잘 쓰는 법이에요"
+   "why": "새 기본 모델을 잘 쓰는 법이에요",
+   "hnc": 0
   },
   {
    "key": "claude.com/resources/articles/claude-3d-builds",
@@ -5581,7 +5588,8 @@
    "all": [],
    "video": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
    "imp": 1,
-   "why": "주인 작업과 거리가 멀어요"
+   "why": "주인 작업과 거리가 멀어요",
+   "hnc": 2
   },
   {
    "key": "biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150299.html",
@@ -5638,7 +5646,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "일상 동작은 거의 안 바뀌어요"
+   "why": "일상 동작은 거의 안 바뀌어요",
+   "hnc": 5
   },
   {
    "key": "anthropic.com/news/policy",
@@ -5695,7 +5704,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 업계 흐름으로 알아 둘 만해요"
+   "why": "AI 업계 흐름으로 알아 둘 만해요",
+   "hnc": 1
   },
   {
    "key": "ajunews.com/view/20261221151020502",
@@ -5853,7 +5863,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서 agent 표준 흐름이라 알아 둘 만해요"
+   "why": "AI 비서 agent 표준 흐름이라 알아 둘 만해요",
+   "hnc": -1
   },
   {
    "key": "lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -6165,7 +6176,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서 흐름에서 규제 사례라 알아 둘 만해요"
+   "why": "AI 비서 흐름에서 규제 사례라 알아 둘 만해요",
+   "hnc": -1
   },
   {
    "key": "asiae.co.kr/article/2026121717442653187",
@@ -6721,7 +6733,8 @@
    "all": [],
    "video": "",
    "imp": 3,
-   "why": "MCP 스킬과 ctrl+x d 를 바로 써 봐요"
+   "why": "MCP 스킬과 ctrl+x d 를 바로 써 봐요",
+   "hnc": -1
   },
   {
    "key": "dev.meta.ai/models/muse-glimmer",
@@ -7270,7 +7283,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "ChatGPT 화면 구현 이야기라 먼 화제예요"
+   "why": "ChatGPT 화면 구현 이야기라 먼 화제예요",
+   "hnc": 1
   },
   {
    "key": "news.bizwatch.co.kr/article/mobile/2026/12/18/0038/",
@@ -7635,7 +7649,8 @@
    "all": [],
    "video": "",
    "imp": 3,
-   "why": "쌓은 브랜치 리뷰가 한 번에 돼요"
+   "why": "쌓은 브랜치 리뷰가 한 번에 돼요",
+   "hnc": -1
   },
   {
    "key": "ebn.co.kr/news/articleView.html?idxno=1734829",
@@ -7813,7 +7828,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서 서비스 보안 논란이라 알아 둬요"
+   "why": "AI 비서 서비스 보안 논란이라 알아 둬요",
+   "hnc": -1
   },
   {
    "key": "dailian.co.kr/news/view/1729165/%ED%98%84%EC%9E%A5-%EB%B0%95%EC%B1%84%EA%B7%BC-%ED%94%BC%ED%81%B4-%EB%8C%80%ED%91%9C-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-AI-2026",
@@ -7870,7 +7886,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "보안팀용 글이라 주인과 멀어요"
+   "why": "보안팀용 글이라 주인과 멀어요",
+   "hnc": -1
   },
   {
    "key": "claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
@@ -8199,7 +8216,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "주인 작업과 먼 비서 서비스 소식이에요"
+   "why": "주인 작업과 먼 비서 서비스 소식이에요",
+   "hnc": -1
   },
   {
    "key": "yna.co.kr/view/AKR20261218062200002",
@@ -8233,7 +8251,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "보험사 협력 소식이라 쓰는 흐름과 멀어요"
+   "why": "보험사 협력 소식이라 쓰는 흐름과 멀어요",
+   "hnc": -1
   },
   {
    "key": "wolyo.co.kr/news/articleView.html?idxno=322371",
@@ -8929,7 +8948,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "MCP 이벤트 구독, beta 라 볼 만한 정도예요"
+   "why": "MCP 이벤트 구독, beta 라 볼 만한 정도예요",
+   "hnc": -1
   },
   {
    "key": "fast.ai/posts/2026-12-09-problem-finding",
@@ -9072,7 +9092,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "사전 신청자만 쓰는 카카오 서비스예요"
+   "why": "사전 신청자만 쓰는 카카오 서비스예요",
+   "hnc": -1
   },
   {
    "key": "deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
@@ -9153,7 +9174,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "맥 앱 전용 음성 입력이라 터미널과 달라요"
+   "why": "맥 앱 전용 음성 입력이라 터미널과 달라요",
+   "hnc": 0
   },
   {
    "key": "claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -9210,7 +9232,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "모델 바뀔 때 effort 비교에 참고돼요"
+   "why": "모델 바뀔 때 effort 비교에 참고돼요",
+   "hnc": -1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
@@ -9535,7 +9558,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "지금 깔아 볼 수 있는 새 AI 비서예요"
+   "why": "지금 깔아 볼 수 있는 새 AI 비서예요",
+   "hnc": -1
   },
   {
    "key": "seoul.co.kr/news/economy/industry/2026/12/17/20261217030001",
@@ -10124,7 +10148,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "검토 단계라 바뀐 게 아직 없어요"
+   "why": "검토 단계라 바뀐 게 아직 없어요",
+   "hnc": -1
   },
   {
    "key": "mhns.co.kr/news/articleView.html?idxno=772878",
@@ -10331,7 +10356,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서 연동 표준이 생기는 흐름이에요"
+   "why": "AI 비서 연동 표준이 생기는 흐름이에요",
+   "hnc": -1
   },
   {
    "key": "help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -10450,7 +10476,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "훅에서 첨부 이미지 경로를 읽을 수 있어요"
+   "why": "훅에서 첨부 이미지 경로를 읽을 수 있어요",
+   "hnc": -1
   },
   {
    "key": "fnnews.com/news/202612161821025161",
@@ -10552,7 +10579,8 @@
    "thread": "",
    "all": [],
    "imp": 2,
-   "why": "셀프호스팅 agent 공간이라 알아 둘 만해요"
+   "why": "셀프호스팅 agent 공간이라 알아 둘 만해요",
+   "hnc": -1
   },
   {
    "key": "claude.dev/blog/rethinking-claude-code-best-practices",
@@ -10586,7 +10614,8 @@
    "all": [],
    "video": "",
    "imp": 3,
-   "why": "/doctor prompt-audit 로 CLAUDE.md 를 바로 정리해요"
+   "why": "/doctor prompt-audit 로 CLAUDE.md 를 바로 정리해요",
+   "hnc": 1
   },
   {
    "key": "claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
@@ -10620,7 +10649,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "스케줄 작업과 artifact 활용 사례예요"
+   "why": "스케줄 작업과 artifact 활용 사례예요",
+   "hnc": -1
   },
   {
    "key": "claude.com/resources/articles/connect-plugins-with-claude-account",
@@ -10976,7 +11006,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "물리 기기 표준이라 당장 쓸 일 없어요"
+   "why": "물리 기기 표준이라 당장 쓸 일 없어요",
+   "hnc": 2
   },
   {
    "key": "zdnet.co.kr/view/?no=20261215150808",
@@ -11056,7 +11087,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "Always-on agent 흐름의 규제 소식이에요"
+   "why": "Always-on agent 흐름의 규제 소식이에요",
+   "hnc": -1
   },
   {
    "key": "slissner.com/posts/has-the-tech-industry-just-gone-mad",
@@ -11464,7 +11496,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "예고라 지금 바뀌는 건 없어요"
+   "why": "예고라 지금 바뀌는 건 없어요",
+   "hnc": -1
   },
   {
    "key": "jonathannen.com/principles-of-loop-engineering",
@@ -11680,7 +11713,8 @@
    "all": [],
    "video": "",
    "imp": 3,
-   "why": "auto mode 가 막은 명령을 바로 허용해요"
+   "why": "auto mode 가 막은 명령을 바로 허용해요",
+   "hnc": 0
   },
   {
    "key": "gemini.google/overview/agent",
@@ -11829,7 +11863,8 @@
    "all": [],
    "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4",
    "imp": 1,
-   "why": "더빙 모델이라 안 쓰는 영역이에요"
+   "why": "더빙 모델이라 안 쓰는 영역이에요",
+   "hnc": -1
   },
   {
    "key": "ddaily.co.kr/page/view/2026121514592293031",
@@ -11932,7 +11967,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "정책 이야기라 급하지 않아요"
+   "why": "정책 이야기라 급하지 않아요",
+   "hnc": 0
   },
   {
    "key": "anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -11966,7 +12002,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "오용 사례라 할 일이 없어요"
+   "why": "오용 사례라 할 일이 없어요",
+   "hnc": 9
   },
   {
    "key": "ajunews.com/view/20261215133142920",
@@ -12111,7 +12148,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "한국에서 쓰는 정부 agent 가 나와요"
+   "why": "한국에서 쓰는 정부 agent 가 나와요",
+   "hnc": -1
   },
   {
    "key": "martinfowler.com/articles/tests-as-data.html",
@@ -12144,7 +12182,8 @@
    "thread": "AI와 개발자의 일",
    "all": [],
    "imp": 2,
-   "why": "AI 코드 검증 방식이 내 작업에 닿아요"
+   "why": "AI 코드 검증 방식이 내 작업에 닿아요",
+   "hnc": 0
   },
   {
    "key": "letsdatascience.com/news/instinct-ai-leaves-whatsapp-in-india-as-meta-restricts-assis-d5081750",
@@ -12224,7 +12263,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "미국 Android 용이라 아직 못 써요"
+   "why": "미국 Android 용이라 아직 못 써요",
+   "hnc": -1
   },
   {
    "key": "kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
@@ -12514,7 +12554,8 @@
    "all": [],
    "video": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
    "imp": 3,
-   "why": "갤럭시 위젯을 말로 바로 만들 수 있어요"
+   "why": "갤럭시 위젯을 말로 바로 만들 수 있어요",
+   "hnc": 12
   },
   {
    "key": "claude.com/resources/articles/introducing-reseller-program",
@@ -12593,7 +12634,8 @@
    "all": [],
    "video": "https://assets.claude.com/b3977352721b77ba379c1408ab2f703472e89779.mp4",
    "imp": 1,
-   "why": "Enterprise 전용이라 못 써요"
+   "why": "Enterprise 전용이라 못 써요",
+   "hnc": 0
   },
   {
    "key": "bloter.net/news/articleView.html?idxno=681310",
@@ -12648,7 +12690,8 @@
    "thread": "",
    "all": [],
    "imp": 1,
-   "why": "투자 보고서라 쓰는 흐름과 멀어요"
+   "why": "투자 보고서라 쓰는 흐름과 멀어요",
+   "hnc": -1
   },
   {
    "key": "api-docs.deepseek.com/zh-cn/updates",
@@ -12898,7 +12941,8 @@
    "all": [],
    "video": "",
    "imp": 2,
-   "why": "AI 비서가 어디서 막히는지 보여요"
+   "why": "AI 비서가 어디서 막히는지 보여요",
+   "hnc": -1
   },
   {
    "key": "mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
@@ -13585,7 +13629,8 @@
    ],
    "video": "",
    "imp": 1,
-   "why": "대기 해제 글 하나만 보면 돼요"
+   "why": "대기 해제 글 하나만 보면 돼요",
+   "hnc": -1
   },
   {
    "key": "news.ycombinator.com/item?id=50854831",
@@ -13642,7 +13687,8 @@
    ],
    "video": "",
    "imp": 2,
-   "why": "한국에서 써 볼 새 AI 비서예요"
+   "why": "한국에서 써 볼 새 AI 비서예요",
+   "hnc": -1
   },
   {
    "key": "mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
@@ -13842,7 +13888,8 @@
    "all": [],
    "video": "",
    "imp": 1,
-   "why": "출시 글이 따로 있어 넘겨도 돼요"
+   "why": "출시 글이 따로 있어 넘겨도 돼요",
+   "hnc": -1
   },
   {
    "key": "github.com/tenderlove/zruby",
@@ -13898,7 +13945,8 @@
    "thread": "",
    "all": [],
    "imp": 2,
-   "why": "내 사이트 화면 손질에 써 볼 만해요"
+   "why": "내 사이트 화면 손질에 써 볼 만해요",
+   "hnc": -1
   },
   {
    "key": "github.com/anthropics/claude-code/releases/tag/v2.1.346",
@@ -14189,7 +14237,8 @@
    ],
    "video": "",
    "imp": 1,
-   "why": "WhatsApp 변화는 나와 멀어요"
+   "why": "WhatsApp 변화는 나와 멀어요",
+   "hnc": -1
   },
   {
    "key": "twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -14796,7 +14845,8 @@
    "thread": "",
    "all": [],
    "imp": 3,
-   "why": "멈춘 workflow 를 처음부터 안 돌려도 돼요"
+   "why": "멈춘 workflow 를 처음부터 안 돌려도 돼요",
+   "hnc": -1
   },
   {
    "key": "cryptography-letter.ai",
@@ -15472,7 +15522,8 @@
    "thread": "Always-on agent",
    "all": [],
    "imp": 2,
-   "why": "Max 로 지금 써 볼 업무 agent 예요"
+   "why": "Max 로 지금 써 볼 업무 agent 예요",
+   "hnc": 1
   },
   {
    "key": "aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
@@ -16146,7 +16197,8 @@
    ],
    "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4",
    "imp": 1,
-   "why": "신청만 되는 데스크톱 앱이에요"
+   "why": "신청만 되는 데스크톱 앱이에요",
+   "hnc": -1
   },
   {
    "key": "claude.com/resources/articles/microsoft-purview-sensitivity-labels",
@@ -16202,7 +16254,8 @@
    "thread": "",
    "all": [],
    "imp": 1,
-   "why": "API 를 거의 안 써요"
+   "why": "API 를 거의 안 써요",
+   "hnc": -1
   },
   {
    "key": "claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -16619,7 +16672,8 @@
    ],
    "video": "",
    "imp": 3,
-   "why": "내 하네스의 비용을 줄일 거리가 있어요"
+   "why": "내 하네스의 비용을 줄일 거리가 있어요",
+   "hnc": 0
   },
   {
    "key": "claude.dev/blog/our-prs-doubled-every-45-days",
@@ -16653,7 +16707,8 @@
    ],
    "video": "",
    "imp": 2,
-   "why": "검증 방식을 다듬을 때 참고해요"
+   "why": "검증 방식을 다듬을 때 참고해요",
+   "hnc": 0
   },
   {
    "key": "blog.klabbet.com/2026/12/07/local-llm-development-is-here",
@@ -18079,7 +18134,8 @@
    "b": [],
    "video": "",
    "imp": 1,
-   "why": "모음 글이라 훑기만 하면 돼요"
+   "why": "모음 글이라 훑기만 하면 돼요",
+   "hnc": 0
   },
   {
    "key": "an.dywa.ng/ecc.html",
@@ -19174,7 +19230,8 @@
    "b": [],
    "video": "",
    "imp": 1,
-   "why": "지난달 모음이에요"
+   "why": "지난달 모음이에요",
+   "hnc": -1
   },
   {
    "key": "zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
@@ -19869,7 +19926,8 @@
    ],
    "video": "",
    "imp": 1,
-   "why": "기업용 가이드라 읽을거리예요"
+   "why": "기업용 가이드라 읽을거리예요",
+   "hnc": -1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
@@ -20247,7 +20305,8 @@
    ],
    "video": "https://player.vimeo.com/video/1251786339?h=13d33485d2",
    "imp": 2,
-   "why": "Plus 로 지금 켜 볼 수 있는 비서예요"
+   "why": "Plus 로 지금 켜 볼 수 있는 비서예요",
+   "hnc": 0
   },
   {
    "key": "ohadravid.github.io/posts/2026-11-list-of-slop",
@@ -20279,7 +20338,8 @@
     "필요 없는 테스트와 불필요한 래퍼는 지우라는"
    ],
    "imp": 2,
-   "why": "AI 코드 리뷰할 때 참고해요"
+   "why": "AI 코드 리뷰할 때 참고해요",
+   "hnc": 1
   },
   {
    "key": "eugenrochko.com/robots",
@@ -20655,7 +20715,8 @@
     "가장 빠른 방법",
     "실제 사용자 문제 해결",
     "기존 소프트웨어 개발 경험"
-   ]
+   ],
+   "hnc": -1
   },
   {
    "key": "twitter.com/justalexoki/status/2127397764250456277",
@@ -21463,7 +21524,8 @@
    "all": [],
    "b": [
     "같은 종류의 실수가 쌓인다고"
-   ]
+   ],
+   "hnc": 8
   },
   {
    "key": "reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
@@ -22123,7 +22185,8 @@
     "샌드박스 탈출의 약 93%",
     "inference hooks"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 1
   },
   {
    "key": "xinyadu.github.io/blog/claude-code-sabotage.html",
@@ -22844,7 +22907,8 @@
    "b": [
     "GPT-6 Astra가 62.5%로 앞섰어요",
     "모델 차이가 하네스 차이보다 크고"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "micjm.com/blog/openai-is-in-cost-control-mode",
@@ -23231,7 +23295,8 @@
     "시스템을 만들라는",
     "대사 2,000명 백과 사이트",
     "Claude Code 와 Codex"
-   ]
+   ],
+   "hnc": 1
   },
   {
    "key": "openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -23809,7 +23874,8 @@
     "/code-review, /ship, /steward",
     "최대 7일"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 1
   },
   {
    "key": "bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
@@ -24903,7 +24969,8 @@
     "다섯 가지 primitive",
     "대부분 잠들어 있다가"
    ],
-   "video": ""
+   "video": "",
+   "hnc": -1
   },
   {
    "key": "theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
@@ -25383,7 +25450,8 @@
     "Mac 의 반복 작업",
     "맡기자는 내용"
    ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/butterfly_16x9_261116b_g7DrxbI.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/butterfly_16x9_261116b_g7DrxbI.mp4",
+   "hnc": 0
   },
   {
    "key": "architectlabs.com/blog/frostbite",
@@ -25691,7 +25759,8 @@
     "1,700건 넘게 조사",
     "perf-forensics 스킬"
    ],
-   "video": "https://player.vimeo.com/video/1246485623?h=0445ddf6d0"
+   "video": "https://player.vimeo.com/video/1246485623?h=0445ddf6d0",
+   "hnc": 2
   },
   {
    "key": "openai.com/index/advancing-chip-design-with-our-models",
@@ -26354,7 +26423,8 @@
     "9월 20일부터 10월 1일까지",
     "35초 안에"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 0
   },
   {
    "key": "openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -26485,7 +26555,8 @@
     ".git, .codex는 읽기 전용",
     "codex sandbox 명령"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 4
   },
   {
    "key": "nicolasbouliane.com/blog/death-by-ai",
@@ -26680,7 +26751,8 @@
     "읽기 괴로운 이유",
     "숨은 주체와 행동, 모호한 표현, 빈 문장",
     "불명확 비율을 견줘요"
-   ]
+   ],
+   "hnc": 5
   },
   {
    "key": "xusheng.dev/posts/windows-coding-agent-telemetry",
@@ -26876,7 +26948,8 @@
     "파트너 플러그인 30개 넘게",
     "CRM 갱신"
    ],
-   "video": "https://player.vimeo.com/video/1247771580?h=3cfadc246b"
+   "video": "https://player.vimeo.com/video/1247771580?h=3cfadc246b",
+   "hnc": -1
   },
   {
    "key": "developer.chrome.com/blog/modern-web-guidance-v1",
@@ -26907,7 +26980,8 @@
     "Modern Web Guidance 1.0",
     "현대화할 곳을 찾는 워크플로"
    ],
-   "video": "https://www.youtube.com/watch?v=PsrHq5F_BAc"
+   "video": "https://www.youtube.com/watch?v=PsrHq5F_BAc",
+   "hnc": 9
   },
   {
    "key": "cs.cmu.edu/learn",
@@ -27013,7 +27087,8 @@
     "나, 팀원, Claude 가 함께 쓰는 문서 편집기",
     "서버 오류 60건"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 0
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/regional-voices",
@@ -27045,7 +27120,8 @@
     "한국어, 영어, 힌디어",
     "앱 전체에 적용"
    ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4",
+   "hnc": -1
   },
   {
    "key": "zchmael.substack.com/p/i-can-build-almost-anything-now-whats",
@@ -27487,7 +27563,8 @@
     "처음부터 다시 만들었어요",
     "엔지니어 5명",
     "6개월"
-   ]
+   ],
+   "hnc": 2
   },
   {
    "key": "litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",

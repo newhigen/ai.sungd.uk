@@ -446,7 +446,8 @@
     "Interaction Engine",
     "무료 얼리 액세스"
    ],
-   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xipaqiuaan-Mati-Staniszewski-on-Building-the-New-Interaction-Layer-for-AI-_-ElevenLabs-Summit-NYC--1-.mp4"
+   "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xipaqiuaan-Mati-Staniszewski-on-Building-the-New-Interaction-Layer-for-AI-_-ElevenLabs-Summit-NYC--1-.mp4",
+   "hnc": -1
   },
   {
    "key": "claude.com/resources/articles/sheets-whiteboards-data",
@@ -728,7 +729,8 @@
     "사람의 몫이 무엇인지",
     "엔지니어마다 결과물 격차가 크다는",
     "문제 정의, 난이도 감각"
-   ]
+   ],
+   "hnc": -1
   },
   {
    "key": "strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider",
@@ -844,7 +846,8 @@
     "ChatGPT 안 노출과 클릭 통계",
     "미국의 이커머스와 온라인 서비스 기업부터"
    ],
-   "video": "https://player.vimeo.com/video/1245272094?h=8cfae331f9"
+   "video": "https://player.vimeo.com/video/1245272094?h=8cfae331f9",
+   "hnc": 13
   },
   {
    "key": "github.com/thisisme6598/gemini_files",
@@ -1211,7 +1214,8 @@
     "출력이 최대 30% 빨라지고",
     "Opus 5.5부터 쓰길 권해요"
    ],
-   "video": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm"
+   "video": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm",
+   "hnc": 8
   },
   {
    "key": "twitter.com/shanemelaugh/status/2119192075505893695",
@@ -1612,7 +1616,8 @@
     "effort부터 조정하고",
     "Haiku 5.5나 Sonnet 5.5를 권해요"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 1
   },
   {
    "key": "claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
@@ -1644,7 +1649,8 @@
     "28.7시간",
     "네트워크 없는 샌드박스"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 0
   },
   {
    "key": "cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
@@ -2611,7 +2617,8 @@
     "Linux 취약점 948개의 익스플로잇",
     "IP 허용 목록이 기본"
    ],
-   "video": ""
+   "video": "",
+   "hnc": 7
   },
   {
    "key": "openai.com/index/a-thousand-fewer-paths-to-root",
@@ -2888,7 +2895,8 @@
     "묻기 전에 가설 세우기",
     "초록 체크가 증명한 것과 못 한 것",
     "놓친 게 없는지 물어보라고"
-   ]
+   ],
+   "hnc": -1
   },
   {
    "key": "spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
@@ -3545,7 +3553,8 @@
     "개발 원칙",
     "작업 시작, 결과 검증, 좋은 결과의 기준 가르치기",
     "15일 동안 730커밋"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "rikiyat.github.io/blog/weight-space-programming",
@@ -4147,7 +4156,8 @@
     }
    ],
    "b": [],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Oct_AI_Recap_hero.mp4"
+   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Oct_AI_Recap_hero.mp4",
+   "hnc": -1
   },
   {
    "key": "twitter.com/jiahaoshao1/status/2116475922190922088",
@@ -4583,7 +4593,8 @@
     "2.1.314가 고친 버전이지만 앞서 심긴 백도어는 안 지워져서 직접 정리해야 한다고 해요."
    ],
    "thread": "Agent 보안 사고",
-   "all": []
+   "all": [],
+   "hnc": 17
   },
   {
    "key": "mistral.ai/news/mistral-large-4-oss",
@@ -5090,7 +5101,8 @@
     "PHP 8.5.12, 8.4.27, 8.3.36, 8.2.35로 올려야 하고, 8.1 이하는 공식 패치가 없어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
@@ -5212,7 +5224,8 @@
     "Claude Code를 만드는 Anthropic 팀이 PR 위험도를 세 단계로 나눠 승인하는 사례도 들어요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "brangus.io/survival-llm",
@@ -6620,7 +6633,8 @@
     "GPT-Live 연동과 US, EU 리전 처리가 들어갔고, 요청당 질문은 최대 400개예요."
    ],
    "thread": "Decision model",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "modelcompare.ai/blog/ai-models-controversial-take-on-humans",
@@ -6796,7 +6810,8 @@
     "오픈 웨이트 최고 Kimi K3.1 Pro는 46점으로 격차가 3점에서 12점으로 벌어졌어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "anthropic.com/research/formal-verification",
@@ -7085,7 +7100,8 @@
     "이름, 로고, GitHub 조직, 도메인도 넘기고 버전 릴리스와 보안 지침 로드맵을 제안했어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "openai.com/index/openai-models-google-cloud",
@@ -7633,7 +7649,8 @@
     "Claude Code, Antigravity, Codex 등에 npx skills add 로 설치하고 /anatomy 로 불러요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "github.com/deepseek-ai/DeepInfer",
@@ -8373,7 +8390,8 @@
     "Artificial Analysis Intelligence Index 39.5, Terminal-Bench 4.0 26.8%로 나와 있어요."
    ],
    "thread": "Open weight 경쟁",
-   "all": []
+   "all": [],
+   "hnc": 5
   },
   {
    "key": "mercor.com/research/labor-index/benchmark-map",
@@ -9207,7 +9225,8 @@
     "환자 정보가 병원 밖으로 나가지 않게 로컬 AI 로 돌리고, 에이전트끼리 교차 검증시켜요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "anthropic.com/news/an-update-on-independent-evaluators",
@@ -9233,7 +9252,8 @@
     "SecureBio는 1단계, Accenture와 Faculty는 협력을 논의 중이고 평가자 접근은 3단계로 나뉘어요."
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "natemeyvis.com/where-is-all-the-new-good-software",
@@ -9420,7 +9440,8 @@
     "Gemini 앱은 Ultra와 Pro, Antigravity는 Ultra 구독자에게 열려요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "anthropic.com/engineering/redesigning-source-control",
@@ -10110,7 +10131,8 @@
     "Apache 2.0 라이선스이고, mecated 서버는 기본으로 인증이 없어 로컬 한 사용자용이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "github.com/dsx-ai-factory/run-ai",
@@ -10136,7 +10158,8 @@
     "컨트롤 플레인, 클러스터 서비스, 설치 도구, CLI, MCP 서버가 한 저장소에 들어 있어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "nishtahir.com/build-your-own-decision-model",
@@ -10393,7 +10416,8 @@
     "무료는 서비스 하나만 연결되고, 더 연결하려면 한 번 결제하는 Pro가 필요해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "rswebsols.com/news/meta-and-microsoft-take-steps-to-reduce-employee-usage-of-claude-ai",
@@ -10736,7 +10760,8 @@
     "다른 14편은 증명을 고쳤고, 핵심 결과의 형식화는 719개 중 300개(약 42%)예요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 3
   },
   {
    "key": "dgt.is/blog/2026-10-07-deepseek-freek-out",
@@ -10856,7 +10881,8 @@
     "Claude Code에서 /claude-api managed-agents-onboard 명령으로 설정할 수 있고, Managed Agents는 베타예요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "anthropic.com/news/anthropic-cyber-mission",
@@ -10882,7 +10908,8 @@
     "OSS Scanner 는 등록한 오픈소스 프로젝트에 가장 강한 모델의 정기 스캔을 무료로 줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "anthropic.com/news/2026-usage-policy-update",
@@ -10908,7 +10935,8 @@
     "새 정책은 11월 12일부터 효력이 생겨요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 1
   },
   {
    "key": "anthropic.com/claude-haiku-5-5",
@@ -11588,7 +11616,8 @@
     "Gemini 모델과 Anthropic의 Claude 모델을 작업에 맞게 골라 쓰고, 스킬과 MCP 서버를 연결해요."
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "hnc": 2
   },
   {
    "key": "claude.dev/blog/claude-code-in-the-cloud",
@@ -11614,7 +11643,8 @@
     "Pro, Max 플랜에 추가 비용 없이 포함되고 Max는 10월 7일까지 250달러 보너스 크레딧을 받아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "anthropic.com/news/cyber-verification-program",
@@ -11640,7 +11670,8 @@
     "신청 후 검증을 거치고 데이터 보관이 필요하며, 신청은 Claude Platform에서 받아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 2
   },
   {
    "key": "x.com/philhchen/status/2072793818945167475",
@@ -11666,7 +11697,8 @@
     "시간, 관계, 평판을 한정된 자원으로 보고 가장 야심찬 문제를 고르라고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "threedots.tech/post/ddd-and-ai-coding",
@@ -11692,7 +11724,8 @@
     "코드를 쓰기 전에 팀이 설계를 논의하고, 에이전트와 같은 용어(Ubiquitous Language)를 쓰라고 해요."
    ],
    "thread": "AI와 개발자의 일",
-   "all": []
+   "all": [],
+   "hnc": 6
   },
   {
    "key": "github.com/Niko1221/Strata",
@@ -11982,7 +12015,8 @@
     "캐싱과 compaction으로 비용을 줄이고, 추론 강도(Low~Max)로 품질과 속도를 조절하라고 해요.",
     "Astra는 최고난도 추론, Sol은 코딩, 연구, 컴퓨터 사용, Luna는 대량 반복 작업에 맞춰 고르라고 해요."
    ],
-   "thread": ""
+   "thread": "",
+   "hnc": 0
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
@@ -12105,7 +12139,8 @@
      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows/"
     }
    ],
-   "thread": ""
+   "thread": "",
+   "hnc": -1
   },
   {
    "key": "aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model",
@@ -12473,7 +12508,8 @@
     "VEGF-A, SARS-CoV-2 spike RBD, PD-L1 세 단백질에서 결합력을 유지하며 워터마크를 검증했어요.",
     "방법 논문과 코드, in vitro 데이터, 가중치를 공개해 DNA 합성 심사에 쓰이게 할 계획이에요."
    ],
-   "thread": ""
+   "thread": "",
+   "hnc": 0
   },
   {
    "key": "claude.dev/blog/getting-started-with-claude-code-mods",
@@ -12499,7 +12535,8 @@
     "Claude Code 2.1.287 이상에서 기본으로 켜져 있고, 설명만 하면 Claude 가 만들어 줘요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills",
@@ -12523,7 +12560,8 @@
     "\"/\" 뒤에 이름을 적으면 저장한 지시를 바로 불러오고, skill을 여러 개 겹쳐 쓸 수 있어요.",
     "Gems를 대체하고, 개인 계정부터 11월에 Gems 지원을 먼저 끊어요."
    ],
-   "thread": ""
+   "thread": "",
+   "hnc": 1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
@@ -13586,7 +13624,8 @@
     "아직 알파 단계라 직접 호스팅하고 CopilotKit Intelligence 프로젝트 키가 필요해요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "calnewport.com/its-time-to-investigate-the-ai-labs",
@@ -13688,7 +13727,8 @@
     "10화는 2026년 10월 4일에 발행될 예정이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "anthropic.com/claude-sonnet-5-5",
@@ -13950,7 +13990,8 @@
     "ElevenLabs가 가장 감정 표현이 풍부한 TTS 모델 Eleven v4를 내놨어요.",
     "Artificial Analysis 1위이고, 블라인드 테스트에서 청취자 약 75%가 더 선호했어요.",
     "저지연판 Eleven v4 Turbo는 첫 음성까지 약 150ms이고, 90개 넘는 언어를 지원해요."
-   ]
+   ],
+   "hnc": 1
   },
   {
    "key": "claude.dev/blog/building-with-claude-sonnet-5-5",
@@ -13976,7 +14017,8 @@
     "기본 effort 는 Claude API 에서 high, Claude Code 에서 medium 이에요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "claude.dev/blog/automating-eval-design-and-hillclimbing",
@@ -14002,7 +14044,8 @@
     "과적합을 잡으려고 케이스를 학습용과 검증용으로 나눠요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 1
   },
   {
    "key": "authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal",
@@ -14201,7 +14244,8 @@
     "코드 대부분",
     "전환점",
     "테크 리드형 수요"
-   ]
+   ],
+   "hnc": -1
   },
   {
    "key": "ollaya.dev",
@@ -14392,7 +14436,8 @@
     "다이어그램 10종",
     "오프라인에서 직접 편집",
     "Apache 2.0"
-   ]
+   ],
+   "hnc": 1
   },
   {
    "key": "github.com/devdotfast/whiteboard",
@@ -14574,7 +14619,8 @@
     "필자는 low 로 구현하고 high 로 검증해요. 경계 사례가 많은 보안과 하드웨어 작업에 높은 effort 가 맞아요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar",
@@ -14603,7 +14649,8 @@
     "97개 언어",
     "Gemini Enterprise",
     "allowlist 등록 기업"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai",
@@ -14701,7 +14748,8 @@
     "기기를 넘나드는 메모리를 위한 계획이고, 글에는 출시 시점이 없어요."
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": 0
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
@@ -14721,7 +14769,8 @@
    "gn": null,
    "all": [],
    "thread": "",
-   "try_": 3
+   "try_": 3,
+   "hnc": -1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech",
@@ -17190,7 +17239,8 @@
     "질문만으로 분석",
     "승인된 데이터 소스",
     "기존 row, column 권한"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "news.ycombinator.com/item?id=49657850",
@@ -17558,7 +17608,8 @@
     "public beta",
     "API 호출 한 번",
     "자체 인프라"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "openai.com/index/introducing-gpt-live-1-in-the-api",
@@ -19496,7 +19547,8 @@
      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-skies/"
     }
    ],
-   "thread": ""
+   "thread": "",
+   "hnc": -1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini",
@@ -19525,7 +19577,8 @@
     "토큰 사용은 최대 88%",
     "비용은 최대 66%",
     "추가 요금은 없어요"
-   ]
+   ],
+   "hnc": 0
   },
   {
    "key": "anthropic.com/claude-fable-and-mythos-5-1",
@@ -20062,7 +20115,8 @@
     "모든 endpoint",
     "agent 설정을 파일로",
     "--dry-run"
-   ]
+   ],
+   "hnc": -1
   }
  ]
 }
