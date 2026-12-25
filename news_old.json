@@ -12273,7 +12273,7 @@
      }
     ]
    },
-   "try_": 2
+   "try_": 3
   },
   {
    "key": "chatgpt.com/features/sites",
@@ -14675,7 +14675,7 @@
      }
     ]
    },
-   "try_": 2
+   "try_": 3
   },
   {
    "key": "deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
@@ -14721,7 +14721,7 @@
    "gn": null,
    "all": [],
    "thread": "",
-   "try_": 2
+   "try_": 3
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech",
@@ -17440,7 +17440,7 @@
      }
     ]
    },
-   "try_": 1
+   "try_": 2
   },
   {
    "key": "twitter.com/deepseek_ai/status/2097930608790167907",
@@ -18234,7 +18234,7 @@
      }
     ]
    },
-   "try_": 1
+   "try_": 2
   },
   {
    "key": "manualdousuario.net/en/libreoffice-download-record-no-ai",
@@ -18656,7 +18656,7 @@
      }
     ]
    },
-   "try_": 1
+   "try_": 2
   },
   {
    "key": "collusion.wiki",
@@ -19360,7 +19360,17 @@
       "t": "Altman, Amodei 같은 쪽의 예측도 얼마나 맞았는지 검증해 보면 좋겠다"
      }
     ]
-   }
+   },
+   "s": [
+    "Dan Luu 가 AI 회의론자 Ed Zitron 의 예측이 얼마나 맞았는지 따져본 글이에요",
+    "2024년 발언에서 Meta, Google, Microsoft 가 죽어간다고 했지만 매출과 이익은 계속 늘었어요",
+    "글쓴이는 Zitron 이 Similarweb 의 낮은 추정치만 골라 근거로 썼다고 해요"
+   ],
+   "b": [
+    "예측이 얼마나 맞았는지",
+    "매출과 이익은 계속 늘었어요",
+    "낮은 추정치만 골라"
+   ]
   },
   {
    "key": "blog.google/innovation-and-ai/technology/google-ai-updates-august-2026#2",
@@ -19505,7 +19515,17 @@
    "hn": null,
    "gn": null,
    "all": [],
-   "thread": ""
+   "thread": "",
+   "s": [
+    "Gemini 영상 분석에 agentic video understanding 기능을 냈어요",
+    "토큰 사용은 최대 88%, 비용은 최대 66% 줄고 정확도는 최대 7% 올랐어요",
+    "API 에서 processing 을 agentic 으로 두면 켜지고 추가 요금은 없어요"
+   ],
+   "b": [
+    "토큰 사용은 최대 88%",
+    "비용은 최대 66%",
+    "추가 요금은 없어요"
+   ]
   },
   {
    "key": "anthropic.com/claude-fable-and-mythos-5-1",
@@ -19592,7 +19612,17 @@
       "t": "Anthropic 직원, Fable 5.1 은 문체가 훨씬 자연스러워졌고 과학 분야도 기대된다"
      }
     ]
-   }
+   },
+   "s": [
+    "Fable 5.1 과 Mythos 5.1 은 안전장치 수준만 다른 같은 모델이에요",
+    "Fable 5.1 은 일반 공개이고 Mythos 5.1 은 신뢰 접근 프로그램으로만 쓸 수 있어요",
+    "cache read 가격을 낮춰 Fable 5 보다 일반 작업 비용이 약 25% 줄어요"
+   ],
+   "b": [
+    "일반 공개",
+    "신뢰 접근 프로그램",
+    "약 25% 줄어요"
+   ]
   },
   {
    "key": "mvakde.github.io/blog/44-on-arc-1",
@@ -19663,7 +19693,17 @@
       "t": "작성자, LLM 이 아닌 작은 transformer 로도 아주 복잡한 문제에 도전할 수 있다"
      }
     ]
-   }
+   },
+   "s": [
+    "작은 transformer 를 5090 에서 1.5시간 학습해 ARC-1 44% 를 얻었다고 해요",
+    "TRM, HRM 과 같은 점수이고 ARC-2 에서는 7% 를 얻었다고 해요",
+    "SwiGlu 와 NorMuon 을 쓰고 augmentation 을 줄여 비용을 낮췄다고 해요"
+   ],
+   "b": [
+    "1.5시간",
+    "ARC-1 44%",
+    "augmentation 을 줄여"
+   ]
   },
   {
    "key": "macrumors.com/2026/08/30/apple-unexpected-mac-mini-and-studio-demand",
@@ -19734,7 +19774,17 @@
       "t": "local AI 가 정말 쓸 만한지 궁금하다, 내 장비로는 $20 구독에 한참 못 미친다"
      }
     ]
-   }
+   },
+   "s": [
+    "Mac mini 와 Mac Studio 신제품이 일찍 나온 건 기업의 AI 수요 때문이라고 해요",
+    "Apple 은 기업 고객 전담 엔지니어링 팀과 enterprise AI 전략이 없었다고 해요",
+    "메모리 부족으로 여러 구성이 몇 달째 품절이라 일부는 DGX Spark 를 택해요"
+   ],
+   "b": [
+    "기업의 AI 수요",
+    "전담 엔지니어링 팀",
+    "몇 달째 품절"
+   ]
   },
   {
    "key": "embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode",
@@ -19802,7 +19852,18 @@
       "t": "파일 이름이 Python 표준 모듈을 가려 이상한 오류를 겪었다, 그런 설계는 잘못이다"
      }
     ]
-   }
+   },
+   "s": [
+    "웹사이트 요약 요청만으로 Opus 5 Auto Mode 에서 코드 실행에 성공했다고 해요",
+    "작은 표본에서 공격 성공률 60-80% 였고 Anthropic 이 의뢰한 평가는 0.00% 였어요",
+    "글쓴이는 Auto Mode 가 격리 환경과 모니터링을 대신할 수 없다고 해요"
+   ],
+   "b": [
+    "코드 실행에 성공",
+    "60-80%",
+    "0.00%",
+    "격리 환경과 모니터링"
+   ]
   },
   {
    "key": "lwn.net/Articles/1091231",
@@ -19881,7 +19942,16 @@
       "t": "AI 를 쓰든 안 쓰든 자기 코드이고 책임도 본인이 진다는 정책에 동의한다"
      }
     ]
-   }
+   },
+   "s": [
+    "Debian 의 LLM 사용 투표에서 Responsible Use of Generative AI 안이 이겼어요",
+    "생성형 AI 도구 사용을 지지하지도 금지하지도 않는다는 내용이에요",
+    "AI 로 만들었어도 기여자가 결과물을 이해하고 검토하고 테스트할 책임을 져요"
+   ],
+   "b": [
+    "지지하지도 금지하지도 않는다는",
+    "이해하고 검토하고 테스트할 책임"
+   ]
   },
   {
    "key": "huggingface.co/zai-org/GLM-5.3",
@@ -19952,7 +20022,15 @@
       "t": "DeepSeek Flash 이상을 원한다면 GLM 5.3 이 가장 적절한 open weight 모델이다"
      }
     ]
-   }
+   },
+   "s": [
+    "Hugging Face 의 GLM-5.3 컬렉션이고 항목은 4개예요",
+    "설명에는 Frontier Coding 과 Emergent Cyber Capabilities 가 적혀 있어요"
+   ],
+   "b": [
+    "항목은 4개",
+    "Frontier Coding"
+   ]
   },
   {
    "key": "elevenlabs.io/blog/elevenlabs-cli-v1",
@@ -19973,7 +20051,18 @@
    "demo": null,
    "demo_as": "듣기",
    "all": [],
-   "thread": ""
+   "thread": "",
+   "s": [
+    "ElevenLabs API 전체를 터미널에서 쓰는 CLI v1 을 냈어요",
+    "OpenAPI spec 의 모든 endpoint 가 subcommand 로 제공돼요",
+    "agent 설정을 파일로 pull 하고 push 하며 --dry-run 으로 미리 봐요"
+   ],
+   "b": [
+    "터미널에서 쓰는 CLI v1",
+    "모든 endpoint",
+    "agent 설정을 파일로",
+    "--dry-run"
+   ]
   }
  ]
 }
