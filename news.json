@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "key": "twitter.com/wufang40615703/status/2136311263143874671",
+   "of": null,
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "group": "buzz",
+   "line": "Opus — SFT 데이터에서 단백질 서열 삭제",
+   "short": "Opus 데이터 삭제",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "co": "기타",
+   "date": "2026-12-25",
+   "pts": 603,
+   "hn": "51046440",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "github.com/openai/codex/issues/70477",
    "of": null,
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -27723,5 +27746,5 @@
    }
   }
  ],
- "judged_at": 1798165424
+ "judged_at": 1798193482
 }
