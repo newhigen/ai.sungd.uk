@@ -589,6 +589,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
       el.querySelector('.x').onclick = shut; bd.onscroll = () => { if (el.isConnected) SH.y = bd.scrollTop };
       g.onpointerdown = e => { y0 = e.clientY; g.setPointerCapture(e.pointerId) };
       g.onpointermove = e => { if (y0 !== null) el.style.transform = `translateY(${Math.max(0, e.clientY - y0)}px)` };
+      g.addEventListener('touchmove', e => e.preventDefault(), {passive: false});  // 빠르게 끌면 크롬이 스크롤로 보고 바로 뒤의 누르기를 삼킨다
       g.onpointercancel = () => { y0 = null; el.style.transform = '' };
       g.onpointerup = e => { const d = e.clientY - y0; y0 = null; if (d > 70) shut(); else el.style.transform = '' };
     }
