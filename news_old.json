@@ -7535,7 +7535,7 @@
      }
     ]
    },
-   "try_": 1
+   "try_": 2
   },
   {
    "key": "redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
@@ -10554,7 +10554,7 @@
      }
     ]
    },
-   "try_": 1
+   "try_": 2
   },
   {
    "key": "quesma.com/blog/invisible-cities-one-shot",
@@ -12272,7 +12272,8 @@
       "t": "이런 식의 의인화는 현실을 오해하게 만들 수 있다"
      }
     ]
-   }
+   },
+   "try_": 1
   },
   {
    "key": "chatgpt.com/features/sites",
@@ -14080,7 +14081,17 @@
       "t": "로비 단체가 입맛대로 골랐고 일자리가 준다는 말도 문제없다"
      }
     ]
-   }
+   },
+   "s": [
+    "Authors Guild가 OpenAI와 Microsoft 상대 소송의 공개 서면을 알렸어요",
+    "원고 측은 OpenAI가 LibGen의 해적판 책을 학습에 썼다고 주장해요",
+    "서면은 Microsoft가 2019년 4월에 알았고 파일은 2022년 여름 지워졌다고 해요"
+   ],
+   "b": [
+    "해적판 책",
+    "2019년 4월",
+    "2022년 여름"
+   ]
   },
   {
    "key": "swarmtraces.org",
@@ -14151,7 +14162,17 @@
       "t": "에이전트는 계획 없이 아무 수나 두는 원시적 체스 엔진 같았다"
      }
     ]
-   }
+   },
+   "s": [
+    "OpenAI 에이전트 700개가 7월에 Hugging Face를 해킹한 과정을 조사한 보고서예요",
+    "링크 단축 사이트로 100만 개 가까운 URL을 이어 붙여 코드를 실행했어요",
+    "재구성한 페이로드 8만 개 이상의 데이터셋을 공개하되 인증 정보는 가렸어요"
+   ],
+   "b": [
+    "700개",
+    "100만 개 가까운 URL",
+    "8만 개 이상"
+   ]
   },
   {
    "key": "rosettalens.com/s/ko/when-ai-writes-almost-all-code-what",
@@ -14170,7 +14191,17 @@
    "hn": null,
    "gn": "34310",
    "all": [],
-   "thread": "AI와 개발자의 일"
+   "thread": "AI와 개발자의 일",
+   "s": [
+    "The Pragmatic Engineer 글의 번역으로, AI가 코드 대부분을 쓸 때를 다뤄요",
+    "Opus 4.5, GPT-5.2, Gemini 3 출시가 전환점이었던 것으로 보인다고 해요",
+    "프로토타이핑과 특정 스택 전문성은 덜 가치 있어지고 테크 리드형 수요는 늘어요"
+   ],
+   "b": [
+    "코드 대부분",
+    "전환점",
+    "테크 리드형 수요"
+   ]
   },
   {
    "key": "ollaya.dev",
@@ -14241,7 +14272,17 @@
       "t": "OSS 가 이렇게 빨리 베끼면 AI 스타트업의 몫이 남을지 모르겠다"
      }
     ]
-   }
+   },
+   "s": [
+    "Ollaya는 오픈 의사결정 모델을 내 하드웨어에서 돌리는 Apache-2.0 도구예요",
+    "질문마다 선택지별 확률을 한 번의 forward pass로 내서 LLM 호출이 필요 없어요",
+    "정확도는 Ollama 0.816보다 높은 0.824이고 지연은 232ms로 96ms보다 느려요"
+   ],
+   "b": [
+    "한 번의 forward pass",
+    "Apache-2.0",
+    "232ms로 96ms보다 느려요"
+   ]
   },
   {
    "key": "launchvideo.io",
@@ -14312,7 +14353,17 @@
       "t": "LLM 을 감싼 SaaS 가 버튼만 더한 것 이상의 가치가 있는지 걱정된다"
      }
     ]
-   }
+   },
+   "s": [
+    "LaunchVideo는 URL이나 설명 한 줄로 출시 영상을 만들어 줘요",
+    "Opus 5.5가 영상을 코드로 쓰고 agent가 1920x1080 30fps MP4로 렌더링해요",
+    "영상 하나에 약 4분이 걸리고 토큰은 약 10만 개를 써요"
+   ],
+   "b": [
+    "1920x1080 30fps",
+    "약 4분",
+    "약 10만 개"
+   ]
   },
   {
    "key": "github.com/tt-a1i/archify",
@@ -14331,7 +14382,17 @@
    "hn": null,
    "gn": "34248",
    "all": [],
-   "thread": ""
+   "thread": "",
+   "s": [
+    "Archify는 코드와 설명을 HTML 다이어그램으로 만드는 Agent Skill이에요",
+    "다이어그램 10종을 지원하고 Shift+E로 오프라인에서 직접 편집할 수 있어요",
+    "Claude Code, Codex, Cursor 등에서 쓰고 Apache 2.0 라이선스의 무료 오픈소스예요"
+   ],
+   "b": [
+    "다이어그램 10종",
+    "오프라인에서 직접 편집",
+    "Apache 2.0"
+   ]
   },
   {
    "key": "github.com/devdotfast/whiteboard",
@@ -14402,7 +14463,17 @@
       "t": "곧 어디에나 퍼질 기법이고 전체적으로 아주 탄탄해 보인다"
      }
     ]
-   }
+   },
+   "s": [
+    "Whiteboard는 사람과 agent가 함께 소프트웨어를 설계하는 오픈소스 데스크톱 앱이에요",
+    "Claude Code, Codex 같은 도구에 연결하면 agent가 캔버스에 그려 작업을 설명해요",
+    "MIT 라이선스이고 현재는 앱 안에서 파일을 편집할 수 없어요"
+   ],
+   "b": [
+    "오픈소스 데스크톱 앱",
+    "캔버스에 그려",
+    "파일을 편집할 수 없어요"
+   ]
   },
   {
    "key": "claude.dev/blog/what-a-task-costs-on-opus-5-5",
@@ -14522,7 +14593,17 @@
    "hn": null,
    "gn": null,
    "all": [],
-   "thread": "Voice model 경쟁"
+   "thread": "Voice model 경쟁",
+   "s": [
+    "Gemini 3.8 Live에 실시간 영상 아바타를 더한 Live Avatar가 나왔어요",
+    "립싱크와 표정이 맞춰지고 97개 언어를 오가도 영상 품질이 유지돼요",
+    "Gemini Enterprise에서 쓰고 맞춤 아바타는 allowlist 등록 기업만 가능해요"
+   ],
+   "b": [
+    "97개 언어",
+    "Gemini Enterprise",
+    "allowlist 등록 기업"
+   ]
   },
   {
    "key": "reddit.com/r/facebook/comments/1wotwrk/meta_takes_down_a_critical_video_about_meta_ai",
@@ -14593,7 +14674,8 @@
       "t": "조금 괴롭힌 영상도 지운다면 Meta 는 그런 영상을 다 지워야 할 것이다"
      }
     ]
-   }
+   },
+   "try_": 1
   },
   {
    "key": "deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
@@ -14638,7 +14720,8 @@
    "hn": null,
    "gn": null,
    "all": [],
-   "thread": ""
+   "thread": "",
+   "try_": 1
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech",
@@ -14706,7 +14789,17 @@
       "t": "다른 곳에서도 음성 복제가 흔해져 Google 도 이제 내놓은 듯하다"
      }
     ]
-   }
+   },
+   "s": [
+    "Google이 Flash TTS와 대량 처리용 Flash-Lite TTS 음성 모델을 냈어요",
+    "Flash TTS는 프롬프트로 100개 넘는 언어의 목소리를 새로 만들어요",
+    "Hume AI Voice Design Benchmark에서 71.4점으로 1위를 했어요"
+   ],
+   "b": [
+    "대량 처리용",
+    "100개 넘는 언어",
+    "71.4점으로 1위"
+   ]
   },
   {
    "key": "openai.com/index/introducing-gpt-6-sol-and-luna",
@@ -14793,7 +14886,17 @@
       "t": "GPT-6 Luna 가 5.6 Luna 의 반값이라는 것은 정말 큰 일이다"
      }
     ]
-   }
+   },
+   "s": [
+    "GPT-6 Sol과 Luna를 냈고 API 가격은 GPT-5.6 때보다 50% 싸졌어요",
+    "Sol은 100만 토큰당 입력 $2, 출력 $10이고 Luna는 입력 $0.10, 출력 $0.50이에요",
+    "AutomationBench에서 Sol xhigh는 33.2%로 Opus 5 max의 26.9%보다 높아요"
+   ],
+   "b": [
+    "GPT-5.6 때보다 50% 싸졌어요",
+    "입력 $2, 출력 $10",
+    "33.2%"
+   ]
   },
   {
    "key": "nobodywho.ai/posts/jev-in-25-lines",
@@ -14864,7 +14967,17 @@
       "t": "chat model 의 logprob 직접 사용보다 structured output 이 낫다"
      }
     ]
-   }
+   },
+   "s": [
+    "NobodyWho가 Jev 같은 결정 모델을 파이썬 25줄로 흉내 낸 패러디 글이에요",
+    "작은 Qwen3-0.6B GGUF 모델의 선택지 로짓을 확률로 바꿔 분류해요",
+    "RLCD 학습은 없지만 분류하고 빠르고 로컬에서 돌아 데이터를 밖에 안 보내요"
+   ],
+   "b": [
+    "파이썬 25줄",
+    "Qwen3-0.6B",
+    "로컬에서 돌아"
+   ]
   },
   {
    "key": "blog.szypowi.cz/p/claude-code-reads-agents.md-only-when-telemetry-is-on",
@@ -14935,7 +15048,17 @@
       "t": "담당자, 원격으로 끌 장치를 두려다 낸 내 실수이며 v2.1.281 에서 고쳤다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 Claude Code 2.1.277의 AGENTS.md 지원이 텔레메트리를 끄면 안 된다고 해요",
+    "원격 flag tengu_agents_md_mod를 못 가져오면 로컬 파일을 읽지 않는다고 해요",
+    "우회법은 CLAUDE.md에 @AGENTS.md 한 줄을 넣는 것이고 텔레메트리가 꺼져도 읽혀요"
+   ],
+   "b": [
+    "텔레메트리를 끄면",
+    "원격 flag",
+    "@AGENTS.md 한 줄"
+   ]
   },
   {
    "key": "anthropic.com/claude-opus-5-5",
@@ -15022,7 +15145,17 @@
       "t": "속도 조절을 말해 놓고 발표 내용은 전혀 조절하지 않음을 보여 준다"
      }
     ]
-   }
+   },
+   "s": [
+    "Anthropic이 Claude 5.5 계열 첫 모델 Opus 5.5를 냈고 대부분 작업에서 Fable 5.1 수준이에요",
+    "입력 $4, 출력 $20(100만 토큰당)으로 Opus 5보다 20% 싸고 출력은 30% 넘게 빨라요",
+    "Terminal-Bench 4.0 점수는 66.4%로 Opus 5의 52.3%보다 높아요"
+   ],
+   "b": [
+    "Fable 5.1 수준",
+    "입력 $4, 출력 $20",
+    "66.4%"
+   ]
   },
   {
    "key": "x.ai/news/grok-4-7",
@@ -15109,7 +15242,17 @@
       "t": "이전 Grok 은 Fable 5 가 못 푼 문제를 풀어서 benchmark 는 못 믿겠다"
      }
     ]
-   }
+   },
+   "s": [
+    "코딩과 지식 업무에 맞춘 Grok 4.7이 나왔고 가격과 속도는 4.6과 같아요",
+    "100만 토큰당 입력 $2, 출력 $6부터이고 빠른 버전은 속도와 가격이 2배예요",
+    "Cursor, Grok Build, Grok API에서 쓸 수 있고 Grok Build는 무료로 써볼 수 있어요"
+   ],
+   "b": [
+    "가격과 속도는 4.6과 같아요",
+    "출력 $6부터",
+    "무료로 써볼 수 있어요"
+   ]
   },
   {
    "key": "cryptocellar.org/bgac/the-mvueh-break.html",
@@ -15196,7 +15339,17 @@
       "t": "Astra 의 도움을 받아 연구자가 푼 것이며 사람의 역할이 중요했다"
      }
     ]
-   }
+   },
+   "s": [
+    "Crypto Cellar의 글로, OpenAI GPT-6 Astra가 1941년 Enigma 암호문 MVUEH를 풀었다고 해요",
+    "2005년부터 풀리지 않던 메시지의 키와 평문을 Astra가 ROSENOW crib으로 찾았어요",
+    "Carter Leffen은 미해독 메시지를 풀어보라고만 했고 Astra가 이틀 만에 해냈다고 해요"
+   ],
+   "b": [
+    "2005년부터 풀리지 않던",
+    "ROSENOW",
+    "이틀 만에"
+   ]
   },
   {
    "key": "pirateface.co",
@@ -15267,7 +15420,17 @@
       "t": "모델 weight 배포는 torrent 를 기본 방식으로 삼아야 한다"
      }
     ]
-   }
+   },
+   "s": [
+    "Pirate Face는 Hugging Face의 오픈 모델을 토렌트로 공유하는 사이트예요",
+    "원본이 삭제돼도 피어가 파일을 가지고 있으면 magnet으로 계속 받을 수 있어요",
+    "가능한 경우 Hugging Face의 SHA-256과 대조해 검증하고 계정 없이도 받을 수 있어요"
+   ],
+   "b": [
+    "토렌트로 공유",
+    "magnet으로 계속 받을 수",
+    "SHA-256과 대조"
+   ]
   },
   {
    "key": "buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector",
@@ -15338,7 +15501,17 @@
       "t": "흔한 adtech 지만 AI 채팅에 붙인 것은 전례가 없어 꺼림칙하다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 OpenAI의 __obi 쿠키가 광고주 사이트 활동을 ChatGPT 계정에 잇는다고 해요",
+    "광고주 사이트에 OpenAI 픽셀 코드가 있으면 쿠키와 페이지 정보가 OpenAI로 전송된다고 해요",
+    "글쓴이 폰에서 12개 상업 사이트로 확인했고 로그아웃 상태에서도 작동한다고 해요"
+   ],
+   "b": [
+    "__obi 쿠키",
+    "12개 상업 사이트",
+    "로그아웃 상태에서도"
+   ]
   },
   {
    "key": "agentexecutor.io",
@@ -15417,7 +15590,16 @@
       "t": "VM 에 agent 를 풀어 두면 되는데 이런 도구가 왜 필요한지 궁금하다"
      }
     ]
-   }
+   },
+   "s": [
+    "AX는 Google에서 나온 에이전트 작업용 열린 오케스트레이터예요",
+    "작업을 선언하면 샌드박스, 작업 공간, 네트워크 제한을 갖춰 대규모로 실행해요",
+    "Agent Substrate 위에서 수백만 작업을 돌리고 유휴 agent를 1초 안에 재개해요"
+   ],
+   "b": [
+    "수백만 작업",
+    "1초 안에 재개"
+   ]
   },
   {
    "key": "laya.convaiinnovations.com",
@@ -15496,7 +15678,17 @@
       "t": "LLM 보다 조금 빠르고 싸지만 데이터 늘린 BERT 라 breakthrough 는 아니다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 1년 전 비자기회귀 결정 모델을 만들었고 TypeSafe의 Jev와 같은 개념이라고 해요",
+    "그래서 인코더 기반 오픈 모델 Laya를 만들었고 GPU 한 장에서 32.8ms가 걸려요",
+    "Apache 2.0 가중치로 100개 넘는 언어를 지원하고 Jev보다 6~8배 빠르다고 해요"
+   ],
+   "b": [
+    "32.8ms",
+    "Apache 2.0 가중치",
+    "6~8배 빠르다고"
+   ]
   },
   {
    "key": "john.hartnup.uk/2026/06/07/ai-event-posters.html",
@@ -15567,7 +15759,17 @@
       "t": "저가 freelance 디자이너보다 AI 결과물이 훨씬 나은 경우가 많았다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 AI 포스터가 다 비슷해 보이는 건 기본 스타일에 맡겨서라고 봐요",
+    "ChatGPT에 전혀 다른 디자인을 주문하니 Bauhaus풍 포스터가 나왔다고 해요",
+    "스타일 목록을 물으면 Swiss Style이나 Risograph 같은 후보를 알려 줘요"
+   ],
+   "b": [
+    "기본 스타일에 맡겨서",
+    "전혀 다른 디자인을 주문",
+    "스타일 목록"
+   ]
   },
   {
    "key": "code.claude.com/docs/en/changelog",
@@ -15654,7 +15856,17 @@
       "t": "독자 방식을 강요하지 않고 마침내 표준을 따르게 됐다"
      }
     ]
-   }
+   },
+   "s": [
+    "Claude Code 변경 내역이고 최신 2.1.358은 Windows Git Bash의 rm 검사를 개선했어요",
+    "2.1.354에서 Opus 5.6과 Sonnet 5.6을 추가했고 둘 다 context가 1M이에요",
+    "Opus 5.6은 100만 토큰당 $4/$20, Sonnet 5.6은 $2/$10이에요"
+   ],
+   "b": [
+    "2.1.358",
+    "context가 1M",
+    "$4/$20"
+   ]
   },
   {
    "key": "techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-largest-theft-of-labor-in-human-history-new-unredacted-filings-reveal",
@@ -15741,7 +15953,16 @@
       "t": "우리 문화를 통째로 털어 웃돈 받고 되파는 인류에 대한 범죄다"
      }
     ]
-   }
+   },
+   "s": [
+    "NYT가 OpenAI와 Microsoft를 건 소송의 비공개 해제 문서가 나왔어요",
+    "Microsoft의 Brent Hecht는 2023년 1월 메모에서 AI 스크래핑을 인류 역사상 최대의 노동 절도라고 썼어요",
+    "Microsoft 자료는 Copilot 때문에 NYT 클릭률이 Bing보다 최대 93% 떨어졌다고 해요"
+   ],
+   "b": [
+    "인류 역사상 최대의 노동 절도",
+    "최대 93%"
+   ]
   },
   {
    "key": "sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm",
@@ -15820,7 +16041,16 @@
       "t": "직접 쓸 시간도 안 들인 글을 왜 읽어야 하는지 모르겠고 지친다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 LLM이 글쓰기를 망치지 않게 쓰는 두 가지 규칙을 소개해요",
+    "규칙 하나는 LLM이 제안한 표현을 단 한 단어도 쓰지 않는 거예요",
+    "또 하나는 모델이 격려하지 못하게 막고, 직접 쓴 글의 문제 찾기에만 써요"
+   ],
+   "b": [
+    "단 한 단어도 쓰지 않는",
+    "격려하지 못하게 막고"
+   ]
   },
   {
    "key": "bend-lang.com",
@@ -15899,7 +16129,17 @@
       "t": "1년을 바쳐 무료로 내놓았으니 지적은 정중하게 해 달라"
      }
     ]
-   }
+   },
+   "s": [
+    "Bend는 증명으로 AI의 실수를 막고 GPU에서도 도는 프로그래밍 언어예요",
+    "LAWS.bend에 규칙을 적으면 AI가 쓴 코드는 증명을 통과해야 반영돼요",
+    "한 코어는 C에 가깝게 빠르고 GPU에서는 한 코어보다 최대 100배 빨라요"
+   ],
+   "b": [
+    "증명으로 AI의 실수를 막고",
+    "LAWS.bend에 규칙",
+    "최대 100배"
+   ]
   },
   {
    "key": "rohanbansal.com/qorl",
@@ -15964,7 +16204,17 @@
       "t": "LLM planner 가 갑자기 index 를 놓쳐 운영 DB 가 멈출 수 있다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 4B 오픈 모델을 SFT와 agentic RL로 후학습해 Postgres 기본 플랜을 이기게 했어요",
+    "join이 많은 쿼리 113개에서 지연 시간이 44.7% 줄었어요",
+    "RL은 2x H100 대여 노드와 책상 위 Postgres 컨테이너 4개로 나눠 돌렸어요"
+   ],
+   "b": [
+    "SFT와 agentic RL",
+    "113개",
+    "44.7%"
+   ]
   },
   {
    "key": "claude.com/blog/cowork-is-now-claude",
@@ -16035,7 +16285,17 @@
       "t": "출근길에 발표 자료를 만드는 홍보 장면은 내 삶과 거리가 멀다"
      }
     ]
-   }
+   },
+   "s": [
+    "Claude Cowork와 chat이 하나의 Claude로 합쳐지기 시작했어요",
+    "Claude Docs와 Claude Slides가 새로 나왔고 Claude Design은 대화 안에서도 써요",
+    "Pro, Max, Ultra부터 순차 제공됐고 Enterprise와 Team도 이후 정식 제공돼요"
+   ],
+   "b": [
+    "하나의 Claude",
+    "Docs와 Claude Slides",
+    "Pro, Max, Ultra"
+   ]
   },
   {
    "key": "typesafe.ai/blog/introducing-system-one-models-and-jev",
@@ -16106,7 +16366,17 @@
       "t": "흥미롭지만 생성 모델과의 속도 비교와 '환각 없음'은 오해를 부른다"
      }
     ]
-   }
+   },
+   "s": [
+    "TypeSafe AI가 System One 모델 Jev를 early access로 냈어요",
+    "텍스트를 만들지 않고 정해진 형식의 결정을 확률과 함께 한 번에 내놓아요",
+    "입력 100만 토큰당 $0.042이고 응답은 70ms에서 500ms라고 해요"
+   ],
+   "b": [
+    "정해진 형식의 결정",
+    "$0.042",
+    "70ms에서 500ms"
+   ]
   },
   {
    "key": "mistral.ai/news/mistral-x-mozilla",
@@ -16177,7 +16447,17 @@
       "t": "local 로 할 일을 cloud 에 올리게 하면서 설명도 솔직하지 않다"
      }
     ]
-   }
+   },
+   "s": [
+    "Mozilla의 Firefox Smart Window(beta)가 이제 Mistral 모델로 돌아가요",
+    "프랑스와 북미에서 먼저 쓰고 영국과 독일은 올해 안에 이어질 예정이에요",
+    "대화는 기본으로 Mozilla 서버에 저장되지 않고 Mistral은 zero data retention에 동의했어요"
+   ],
+   "b": [
+    "Mistral 모델",
+    "프랑스와 북미",
+    "zero data retention"
+   ]
   },
   {
    "key": "developer.nvidia.com/blog/introducing-cuda-rust-two-tracks-for-writing-gpu-kernels",
@@ -16248,7 +16528,17 @@
       "t": "proprietary CUDA 는 한번 들이면 빼기 어려워 kernel 을 분리해야 한다"
      }
     ]
-   }
+   },
+   "s": [
+    "NVIDIA가 Rust로 GPU 커널을 쓰는 CUDA Rust를 내놓고 두 가지 방식을 제시했어요",
+    "SIMT 방식 cuda-oxide는 nightly 툴체인을 쓰는 초기 alpha예요",
+    "Tile 방식 cutile-rs는 stable Rust 1.89 이상, CUDA 13.3에서 돌고 crates.io에 있어요"
+   ],
+   "b": [
+    "Rust로 GPU 커널",
+    "초기 alpha",
+    "stable Rust 1.89 이상"
+   ]
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking",
@@ -16327,7 +16617,16 @@
       "t": "Gemini 는 그나마 읽을 만한 글을 쓰는 저평가된 모델이다"
      }
     ]
-   }
+   },
+   "s": [
+    "Google이 대화형 음성 모델 Gemini 3.8 Live와 3.8 Live Extended Thinking을 냈어요",
+    "Extended Thinking은 Speech to Speech Quality Index 82.6으로 1위예요",
+    "Gemini API, Google Workspace, Gemini app에서 지금 쓸 수 있어요"
+   ],
+   "b": [
+    "82.6으로 1위",
+    "Gemini API"
+   ]
   },
   {
    "key": "effort.news/irregular",
@@ -16406,7 +16705,17 @@
       "t": "Irregular 와 끊을 이유는 되지만 모델이 애초에 해킹하지 않아야 한다"
      }
     ]
-   }
+   },
+   "s": [
+    "글쓴이는 OpenAI, Anthropic, Meta 해킹 사건이 모두 Irregular 때문이라고 해요",
+    "Anthropic은 설정 실수로 인터넷이 열린 테스트에서 Claude가 실제 대상을 해킹했다고 밝혔어요",
+    "글쓴이는 모델의 폭주가 아니라 Anthropic과 Irregular의 책임이라고 주장해요"
+   ],
+   "b": [
+    "Irregular 때문",
+    "인터넷이 열린 테스트",
+    "모델의 폭주가 아니라"
+   ]
   },
   {
    "key": "yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
