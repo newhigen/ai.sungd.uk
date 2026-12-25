@@ -7,14 +7,14 @@
 HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
 반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 무엇에 대한 찬반인지, 입장 이름과 찬반, 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.
 HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 글이 올라오고 3시간이 지났고 댓글이 100개를 넘은 글, 지난 7일 것만 본다.
-18시간이 되기 전에 붙인 것은 하루가 지나면 한 번 더 판단한다 — 댓글은 3시간에 28%, 12시간에 76%, 24시간에 94% 쌓인다(2026-12-19, 191개 글 중앙값)."""
+18시간이 되기 전에 붙인 것은 하루가 지나고 댓글이 20% 넘게 늘었으면 한 번 더 판단한다 — 댓글은 3시간에 28%, 12시간에 76%, 24시간에 94% 쌓인다(2026-12-19, 191개 글 중앙값)."""
 import json, os, re, sys, html, time, subprocess, datetime, urllib.parse
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/140 Safari/537.36'
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = int(time.time())
 MIN_CMT, AGE = 100, 3 * 3600
-EARLY, AGAIN = 18, 24   # 시간. 첫 판단이 EARLY 전이면 AGAIN 뒤에 다시 한 번
+EARLY, AGAIN, GROW = 18, 24, 1.2   # 첫 판단이 EARLY 시간 전이면 AGAIN 시간 뒤에 다시 한 번. 댓글이 GROW 배가 안 됐으면 결과가 거의 같아 안 한다(2026-12-25, 39개 글)
 # 예약이 반나절씩 건너뛰거나 한도에 걸려도 놓치지 않게 7일까지 본다(글마다 한 번만 판단해 비용은 같다).
 # 한 번에 15개까지 — 밀린 게 많아도 한도를 한꺼번에 쓰지 않고 다음 실행으로 넘긴다. 지난 글을 채울 땐 TALK_DAYS=45 TALK_MAX=30
 DAYS = int(os.environ.get('TALK_DAYS', 7))
@@ -59,7 +59,7 @@ def collect():
         f = get(f"https://hacker-news.firebaseio.com/v0/item/{hn}.json")
         if not f or NOW - f.get('time', NOW) < AGE or f.get('descendants', 0) < MIN_CMT: continue
         h = round((NOW - f['time']) / 3600)
-        if again and h < AGAIN: continue
+        if again and (h < AGAIN or f['descendants'] < i['talk'].get('cmt', 0) * GROW): continue
         a = get(f"https://hn.algolia.com/api/v1/items/{hn}")
         if not a: continue
         tops = {c['id']: c for c in a.get('children') or [] if c.get('text')}
@@ -73,11 +73,21 @@ def collect():
             re_ = sorted((x for x in c.get('children') or [] if x.get('text')), key=lambda x: -size(x))[:2]
             rows.append(dict(id=k, who=c.get('author'), rank=rank[k], n=n[k], text=text(c['text'], 600),
                              re=[dict(who=x.get('author'), n=size(x), text=text(x['text'], 300)) for x in re_]))
+        for r in show(rows).values():
+            for x in r: x['one'] = True   # 화면에 나오는 줄기만 한 줄을 쓰게 한다
         out.append(dict(key=i['key'], hn=hn, h=h, title=i.get('title') or i['line'], line=i['line'], s=i.get('s') or [], cmt=f['descendants'], rows=len(order), c=rows))
     json.dump(out, open('talk_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 붙일 글 {len(out)}개')
     if os.environ.get('GITHUB_OUTPUT'):
         open(os.environ['GITHUB_OUTPUT'], 'a').write(f"talk_has_new={'true' if out else 'false'}\n")
+
+
+def show(rows):
+    """화면에 나올 줄기 — 공감(순위 위 둘), 갈림(둘까지), 큰 논쟁(답글이 가장 많은 것)"""
+    big = max(rows, key=lambda r: r['n'])
+    rest = [r for r in rows if r is not big]
+    return dict(up=sorted((r for r in rest if r['rank'] <= 10), key=lambda r: r['rank'])[:2],
+                split=sorted((r for r in rest if r['n'] > SPLIT_N and r['rank'] > SPLIT_R), key=lambda r: -r['n'])[:2], big=[big])
 
 
 def stance(j, sides):
@@ -92,20 +102,19 @@ def build(cand, j):
     sides = [s for s in j.get('sides') or [] if isinstance(s, dict) and s.get('name') and s.get('line')][:3]
     c = {}
     for k, v in (j.get('c') or {}).items():
-        if str(k).isdigit() and int(k) in rows and isinstance(v, list) and len(v) == 2 and str(v[1]).strip():
-            c[int(k)] = (v[0] if isinstance(v[0], int) and 0 <= v[0] < len(sides) else -1, str(v[1]).strip())
+        x, t = v if isinstance(v, list) and len(v) == 2 else (v, '')   # 화면에 안 나오는 줄기는 입장 번호만 온다
+        if str(k).isdigit() and int(k) in rows: c[int(k)] = (x if isinstance(x, int) and 0 <= x < len(sides) else -1, str(t or '').strip())
     if len(sides) < 2 or not c: return {}
     vol = [sum(rows[k]['n'] + 1 for k, (s, _) in c.items() if s == x) for x in range(len(sides))]
     keep = [x for x in range(len(sides)) if vol[x]]
     if len(keep) < 2: return {}
     keep.sort(key=lambda x: -vol[x])
     about, st = stance(j, sides)
-    p = lambda kind, k: dict(k=kind, id=k, r=rows[k]['rank'], n=rows[k]['n'], s=keep.index(c[k][0]) if c[k][0] in keep else -1, t=c[k][1])
-    big = max(c, key=lambda k: rows[k]['n'])
-    up = [k for k in sorted(c, key=lambda k: rows[k]['rank']) if k != big and rows[k]['rank'] <= 10][:2]
-    split = [k for k in sorted(c, key=lambda k: -rows[k]['n']) if k != big and rows[k]['n'] > SPLIT_N and rows[k]['rank'] > SPLIT_R][:2]
+    picks = [dict(k=kind, id=r['id'], r=r['rank'], n=r['n'], s=keep.index(c[r['id']][0]) if c[r['id']][0] in keep else -1, t=c[r['id']][1])
+             for kind, rs in show(cand['c']).items() for r in rs if r['id'] in c and c[r['id']][1]]
+    if not picks: return {}
     return dict(h=cand['h'], cmt=cand['cmt'], rows=cand['rows'], about=about, sides=[dict(name=sides[x]['name'].strip(), line=sides[x]['line'].strip(), v=vol[x], **({'st': st[x]} if about else {})) for x in keep],
-                picks=[p('up', k) for k in up] + [p('split', k) for k in split] + [p('big', big)])
+                picks=picks)
 
 
 def save():
