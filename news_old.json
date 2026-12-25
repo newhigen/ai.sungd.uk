@@ -17663,7 +17663,10 @@
      }
     ]
    },
-   "try_": 2
+   "s": [
+    "Google이 Gemini app 의 Windows 판을 냈다는 블로그 글이에요."
+   ],
+   "b": []
   },
   {
    "key": "twitter.com/deepseek_ai/status/2097930608790167907",
@@ -18458,7 +18461,7 @@
      }
     ]
    },
-   "try_": 2
+   "try_": 3
   },
   {
    "key": "manualdousuario.net/en/libreoffice-download-record-no-ai",
@@ -18880,7 +18883,14 @@
      }
     ]
    },
-   "try_": 2
+   "s": [
+    "Cerebras Inference 문서의 Model Catalog 페이지예요.",
+    "카탈로그에 Inkling 2 Small Preview, Qwen 3.8 27B, OpenAI GPT OSS 가 올라 있어요."
+   ],
+   "b": [
+    "Model Catalog",
+    "Qwen 3.8 27B"
+   ]
   },
   {
    "key": "collusion.wiki",
