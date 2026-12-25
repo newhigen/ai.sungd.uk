@@ -85,6 +85,37 @@
    "why": "트윗 한 줄 화제라 쓰는 흐름과 멀어요"
   },
   {
+   "key": "twitter.com/ky__zo/status/2136193907243286847",
+   "of": null,
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "group": "buzz",
+   "line": "Opus 5.6 — 결정 기록과 다른 기능을 구현했다는 트윗",
+   "short": "Opus 5.6 불일치",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "co": "기타",
+   "date": "2026-12-25",
+   "pts": 581,
+   "hn": "51048937",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "한 사용자가 Opus 5.6 이 자기 프로젝트의 결정 기록을 어겼다고 트윗을 올렸어요.",
+    "decision board 의 결정을 읽은 Opus 가 FEATURES.md 에 \"I said no\" 항목을 따로 만들었다고 해요.",
+    "Opus 가 자기 기능과 규칙, 사업 내용까지 구현했다는 주장이에요."
+   ],
+   "b": [
+    "decision board",
+    "\"I said no\" 항목",
+    "자기 기능과 규칙"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "github.com/openai/codex/issues/70477",
    "of": null,
    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -2224,6 +2255,29 @@
    "w": 1,
    "event": "",
    "url": "https://zdnet.co.kr/view/?no=20261222155812",
+   "co": "피클",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "yna.co.kr/view/AKR20261222142000017",
+   "of": null,
+   "title": "AI 에이전트 피클, 1천억원 투자 유치…알토스벤처스 등 참여",
+   "group": "skip",
+   "line": "피클 — 1000억원 투자 중복",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.yna.co.kr/view/AKR20261222142000017",
    "co": "피클",
    "date": "2026-12-22",
    "pts": 0,
@@ -28244,387 +28298,7 @@
      }
     ]
    }
-  },
-  {
-   "key": "wired.com/story/nvidia-employees-petition-for-jensen-huangs-return",
-   "of": null,
-   "title": "Nvidia employees petition to bring back Jensen Huang",
-   "group": "skip",
-   "line": "Nvidia 직원들 — Jensen Huang 복귀 청원",
-   "short": "Nvidia 청원",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
-   "co": "기타",
-   "date": "2026-11-13",
-   "pts": 737,
-   "hn": "50477231",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 697,
-    "rows": 91,
-    "sides": [
-     {
-      "name": "사임 당연 편",
-      "line": "반복된 비행과 수출 의혹이라 복귀는 안 된다",
-      "v": 402,
-      "st": "c"
-     },
-     {
-      "name": "복귀 지지 편",
-      "line": "회사를 키운 CEO 이니 돌아올 기회를 줘야 한다",
-      "v": 114,
-      "st": "p"
-     },
-     {
-      "name": "의혹 신중 편",
-      "line": "spy 설은 증거가 부족하고 배후를 따져 봐야 한다",
-      "v": 11,
-      "st": "m"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50478397,
-      "r": 2,
-      "n": 22,
-      "t": "Megaspeed 가 규제 회피용인 걸 Jensen 이 몰랐다고 믿기 어렵다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50480911,
-      "r": 3,
-      "n": 23,
-      "t": "아내를 속이는 사람의 인격 문제를 왜 아무도 안 따지는지 모르겠다",
-      "s": 0
-     },
-     {
-      "k": "split",
-      "id": 50477433,
-      "r": 45,
-      "n": 19,
-      "t": "이런 청원에 왜 참여하나, 판단력이 나쁘다는 증거다",
-      "s": 0
-     },
-     {
-      "k": "split",
-      "id": 50477449,
-      "r": 47,
-      "n": 13,
-      "t": "잘못엔 벌을 주되 산업과 미국 경쟁력은 다치지 않게 할 수 없나",
-      "s": 1
-     },
-     {
-      "k": "big",
-      "id": 50477536,
-      "r": 1,
-      "n": 329,
-      "t": "불륜이 세 건에 수출 위반 의혹까지면 실수가 아니라 행동 양식이다",
-      "s": 0
-     }
-    ],
-    "about": "Jensen Huang 복귀"
-   }
-  },
-  {
-   "key": "status.claude.com/incidents/nn11wk485zfn",
-   "of": null,
-   "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-   "group": "skip",
-   "line": "Claude 장애 — 로그인 오류 공지",
-   "short": "Claude 장애",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://status.claude.com/incidents/nn11wk485zfn",
-   "co": "Anthropic",
-   "date": "2026-11-13",
-   "pts": 403,
-   "hn": "50481187",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 392,
-    "rows": 82,
-    "sides": [
-     {
-      "name": "의존 걱정 편",
-      "line": "Claude 가 멈추면 일을 못 할 만큼 의존이 커졌다",
-      "v": 208
-     },
-     {
-      "name": "원인 추측 편",
-      "line": "Microsoft 장애와 인증 문제가 얽힌 듯 보인다",
-      "v": 43
-     },
-     {
-      "name": "서비스 불만 편",
-      "line": "이 정도 장애와 공지라면 대안을 찾아야 한다",
-      "v": 18
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50482174,
-      "r": 2,
-      "n": 8,
-      "t": "모두가 겪는 큰 장애는 오히려 다들 어깨 으쓱하고 만다",
-      "s": -1
-     },
-     {
-      "k": "up",
-      "id": 50481255,
-      "r": 3,
-      "n": 27,
-      "t": "session 이 갑자기 재로그인을 요구하는데 Microsoft 장애 여파인가",
-      "s": 1
-     },
-     {
-      "k": "big",
-      "id": 50481273,
-      "r": 1,
-      "n": 186,
-      "t": "직무에 따라 뜻밖의 휴일이거나 오랜만의 큰 스트레스다",
-      "s": 0
-     }
-    ],
-    "about": ""
-   }
-  },
-  {
-   "key": "deepmind.google/blog/introducing-gemini-4-hydrogen",
-   "of": null,
-   "title": "Introducing Gemini 4 Hydrogen",
-   "group": "skip",
-   "line": "Introducing Gemini 4 Hydrogen — 같은 발표",
-   "short": "Hydrogen",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "co": "Google",
-   "date": "2026-11-13",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen",
-   "of": null,
-   "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers",
-   "group": "skip",
-   "line": "Gemini 4 Hydrogen — 개발자용 같은 발표",
-   "short": "Hydrogen",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
-   "co": "Google",
-   "date": "2026-11-13",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
-   "of": null,
-   "title": "Gemini 4 Hydrogen",
-   "group": "try",
-   "line": "Gemini 4 Hydrogen",
-   "short": "Gemini 4 Hydrogen",
-   "note": "Gemini 앱과 Antigravity 에서 골라 보기",
-   "w": 3,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-   "co": "Google",
-   "date": "2026-11-13",
-   "pts": 166,
-   "hn": "50471431",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google이 일상 코딩과 agent 작업용 모델 Gemini 4 Hydrogen을 냈어요.",
-    "Artificial Analysis Intelligence Index에서 기본 high 단계 51로 Argon의 50을 넘어요.",
-    "Gemini 앱, AI Studio, API, Google AI Pro와 Ultra 구독자의 Antigravity에서 오늘부터 써요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "일상 코딩과 agent 작업용",
-    "high 단계 51"
-   ],
-   "video": "https://www.youtube.com/watch?v=RxS0b_izj_4",
-   "talk": {
-    "cmt": 356,
-    "rows": 67,
-    "sides": [
-     {
-      "name": "이름 혼란 편",
-      "line": "원소 이름으로는 모델의 급과 순서를 알 수 없다",
-      "v": 130,
-      "st": "c"
-     },
-     {
-      "name": "성능 호평 편",
-      "line": "중간급 모델로 frontier 에 가깝고 실전에 쓸 만하다",
-      "v": 58,
-      "st": "p"
-     },
-     {
-      "name": "제품 불만 편",
-      "line": "가격, 앱 완성도, 계정 정지가 발목을 잡는다",
-      "v": 56,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50471754,
-      "r": 2,
-      "n": 24,
-      "t": "값이 3.8 Flash 정가와 같은데 싸고 빠른 급을 버리는 건가",
-      "s": 2
-     },
-     {
-      "k": "up",
-      "id": 50472732,
-      "r": 3,
-      "n": 19,
-      "t": "Gemini 앱 오류와 빠진 기능 때문에 자꾸 OpenAI 로 돌아간다",
-      "s": 2
-     },
-     {
-      "k": "split",
-      "id": 50471630,
-      "r": 38,
-      "n": 11,
-      "t": "이름 순서가 알파벳도 원자량도 아니라 터무니없다",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50472105,
-      "r": 1,
-      "n": 95,
-      "t": "원소 이름으로는 비교할 모델의 급을 알 수 없어 마음에 안 든다",
-      "s": 0
-     }
-    ],
-    "about": "Gemini 4 Hydrogen"
-   }
-  },
-  {
-   "key": "antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
-   "of": null,
-   "title": "Gemini 4 Hydrogen and Orchestrator",
-   "group": "try",
-   "line": "Antigravity Orchestrator — 모델 자동 전환",
-   "short": "Orchestrator",
-   "note": "Antigravity 모델 선택에서 Orchestrator (Argon) 골라 보기",
-   "w": 2,
-   "event": "",
-   "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-   "co": "Google",
-   "date": "2026-11-13",
-   "pts": 400,
-   "hn": "50472260",
-   "gn": "37077",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google이 Antigravity에 Gemini 4 Hydrogen과 Orchestrator 선택지를 넣었어요.",
-    "Orchestrator는 한 작업 중에 Carbon과 Hydrogen을 오가고, Terminal-Bench 4.1에서 quota 24% 적게, 19% 빠르게 끝냈어요.",
-    "Google AI Pro 유료 구독자는 Orchestrator (Argon)을, Ultra는 Carbon 판도 쓸 수 있어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Orchestrator",
-    "quota 24% 적게, 19% 빠르게",
-    "Ultra는 Carbon 판도"
-   ],
-   "video": "https://antigravity.google/og/blog/gemini-4-hydrogen-in-google-antigravity.mp4",
-   "talk": {
-    "cmt": 164,
-    "rows": 29,
-    "sides": [
-     {
-      "name": "기능 환영 편",
-      "line": "빠른 모델과 자동 전환은 반갑고 성능도 좋다",
-      "v": 40,
-      "st": "p"
-     },
-     {
-      "name": "이름 혼란 편",
-      "line": "새 이름 체계로는 어느 모델이 위인지 알 수 없다",
-      "v": 38,
-      "st": "c"
-     },
-     {
-      "name": "요금과 제약 편",
-      "line": "구독 제한과 가성비, 도구 완성도가 아쉽다",
-      "v": 15,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50473254,
-      "r": 2,
-      "n": 6,
-      "t": "advisor 방식과 비슷한데 caching 을 어떻게 맞추는지 궁금하다",
-      "s": -1
-     },
-     {
-      "k": "up",
-      "id": 50483261,
-      "r": 3,
-      "n": 2,
-      "t": "구독을 자사 harness 에만 묶어 두는 게 답답하다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50475502,
-      "r": 1,
-      "n": 35,
-      "t": "Argon 과 Carbon 이 너무 느려서 새 Flash 급이 아주 반갑다",
-      "s": 0
-     }
-    ],
-    "about": "Antigravity Orchestrator"
-   }
   }
  ],
- "judged_at": 1798193482
+ "judged_at": 1798220224
 }
