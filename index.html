@@ -203,6 +203,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .ls li{position:relative;padding:2px 0 2px 13px}#news .ls li::before{content:"";position:absolute;left:1px;top:10px;width:4px;height:4px;border-radius:50%;background:var(--acc)}#news .ls b{font-weight:600;color:var(--ink)}
 #news .mt{font-size:12px;line-height:18px;color:var(--sub);margin-bottom:8px}
 /* HN 반응 — 찬성, 중립, 반대 세 칸(너비가 비율)과 그 아래 대표 댓글 말풍선. 자리가 편, 색이 반응이다 */
+#news .tk0{margin-top:12px;font-size:12.5px;line-height:18px;color:#9aa0a8}
 #news .hc:has(.tk){width:min(780px,calc(100vw - 48px))}
 #news .tk{--mn:150px;--no:64px;margin-top:14px;font-size:13.5px;line-height:19px;color:#3a3d44}#news .tk em{font-style:normal}#news .tk svg{display:block;flex:none}
 #news .tkh{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:12.5px;line-height:18px;font-weight:600;color:var(--sub)}#news .tkh span+span{font-weight:400;color:#9aa0a8;white-space:nowrap}#news .tkh em{margin-left:8px;color:var(--ink)}
@@ -555,7 +556,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
       big: ['답글 최다', '<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2zM18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>', '#e7e1ff', '#5b3fd1']};
     // 합이 to 가 되는 정수로 — 버림한 뒤 나머지가 큰 것부터 1씩
     const pct = (v, to) => { const n = v.reduce((a, b) => a + b, 0), x = v.map(a => a / n * to), f = x.map(Math.floor); x.map((a, k) => k).sort((a, b) => x[b] - f[b] - x[a] + f[a]).slice(0, to - f.reduce((a, b) => a + b, 0)).forEach(k => f[k]++); return f };
-    const talk = i => { const t = i.talk; if (!t || !t.sides) return '';
+    const talk = i => { const t = i.talk; if (!t || !t.sides) return i.hnc === undefined ? '' : `<p class="tk0">${i.hnc < 0 ? 'HN에서 토론을 못 찾았어요' : !i.hnc ? 'HN에 올라왔지만 댓글이 없어요' : i.hnc < 20 ? `HN 댓글이 ${i.hnc}개뿐이에요` : `HN 댓글 ${i.hnc}개, 아직 분석 전이에요`}</p>`;
       const nm = s => esc(s.name.replace(/ 편$/, '')), S = t.sides.map((s, k) => ({...s, ps: t.picks.filter(p => p.s === k)})), lost = t.picks.filter(p => !(p.s >= 0));   // lost 는 어느 편도 아닌 댓글
       const C = t.about ? [...'pmc'].map(k => { const [n, d, bg, tx, h, at] = ST[k]; return {n, d, bg, tx, h, at, s: S.filter(s => s.st === k)} })
         : S.map((s, k) => ({n: nm(s), d: '#93a1c2', bg: '#eef1f7', tx: '#3c4a6b', h: '#33425f', at: k ? k < S.length - 1 ? 'm' : 'r' : 'l', s: [s]}));
