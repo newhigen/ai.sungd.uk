@@ -91,7 +91,7 @@ def collect():
         except Exception as e:
             print(f'::warning::도구 노트를 못 읽었다 — {e}')
     cut = day(NOW - KEEP)
-    T['items'] = sorted([i for i in T['items'] if i['date'] >= cut] + new, key=lambda i: i['date'], reverse=True)
+    T['items'] = sorted([i for i in T['items'] if i['date'] >= cut or i.get('line')] + new, key=lambda i: i['date'], reverse=True)
     dump('tools.json', T)
     # 중요도가 없는 것 — 도구 새 기능과 소식(버림, 묶음 안 글 빼고)
     N = load('news.json', {'items': []})

@@ -71,7 +71,7 @@ jobs:
           git config user.name "ai-pick-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet news.json; then
-            git add news.json
+            git add news.json news_old.json
             git commit -m "chore(news): 소식 갱신 (Claude)"
             git push
           fi

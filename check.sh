@@ -5,7 +5,7 @@
 #
 # 1) index.html 의 인라인 <script> 전부 문법 검사 — 하나라도 깨지면 탭이 안 뜬다
 # 2) 구간 표식 — 갱신 스크립트가 경계로 쓰는 줄이 하나씩 있는지 (CLAUDE.md 「경고」)
-# 3) JSON — news.json, models.json
+# 3) JSON — news.json, news_old.json, models.json
 # 4) scripts/*.py — 문법, 그리고 ruff 가 있으면 정의 안 된 이름
 set -uo pipefail
 cd "$(dirname "$0")"
@@ -48,7 +48,7 @@ else:
     print(f'✓ 구간 표식 ({len(marks)}개)')
 
 jbad = []
-for name in ('news.json', 'models.json'):
+for name in ('news.json', 'news_old.json', 'models.json'):
     try: json.load(open(name, encoding='utf-8'))
     except Exception as e: jbad.append(f'{name}: {e}')
 if jbad:
@@ -56,7 +56,7 @@ if jbad:
     print('✗ JSON')
     for line in jbad: print('   ' + line)
 else:
-    print('✓ JSON (news.json, models.json)')
+    print('✓ JSON (news.json, news_old.json, models.json)')
 sys.exit(bad)
 PY
 

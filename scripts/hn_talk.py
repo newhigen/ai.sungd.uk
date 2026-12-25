@@ -19,6 +19,7 @@ EARLY, AGAIN, GROW = 18, 24, 1.2   # 첫 판단이 EARLY 시간 전이면 AGAIN 
 # 예약이 반나절씩 건너뛰거나 한도에 걸려도 놓치지 않게 7일까지 본다(글마다 한 번만 판단해 비용은 같다).
 # 한 번에 15개까지 — 밀린 게 많아도 한도를 한꺼번에 쓰지 않고 다음 실행으로 넘긴다. 지난 글을 채울 땐 워크플로를 talk_days=45 로 돌린다
 DAYS = int(os.environ.get('TALK_DAYS', 7))
+FILE = os.environ.get('TALK_FILE', 'news.json')   # 6주가 지난 소식은 news_old.json
 MAX = int(os.environ.get('TALK_MAX', 15))
 TOP = 10        # 순위 위에서 몇, 답글 많은 쪽에서 몇을 판단에 넘기나
 SPLIT_N, SPLIT_R = 8, 30   # 갈림: 답글이 8개 넘게 달렸는데 순위가 30위 밖으로 내려앉은 줄기
@@ -48,7 +49,7 @@ def by_url(u):
 
 
 def collect():
-    state = json.load(open('news.json', encoding='utf-8'))
+    state = json.load(open(FILE, encoding='utf-8'))
     cut = (datetime.datetime.now(KST).date() - datetime.timedelta(days=DAYS)).isoformat()
     out = []
     for i in state['items']:
@@ -124,7 +125,7 @@ def save():
     except (OSError, ValueError): return print('talk_new.json 이 없어요')
     try: judged = {j['key']: j for j in json.load(open('talk_judged.json', encoding='utf-8')) if isinstance(j, dict) and j.get('key')}
     except (OSError, ValueError): judged = {}
-    state = json.load(open('news.json', encoding='utf-8'))
+    state = json.load(open(FILE, encoding='utf-8'))
     got = 0
     for i in state['items']:
         # 판단이 아예 안 돌았으면(한도, 오류) 비워 두고 다음 실행에서 다시 묻는다. 돌았는데 틀린 답이면 {} — 다시 부르지 않는다
@@ -132,7 +133,7 @@ def save():
         i['talk'] = build(cands[i['key']], judged[i['key']]) or i.get('talk') and {**i['talk'], 'h': EARLY} or {}   # 두 번째가 틀리면 첫 판단을 남긴다
         if i['talk'] and not i.get('hn'): i['hn'] = cands[i['key']]['hn']   # 카드에 「Hacker News 댓글」 링크가 생긴다
         got += bool(i['talk'])
-    json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(state, open(FILE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'HN 반응 {got}/{len(cands)}개 붙임')
 
 
