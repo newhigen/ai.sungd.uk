@@ -18,6 +18,7 @@ news.json     소식 탭 원본. 6주치. save_news.py 만 고친다. 탭을 열
 news_old.json 6주가 지난 소식(8/24 부터). save_news.py 가 news.json 에서 옮긴다. 「전체」를 누를 때만 받는다
 scripts/      update_models.py — Artificial Analysis 출시일과 점수, 세 도구의 노트와 모델 목록을 읽어 `#mstat` JSON 을 다시 쓴다
               소식 — collect_news.py(수집) → judge.py news(news_prompt.md) → save_news.py(news.json 에 쌓음). 그리기는 index.html
+              빈 요약 — fill_sum.py(원문 다시 받기) → judge.py sum(sum_prompt.md) → fill_sum.py save. 원문 받기는 body.py
               HN 반응 — hn_talk.py(모으기) → judge.py talk(talk_prompt.md) → hn_talk.py save(news.json 의 talk)
               도구 노트와 중요도 — tools.py(세 도구 새 기능을 tools.json 에) → judge.py rate(rate_prompt.md, 소식과 노트에 imp 1~3) → tools.py save
 ```

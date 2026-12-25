@@ -17,15 +17,11 @@
 후보마다 본문을 r.jina.ai 로 받아 둔다 — 판단이 3줄 요약을 쓴다. openai.com 은 봇을 막고, github.com 은 jina 가 막혀 원 페이지를 푼다."""
 import re, json, os, time, subprocess, datetime, urllib.parse, html
 from email.utils import parsedate_to_datetime
+from body import fetch, body, hn_item
 
-UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/140 Safari/537.36'
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = int(time.time())
 T0 = NOW - int(os.environ.get('NEWS_DAYS', 8)) * 86400  # 처음 채울 때만 넓힌다
-
-def fetch(u, t=20):
-    try: return subprocess.run(['curl', '-sL', '--max-time', str(t), '-A', UA, u], capture_output=True, text=True, timeout=t + 5).stdout
-    except Exception: return ''
 
 def norm(u):
     u = re.sub(r'^https?://(www\.)?', '', u.strip()).rstrip('/')
@@ -217,17 +213,11 @@ for k, g in gn.items():
     if k in judged: continue
     if k in cand: cand[k]['gn'] = g; continue
     if g['pts'] >= 20 and g['date'] >= kst(T0) and GNAI.search(g['title'] + ' ' + g['desc'][:80]):
-        add(k, url=g['url'], title=g['title'], co='기타', official=False, date=g['date'], src='gn')
+        h = hn_item(g['url'])   # Ask HN 이 긱뉴스로 먼저 들어오면 점수와 댓글을 HN 에서 붙인다
+        add(k, url=g['url'], title=g['title'], co='기타', official=False, date=g['date'], src='gn', **(dict(hn=str(h['id']), pts=h.get('score', 0), cmt=h.get('descendants', 0)) if h.get('id') else {}))
         cand[k]['gn'] = g
 
 # ── 본문을 받아 둔다 — 묶음 글은 안의 발표를 세고, 나머지는 3줄 요약을 쓴다 ──
-def body(u):
-    b = fetch('https://r.jina.ai/' + u, 60)
-    if len(b) < 800 or 'AbuseAlleviationError' in b[:400]:  # jina 가 막힌 곳(github.com 등)은 원 페이지의 글만
-        x = fetch(u)
-        m = re.search(r'<article.*?</article>', x, re.S) or re.search(r'<main.*?</main>', x, re.S)
-        b = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(script|style)[^>]*>.*?</\1>', '', m.group(0) if m else '', flags=re.S)))
-    return re.sub(r'\]\(https?://[^)]*\.(?:png|jpe?g|webp|gif)[^)]*\)', ']', b)  # 이미지 주소는 걷어 낸다(설명만 남게)
 new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
 # 판단(judge.py)은 3시간에 한 번 — 공식 발표나 1000점 넘는 글이 오면 바로
 big = any((c['official'] and c['src'] != 'cc') or c['pts'] >= 1000 for c in new)
@@ -238,7 +228,7 @@ if new and all(c['src'] == 'svc' for c in new) and NOW - state.get('judged_at', 
     print(f'비서 서비스 기사 {len(new)}개뿐 — 다른 소식과 같이'); new = []
 for c in new:  # 본문은 이번에 판단할 후보만 받는다
     c['bundle'] = bool(c['official'] and BUNDLE.search(c['title'] + ' ' + c.get('desc', '')))
-    if 'ycombinator.com' in c['url'] or c.get('body'): continue  # HN 글 자체(Ask HN 등)는 본문이 없고, 릴리스는 이미 받았다
+    if c.get('body'): continue  # 릴리스는 이미 받았다
     # 묶음은 받을 때마다 길이가 달라 넉넉히. 공식 글이 아니면 앞 6천 자, 비서 기사는 3천 자로 요약한다
     c['body'] = body(c['url'])[:60000 if c['bundle'] else 12000 if c['official'] else 3000 if c['src'] == 'svc' else 6000]
 json.dump(new, open('news_new.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

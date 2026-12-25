@@ -38,11 +38,15 @@ def text(t, n):
 def size(c): return sum(1 + size(k) for k in c.get('children') or [] if k.get('text'))
 
 
-def norm(u): return re.sub(r'^https?://(www\.)?', '', u or '').split('#')[0].split('?')[0].rstrip('/').lower()
+def norm(u):
+    q = re.search(r'[?&]((?:v|id)=[^&#]+)', u or '')   # 유튜브와 HN 은 ? 뒤가 글 번호라 떼면 다른 글과 같아진다
+    return (re.sub(r'^https?://(www\.)?', '', u or '').split('#')[0].split('?')[0].rstrip('/') + ('?' + q.group(1) if q else '')).lower()
 
 
 def by_url(u):
     """HN 이 아닌 곳(공식 블로그, 긱뉴스, 뉴스)에서 들어온 글도 HN 에서 따로 토론됐으면 그 글을 쓴다. 주소가 같은 것 중 댓글이 가장 많은 것"""
+    m = re.search(r'news\.ycombinator\.com/item\?id=(\d+)', u)
+    if m: return int(m.group(1))
     q = 'https://hn.algolia.com/api/v1/search?' + urllib.parse.urlencode({'query': norm(u), 'restrictSearchableAttributes': 'url', 'tags': 'story', 'hitsPerPage': 10})
     h = [x for x in (get(q) or {}).get('hits', []) if norm(x.get('url')) == norm(u) and (x.get('num_comments') or 0) >= FEW]
     return int(max(h, key=lambda x: x['num_comments'])['objectID']) if h else None
