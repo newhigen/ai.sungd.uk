@@ -4352,6 +4352,29 @@
    "why": "짧은 에세이라 할 일이 없어요"
   },
   {
+   "key": "rswebsols.com/news/amazon-collaborates-with-ai-assistant-company-instinct-for-shopping-innovations/",
+   "of": null,
+   "title": "Amazon Collaborates with AI Assistant Company Instinct for Shopping Innovations",
+   "group": "skip",
+   "line": "Instinct — Amazon 제휴 중복",
+   "short": "Instinct",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.rswebsols.com/news/amazon-collaborates-with-ai-assistant-company-instinct-for-shopping-innovations/",
+   "co": "Instinct",
+   "date": "2026-12-21",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "pinpointnews.co.kr/news/articleView.html?idxno=515992",
    "of": null,
    "title": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다",
@@ -4914,6 +4937,38 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "of": null,
+   "title": "Getting Started with Open Models",
+   "group": "buzz",
+   "line": "Getting Started with Open Models",
+   "short": "Open model 입문",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "co": "기타",
+   "date": "2026-12-21",
+   "pts": 720,
+   "hn": "50991550",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "open-weight 모델을 바로 써 보는 입문 가이드 글이에요.",
+    "agent harness는 OpenCode부터 시작하고, 모델은 OpenRouter에 10~20달러를 넣어 써 보라고 해요.",
+    "frontier급 open 모델은 직접 돌리기 어렵고, 로컬은 LM Studio로 작은 모델을 돌려요."
+   ],
+   "b": [
+    "open-weight 모델",
+    "OpenCode",
+    "OpenRouter에 10~20달러",
+    "LM Studio"
+   ],
+   "thread": "Open weight 경쟁",
    "all": []
   },
   {
@@ -27557,5 +27612,5 @@
    }
   }
  ],
- "judged_at": 1798152207
+ "judged_at": 1798165424
 }
