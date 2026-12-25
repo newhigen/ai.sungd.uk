@@ -8,7 +8,7 @@
 돈은 Claude Max 에 딸린 API 크레딧(달마다 100달러)에서 나간다. 그 크레딧은 Claude Code(claude -p)에는 못 써서 API 를 바로 부른다.
 인증은 키 없이 GitHub 이 이 실행에 주는 신분 토큰으로 한다(Workload Identity Federation, main 브랜치만). 토큰은 한 번만 쓸 수 있어 부를 때마다 새로 받는다.
 실패하면 아무것도 안 쓰고 1 로 끝난다 — 저장 단계가 비워 두고 다음 실행에서 다시 묻는다."""
-import json, os, re, sys, urllib.request
+import datetime, json, os, re, sys, urllib.request
 import anthropic
 
 PRICE = (2, 10)   # 100만 토큰에 달러(입력, 출력). Sonnet 5.5 와 5.6 이 같다
@@ -20,17 +20,23 @@ def load(p): return json.load(open(p, encoding='utf-8'))
 def read(p): return open(p, encoding='utf-8').read()
 
 
-def past(last=None):
-    """이미 가른 소식 — 겹침과 줄기 이름을 보는 데 필요한 칸만"""
+def past():
+    """이미 가른 소식 — 겹침과 줄기 이름을 보는 데 필요한 것만 한 줄씩. 후보는 지난 8일 글이라 3주 치면 넉넉하고, 버린 것은 8일 치만"""
     items = load('news.json')['items']
-    if last: items = [i for i in items if i['group'] != 'skip'][:last]
-    return [{**{k: i[k] for k in ('key', 'date', 'co', 'group', 'line', 'thread') if i.get(k)},
-             **({'all': [{k: a[k] for k in ('name', 'thread') if a.get(k)} for a in i['all']]} if i.get('all') else {})} for i in items]
+    ago = lambda n: (datetime.date.today() - datetime.timedelta(days=n)).isoformat()
+    names = dict.fromkeys(x['thread'] for i in items for x in [i, *(i.get('all') or [])] if x.get('thread'))
+    rows = [f"{i['date'][5:]} {i['co']} {i['group']} {i['line']}" + (f" [{i['thread']}]" if i.get('thread') else '')
+            + (' / 안의 발표: ' + ', '.join(a['name'] for a in i['all']) if i.get('all') else '')
+            for i in items if i['date'] >= ago(8 if i['group'] == 'skip' else 21)]
+    return '줄기 이름: ' + ', '.join(names) + '\n' + '\n'.join(dict.fromkeys(rows))
 
 
 def files(job):
-    out = {f'{job}_new.json': load(f'{job}_new.json')}
-    if job in ('news', 'rate'): out['news.json'] = past(120 if job == 'rate' else None)
+    new = load(f'{job}_new.json')
+    out = {f'{job}_new.json': new}
+    if job == 'news': out['past.txt'] = past()
+    if job == 'rate' and any(x['kind'] == 'tool' for x in new):   # 도구 새 기능과 같은 소식(same)을 찾을 때만
+        out['past.txt'] = '\n'.join(f"{i['key']} | {i['line']}" for i in load('news.json')['items'] if i['group'] in ('try', 'know'))
     if job == 'rate': out['scripts/news_prompt.md 의 「주인」 절'] = re.search(r'## 주인\n(.*?)\n## ', read('scripts/news_prompt.md'), re.S).group(1)
     return out
 
