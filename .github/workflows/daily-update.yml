@@ -76,6 +76,25 @@ jobs:
             git push
           fi
 
+      # ── 빈 요약: 원문을 못 받아 요약이 빈 소식을 세 번까지 다시 받아 채운다. 모으기는 토큰 0 ──
+      - name: Collect missing summaries
+        id: sum
+        run: python scripts/fill_sum.py || echo "sum_has_new=false" >> "$GITHUB_OUTPUT"
+
+      - name: Judge and save missing summaries
+        run: |
+          if [ "${{ steps.sum.outputs.sum_has_new }}" = "true" ]; then
+            python scripts/judge.py sum || echo "::warning::summary judging returned non-zero"
+            python scripts/fill_sum.py save
+          fi
+          git config user.name "ai-pick-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add news.json news_old.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(news): 빈 요약 채움 (Claude)"
+            git pull -q --rebase --autostash && git push
+          fi
+
       # ── HN 반응: 3시간이 지나 댓글이 100개(하루가 지났으면 20개)를 넘은 HN 글에. 일찍 붙인 것은 하루 뒤 댓글이 20% 넘게 늘었으면 한 번 더. 모으기와 붙이기는 토큰 0, 판단만 Claude API ──
       - name: Collect HN talk
         id: talk

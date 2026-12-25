@@ -3,6 +3,7 @@
 
   python scripts/judge.py news   news_new.json → news_judged.json (news_prompt.md)
   python scripts/judge.py talk   talk_new.json → talk_judged.json (talk_prompt.md)
+  python scripts/judge.py sum    sum_new.json → sum_judged.json (sum_prompt.md)
   python scripts/judge.py rate   rate_new.json → rate_judged.json (rate_prompt.md)
 
 돈은 Claude Max 에 딸린 API 크레딧(달마다 100달러)에서 나간다. 그 크레딧은 Claude Code(claude -p)에는 못 써서 API 를 바로 부른다.
@@ -13,7 +14,7 @@ import anthropic
 
 PRICE = (2, 10)   # 100만 토큰에 달러(입력, 출력). Sonnet 5.5 와 5.6 이 같다
 # talk 는 같은 글로 견줘 5.6 medium 으로 바꿨다(2026-12-25, HISTORY). news 와 rate 는 아직 안 견줬다
-MODEL = {'news': ('claude-sonnet-5-5', 'high'), 'rate': ('claude-sonnet-5-5', 'high'), 'talk': ('claude-sonnet-5-6', 'medium')}
+MODEL = {'news': ('claude-sonnet-5-5', 'high'), 'rate': ('claude-sonnet-5-5', 'high'), 'sum': ('claude-sonnet-5-5', 'high'), 'talk': ('claude-sonnet-5-6', 'medium')}
 
 
 def load(p): return json.load(open(p, encoding='utf-8'))
