@@ -3,6 +3,7 @@
 
   python scripts/judge.py news   news_new.json → news_judged.json (news_prompt.md)
   python scripts/judge.py talk   talk_new.json → talk_judged.json (talk_prompt.md)
+  python scripts/judge.py stance stance_new.json → stance_judged.json (stance_prompt.md, 지난 HN 반응에 찬반 채우기)
   python scripts/judge.py rate   rate_new.json → rate_judged.json (rate_prompt.md)
 
 돈은 Claude Max 에 딸린 API 크레딧(달마다 100달러)에서 나간다. 그 크레딧은 Claude Code(claude -p)에는 못 써서 API 를 바로 부른다.
@@ -28,7 +29,7 @@ def past(last=None):
 
 def files(job):
     out = {f'{job}_new.json': load(f'{job}_new.json')}
-    if job != 'talk': out['news.json'] = past(120 if job == 'rate' else None)
+    if job in ('news', 'rate'): out['news.json'] = past(120 if job == 'rate' else None)
     if job == 'rate': out['scripts/news_prompt.md 의 「주인」 절'] = re.search(r'## 주인\n(.*?)\n## ', read('scripts/news_prompt.md'), re.S).group(1)
     return out
 
