@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""소식 쌓기 — news_judged.json(judge.py 가 가른 것)을 news.json 에 더하고 6주 지난 것을 뺀다. 토큰 0.
+"""소식 쌓기 — news_judged.json(judge.py 가 가른 것)을 news.json 에 더하고 6주 지난 것을 news_old.json 으로 옮긴다(버린 소식은 지운다). 토큰 0.
 그리기는 index.html 이 여는 때 한다."""
 import json, os, re, datetime
 from find_video import find
@@ -37,7 +37,14 @@ for j in judged if isinstance(judged, list) else []:
         all=[x for x in (j.get('all') or []) if isinstance(x, dict) and x.get('name')] if j['group'] == 'event' else [])
     added += 1
 cut = (TODAY - datetime.timedelta(days=KEEP_DAYS)).isoformat()
-state['items'] = sorted((i for i in items.values() if i['date'] >= cut), key=lambda i: (i['date'], i['key']), reverse=True)
+order = lambda xs: sorted(xs, key=lambda i: (i['date'], i['key']), reverse=True)
+state['items'] = order(i for i in items.values() if i['date'] >= cut)
+# ── 6주가 지난 것은 따로 둔다 — 소식 탭은 news.json 만 받고, 「전체」를 눌렀을 때만 news_old.json 을 받는다 ──
+gone = {i['key']: i for i in items.values() if i['date'] < cut and i['group'] != 'skip'}
+if gone:
+    old = json.load(open('news_old.json', encoding='utf-8'))
+    old['items'] = order({**{i['key']: i for i in old['items']}, **gone}.values())
+    json.dump(old, open('news_old.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 # ── 데모 영상: 공식 글에서 한 번만 찾는다. 글을 못 받았으면 사흘 동안 다시 본다 ──
 new3 = (TODAY - datetime.timedelta(days=3)).isoformat()
 for i in state['items']:

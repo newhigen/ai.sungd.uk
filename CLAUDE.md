@@ -15,6 +15,7 @@ python3 -m http.server   # 로컬 확인
 index.html    전부 (화면, 스타일, 스크립트)
 models.json   모델 출시일, Terminal-Bench 4.1 점수, 내 도구에 들어온 모델. update_models.py 가 쌓는다
 news.json     소식 탭 원본. 6주치. save_news.py 만 고친다. 탭을 열 때 브라우저가 받는다
+news_old.json 6주가 지난 소식(8/24 부터). save_news.py 가 news.json 에서 옮긴다. 「전체」를 누를 때만 받는다
 scripts/      update_models.py — Artificial Analysis 출시일과 점수, 세 도구의 노트와 모델 목록을 읽어 `#mstat` JSON 을 다시 쓴다
               소식 — collect_news.py(수집) → judge.py news(news_prompt.md) → save_news.py(news.json 에 쌓음). 그리기는 index.html
               HN 반응 — hn_talk.py(모으기) → judge.py talk(talk_prompt.md) → hn_talk.py save(news.json 의 talk)

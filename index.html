@@ -511,10 +511,11 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
   const HUE = {'Always-on agent': '#2453c9', 'Open weight 경쟁': '#0a7ea4', 'AI lab 감시': '#a85a0c', 'Voice model 경쟁': '#b0315f', 'AI와 개발자의 일': '#6d3fd1', 'Decision model': '#7b6a00', 'Agent 보안 사고': '#5f646d'};
   const col = t => `--c:${HUE[t] || '#1c1e23'}`;
-  let I = null, SUB = {}, TH = {}, ALL = [], TL = [], LINK = {}, view = 'list', sel = null, ord = 'time', span = 14, open = null, cardOf, openOf, CK = null, undo = null, bad = false, only = false;  // CK 는 본 것으로 체크한 글. 서버가 안 닿으면 null 이고 체크 칸이 안 보인다
+  let I = null, SUB = {}, TH = {}, ALL = [], TL = [], LINK = {}, view = 'list', sel = null, ord = 'time', span = 14, old_ = 0, open = null, cardOf, openOf, CK = null, undo = null, bad = false, only = false;  // CK 는 본 것으로 체크한 글. 서버가 안 닿으면 null 이고 체크 칸이 안 보인다
   // 정렬(time 최신순, old 오래된순, pts 점수순)과 「안 본 글만」은 기기마다 기억한다
   try { ord = localStorage.getItem('news-ord') || ord; only = localStorage.getItem('news-unseen') === '1' } catch (e) {}
   const keep = (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} }, hid = i => only && !!CK && seen(i.key);
+  const ALLD = 1e5;   // 「전체」. 6주가 지난 소식(news_old.json)은 이때 한 번만 받는다
   const V = '<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">';
 
   /* 회사별 — 날짜 줄 × 회사 칸. 칸 안은 중요도(imp, scripts/rate_prompt.md 가 매김) 순이고 3 은 파랑, 2 는 회색 바탕, 1 은 옅은 글씨.
@@ -577,7 +578,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>되돌리기</button>' : left ? '<button type="button" class="all" data-all>모두 체크</button>' : '';
     const un = CK && (left || only) ? `<button type="button" class="un${only ? ' on' : ''}" data-un aria-pressed="${only}">안 본 글 ${left}${only ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>` : '';
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
-    box.innerHTML = `<div class="top"><h1>${co ? '회사별' : '소식'}</h1>${seg('o', co && !old ? 'time' : ord, [['time', '최신순'], ['old', '오래된순'], ...(co ? [] : [['pts', '점수순']])])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}<span class="rt">${note}${un}</span></div>
+    box.innerHTML = `<div class="top"><h1>${co ? '회사별' : '소식'}</h1>${seg('o', co && !old ? 'time' : ord, [['time', '최신순'], ['old', '오래된순'], ...(co ? [] : [['pts', '점수순']])])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주'], [ALLD, '전체']])}<span class="rt">${note}${un}</span></div>
       <div class="ths">${(sel && !ths.includes(sel) ? [sel, ...ths] : ths).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" ${t === sel ? 'class="on" title="전체 보기"' : `title="${esc(t)}만 보기"`}>${esc(t)}${t === sel ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>`).join('')}</div>
       ${un && !left ? '<p class="none">안 본 글이 없어요</p>' : co ? grid(x, tl) : `<p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`}`;
     sheet();
@@ -604,7 +605,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     const b = e.target.closest('[data-k],[data-t],[data-o],[data-s]'); if (!b || b.matches('.fxw')) return;
     const d = b.dataset, y = scrollY;
     if (d.k) { if (MOUSE.matches) return; e.preventDefault() }  // 마우스면 링크 그대로 원문이 열린다
-    if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) keep('news-ord', ord = d.o); else span = +d.s;
+    if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) keep('news-ord', ord = d.o); else { span = +d.s; more() }
     undo = null; draw(); scrollTo(0, d.t ? 0 : y);
   });
   /* 올리면 뜨는 요약 — 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
@@ -639,7 +640,8 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     ks = [...new Set(ks.flatMap(k => [k, ...(LINK[k] || [])]))];
     const set = v => ks.forEach(k => v ? CK.add(k) : CK.delete(k));
     set(on); bad = false; draw(); busy++;
-    ask({[on ? 'on' : 'off']: ks}).catch(() => { set(!on); bad = true; undo = null; draw() }).finally(() => busy--);
+    const send = n => ask({[on ? 'on' : 'off']: ks.slice(n, n + 400)}).then(() => n + 400 < ks.length && send(n + 400));   // 서버가 한 번에 500개까지 받는다
+    send(0).catch(() => { set(!on); bad = true; undo = null; draw() }).finally(() => busy--);
   }
   box.addEventListener('click', e => {
     const b = e.target.closest('[data-c],[data-all],[data-undo],[data-un]'); if (!b) return;
@@ -653,16 +655,22 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
   // 다른 기기에서 체크하고 돌아오면 이 화면도 따라간다. 날이 바뀌었으면 「며칠 전」도 다시 센다
   document.addEventListener('visibilitychange', () => { if (document.hidden || !I || !I.length) return; if (T !== today()) { T = today(); draw() } pull() });
 
+  function add(d) {
+    const has = new Set(I.map(i => i.key)), v = d.items.filter(i => i.group !== 'skip' && !has.has(i.key)).map(i => ({...i, n: Date.parse(i.date) / 864e5, s: i.s || [], all: i.all || []}));
+    v.forEach(i => { if (i.of) (SUB[i.of] = SUB[i.of] || []).push(i); else { I.push(i); if (i.thread) (TH[i.thread] = TH[i.thread] || []).push(i) } });
+    const last = t => TH[t].reduce((m, i) => Math.max(m, i.n), 0); ALL = Object.keys(TH).sort((a, b) => last(b) - last(a) || TH[b].length - TH[a].length);
+  }
+  function more() {
+    if (old_ || span !== ALLD) return; old_ = 1;
+    fetch('news_old.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { add(d); const y = scrollY; draw(); scrollTo(0, y) }).catch(() => { old_ = 0 });
+  }
   window.loadNews = v => {
     if (v && v !== view) { view = v; open = null; sel = null; undo = null; if (I && I.length) draw() }
     if (I) return; I = [];
     fetch('news.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
-      const v = d.items.filter(i => i.group !== 'skip').map(i => ({...i, n: Date.parse(i.date) / 864e5, s: i.s || [], all: i.all || []}));
-      v.forEach(i => { if (i.of) (SUB[i.of] = SUB[i.of] || []).push(i) });
-      I = v.filter(i => !i.of); I.forEach(i => { if (i.thread) (TH[i.thread] = TH[i.thread] || []).push(i) });
+      add(d);
       fetch('tools.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { TL = d.items.map(t => ({...t, n: Date.parse(t.date) / 864e5}));
         TL.forEach(t => { if (t.same) { (LINK[t.key] = LINK[t.key] || []).push(t.same); (LINK[t.same] = LINK[t.same] || []).push(t.key) } }); if (view === 'co') draw() }).catch(() => {});
-      const last = t => Math.max(...TH[t].map(i => i.n)); ALL = Object.keys(TH).sort((a, b) => last(b) - last(a) || TH[b].length - TH[a].length);
       draw(); pull();
     }).catch(() => { I = null; box.innerHTML = '<p>소식을 못 불러왔어요. 새로 고침해 주세요.</p>' });
   };
