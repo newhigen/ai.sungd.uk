@@ -1,0 +1,48 @@
+name: HN stance backfill (once)
+
+# 찬반(about, st)을 저장하기 전에 붙인 HN 반응을 한 번 채운다. 다 채우면 이 파일과 hn_talk.py 의 old, oldsave, stance_prompt.md 를 지운다.
+on:
+  workflow_dispatch:
+    inputs:
+      n: { description: "한 번에 몇 개", default: "60" }
+      rounds: { description: "몇 번", default: "1" }
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ secrets.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ secrets.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ secrets.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ secrets.ANTHROPIC_WORKSPACE_ID }}
+      TALK_MAX: ${{ inputs.n }}
+      ROUNDS: ${{ inputs.rounds }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q 'anthropic>=2,<3'
+      - name: Fill
+        run: |
+          for r in $(seq "$ROUNDS"); do
+            python scripts/hn_talk.py old
+            [ "$(python -c 'import json; print(len(json.load(open("stance_new.json"))))')" = 0 ] && break
+            python scripts/judge.py stance || break
+            python scripts/hn_talk.py oldsave
+          done
+          git config user.name "ai-pick-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet news.json; then
+            git add news.json
+            git commit -m "chore(news): 지난 HN 반응에 찬반 채움 (Claude)"
+            git pull -q --rebase --autostash && git push
+          fi

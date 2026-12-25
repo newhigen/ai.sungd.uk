@@ -185,7 +185,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .gi .ck{flex:none;height:20px;padding:0}#news .gi .m{min-width:0;flex:1;padding:0}#news .gi .m>a{display:block;white-space:normal;overflow-wrap:anywhere;color:inherit;text-decoration:none}#news .gi .m>a:hover b{text-decoration:underline}
 #news .gi b{font-weight:600}#news .gi .m>a>span:not(.tt){color:var(--sub)}
 #news .gi.v3{background:#dce6ff}#news .gi.v3 b{font-weight:800}#news .gi.v2{background:#f5f6f8}#news .gi.v1{opacity:.55}
-#news .gi .op{margin-right:0}#news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}
+#news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}
 #news .tt{display:inline-block;color:#fff;font-size:11px;font-weight:700;line-height:16px;padding:0 5px;border-radius:4px;margin-right:6px;vertical-align:1px}
 @media (max-width:700px){#news .cg{display:block}#news .cg>h3,#news .cg>span:first-child{display:none}#news .gd{display:block;font-weight:600;color:var(--ink)}
  #news .gc{border:0;padding:2px 0 8px}#news .gc.em{display:none}#news .gc::before{content:attr(data-co);font-size:12px;color:var(--sub)}}
@@ -196,18 +196,30 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .sb{display:contents}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:6px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
 #news .nt{flex:none;font-size:12px;font-weight:500;color:var(--good)}
-/* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 눌러서 펼치는 칸(.op) */
+/* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 아래에서 올라오는 시트(.bs_) */
 #news .hc{position:absolute;z-index:5;width:460px;max-height:calc(100vh - 24px);overflow:auto;padding:14px 18px 16px;border-radius:12px;background:#fff;line-height:1.55;color:#3a3d44;box-shadow:0 1px 2px rgba(28,30,35,.08),0 10px 30px rgba(28,30,35,.16)}#news .hc.w{width:680px}
 #news .hc h2{font-size:15px;line-height:1.4;font-weight:400}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
-#news .op{padding:2px 0 12px;line-height:1.55;color:#3a3d44}#news .ls li{position:relative;padding:2px 0 2px 13px}#news .ls li::before{content:"";position:absolute;left:1px;top:10px;width:4px;height:4px;border-radius:50%;background:var(--acc)}#news .ls b{font-weight:600;color:var(--ink)}
+#news .ls li{position:relative;padding:2px 0 2px 13px}#news .ls li::before{content:"";position:absolute;left:1px;top:10px;width:4px;height:4px;border-radius:50%;background:var(--acc)}#news .ls b{font-weight:600;color:var(--ink)}
 #news .mt{font-size:12px;line-height:18px;color:var(--sub);margin-bottom:8px}
-#news .tk{margin-top:12px;font-size:13.5px;line-height:1.45}#news .tkh{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;font-weight:600;color:var(--sub)}#news .tkh span+span{font-weight:400;color:#9aa0a8}
-#news .tkb{display:flex;gap:2px;height:6px;margin:5px 0 7px;border-radius:3px;overflow:hidden}#news .tkb i{opacity:.55}
-#news .tks{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 8px;align-items:baseline}#news .tk .tg{font-size:12px;font-weight:600;line-height:19px;padding:0 6px;border-radius:5px;text-align:center;white-space:nowrap}
-#news .tkp{margin-top:10px;padding:7px 10px 8px;border-radius:8px;background:#f5f6f8}#news .tkp .tkh{margin-bottom:3px}
-#news .tkp a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;align-items:baseline;padding:2px 0;color:#3a3d44;text-decoration:none}#news .tkp a:hover>span+span{color:var(--ink);text-decoration:underline}
-#news .tkp em{font-style:normal;font-size:12px;color:#9aa0a8;margin-left:6px;white-space:nowrap}
-#news .tkp .up .tg{background:#ddf3e6;color:#1e7a48}#news .tkp .split .tg{background:#ffe6cf;color:#a85a0c}#news .tkp .big .tg{background:#e6e8eb;color:#3a3d44}
+/* HN 반응 — 찬성, 중립, 반대 세 칸(너비가 비율)과 그 아래 대표 댓글 말풍선. 자리가 편, 색이 반응이다 */
+#news .hc:has(.tk){width:min(780px,calc(100vw - 48px))}
+#news .tk{--mn:150px;--no:64px;margin-top:14px;font-size:13.5px;line-height:19px;color:#3a3d44}#news .tk em{font-style:normal}#news .tk svg{display:block;flex:none}
+#news .tkh{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:12.5px;line-height:18px;font-weight:600;color:var(--sub)}#news .tkh span+span{font-weight:400;color:#9aa0a8;white-space:nowrap}#news .tkh em{margin-left:8px;color:var(--ink)}
+#news .tkc{display:grid;gap:4px}#news .tkc>div{container-type:inline-size;min-width:0;padding:9px 12px 11px;border-radius:8px;overflow-wrap:anywhere}#news .tkc>.no{padding:9px 10px}
+#news .tkn{margin-bottom:6px;font-size:14px;font-weight:600;color:var(--k)}#news .tkn b{display:block;font-size:19px;line-height:25px;font-weight:700}#news .tkc>.mx .tkn b{font-size:28px;line-height:34px}
+#news .tks b{display:block;font-weight:600;color:var(--ink)}
+#news .tkq{display:grid;gap:4px}#news .tkq p{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;align-items:baseline;padding:6px 9px 7px;border-radius:6px;background:linear-gradient(to right,color-mix(in srgb,var(--d) 26%,#fff) var(--w),rgba(255,255,255,.55) var(--w))}
+#news .tkq b{font-weight:600;color:var(--ink)}#news .tkq em{font-weight:600;color:var(--k);font-variant-numeric:tabular-nums}#news .tkq span{grid-column:1/-1}
+@container (min-width:400px){#news .tkq p{grid-template-columns:112px minmax(0,1fr) 40px;gap:0 12px}#news .tkq span{grid-area:1/2}#news .tkq em{grid-column:3;text-align:right}}
+#news .tkb{display:flex;align-items:flex-end;gap:7px;margin-top:6px;font-size:12.5px;line-height:18px;color:#2b2e35;text-decoration:none}#news .tkc+.tkb{margin-top:12px}#news .tkb.at-m{justify-content:center}#news .tkb.at-r{flex-direction:row-reverse}#news .tkb.in{padding:0 13%}
+#news .tkb>span{max-width:66%;padding:6px 11px 7px;border-radius:12px;background:var(--b)}#news .tkb.at-l>span{border-bottom-left-radius:3px}#news .tkb.at-r>span{border-bottom-right-radius:3px}#news .tkb:hover>span{text-decoration:underline}
+#news .tkb small{display:flex;flex-direction:column;align-items:flex-start;font-size:11.5px;color:var(--sub)}#news .tkb.at-r small{align-items:flex-end}#news .tkb em{display:flex;align-items:center;gap:3px;height:17px;line-height:17px;white-space:nowrap}#news .tkb em:first-child{font-weight:600;color:var(--h)}
+#news .tkb i{width:8px;height:6px;margin-right:-1px;border-radius:1.5px;background:rgba(28,30,35,.12)}#news .tkb i.y{background:var(--h)}
+/* 폰 — 줄을 누르면 아래에서 올라오는 시트. 목록은 그대로 눌린다 */
+#news .bs_{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;flex-direction:column;max-width:780px;max-height:76vh;margin:auto;border-radius:16px 16px 0 0;background:#fff;line-height:1.55;color:#3a3d44;box-shadow:0 -6px 28px rgba(28,30,35,.2)}#news:has(.bs_){padding-bottom:70vh}
+#news .bs_ .gr{flex:none;padding:7px 0 5px;touch-action:none;cursor:grab}#news .bs_ .gr i{display:block;width:36px;height:4px;margin:auto;border-radius:2px;background:#d3d7dd}#news .bs_ .bd{overflow:auto;overscroll-behavior:contain;padding:0 16px 14px}
+#news .bs_ .hr{display:flex;align-items:flex-start;gap:4px}#news .bs_ h2{flex:1;min-width:0;font-size:15px;line-height:21px;font-weight:400}#news .bs_ h2 b{margin-right:6px;font-weight:700;color:var(--ink)}#news .bs_ .x{margin:-6px -8px 0 0;padding:8px;border:0;background:none;color:var(--sub);cursor:pointer}#news .bs_ .x svg{display:block}
+#news .tk+.sa{margin-top:12px}#news .m>a.cur{background:#e6eeff;box-shadow:0 0 0 4px #e6eeff}
 #news .me{display:flex;gap:8px;margin-top:10px;padding:7px 12px;border-radius:8px;line-height:20px;font-weight:600;color:var(--good);background:#eef8f2}#news .me svg{display:block;flex:none;margin-top:2px}
 #news .bs{columns:3 300px;column-gap:40px}#news .bs div{break-inside:avoid;margin-bottom:10px}#news .bs h3{font-size:13px;font-weight:700;color:var(--ink)}#news .bs a{margin-right:4px;font-weight:600;color:var(--ink);text-decoration:none}#news .bs a:hover{color:var(--acc2)}
 #news .sa{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}#news .fxw{display:contents}
@@ -227,8 +239,12 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
   #news .m>a{gap:6px}#news .t{flex:0 1 auto}#news .t b{margin-right:5px}
   #news .sb{display:flex;flex:1 1 0;min-width:0;gap:6px;align-self:center;align-items:center}#news .sb:empty{display:none}
   #news .th{width:6px;height:6px;padding:0;border-radius:50%;font-size:0;background:var(--c)}#news .nt{flex:0 1 auto;font-size:11px;overflow:hidden;text-overflow:ellipsis}
-  #news .op{margin-right:-34px;padding-bottom:8px;line-height:1.45}#news .ls li{padding:1px 0 1px 11px}#news .ls li::before{top:8px}#news .mt{font-size:11px;line-height:16px;margin-bottom:3px}
+  #news .bs_{line-height:1.45}#news .ls li{padding:1px 0 1px 11px}#news .ls li::before{top:8px}#news .mt{font-size:11px;line-height:16px;margin-bottom:3px}
   #news .me{margin-top:5px;padding:3px 9px;gap:6px}#news .sa{gap:5px;margin-top:6px}#news .sa a,#news .sa .fx,#news .sa .tr{padding:3px 8px;gap:4px;font-size:11.5px}#news .sa .fh{display:none}
+  #news .tk{--mn:96px;--no:42px;margin-top:10px;font-size:11.5px;line-height:16px}#news .tkh{margin-bottom:5px;font-size:11.5px;line-height:17px}
+  #news .tkc{gap:3px}#news .tkc>div,#news .tkc>.no{padding:6px 7px 5px;border-radius:7px}#news .tkn{margin-bottom:3px;font-size:11px;line-height:15px}#news .tkn b,#news .tkc>.mx .tkn b{font-size:17px;line-height:21px}
+  #news .tkq{gap:3px;margin:0 -4px;font-size:12px;line-height:16.5px}#news .tkq p{padding:5px 7px 4px}
+  #news .tkb{font-size:11.5px;line-height:16px}#news .tkc+.tkb{margin-top:10px}#news .tkb.in{padding:0 7%}#news .tkb>span{max-width:72%;padding:5px 10px}#news .tkb small{font-size:10.5px}#news .tkb em{height:15px;line-height:15px}#news .tkb i{width:7px}
 }
 
 body{font-kerning:none}
@@ -508,7 +524,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     const name = i => { const [a, ...b] = (i.line || i.en || '').split(' — '); return `<b>${esc(a)}</b>${b.length ? ` <span>${esc(b.join(' — '))}</span>` : ''}` };
     const it = i => `<div class="gi v${lv(i)}${CK && seen(i.key) ? ' dn' : ''}"${i.why ? ` title="${esc(i.why)}"` : ''}>${ck(i)}<div class="m">${i.tool
       ? `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer"><span class="tt" style="background:${TOOL[i.tool][1]}">${TOOL[i.tool][0]}</span>${name(i)}</a>`
-      : `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}">${name(i)}</a>${i.key === open ? `<div class="op">${openOf(i)}</div>` : ''}`}</div></div>`;
+      : `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}">${name(i)}</a>`}</div></div>`;
     return `<div class="cg"><span></span>${COS.map(([c, h]) => `<h3 style="--c:${h}">${c}</h3>`).join('')}${days.map(n => `<span class="gd">${when(n)}</span>` + COS.map(([c]) => {
       const v = all.filter(i => i.n === n && i.c === c).sort((a, b) => lv(b) - lv(a) || !!a.tool - !!b.tool);
       return `<div class="gc${v.length ? '' : ' em'}" data-co="${c}">${v.map(it).join('')}</div>` }).join('')).join('')}</div>`;
@@ -526,18 +542,33 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     // 굵은 말(b)은 s 에 글자 그대로 있는 구절이다
     const bold = (t, b) => b.reduce((h, p) => h.replace(esc(p), m => `<b>${m}</b>`), esc(t));
     const meta = i => [/^https?:/.test(i.url) ? new URL(i.url).hostname.replace(/^www\./, '') : '', `${md(i.n)} ${ago(i.n)}`, i.pts ? `Hacker News ${i.pts}점` : ''].filter(Boolean).join(', ');
-    /* HN 반응 — 입장이 갈린 비율과 공감, 갈림, 큰 논쟁. scripts/hn_talk.py 가 붙인다. 공감은 HN 이 위에 놓은 순서, 갈림은 순위가 내려앉았는데 답글이 많은 줄기 */
-    const TC = [['#dce7ff', '#2453c9'], ['#fbdde8', '#b0315f'], ['#d3f3ea', '#0b7d68']], TK = {up: '공감', split: '갈림', big: '큰 논쟁'};
+    /* HN 반응 — scripts/hn_talk.py 가 붙인다. about 이 있으면 그것에 대한 찬성, 중립, 반대 세 칸, 없으면(찬반이 아닌 글) 입장마다 한 칸.
+       HN 은 댓글의 추천 수를 안 준다. 👍 칸은 HN 이 위에 놓은 순서로 짐작한 것이고 💬 칸은 센 답글 수다 */
+    const ST = {p: ['찬성', '#3767d6', '#dfe8ff', '#2453c9', '#1b3f9e', 'l'], m: ['중립', '#aeb4be', '#eef0f3', '#565b64', '#33373e', 'm'], c: ['반대', '#c9447a', '#fbe1ea', '#a82c5c', '#8f1545', 'r']};
+    const TK = {up: ['공감 많음', '<path d="M7 10v11M15 5.9L14 10h5.8a2 2 0 0 1 2 2.6l-2.4 7a2 2 0 0 1-1.9 1.4H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/>'],
+      split: ['반응 엇갈림', '<path d="M16 3h5v5M8 3H3v5M12 22v-8.3a4 4 0 0 0-1.2-2.9L3 3M15 9l6-6"/>', '#ffe6cf', '#b0530a'],
+      big: ['답글 최다', '<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2zM18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>', '#e7e1ff', '#5b3fd1']};
+    // 합이 to 가 되는 정수로 — 버림한 뒤 나머지가 큰 것부터 1씩
+    const pct = (v, to) => { const n = v.reduce((a, b) => a + b, 0), x = v.map(a => a / n * to), f = x.map(Math.floor); x.map((a, k) => k).sort((a, b) => x[b] - f[b] - x[a] + f[a]).slice(0, to - f.reduce((a, b) => a + b, 0)).forEach(k => f[k]++); return f };
     const talk = i => { const t = i.talk; if (!t || !t.sides) return '';
-      return `<div class="tk"><p class="tkh"><span>HN 반응</span><span>댓글 ${t.cmt}개</span></p><div class="tkb">${t.sides.map((s, k) => `<i style="flex:${s.v};background:${TC[k][1]}"></i>`).join('')}</div>
-        <div class="tks">${t.sides.map((s, k) => `<span class="tg" style="background:${TC[k][0]};color:${TC[k][1]}">${esc(s.name)}</span><span>${esc(s.line)}</span>`).join('')}</div>
-        ${t.picks.length ? `<div class="tkp"><p class="tkh"><span>공감과 갈림</span><span>맨 위 댓글 ${t.rows}개의 HN 순위와 답글 수로</span></p>${t.picks.map(p => `<a class="${p.k}" href="https://news.ycombinator.com/item?id=${+p.id}" target="_blank" rel="noopener noreferrer"><span class="tg">${TK[p.k]}</span><span>${esc(p.t)}<em>${p.r}위${p.k === 'split' ? '인데' : ','} 답글 ${p.n}</em></span></a>`).join('')}</div>` : ''}</div>` };
+      const nm = s => esc(s.name.replace(/ 편$/, '')), S = t.sides.map((s, k) => ({...s, ps: t.picks.filter(p => p.s === k)})), lost = t.picks.filter(p => !(p.s >= 0));   // lost 는 어느 편도 아닌 댓글
+      const C = t.about ? [...'pmc'].map(k => { const [n, d, bg, tx, h, at] = ST[k]; return {n, d, bg, tx, h, at, s: S.filter(s => s.st === k)} })
+        : S.map((s, k) => ({n: nm(s), d: '#93a1c2', bg: '#eef1f7', tx: '#3c4a6b', h: '#33425f', at: k ? k < S.length - 1 ? 'm' : 'r' : 'l', s: [s]}));
+      C.forEach(c => { c.v = c.s.reduce((a, s) => a + s.v, 0) }); pct(C.map(c => c.v), 100).forEach((p, k) => { C[k].p = p });
+      const top = Math.max(...C.map(c => c.p)), five = (n, on) => svg(11, on) + [1, 2, 3, 4, 5].map(k => `<i${k <= n ? ' class="y"' : ''}></i>`).join('');
+      const list = c => { if (!t.about) return `<p>${esc(c.s[0].line)}</p>`; if (c.s.length < 2) return c.s.map(s => `<p class="tks"><b>${nm(s)}</b>${esc(s.line)}</p>`).join('');
+        const p = pct(c.s.map(s => s.v), c.p); return `<div class="tkq">${c.s.map((s, k) => `<p style="--w:${p[k] / c.p * 100}%"><b>${nm(s)}</b><em>${p[k]}%</em><span>${esc(s.line)}</span></p>`).join('')}</div>` };
+      const say = (p, c) => { const [n, ic, bg, h] = TK[p.k], b = !bg ? c.bg : c.at === 'm' ? bg : `linear-gradient(to ${c.at === 'l' ? 'right' : 'left'},${c.bg},${bg} 42%)`;
+        return `<a class="tkb at-${c.at}${bg ? ' in' : ''}" style="--b:${b};--h:${h || c.h}" title="HN 순위 ${p.r}위, 답글 ${p.n}개" href="https://news.ycombinator.com/item?id=${+p.id}" target="_blank" rel="noopener noreferrer"><span>${esc(p.t)}</span><small><em>${svg(12, ic)}${n}</em><em>${five(5 - [3, 10, 30, 60].filter(x => p.r > x).length, TK.up[1])}</em><em>${five([1, 6, 16, 41, 101].filter(x => p.n >= x).length, '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/>')}</em></small></a>` };
+      const mid = {bg: ST.m[2], h: ST.m[4], at: 'm'}, q = C.map(c => c.s.flatMap(s => s.ps).map(p => say(p, c)).join('')); q.splice(t.about ? 2 : q.length, 0, lost.map(p => say(p, mid)).join(''));
+      return `<div class="tk"><p class="tkh"><span>HN 반응${t.about ? `<em>${esc(t.about)}에 대해</em>` : ''}</span><span>댓글 ${t.cmt}개</span></p>
+        <div class="tkc" style="grid-template-columns:${C.map(c => c.p ? `minmax(var(--mn),${c.p}fr)` : 'var(--no)').join(' ')}">${C.map(c => `<div class="${c.p ? c.p === top ? 'mx' : '' : 'no'}" style="--d:${c.d};--k:${c.p ? c.tx : '#9aa0a8'};background:${c.p ? c.bg : '#f7f8f9'}"><p class="tkn">${esc(c.n)}<b>${c.p}%</b></p>${list(c)}</div>`).join('')}</div>${q.join('')}</div>` };
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + `<p class="mt">${esc(meta(i))}</p>` + (i.all.length ? bundle(i) : `<ul class="ls">${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${bold(t, i.b || [])}</li>`).join('')}</ul>`) +
       (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') + talk(i) +
       `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}</div>`;
-    cardOf = i => panel(i, 1); openOf = i => panel(i);
-    const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n), o = i.key === open;
-      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && seen(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' && !o ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a>${o ? `<div class="op">${panel(i)}</div>` : ''}</div></div>` };
+    cardOf = i => panel(i, 1); openOf = i => `<div class="hr"><h2>${title(i)}</h2><button class="x" type="button" aria-label="닫기">${svg(18, '<path d="M6 6l12 12M18 6L6 18"/>')}</button></div>${panel(i)}`;
+    const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n);
+      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && seen(i.key) ? ' dn' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i>${V}<path d="M4 12.5l5.5 5.5L20 7"/></svg></i></button>` : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a></div></div>` };
     const left = CK ? x.filter(i => !seen(i.key)).length : 0;
     const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>모두 체크 되돌리기</button>' : left ? `<span class="uc">안 본 글 ${left}개</span><button type="button" class="all" data-all>모두 체크</button>` : '';
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
@@ -545,7 +576,24 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     box.innerHTML = `<div class="top"><h1>${co ? '회사별' : '소식'}</h1>${co ? '' : seg('o', ord, [['time', '시간순'], ['pts', '점수순']])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주']])}${note}</div>
       <div class="ths">${(sel && !ths.includes(sel) ? [sel, ...ths] : ths).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" ${t === sel ? 'class="on" title="전체 보기"' : `title="${esc(t)}만 보기"`}>${esc(t)}${t === sel ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>`).join('')}</div>
       ${co ? grid(x) : `<p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`}`;
-    const w = $('#news .fxw'); if (w) poll(w);
+    sheet();
+  }
+  /* 폰에서 줄을 누르면 뜨는 시트. 목록을 다시 그려도 같은 글이면 그대로 둔다 */
+  let SH = null;
+  function sheet() {
+    const i = open && I.find(i => i.key === open), y = SH && SH.k === open ? SH.y : 0; if (!i) { SH = null; return }
+    if (!SH || SH.k !== open) {
+      const el = document.createElement('div'); el.className = 'bs_'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', i.line);
+      el.innerHTML = `<div class="gr"><i></i></div><div class="bd">${openOf(i)}</div>`; SH = {k: open, el, y: 0};
+      const shut = () => { const y = scrollY; open = null; draw(); scrollTo(0, y) }, g = el.firstChild, bd = el.lastChild; let y0 = null;
+      el.querySelector('.x').onclick = shut; bd.onscroll = () => { if (el.isConnected) SH.y = bd.scrollTop };
+      g.onpointerdown = e => { y0 = e.clientY; g.setPointerCapture(e.pointerId) };
+      g.onpointermove = e => { if (y0 !== null) el.style.transform = `translateY(${Math.max(0, e.clientY - y0)}px)` };
+      g.onpointercancel = () => { y0 = null; el.style.transform = '' };
+      g.onpointerup = e => { const d = e.clientY - y0; y0 = null; if (d > 70) shut(); else el.style.transform = '' };
+    }
+    box.append(SH.el); SH.el.lastChild.scrollTop = y; const w = SH.el.querySelector('.fxw'); if (w) poll(w);
+    const a = box.querySelector(`.m>a[data-k="${CSS.escape(open)}"]`); if (a) a.classList.add('cur');
   }
   box.addEventListener('click', e => {
     const b = e.target.closest('[data-k],[data-t],[data-o],[data-s]'); if (!b || b.matches('.fxw')) return;
