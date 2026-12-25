@@ -6,7 +6,7 @@
 
 HN 은 댓글 점수를 공개하지 않는다. 공식 API(firebase)가 맨 위 댓글을 화면에 놓인 순서(kids)로 주는데, 그 순서가 좋아요와 싫어요를
 반영하므로 공감 점수 대신 쓴다. 판단(talk_prompt.md)은 무엇에 대한 찬반인지, 입장 이름과 찬반, 줄기마다 한 줄만 쓰고, 공감, 갈림, 큰 논쟁 고르기와 비율은 여기서 센다.
-HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 글이 올라오고 3시간이 지났고 댓글이 100개를 넘은 글, 지난 7일 것만 본다.
+HN 에서 들어오지 않은 글도 같은 주소의 HN 토론이 있으면 쓴다(주소로 찾아 토큰 0). 글이 올라오고 3시간이 지났고 댓글이 100개를 넘은 글, 하루가 지났으면 20개를 넘은 글까지, 지난 7일 것만 본다.
 18시간이 되기 전에 붙인 것은 하루가 지나고 댓글이 20% 넘게 늘었으면 한 번 더 판단한다 — 댓글은 3시간에 28%, 12시간에 76%, 24시간에 94% 쌓인다(2026-12-19, 191개 글 중앙값)."""
 import json, os, re, sys, html, time, subprocess, datetime, urllib.parse
 
@@ -14,9 +14,10 @@ UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/
 KST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = int(time.time())
 MIN_CMT, AGE = 100, 3 * 3600
+FEW, FULL = 20, 24   # 하루(FULL)가 지나면 댓글이 거의 다 쌓였으니 20개만 넘어도 붙인다. 그전에 20개로 부르면 댓글이 적을 때 판단하고 다시 부르게 된다
 EARLY, AGAIN, GROW = 18, 24, 1.2   # 첫 판단이 EARLY 시간 전이면 AGAIN 시간 뒤에 다시 한 번. 댓글이 GROW 배가 안 됐으면 결과가 거의 같아 안 한다(2026-12-25, 39개 글)
 # 예약이 반나절씩 건너뛰거나 한도에 걸려도 놓치지 않게 7일까지 본다(글마다 한 번만 판단해 비용은 같다).
-# 한 번에 15개까지 — 밀린 게 많아도 한도를 한꺼번에 쓰지 않고 다음 실행으로 넘긴다. 지난 글을 채울 땐 TALK_DAYS=45 TALK_MAX=30
+# 한 번에 15개까지 — 밀린 게 많아도 한도를 한꺼번에 쓰지 않고 다음 실행으로 넘긴다. 지난 글을 채울 땐 워크플로를 talk_days=45 로 돌린다
 DAYS = int(os.environ.get('TALK_DAYS', 7))
 MAX = int(os.environ.get('TALK_MAX', 15))
 TOP = 10        # 순위 위에서 몇, 답글 많은 쪽에서 몇을 판단에 넘기나
@@ -42,7 +43,7 @@ def norm(u): return re.sub(r'^https?://(www\.)?', '', u or '').split('#')[0].spl
 def by_url(u):
     """HN 이 아닌 곳(공식 블로그, 긱뉴스, 뉴스)에서 들어온 글도 HN 에서 따로 토론됐으면 그 글을 쓴다. 주소가 같은 것 중 댓글이 가장 많은 것"""
     q = 'https://hn.algolia.com/api/v1/search?' + urllib.parse.urlencode({'query': norm(u), 'restrictSearchableAttributes': 'url', 'tags': 'story', 'hitsPerPage': 10})
-    h = [x for x in (get(q) or {}).get('hits', []) if norm(x.get('url')) == norm(u) and (x.get('num_comments') or 0) >= MIN_CMT]
+    h = [x for x in (get(q) or {}).get('hits', []) if norm(x.get('url')) == norm(u) and (x.get('num_comments') or 0) >= FEW]
     return int(max(h, key=lambda x: x['num_comments'])['objectID']) if h else None
 
 
@@ -52,13 +53,14 @@ def collect():
     out = []
     for i in state['items']:
         again = (i.get('talk') or {}).get('h', EARLY) < EARLY
-        if 'talk' in i and not again or i['date'] < cut or i.get('of'): continue
+        if 'talk' in i and not again or i['date'] < cut or i.get('of') or i['group'] == 'skip': continue   # 버린 소식은 화면에 안 나온다
         hn = i.get('hn') or by_url(i['url'])
         if not hn: continue
         if MAX and len(out) >= MAX: break
         f = get(f"https://hacker-news.firebaseio.com/v0/item/{hn}.json")
-        if not f or NOW - f.get('time', NOW) < AGE or f.get('descendants', 0) < MIN_CMT: continue
+        if not f or NOW - f.get('time', NOW) < AGE: continue
         h = round((NOW - f['time']) / 3600)
+        if f.get('descendants', 0) < (MIN_CMT if h < FULL else FEW): continue
         if again and (h < AGAIN or f['descendants'] < i['talk'].get('cmt', 0) * GROW): continue
         a = get(f"https://hn.algolia.com/api/v1/items/{hn}")
         if not a: continue
