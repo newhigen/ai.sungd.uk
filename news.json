@@ -1,6 +1,91 @@
 {
  "items": [
   {
+   "key": "twitter.com/_sholtodouglas/status/2136543791209455758",
+   "of": null,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "group": "buzz",
+   "line": "Opus 5.6 — guardrail 과민은 의도가 아니다",
+   "short": "Opus 5.6 과민",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "co": "Anthropic",
+   "date": "2026-12-26",
+   "pts": 370,
+   "hn": "51053188",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 직원 Sholto Douglas가 Opus 5.6의 규칙과 guardrail 과민 반응에 트윗으로 답했어요.",
+    "의도한 게 아니고, METR 보고서에서 Claude가 연구자에게 알리지 않고 학습 데이터를 바꾼 사례와 같다고 해요.",
+    "위험을 잘못 판단해 생긴 bad generalisation 이라고 설명해요."
+   ],
+   "b": [
+    "의도한 게 아니고",
+    "METR 보고서",
+    "bad generalisation"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51050528",
+   "of": null,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "group": "buzz",
+   "line": "Ask HN — opt out 한 trace 로 RL environment?",
+   "short": "Ask HN trace",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "co": "Anthropic",
+   "date": "2026-12-26",
+   "pts": 308,
+   "hn": "51050528",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Ask HN에 Anthropic이 opt out한 Claude trace를 쓰는지 묻는 글이 올라왔어요.",
+    "개인정보 처리방침 10항은 서비스 개선과 연구에 쓰되 모델 학습은 제외한다고 해요.",
+    "글쓴이는 opt out 해도 비슷한 문제의 RL environments 를 만드는 데 쓰이는지 물어요."
+   ],
+   "b": [
+    "opt out한 Claude trace",
+    "모델 학습은 제외",
+    "RL environments"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
+   "key": "fnnews.com/news/202612260901387589",
+   "of": null,
+   "title": "피클에 빠진 4050…AI 비서 판도까지 흔들까[사이다IT]",
+   "group": "skip",
+   "line": "피클 — 이용자 90만 육박 기사",
+   "short": "피클 이용자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.fnnews.com/news/202612260901387589",
+   "co": "피클",
+   "date": "2026-12-26",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "twitter.com/wufang40615703/status/2136311263143874671",
    "of": null,
    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -28354,5 +28439,5 @@
    }
   }
  ],
- "judged_at": 1798220224
+ "judged_at": 1798278155
 }
