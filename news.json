@@ -74,7 +74,9 @@
       "t": "사람 코드처럼 agent 코드도 commit 전에 모든 줄을 검토하고 팀 리뷰에 넘겨야 한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "쓰는 Opus 와 스킬에 닿을 수 있어 훑어볼 만해요"
   },
   {
    "key": "epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -156,7 +158,9 @@
       "t": "자체 지표 ECI 로 한 비교는 잘못됐다, Qwen 3.8 27b 는 GPT-5 에 한참 못 미친다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "open weight 경쟁 줄기의 새 데이터라 알아 둘 만해요"
   },
   {
    "key": "twitter.com/_sholtodouglas/status/2136543791209455758",
