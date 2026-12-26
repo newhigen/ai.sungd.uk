@@ -1,6 +1,513 @@
 {
  "items": [
   {
+   "key": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+   "of": null,
+   "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+   "group": "buzz",
+   "line": "Nvidia — AI 스타트업 투자로 GPU 품귀 조장 의혹",
+   "short": "Nvidia GPU 품귀",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+   "co": "기타",
+   "date": "2026-11-14",
+   "pts": 566,
+   "hn": "50493251",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "thread": "",
+   "all": [],
+   "b": [],
+   "talk": {
+    "cmt": 651,
+    "rows": 89,
+    "sides": [
+     {
+      "name": "거품 비판 편",
+      "line": "순환 금융과 반경쟁 행태가 거품을 키웠다",
+      "v": 229,
+      "st": "c"
+     },
+     {
+      "name": "정상 사업 편",
+      "line": "남는 돈으로 고객에 투자하는 건 흔한 영업 전략이다",
+      "v": 168,
+      "st": "p"
+     },
+     {
+      "name": "가격과 전망",
+      "line": "GPU 공급과 값, 경쟁 구도가 어떻게 될지가 관건이다",
+      "v": 65,
+      "st": "m"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50495956,
+      "r": 1,
+      "n": 121,
+      "t": "재고가 다 팔리니 Nvidia 는 이익을 덜고 고객을 넓히려 투자한다",
+      "s": 1
+     },
+     {
+      "k": "up",
+      "id": 50495294,
+      "r": 2,
+      "n": 40,
+      "t": "재인용 기사 말고 WSJ 원문을 봐야 이야기가 제대로 보인다",
+      "s": 1
+     },
+     {
+      "k": "big",
+      "id": 50493598,
+      "r": 3,
+      "n": 145,
+      "t": "Nvidia 의 순환 금융은 1년 전에도 이미 알려진 일이다",
+      "s": 0
+     }
+    ],
+    "about": "Nvidia 의 스타트업 투자"
+   },
+   "try_": 3
+  },
+  {
+   "key": "slopmanifesto.com",
+   "of": null,
+   "title": "No AI Slop 선언문",
+   "group": "buzz",
+   "line": "No AI Slop 선언문",
+   "short": "No AI Slop",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.slopmanifesto.com/",
+   "co": "기타",
+   "date": "2026-11-14",
+   "pts": 0,
+   "hn": 50488769,
+   "gn": "37128",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "AIE Code Summit 2026 발표자와 참가자들이 No AI Slop 선언문을 썼어요.",
+    "슬롭은 만드는 노력이 읽는 사람이 이해하는 노력보다 적을 때 생긴다고 정의해요.",
+    "같은 실수가 두 번 나오면 시스템과 가드레일을 고치고, 린터가 잡을 건 린터에 맡기자고 해요."
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": [],
+   "b": [
+    "No AI Slop 선언문",
+    "만드는 노력이 읽는 사람이 이해하는 노력보다 적을 때",
+    "린터가 잡을 건 린터에"
+   ],
+   "talk": {
+    "cmt": 140,
+    "rows": 38,
+    "sides": [
+     {
+      "name": "취지 공감 편",
+      "line": "이해와 책임 없이 쏟아내는 slop 은 막아야 한다",
+      "v": 52,
+      "st": "p"
+     },
+     {
+      "name": "회의와 반대 편",
+      "line": "결과와 속도가 이기니 선언문은 힘을 얻기 어렵다",
+      "v": 39,
+      "st": "c"
+     },
+     {
+      "name": "표현 보완 편",
+      "line": "이름, 용어, 정의를 더 다듬어야 한다",
+      "v": 19,
+      "st": "m"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50490268,
+      "r": 1,
+      "n": 5,
+      "t": "코드 줄 수나 token 이 아니라 무엇이 누구를 도왔는지가 중요하다",
+      "s": 0
+     },
+     {
+      "k": "up",
+      "id": 50491267,
+      "r": 3,
+      "n": 9,
+      "t": "속도보다 사람의 책임을 앞세우는 식의 짧은 선언문을 제안한다",
+      "s": 2
+     },
+     {
+      "k": "split",
+      "id": 50489516,
+      "r": 36,
+      "n": 9,
+      "t": "사람 중심 흐름은 끝나 가고 agent 끼리 검토하게 될 것이다",
+      "s": 1
+     },
+     {
+      "k": "big",
+      "id": 50488829,
+      "r": 2,
+      "n": 33,
+      "t": "거대한 AI PR 은 제출자의 prompt 를 함께 내면 리뷰가 쉬워진다",
+      "s": 0
+     }
+    ],
+    "about": "No AI Slop 선언문"
+   }
+  },
+  {
+   "key": "openai.com/index/introducing-chatgpt-wallet",
+   "of": null,
+   "title": "Introducing ChatGPT Wallet",
+   "group": "know",
+   "line": "ChatGPT Wallet — agent가 대신 결제",
+   "short": "ChatGPT Wallet",
+   "note": "Pro 전용이라 Plus 는 아직이에요",
+   "w": 3,
+   "event": "",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet",
+   "co": "OpenAI",
+   "date": "2026-11-14",
+   "pts": 0,
+   "hn": 50518501,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenAI가 agent가 대신 결제하는 ChatGPT Wallet을 냈어요.",
+    "Agent는 실제 카드 정보 없이 결제하고, 구매마다 Face ID 같은 보안 확인을 거쳐요.",
+    "오늘부터 dots에서 미국의 ChatGPT Pro 구독자(18세 이상)에게 순차 공개돼요."
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "b": [
+    "agent가 대신 결제",
+    "실제 카드 정보 없이",
+    "미국의 ChatGPT Pro 구독자(18세 이상)"
+   ],
+   "video": "https://player.vimeo.com/video/1246467101?h=c0fe6f20de",
+   "talk": {
+    "h": 935,
+    "cmt": 80,
+    "rows": 27,
+    "about": "agent 대리 결제",
+    "sides": [
+     {
+      "name": "맡기기 싫다",
+      "line": "구매 결정과 돈까지 agent 에게 넘기고 싶지는 않다",
+      "v": 55,
+      "st": "c"
+     },
+     {
+      "name": "두고 볼 일",
+      "line": "승인 장치와 실제 사용 반응을 지켜봐야 한다",
+      "v": 5,
+      "st": "m"
+     },
+     {
+      "name": "품질 의문",
+      "line": "상품, 가격, 재고도 틀리는데 제대로 살지 의문이다",
+      "v": 4,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50518992,
+      "r": 2,
+      "n": 1,
+      "s": 2,
+      "t": "ChatGPT 는 품절 상품을 권하고 실제와 다른 가격을 말하는 일이 잦다"
+     },
+     {
+      "k": "up",
+      "id": 50519093,
+      "r": 3,
+      "n": 0,
+      "s": 0,
+      "t": "선물 고르기와 구매를 AI 에 맡기고 정성을 꾸미는 예시는 거북하다"
+     },
+     {
+      "k": "big",
+      "id": 50518989,
+      "r": 1,
+      "n": 30,
+      "s": 0,
+      "t": "사람들은 사기 전에 조사하길 원해 자동 구매 수요는 업계 생각보다 작다"
+     }
+    ]
+   }
+  },
+  {
+   "key": "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
+   "of": null,
+   "title": "Harvard 연구진, AI 코딩 에이전트가 병목을 코드 리뷰로 옮겼음을 확인",
+   "group": "buzz",
+   "line": "Harvard 연구 — 코딩 agent와 코드 리뷰 병목",
+   "short": "리뷰 병목",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+   "co": "기타",
+   "date": "2026-11-14",
+   "pts": 0,
+   "hn": 50538303,
+   "gn": "37405",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Harvard 박사과정 두 명이 AI 코딩 agent 도입 효과를 분석한 워킹페이퍼예요.",
+    "코드 추가량은 약 30% 늘었지만 완료된 이슈 수는 통계적으로 차이가 없었어요.",
+    "PR 제출부터 병합까지가 7.03일에서 3.45일 늘었고, 동료 심사는 끝나지 않은 논문이에요."
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": [],
+   "b": [
+    "약 30% 늘었지만",
+    "완료된 이슈 수는 통계적으로 차이가 없었어요",
+    "7.03일에서 3.45일 늘었고"
+   ],
+   "talk": {
+    "cmt": 471,
+    "rows": 105,
+    "sides": [
+     {
+      "name": "방식 전환 편",
+      "line": "AI 리뷰와 test 로 바꾸면 사람 리뷰는 줄일 수 있다",
+      "v": 140,
+      "st": "c"
+     },
+     {
+      "name": "리뷰 부담 편",
+      "line": "AI 코드는 양이 많고 복잡해 리뷰가 고되다",
+      "v": 129,
+      "st": "p"
+     },
+     {
+      "name": "연구 평가",
+      "line": "연구가 낡았거나 병목을 잘못 짚었다는 이견이다",
+      "v": 47,
+      "st": "m"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50544119,
+      "r": 2,
+      "n": 15,
+      "t": "AI 가 낸 MR 은 필요보다 크고 과설계된 해법이 많다",
+      "s": 1
+     },
+     {
+      "k": "up",
+      "id": 50541141,
+      "r": 3,
+      "n": 61,
+      "t": "종일 AI 코드만 리뷰하는데 정말 즐겁지 않다",
+      "s": 1
+     },
+     {
+      "k": "split",
+      "id": 50539639,
+      "r": 48,
+      "n": 10,
+      "t": "리뷰하지 말고 test 하라",
+      "s": 0
+     },
+     {
+      "k": "big",
+      "id": 50543695,
+      "r": 1,
+      "n": 100,
+      "t": "경력 25년, AI 가 코드도 리뷰도 나만큼 이상 해서 주로 확인만 한다",
+      "s": 0
+     }
+    ],
+    "about": "AI 코드 리뷰 병목"
+   }
+  },
+  {
+   "key": "claude.com/resources/articles/projects-redesigned",
+   "of": null,
+   "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+   "group": "try",
+   "line": "Claude Code 프로젝트 — 병렬 스레드로 일 맡기기",
+   "short": "Claude Code 프로젝트",
+   "note": "Max 베타라 내 계정에 떴는지 봐요",
+   "w": 3,
+   "event": "",
+   "url": "https://claude.com/resources/articles/projects-redesigned",
+   "co": "Anthropic",
+   "date": "2026-11-14",
+   "pts": 100,
+   "hn": "50492141",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic이 Claude Code 프로젝트를 목표를 주면 Claude가 병렬 스레드로 일하는 방식으로 바꿨어요.",
+    "스레드마다 클라우드 세션이 따로 브랜치에서 PR 을 열고, 프로젝트 공유 메모리를 써요.",
+    "클라우드 세션을 쓰는 일부 Pro, Max 에 베타로 열리고, 스레드가 많아 사용 한도가 더 빨리 닳아요."
+   ],
+   "thread": "",
+   "all": [],
+   "b": [
+    "병렬 스레드",
+    "스레드마다 클라우드 세션",
+    "사용 한도가 더 빨리 닳아요"
+   ],
+   "video": "https://www.youtube.com/watch?v=-EAEc4LiTyo",
+   "talk": {
+    "h": 997,
+    "cmt": 99,
+    "rows": 13,
+    "about": "Claude Code 병렬 작업 기능",
+    "sides": [
+     {
+      "name": "쓸모 있다",
+      "line": "여러 agent 를 조율해 주면 병렬 작업이 쉬워진다",
+      "v": 66,
+      "st": "p"
+     },
+     {
+      "name": "이미 직접 한다",
+      "line": "비슷한 구성을 이미 직접 만들어 쓰고 있다",
+      "v": 14,
+      "st": "m"
+     },
+     {
+      "name": "종속과 비용",
+      "line": "Anthropic cloud 에 묶이고 사용량만 늘어날까 걱정된다",
+      "v": 7,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50492739,
+      "r": 2,
+      "n": 3,
+      "s": 1,
+      "t": "거의 같은 것을 직접 만들어 왔고 todo 목록을 thread 로 바꾸는 흐름을 찾았다"
+     },
+     {
+      "k": "up",
+      "id": 50493084,
+      "r": 3,
+      "n": 2,
+      "s": 2,
+      "t": "Anthropic 이 실행 환경까지 쥐려 해 개인의 주도권이 장기적으로 무너진다"
+     },
+     {
+      "k": "big",
+      "id": 50492893,
+      "r": 1,
+      "n": 65,
+      "s": 0,
+      "t": "Claude Code 팀의 Boris, 요즘 내 코드 대부분을 Projects 로 작성한다"
+     }
+    ]
+   }
+  },
+  {
+   "key": "claude.com/resources/articles/claude-meetings",
+   "of": null,
+   "title": "Claude Meetings",
+   "group": "know",
+   "line": "Claude Meetings — 화상 회의에 Claude 참가",
+   "short": "Claude Meetings",
+   "note": "Team, Enterprise 베타라 Max 는 아직이에요",
+   "w": 3,
+   "event": "",
+   "url": "https://claude.com/resources/articles/claude-meetings",
+   "co": "Anthropic",
+   "date": "2026-11-14",
+   "pts": 104,
+   "hn": "50491097",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic이 Claude가 화상 통화에 참가자로 들어오는 Claude Meetings 베타를 냈어요.",
+    "회의 중 질문에 답하고, 문서와 화이트보드를 만들고, 노트와 액션 아이템을 적어요.",
+    "Team과 Enterprise 플랜에 순차 공개되고, 지금은 Google Meet만 지원해요."
+   ],
+   "thread": "",
+   "all": [],
+   "b": [
+    "참가자로 들어오는",
+    "액션 아이템",
+    "Google Meet만 지원"
+   ],
+   "video": "",
+   "talk": {
+    "h": 999,
+    "cmt": 92,
+    "rows": 17,
+    "about": "Claude 의 회의 참가",
+    "sides": [
+     {
+      "name": "영역 확장 경계",
+      "line": "Anthropic 이 협력사와 기존 업체의 영역까지 들어온다",
+      "v": 26,
+      "st": "m"
+     },
+     {
+      "name": "반갑지 않다",
+      "line": "회의에까지 AI 를 넣는 설익은 출시는 달갑지 않다",
+      "v": 20,
+      "st": "c"
+     },
+     {
+      "name": "보안과 동의",
+      "line": "tool 권한의 보안 위험과 녹음 동의가 문제다",
+      "v": 19,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50491669,
+      "r": 1,
+      "n": 1,
+      "s": 2,
+      "t": "agent 에 tool 권한을 주고 싶어지겠지만 사용자는 보안 위험을 알기 어렵다"
+     },
+     {
+      "k": "up",
+      "id": 50491244,
+      "r": 2,
+      "n": 16,
+      "s": 2,
+      "t": "통화에서 AI 녹음에 동의하지 않는다고 말해도 아마 아무 일 없을 것이다"
+     },
+     {
+      "k": "big",
+      "id": 50491345,
+      "r": 7,
+      "n": 21,
+      "s": 0,
+      "t": "Anthropic 이 수익 나는 연동 업체를 잠식할 텐데 제3자가 왜 계속 쓰는지 의문이다"
+     }
+    ]
+   }
+  },
+  {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
    "of": null,
    "title": "Gemini 4 Hydrogen",
