@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "key": "jakub.jankiewicz.org/blog/ai-code-open-source",
+   "of": null,
+   "title": "All AI-generated code should be Open Source",
+   "group": "buzz",
+   "line": "AI 가 쓴 코드는 오픈소스여야 한다",
+   "short": "AI 코드 오픈소스",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+   "co": "기타",
+   "date": "2026-11-15",
+   "pts": 957,
+   "hn": "50507303",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "개발자 Jakub Jankiewicz가 AI 가 만든 코드는 모두 오픈소스여야 한다고 주장해요.",
+    "모델이 오픈소스 코드와 Stack Overflow 글을 허락 없이 학습해 라이선스 세탁이라고 해요.",
+    "사람이 쓰지 않은 코드는 저작권이 없다며 오픈소스 라이선스나 CC0 로 풀자고 해요."
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": [],
+   "b": [
+    "AI 가 만든 코드는 모두 오픈소스여야",
+    "라이선스 세탁",
+    "저작권이 없다며"
+   ],
+   "talk": {
+    "cmt": 674,
+    "rows": 186,
+    "sides": [
+     {
+      "name": "코드 주인 편",
+      "line": "학습에 쓰인 오픈소스의 권리가 결과물에도 남는다",
+      "v": 162,
+      "st": "p"
+     },
+     {
+      "name": "법 해석",
+      "line": "저작권과 라이선스는 현행법과 판례를 따져야 한다",
+      "v": 129,
+      "st": "m"
+     },
+     {
+      "name": "도구일 뿐 편",
+      "line": "AI 는 도구이고 사람이 이끈 코드를 공개 강제할 수 없다",
+      "v": 120,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 50507828,
+      "r": 1,
+      "n": 66,
+      "t": "미국 저작권청 지침, 사람의 창작을 AI 가 돕는 건 보호에 영향이 없다",
+      "s": 1
+     },
+     {
+      "k": "up",
+      "id": 50507867,
+      "r": 2,
+      "n": 37,
+      "t": "사람도 오픈소스로 배웠고 결과에 책임지는 건 AI 가 아니라 사람이다",
+      "s": 2
+     },
+     {
+      "k": "split",
+      "id": 50507574,
+      "r": 100,
+      "n": 16,
+      "t": "나도 오픈소스로 배웠는데 내 코드도 전부 공개해야 하나",
+      "s": 2
+     },
+     {
+      "k": "split",
+      "id": 50507680,
+      "r": 183,
+      "n": 12,
+      "t": "누구도 오픈소스를 강제해선 안 되고 이 글은 너무 극단적이다",
+      "s": 2
+     },
+     {
+      "k": "big",
+      "id": 50507729,
+      "r": 3,
+      "n": 161,
+      "t": "AGPL 작가, 내 코드를 훔친 회사가 LLM 으로 다시 만들어 냈다",
+      "s": 0
+     }
+    ],
+    "about": "AI 가 쓴 코드의 공개 의무"
+   }
+  },
+  {
    "key": "techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
    "of": null,
    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",

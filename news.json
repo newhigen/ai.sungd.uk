@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "key": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "of": null,
+   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+   "group": "know",
+   "line": "Gemini 암호 해독 전용 safeguards",
+   "short": "Gemini 암호 safeguards",
+   "note": "Gemini 도 암호 해독 질문에 전용 안전장치를 뒀어요",
+   "w": 2,
+   "event": "",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "co": "Google",
+   "date": "2026-12-28",
+   "pts": 135,
+   "hn": "51074534",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "AI lab 감시",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
    "of": null,
    "title": "If using Opus 5.6, check your projects and skills with a different provider",
@@ -3948,6 +3972,38 @@
    "demo_as": "듣기",
    "s": [],
    "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "github.com/NVIDIA/NOCA",
+   "of": null,
+   "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+   "group": "buzz",
+   "line": "NVIDIA NOCA — computer-use agent",
+   "short": "NOCA",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "co": "기타",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": "39761",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "NVIDIA가 desktop, browser, terminal 을 다루는 computer-use agent 툴킷 NOCA 를 공개했어요.",
+    "OSWorld 1.0 에서 Claude Opus 5.5 로 full success 88.1% 를 기록했어요.",
+    "격리된 VM 에서 돌리는 연구용 experimental toolkit 이고 Apache 2.0 라이선스예요."
+   ],
+   "b": [
+    "computer-use agent",
+    "88.1%",
+    "experimental toolkit",
+    "Apache 2.0"
+   ],
    "thread": "",
    "all": []
   },
@@ -28030,179 +28086,7 @@
     "6개월"
    ],
    "hnc": 2
-  },
-  {
-   "key": "litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-   "of": null,
-   "title": "Court denies motion to dismiss DRAM price fixing case",
-   "group": "skip",
-   "line": "DRAM 담합 소송 — 기각 신청 거부",
-   "short": "DRAM 소송",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-   "co": "기타",
-   "date": "2026-11-15",
-   "pts": 510,
-   "hn": "50502988",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 237,
-    "rows": 26,
-    "sides": [
-     {
-      "name": "소비자 고충",
-      "line": "RAM 값이 너무 올라 개인이 버티기 어렵다",
-      "v": 115,
-      "st": "p"
-     },
-     {
-      "name": "담합 의심 편",
-      "line": "전력 있는 3사의 가격 담합을 법이 따져야 한다",
-      "v": 62,
-      "st": "p"
-     },
-     {
-      "name": "시장 수요 편",
-      "line": "수요 급증 탓일 수 있어 담합이라 단정하기 어렵다",
-      "v": 25,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50505269,
-      "r": 2,
-      "n": 27,
-      "t": "담합 전력이 있는 3자 시장은 이제 말없이도 같은 결과를 낸다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50507664,
-      "r": 3,
-      "n": 4,
-      "t": "기계가 쓴 AI 뉴스 사이트는 HN 에 올리면 안 된다",
-      "s": -1
-     },
-     {
-      "k": "big",
-      "id": 50504433,
-      "r": 1,
-      "n": 85,
-      "t": "연구비로 workstation 을 사려는데 256GB RAM 이 4~5천 달러다",
-      "s": 0
-     }
-    ],
-    "about": "DRAM 담합 소송"
-   }
-  },
-  {
-   "key": "jakub.jankiewicz.org/blog/ai-code-open-source",
-   "of": null,
-   "title": "All AI-generated code should be Open Source",
-   "group": "buzz",
-   "line": "AI 가 쓴 코드는 오픈소스여야 한다",
-   "short": "AI 코드 오픈소스",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-   "co": "기타",
-   "date": "2026-11-15",
-   "pts": 957,
-   "hn": "50507303",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "개발자 Jakub Jankiewicz가 AI 가 만든 코드는 모두 오픈소스여야 한다고 주장해요.",
-    "모델이 오픈소스 코드와 Stack Overflow 글을 허락 없이 학습해 라이선스 세탁이라고 해요.",
-    "사람이 쓰지 않은 코드는 저작권이 없다며 오픈소스 라이선스나 CC0 로 풀자고 해요."
-   ],
-   "thread": "AI와 개발자의 일",
-   "all": [],
-   "b": [
-    "AI 가 만든 코드는 모두 오픈소스여야",
-    "라이선스 세탁",
-    "저작권이 없다며"
-   ],
-   "talk": {
-    "cmt": 674,
-    "rows": 186,
-    "sides": [
-     {
-      "name": "코드 주인 편",
-      "line": "학습에 쓰인 오픈소스의 권리가 결과물에도 남는다",
-      "v": 162,
-      "st": "p"
-     },
-     {
-      "name": "법 해석",
-      "line": "저작권과 라이선스는 현행법과 판례를 따져야 한다",
-      "v": 129,
-      "st": "m"
-     },
-     {
-      "name": "도구일 뿐 편",
-      "line": "AI 는 도구이고 사람이 이끈 코드를 공개 강제할 수 없다",
-      "v": 120,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50507828,
-      "r": 1,
-      "n": 66,
-      "t": "미국 저작권청 지침, 사람의 창작을 AI 가 돕는 건 보호에 영향이 없다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50507867,
-      "r": 2,
-      "n": 37,
-      "t": "사람도 오픈소스로 배웠고 결과에 책임지는 건 AI 가 아니라 사람이다",
-      "s": 2
-     },
-     {
-      "k": "split",
-      "id": 50507574,
-      "r": 100,
-      "n": 16,
-      "t": "나도 오픈소스로 배웠는데 내 코드도 전부 공개해야 하나",
-      "s": 2
-     },
-     {
-      "k": "split",
-      "id": 50507680,
-      "r": 183,
-      "n": 12,
-      "t": "누구도 오픈소스를 강제해선 안 되고 이 글은 너무 극단적이다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50507729,
-      "r": 3,
-      "n": 161,
-      "t": "AGPL 작가, 내 코드를 훔친 회사가 LLM 으로 다시 만들어 냈다",
-      "s": 0
-     }
-    ],
-    "about": "AI 가 쓴 코드의 공개 의무"
-   }
   }
  ],
- "judged_at": 1798317916
+ "judged_at": 1798400149
 }
