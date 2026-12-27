@@ -249,6 +249,16 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
   #news .tkb{font-size:11.5px;line-height:16px}#news .tkc+.tkb{margin-top:10px}#news .tkb.in{padding:0 7%}#news .tkb>span{max-width:72%;padding:5px 10px}#news .tkb small{font-size:10.5px}#news .tkb em{height:15px;line-height:15px}#news .tkb i{width:7px}
 }
 
+/* ── 움직임 ── 상태가 바뀌는 것만 짧게 잇는다. 나머지는 아래 FX 가 한다 */
+@media (prefers-reduced-motion:no-preference){
+  button:not(.lr):not(.ck){transition:background-color .14s,color .14s,scale .09s}button:not(.lr):not(.ck):active{scale:.95}
+  #models .lr,.ptabs a,#news .m>a b{transition:background-color .14s,color .14s}
+  #models .card{transition:left .14s ease-out,top .14s ease-out}#models .card:not([hidden]){animation:fx-up .16s ease-out}
+}
+@keyframes fx-up{from{opacity:0;translate:0 4px}}
+#news .sg{position:relative}#news .sg button{position:relative;z-index:1}#news .sg .fx-pill{position:absolute;background:#fff;border-radius:7px}
+#news .fx-row{position:fixed;z-index:0;pointer-events:none}#news .bs_.fx-g{pointer-events:none}
+
 body{font-kerning:none}
 </style>
 </head>
@@ -308,6 +318,114 @@ body{font-kerning:none}
 </div>
 
 <script>
+/* ── 움직임 — 그리는 코드는 그대로 두고, 누르기 직전의 자리를 적어 뒀다가 다시 그린 뒤 그 자리에서 이어 준다 */
+window.FX = (() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return {look() {}, play() {}};   // 「동작 줄이기」를 켠 기기에서는 아무것도 안 움직인다
+  const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+  const EZ = 'cubic-bezier(.2,.7,.2,1)';
+  const an = (el, kf, ms, o = {}) => el.animate(kf, {easing: EZ, fill: 'backwards', duration: ms, ...o});
+  const up = (el, ms, delay, y = 4) => an(el, [{opacity: 0, translate: `0 ${y}px`}, {}], ms, {delay});
+
+  /* ── 차트 ── */
+  const T = 620, LEN = 1000; let t0 = 0;
+  const look = s => { if (!s) return null; const g = e => getComputedStyle(e), dots = new Map(), ways = new Map(), labs = new Map(), by = {};
+    $$('.dotg', s).forEach(e => { const c = g(e), v = {cx: c.cx, cy: c.cy, r: c.r, opacity: c.opacity, fill: c.fill}, m = e.dataset.k.split('|')[0]; dots.set(e.dataset.k, v); by[m] = m in by ? null : v });
+    $$('[data-w]', s).forEach(e => { const c = g(e); ways.set(e.dataset.w, {stroke: c.stroke, strokeWidth: c.strokeWidth, opacity: c.opacity}) });
+    $$('text.nm,text.ef', s).forEach(e => labs.set(e.textContent, [+e.getAttribute('x'), +e.getAttribute('y'), e.getAttribute('text-anchor')]));
+    const z = g($('.zone', s)), r = $('.ring', s), rc = r && g(r);
+    return {w: s.getAttribute('width'), dots, by, ways, labs, zone: {width: z.width, height: z.height}, ring: rc && {cx: rc.cx, cy: rc.cy, r: rc.r}} };
+  function intro(s, at) {
+    const W = +s.getAttribute('width'), H = s.getAttribute('height'), NS = s.namespaceURI, go = (e, kf, ms, o) => { an(e, kf, ms, o).currentTime = at };
+    const cp = document.createElementNS(NS, 'clipPath'), rc = document.createElementNS(NS, 'rect'); cp.id = 'fxc'; rc.setAttribute('width', W); rc.setAttribute('height', H); cp.append(rc); s.append(cp);
+    $$('[data-w]', s).forEach(e => e.setAttribute('clip-path', 'url(#fxc)')); go(rc, [{width: '0px'}, {width: W + 'px'}], T, {easing: 'linear'});
+    const late = x => T * x / W;
+    $$('.dotg', s).forEach(e => go(e, [{opacity: 0, r: 0}, {}], 200, {delay: late(+e.getAttribute('cx'))}));
+    $$('text.nm,text.ef', s).forEach(e => go(e, [{opacity: 0}, {}], 220, {delay: late(+e.getAttribute('x')) + 90}));
+    go($('.zone', s), [{opacity: 0}, {}], 300, {}); const r = $('.ring', s); if (r) go(r, [{opacity: 0, r: '20px'}, {}], 260, {delay: LEN - 280});
+  }
+  function play(was, s) {
+    const now = performance.now(); if (!t0) t0 = now;
+    if (now - t0 < LEN) return intro(s, now - t0);
+    if (!was || was.w !== s.getAttribute('width')) return;
+    const r = $('.ring', s), g = e => getComputedStyle(e), moved = $$('.dotg', s).length !== was.dots.size || r && was.ring && g(r).cx !== was.ring.cx, ms = moved ? 320 : 140;
+    const one = {}; $$('.dotg', s).forEach(e => { const m = e.dataset.k.split('|')[0]; one[m] = (one[m] || 0) + 1 });
+    $$('.dotg', s).forEach(e => { const m = e.dataset.k.split('|')[0], p = was.dots.get(e.dataset.k) || (one[m] === 1 && was.by[m]); an(e, [p || {opacity: 0, r: 0}, {}], ms) });
+    $$('[data-w]', s).forEach(e => an(e, [was.ways.get(e.dataset.w) || {opacity: 0}, {}], ms));
+    $$('text.nm,text.ef', s).forEach(e => { const p = was.labs.get(e.textContent), x = +e.getAttribute('x'), y = +e.getAttribute('y');
+      if (p && p[2] === e.getAttribute('text-anchor')) { if (p[0] !== x || p[1] !== y) an(e, [{transform: `translate(${p[0] - x}px,${p[1] - y}px)`}, {transform: 'none'}], ms) } else an(e, [{opacity: 0}, {}], ms) });
+    if (moved) { an($('.zone', s), [was.zone, {}], ms); if (r && was.ring) an(r, [was.ring, {}], ms) }
+  }
+
+  /* ── 소식 ── */
+  let S = null, f0 = 0, seenEl = new WeakSet(), box;
+  const ROW = '.nr,.gi,.gd', key = r => { if (r.matches('.gd')) return 'd' + r.textContent; const a = $('.m>a', r), c = $('.ck', r); return a.dataset.k || (c && c.dataset.c) || a.href };
+  const at_ = e => ($('.m>a', e) || e).getBoundingClientRect();  // 줄이 아니라 글의 자리로 잰다. 날짜가 붙고 빠지면 줄 높이가 달라진다
+  const near = r => r.bottom > -40 && r.top < innerHeight + 40;
+  function snap(t) {
+    const c = t.closest('[data-c]'); S = {tab: !!t.closest('.ptabs a'), all: !!t.closest('[data-all],[data-undo]'), ck: c && c.dataset.c, rows: new Map(), sg: [], y: scrollY};
+    if (!box.classList.contains('on')) return;
+    $$(ROW, box).forEach(e => { if (e.closest('.fx-g')) return; const r = e.getBoundingClientRect(); if (near(r)) S.rows.set(key(e), {e, r, a: at_(e), nw: e.matches('.nw'), g: S.ck || S.all ? getComputedStyle(e).getPropertyValue('--g') : '', fc: e.matches(':first-child')}) });
+    S.wrap = $('.nr', box) && $('.nr', box).parentNode.style.cssText; S.sheet = !!$('.bs_:not(.fx-g)', box);
+    $$('.sg', box).forEach(g => { const b = $('.on', g); S.sg.push(b && [b.offsetLeft, b.offsetWidth]) });
+  }
+  const tick = i => { const p = $('.ck path', i), k = $('.ck i', i); if (!p) return; const L = p.getTotalLength(); an(p, [{strokeDasharray: L, strokeDashoffset: L}, {strokeDasharray: L, strokeDashoffset: 0}], 150); an(k, [{backgroundColor: '#fff', scale: .8}, {}], 130) };
+  function ghost(o, late) {  // 사라지는 줄은 사본을 그 자리에 두고 체크가 그려진 뒤 옅어진다
+    const w = document.createElement('div'), c = o.e.cloneNode(true), h = $('.hc', c); if (h) h.remove(); w.className = 'fx-g fx-row'; w.style.cssText = S.wrap || ''; Object.assign(w.style, {left: o.r.left + 'px', top: o.r.top + 'px', width: o.r.width + 'px'});
+    c.classList.add('dn'); if (S.days.has($('.dt', c)?.textContent)) $('.dt', c).style.visibility = 'hidden'; if (!o.fc) w.append(document.createElement('span')); w.append(c); if (o.g) c.style.setProperty('--g', o.g); box.append(w); tick(c);
+    an(w, [{opacity: 1}, {opacity: 0}], 130, {delay: 110 + late, fill: 'both'}).onfinish = () => w.remove();
+  }
+  function sheetIn(el, swap) { swap ? an(el.lastChild, [{opacity: 0}, {}], 160) : an(el, [{transform: 'translateY(100%)'}, {transform: 'none'}], 260); talk(el, swap ? 60 : 160) }
+  function talk(el, d) {
+    $$('.tkc>div', el).forEach((c, i) => an(c, [{clipPath: 'inset(0 100% 0 0 round 8px)'}, {clipPath: 'inset(0 0 0 0 round 8px)'}], 300, {delay: d + i * 70}));
+    $$('.tkb', el).forEach((b, i) => up(b, 200, d + 160 + i * 55, 6)) }
+  function redraw() {
+    const rows = $$(ROW, box).filter(e => !e.closest('.fx-g'));
+    if (!S) { const now = performance.now(); if (!f0 && rows.length) f0 = now; const go = now - f0;   // 체크 기록이 와서 바로 다시 그려도 하던 데서 잇는다
+      if (go < 560) { rows.map(e => near(e.getBoundingClientRect()) && e).filter(Boolean).slice(0, 40).forEach((e, i) => { up(e, 200, i * 9).currentTime = go; const b = $('.sc i', e); if (b) an(b, [{width: 0}, {}], 320, {delay: i * 9 + 60}).currentTime = go }) } return }
+    if (S.tab) { f0 = f0 || 1; an(box, [{opacity: 0}, {opacity: 1}], 200); return }
+    $$('.sg', box).forEach((g, i) => { const b = $('.on', g), o = S.sg[i]; if (!b || !o || o[0] === b.offsetLeft) return;
+      const p = document.createElement('span'); p.className = 'fx-g fx-pill'; Object.assign(p.style, {left: b.offsetLeft + 'px', top: b.offsetTop + 'px', width: b.offsetWidth + 'px', height: b.offsetHeight + 'px'}); g.append(p);
+      an(b, [{backgroundColor: 'transparent'}, {backgroundColor: 'transparent'}], 200); an(p, [{left: o[0] + 'px', width: o[1] + 'px'}, {}], 200).onfinish = () => p.remove() });
+    const act = S.ck || S.all;
+    const ks = rows.map(key), cur = new Set(ks), gone = [...S.rows].filter(([k]) => !cur.has(k) && k[0] !== 'd');
+    S.days = new Set(rows.map(e => $('.dt', e)?.textContent));
+    if (act) gone.forEach(([, o], i) => ghost(o, S.all ? i * 10 : 0));
+    // 순서가 그대로면 제자리에서 미끄러지고, 뒤섞이면(정렬) 줄끼리 겹쳐 지나가지 않게 위에서부터 새로 뜬다
+    const olds = [...S.rows.keys()].filter(k => cur.has(k)), has = new Set(olds), same = ks.filter(k => has.has(k)).every((k, i) => k === olds[i]);
+    let n = 0; const wait = act && gone.length ? 70 : 0;
+    rows.map((e, i) => [e, at_(e), S.rows.get(ks[i])]).filter(x => near(x[1]) || x[2]).forEach(([e, r, o]) => {
+      const dy = o ? o.a.top - r.top : 0, dx = o ? o.a.left - r.left : 0;
+      if (o && same && Math.abs(dy) < innerHeight) { if (Math.abs(dy) < .5 && Math.abs(dx) < .5) return; const ms = act ? 180 : 260, d = {delay: wait};
+        an(e, [{transform: `translate(${dx}px,${dy}px)`}, {transform: 'none'}], ms, d);
+        if (e.matches('.nw') && !o.nw) an($('.dt', e), [{transform: `translate(${-dx}px,${-dy}px)`}, {transform: 'none'}], ms, d) }  // 날짜는 제자리
+      else if (near(r)) act ? an(e, [{opacity: 0}, {}], 160, {delay: wait}) : up(e, 180, Math.min(n++, 25) * 9) });
+    if (S.ck) { const e = rows.find(e => key(e) === S.ck || $('.ck', e)?.dataset.c === S.ck); if (e) { const dn = e.matches('.dn'); if (dn) tick(e); $$('.m>a,.sc', e).forEach(x => an(x, [{opacity: dn ? 1 : .45}, {}], 180)) } }
+    const z = $('.none', box); if (z) up(z, 200, 180);
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    box = $('#news');
+    addEventListener('click', e => { snap(e.target); setTimeout(() => { S = null }) }, true);
+    new MutationObserver(ms => {
+      let main = false, inn = null, out = null;
+      for (const m of ms) { for (const n of m.addedNodes) if (n.nodeType === 1 && !n.matches('.fx-g')) { if (n.matches('.hc')) { up(n, 130, 0); talk(n, 30) } else if (n.matches('.bs_')) { if (!seenEl.has(n)) { seenEl.add(n); inn = n } } else if (m.target === box) main = true }
+        for (const n of m.removedNodes) if (n.nodeType === 1 && n.matches('.bs_:not(.fx-g)')) out = n }
+      if (main) redraw();
+      if (inn) sheetIn(inn, !!out); else if (out && !out.isConnected) { out.classList.add('fx-g'); const from = out.style.transform || 'none'; box.append(out); an(out, [{transform: from}, {transform: 'translateY(100%)'}], 200, {fill: 'both', easing: 'ease-in'}).onfinish = () => out.remove() }
+    }).observe(box, {childList: true, subtree: true});
+    // 탭 — 켜진 판만 옅게 떠오른다. 처음 연 화면은 그대로 둔다
+    const mo = new MutationObserver(ms => ms.forEach(m => { if (m.target.matches('.on') && !/\bon\b/.test(m.oldValue || '')) an(m.target, [{opacity: 0}, {opacity: 1}], 200) }));
+    $$('.tab').forEach(t => mo.observe(t, {attributes: true, attributeFilter: ['class'], attributeOldValue: true}));
+    // effort 단추, 기준을 바꾸면 달라지는 값
+    let ef = '', lc = $$('#models .lc').map(e => e.textContent);
+    new MutationObserver(() => { const b = $('.eff [aria-pressed=true]'); if (!b || b.dataset.e === ef) return; const o = $(`.eff [data-e="${ef}"]`); ef = b.dataset.e; an(b, [{backgroundColor: '#f5f6f8', color: '#5f646d'}, {}], 160); if (o) an(o, [{backgroundColor: '#1e4fd8', color: '#fff'}, {}], 160) }).observe($('.eff'), {childList: true});
+    new MutationObserver(() => { const v = $$('#models .lc'); v.forEach((e, i) => { if (e.textContent !== lc[i]) an(e, [{opacity: 0}, {}], 320) }); lc = v.map(e => e.textContent) }).observe($('.list'), {childList: true});
+    // 달마다 나온 모델 — 처음 보일 때 이번 달부터 켜진다
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); months() } }, {threshold: .15}); io.observe($('.mt'));
+  });
+  const months = () => $$('.mt>div:not(.h)').forEach((e, i) => { if (!e.matches('.g')) an(e, [{opacity: 0}, {}], 260, {delay: (i % 7) * 45 + Math.floor(i / 7) * 25}) });
+  return {look, play};
+})();
+
 /* ── 탭 — 모델이 첫 화면 ── */
 function goTab(id) {
   document.querySelectorAll('.ptabs a').forEach(function (a) { a.classList.toggle('on', a.dataset.tab === id) });
@@ -430,18 +548,18 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
     const foc = eff ? null : (over && over.m) || hover || pin, labs = [], dots = [], rad = p => (EF[p.e] || 4) * (ph ? .8 : 1); pts = [];
     const way = (ps, a) => add('path', {d: ps.map((p, i) => (i ? 'L' : 'M') + X(p.c) + ' ' + Y(p.s)).join(''), fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round', ...a});
     // o — 불투명도, w — 흰 테두리(있으면 앞에 놓고 이름표가 피한다)
-    const dot = (p, c, k, o, w) => { const x = X(p.c), y = Y(p.s); dots.push({x, y, r: same(p, over) ? k + 2 : k, c, o, w}); pts.push({p, x, y}); if (w) placed.push({x0: x - k - 2, x1: x + k + 2, y0: y - k - 2, y1: y + k + 2}) };
+    const dot = (p, c, k, o, w) => { const x = X(p.c), y = Y(p.s); dots.push({x, y, r: same(p, over) ? k + 2 : k, c, o, w, k: p.m + '|' + p.e}); pts.push({p, x, y}); if (w) placed.push({x0: x - k - 2, x1: x + k + 2, y0: y - k - 2, y1: y + k + 2}) };
     const block = ps => ps.forEach((p, i) => { if (!i) return; const a = ps[i - 1], xa = X(a.c), ya = Y(a.s), dx = X(p.c) - xa, dy = Y(p.s) - ya, n = Math.ceil(Math.hypot(dx, dy) / 6); for (let k = 0; k <= n; k++) on.push({x0: xa + dx * k / n - 2, x1: xa + dx * k / n + 2, y0: ya + dy * k / n - 2, y1: ya + dy * k / n + 2}) });
     for (const co of Object.keys(CC).reverse()) {   // 세 회사가 맨 위에 오게
       const all = MD.filter(p => p.c >= X0 && CO(p.m) === co), rest = co === REST, F = rest ? all : LINE[co], c = CC[co];
       if (eff) {   // 고른 effort 의 점만 이름과 함께
-        if (!rest) way(F, {stroke: c, 'stroke-width': 2.2, opacity: .16});
+        if (!rest) way(F, {'data-w': co, stroke: c, 'stroke-width': 2.2, opacity: .16});
         all.filter(p => p.e === eff).forEach(p => { dot(p, c, ph ? 5.2 : 6.5, 1, 1.5); labs.push({m: p.m, at: [p], txt: short(p.m), c, z: 2}) });
         continue;
       }
       const dim = foc && CO(foc) !== co, k = dim ? '#d5d8dd' : c, mine = all.filter(p => p.m === foc), one = !dim && !rest && foc && foc !== OW;
-      if (!rest) { way(F, {stroke: k, 'stroke-width': dim ? 1.6 : 2.6, opacity: one ? .3 : 1}); if (!foc) block(F) }
-      if (one) { way(mine, {stroke: c, 'stroke-width': 2.6}); block(mine) }   // 고른 모델은 제 effort 를 잇는다
+      if (!rest) { way(F, {'data-w': co, stroke: k, 'stroke-width': dim ? 1.6 : 2.6, opacity: one ? .3 : 1}); if (!foc) block(F) }
+      if (one) { way(mine, {'data-w': 'me', stroke: c, 'stroke-width': 2.6}); block(mine) }   // 고른 모델은 제 effort 를 잇는다
       for (const p of all) {
         const me = one && p.m === foc, front = F.includes(p);
         if (me) dot(p, c, rad(p), 1, 1.5);
@@ -453,9 +571,9 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
       else if (co === OW) { if (!dim) F.forEach(p => labs.push({m: OW, at: [p], txt: p.e, c, z: 2})) }
       else if (!dim) for (const m of new Set(F.map(p => p.m))) labs.push({m, at: F.filter(p => p.m === m).reverse(), txt: short(m), c, z: 2});   // 이름은 그 모델이 가장 잘 푼 자리부터 찾는다
     }
-    dots.sort((a, b) => a.w - b.w || b.r - a.r).forEach(d => add('circle', {cx: d.x, cy: d.y, r: d.r, fill: d.c, stroke: '#fff', 'stroke-width': d.w, opacity: d.o, class: 'dotg'}));
+    dots.sort((a, b) => a.w - b.w || b.r - a.r).forEach(d => add('circle', {cx: d.x, cy: d.y, r: d.r, fill: d.c, stroke: '#fff', 'stroke-width': d.w, opacity: d.o, class: 'dotg', 'data-k': d.k}));
     // 기준 점 — 고리
-    if (r.c >= X0) { add('circle', {cx: X(r.c), cy: Y(r.s), r: rad(r) + (ph ? 4 : 5), fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 10, x1: X(r.c) + 10, y0: Y(r.s) - 10, y1: Y(r.s) + 10}) }
+    if (r.c >= X0) { add('circle', {class: 'ring', cx: X(r.c), cy: Y(r.s), r: rad(r) + (ph ? 4 : 5), fill: 'none', stroke: '#1e4fd8', 'stroke-width': 2}); placed.push({x0: X(r.c) - 10, x1: X(r.c) + 10, y0: Y(r.s) - 10, y1: Y(r.s) + 10}) }
     const spots = [[0, -12, 'middle'], [11, 5, 'start'], [-11, 5, 'end'], [0, 21, 'middle'], [10, -8, 'start'], [-10, -8, 'end'], [10, 18, 'start'], [-10, 18, 'end'], [0, -26, 'middle'], [-14, -20, 'end'], [14, -20, 'start'], [0, 35, 'middle'], [14, 30, 'start'], [-14, 30, 'end']];
     for (const L of labs.sort((a, b) => (b.z || 0) - (a.z || 0) || b.at[0].s - a.at[0].s)) {
       const f = ph ? 11 : L.c ? 14 : 13, w = wide(L.txt, (L.c ? '600 ' : '') + f + 'px'), can = [];
@@ -467,7 +585,7 @@ if (location.hash === '#!news' || location.hash === '#!co') goTab(location.hash.
       const b = can.sort((a, b) => a.n - b.n)[0]; if (!b || (b.n && !L.c)) continue;   // 선을 피할 수 없으면 가장 덜 겹치는 자리
       const e = add('text', {class: L.c ? 'nm' : 'ef', x: b.x, y: b.y, 'text-anchor': b.a}, L.txt); if (L.c) { e.style.fill = L.c; e.dataset.m = L.m } placed.push(b);
     }
-    $$('svg', fig).forEach(x => x.remove()); fig.prepend(s);
+    const was = FX.look($('svg', fig)); $$('svg', fig).forEach(x => x.remove()); fig.prepend(s); FX.play(was, s);
     let c = $('.card'); if (!c) { c = document.createElement('div'); c.className = 'card'; fig.appendChild(c) }
     c.hidden = !over;
     if (over) { const q = pts.find(z => same(z.p, over)); c.innerHTML = tip(over); const h = c.offsetHeight, w = 268, mine = pts.filter(z => z.p.m === over.m);
