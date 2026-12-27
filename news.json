@@ -75,7 +75,9 @@
       "t": "이런 기업들은 결국 우리가 모델을 아예 못 쓰게 할 것이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "암호 해독 안전장치라 주인 흐름과 멀어요"
   },
   {
    "key": "reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
@@ -4067,7 +4069,9 @@
    ],
    "thread": "",
    "all": [],
-   "hnc": 1
+   "hnc": 1,
+   "imp": 2,
+   "why": "computer-use agent 경쟁 줄기라 알아 둘 만해요"
   },
   {
    "key": "fnnews.com/news/202612221812231298",
