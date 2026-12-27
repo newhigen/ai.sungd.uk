@@ -22,26 +22,26 @@ GOOD = 45   # 「그 밖」에서 라인 규칙에 없어도 이 점수를 넘�
 
 # (회사, 색, 목록 이름, 도구 이름, 이름 머리, [(라인, 정규식 — 처음 잡힌 묶음이 점 위 짧은 표기)])
 LINES = [
-  ('Anthropic', '#d0501e', 'CC', 'Claude Code', 'Claude ', [
+  ('Anthropic', '#eb7a53', 'CC', 'Claude Code', 'Claude ', [
     ('Fable', r'^Claude (?:Fable ([\d.]+)|(Mythos [\d.]+))$'),
     ('Opus', r'^Claude Opus ([\d.]+)$'),
     ('Sonnet', r'^Claude Sonnet ([\d.]+)$'),
     ('Haiku', r'^Claude Haiku ([\d.]+)$'),
   ]),
-  ('OpenAI', '#1c1e23', 'CX', 'Codex', 'GPT-', [
+  ('OpenAI', '#e6e9e7', 'CX', 'Codex', 'GPT-', [
     ('Astra', r'^GPT-([\d.]+)(?: Astra)?$'),
     ('Sol', r'^GPT-([\d.]+) Sol$'),
     ('Terra', r'^GPT-([\d.]+) Terra$'),
     ('Luna', r'^GPT-(?:([\d.]+) Luna|([\d.]+ mini))$'),
   ]),
-  ('Google', '#2560d6', 'AG', 'Antigravity', 'Gemini ', [
+  ('Google', '#7eabfe', 'AG', 'Antigravity', 'Gemini ', [
     # 원소 이름은 등급 순서 — Neon 이 Pro·Argon 을, Hydrogen 이 Flash 를 이었다 (2026-11-18, 9to5google)
     ('Carbon', r'^Gemini ([\d.]+) Carbon(?: Preview)?$'),
     ('Neon', r'^Gemini ([\d.]+ (?:Pro|Argon|Ultra|Neon))(?: Preview)?$'),
     ('Hydrogen', r'^Gemini (?:([\d.]+) Flash|([\d.]+ Hydrogen))$'),
     ('Helium', r'^Gemini ((?:[\d.]+ )?Helium)(?: Preview)?$'),
   ]),
-  ('그 밖', '#8a8d93', None, None, None, [
+  ('그 밖', '#767b78', None, None, None, [
     ('xAI Grok', r'^Grok ([\d.]+)$'),
     ('Z.ai GLM', r'^GLM-([\d.]+)$'),
     ('Qwen', r'^Qwen([\d.]+) (?:Max|Plus)$'),
