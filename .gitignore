@@ -14,3 +14,4 @@ rate_new.json
 rate_judged.json
 sum_new.json
 sum_judged.json
+.wrangler/
