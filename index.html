@@ -695,9 +695,9 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
   const BMK = '<path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>';
   const bmk = (k, c, t) => `<button type="button" class="${c}" data-l="${esc(k)}" aria-pressed="${later(k)}" aria-label="나중에 읽기" title="${later(k) ? '「나중에」에서 빼기' : '나중에 읽기'}">${svg(14, BMK)}${t || ''}</button>`;
   // 담은 글. 다른 소식에 묶인 글(of)과 도구 노트도 담을 수 있고, 같은 소식이 둘이면(LINK) 하나만 보인다
-  const when_ = k => Math.max(...[k, ...(LINK[k] || [])].map(x => LT.get(x) || 0)), find = k => I.find(i => i.key === k) || Object.values(SUB).flat().find(i => i.key === k) || TL.find(t => t.key === k && t.line);
+  const when_ = k => Math.max(...grp(k).map(x => LT.get(x) || 0)), find = k => I.find(i => i.key === k) || Object.values(SUB).flat().find(i => i.key === k) || TL.find(t => t.key === k && t.line);
   const kept = () => { const has = new Set(), v = [];
-    for (const f of [k => I.some(i => i.key === k), () => true]) for (const k of LT.keys()) { const i = !has.has(k) && f(k) && find(k); if (i) { v.push({...i, at: when_(k)}); [k, ...(LINK[k] || [])].forEach(x => has.add(x)) } }
+    for (const f of [k => I.some(i => i.key === k), () => true]) for (const k of LT.keys()) { const i = !has.has(k) && f(k) && find(k); if (i) { v.push({...i, at: when_(k)}); grp(k).forEach(x => has.add(x)) } }
     return v.sort((a, b) => lord === 'old' ? a.at - b.at : b.at - a.at) };
   function draw() {
     const n = document.querySelector('.ptabs [data-tab=later] b'); n.textContent = kept().length || '';
@@ -810,11 +810,13 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
   /* 본 글 체크 — 기기가 달라도 이어지게 seen.sungd.uk(seen/worker.js)에 글 key 로 둔다. 먼저 그리고, 저장이 안 되면 되돌린다 */
   const ask = b => fetch('https://seen.sungd.uk/', {method: 'POST', credentials: 'include', body: JSON.stringify({...b, v: 2})}).then(r => r.json()).then(k => { if (!Array.isArray(k.seen)) throw 0; return k });
   let busy = 0, got_ = '';   // got_ 은 마지막으로 받은 목록. 같으면 다시 그리지 않는다
-  const seen = k => CK.has(k) || (LINK[k] || []).some(x => CK.has(x)), later = k => LT.has(k) || (LINK[k] || []).some(x => LT.has(x));
+  // 같은 소식끼리는 한 몸이다. 도구 노트 둘이 한 소식에 묶이기도 해서 끝까지 따라간다
+  const grp = k => { const s = [k]; for (const x of s) for (const y of LINK[x] || []) if (!s.includes(y)) s.push(y); return s };
+  const seen = k => grp(k).some(x => CK.has(x)), later = k => grp(k).some(x => LT.has(x));
   const pull = () => { if (!busy && window.__sdOwner) ask({}).then(k => { const s = JSON.stringify([k.seen, k.later]); if (busy || (CK && got_ === s)) return; got_ = s; CK = new Set(k.seen); LT = new Map(k.later); all(); draw() }).catch(() => { if (!CK) { lost = true; if (view === 'later') draw() } }) };
   // 글은 셋 중 하나다 — '' 안 봄, seen 봄, later 나중에
   function put(ks, st, at = Date.now()) {
-    ks = [...new Set(ks.flatMap(k => [k, ...(LINK[k] || [])]))];
+    ks = [...new Set(ks.flatMap(grp))];
     const was = ks.map(k => [k, CK.has(k), LT.get(k)]);
     ks.forEach(k => { CK.delete(k); LT.delete(k); if (st === 'seen') CK.add(k); if (st === 'later') LT.set(k, at) });
     bad = false; got_ = ''; draw(); busy++;
@@ -835,17 +837,17 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     scrollTo(0, y);
   });
   /* 손으로 쓰는 기기에서는 줄을 오른쪽으로 밀어 담는다(담긴 글은 뺀다). 64px 넘게 밀고 놓을 때만 */
-  let dr = null, swt = -1e4;
-  box.addEventListener('click', e => { if (performance.now() - swt < 300) { e.preventDefault(); e.stopImmediatePropagation() } }, true);   // 민 뒤에 따라오는 누르기는 버린다
+  let dr = null, sw = {t: -1e4};
+  box.addEventListener('click', e => { if (performance.now() - sw.t < 300 && Math.hypot(e.clientX - sw.x, e.clientY - sw.y) < 12) { e.preventDefault(); e.stopImmediatePropagation() } }, true);   // 민 뒤 그 자리에 따라오는 누르기는 버린다
   box.addEventListener('pointerdown', e => { const r = !MOUSE.matches && CK && !e.target.closest('.ck,.bk') && e.target.closest('.nr:not(.la),.gi'); dr = r ? {r, x: e.clientX, y: e.clientY, k: r.querySelector('[data-c]').dataset.c} : null });
   addEventListener('pointermove', e => {
     if (!dr) return; const d = e.clientX - dr.x;
     if (!dr.b) { if (Math.abs(e.clientY - dr.y) > 10) dr = null; if (!dr || d < 10) return; dr.b = document.createElement('span'); dr.b.className = 'swb'; dr.b.innerHTML = svg(13, BMK) + (later(dr.k) ? '빼기' : '나중에'); dr.r.append(dr.b) }
-    dr.b.style.width = Math.max(0, d) + 'px'; dr.b.classList.toggle('go', dr.go = d > 64);
+    dr.b.style.width = Math.max(0, d) + 'px'; dr.b.classList.toggle('go', dr.go = d > 64); dr.far = dr.far || d > 24;
   });
   const drop = e => {
-    if (!dr) return; const {r, b, go, k} = dr; dr = null; if (!b) return;
-    b.remove(); swt = performance.now(); if (e.type !== 'pointerup' || !go) return;
+    if (!dr) return; const {r, b, go, far, k} = dr; dr = null; if (!b) return;
+    b.remove(); if (far) sw = {t: performance.now(), x: e.clientX, y: e.clientY}; if (e.type !== 'pointerup' || !go) return;
     const y = scrollY, on = !later(k); FX.snap(r.querySelector('[data-l]')); undo = on ? {ks: [k], st: seen(k) ? 'seen' : ''} : null; put([k], on ? 'later' : ''); scrollTo(0, y); if (on) FX.pulse();
   };
   addEventListener('pointerup', drop); addEventListener('pointercancel', drop);
