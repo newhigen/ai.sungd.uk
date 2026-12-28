@@ -275,6 +275,12 @@ html.own #news .nr.la{grid-template-columns:66px 30px 24px minmax(0,1fr);--g:0px
 @media not all and (hover:hover) and (pointer:fine){html.own #news .nr:not(.la),html.own #news .gi{position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none}#news .bk[aria-pressed=false]{visibility:hidden}#news .gi .bk[aria-pressed=false]{display:none}
   #news .swb{position:absolute;left:0;bottom:0;height:24px;z-index:2;display:flex;align-items:center;gap:6px;overflow:hidden;white-space:nowrap;font-weight:600;color:var(--acc);background:light-dark(#dcebe0,#1a2b20)}#news .gi .swb{top:0;height:auto}#news .swb.go{color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .swb svg{flex:none;margin-left:10px}}
 
+html.own #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 30px 36px minmax(0,1fr)}html.own #news .nr.la{grid-template-columns:66px 30px 36px minmax(0,1fr)}#news .nr .bk svg{width:15px;height:15px}#news .gi .bk{width:32px;margin:0 -6px 0 0}
+#news .hb{position:absolute;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:56px;height:48px;border-radius:3px;font-size:11px;line-height:14px;font-weight:600;color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .hb svg{width:17px;height:17px}
+#news .bs_ .ft{order:2;flex:none;display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:8px;padding:8px 16px calc(10px + env(safe-area-inset-bottom))}#news .bs_ .ft>*{display:flex;align-items:center;justify-content:center;gap:7px;height:42px;border-radius:3px;font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--fill)}#news .bs_ .ft .lt{color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .bs_ .ft .lt svg{width:16px;height:16px}
+#news .bs_ .ft~.bd .sa .og{display:none}#news .bs_ .ft .lt[aria-pressed=true]{color:var(--acc);background:var(--tint)}
+@media(max-width:700px){html.own #news .nr{grid-template-columns:24px minmax(0,1fr) 34px 18px}html.own #news .nr.la{grid-template-columns:24px minmax(0,1fr) auto 34px}}
+
 /* ── 밝게 ── 색은 light-dark(밝은 값, 어두운 값) 짝이고 html.lt 가 밝은 쪽을 고른다 */
 html.lt{color-scheme:light}html.lt #models .base select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2312793c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
 .mode{align-self:center;margin:-8px -8px -8px -14px;padding:8px;border:0;background:none;color:var(--sub);cursor:pointer;line-height:0}.mode:hover{color:var(--acc)}.mode svg{display:block;width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.mode .mo,html.lt .mode .su{display:none}html.lt .mode .mo{display:block}
@@ -736,7 +742,7 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
         <div class="tkc" style="grid-template-columns:${C.map(c => c.p ? `minmax(var(--mn),${c.p}fr)` : 'var(--no)').join(' ')}">${C.map(c => `<div class="${c.p ? c.p === top ? 'mx' : '' : 'no'}" style="--d:${c.d};--k:${c.p ? c.tx : 'light-dark(#979997,#656a67)'};background:${c.p ? c.bg : 'light-dark(#f2f4f3,#141916)'}"><p class="tkn">${esc(c.n)}<b>${c.p}%</b></p>${list(c)}</div>`).join('')}</div>${q.join('')}</div>` };
     const panel = (i, card) => (card ? `<h2>${title(i)}</h2>` : '') + `<p class="mt">${esc(meta(i))}</p>` + (i.all.length ? bundle(i) : `<ul class="ls">${(i.s.length ? i.s : ['요약이 없어요. 원문에서 읽어요.']).map(t => `<li>${bold(t, i.b || [])}</li>`).join('')}</ul>`) +
       (i.note ? `<p class="me">${i.group === 'try' ? I_TRY : I_KNOW}${esc(i.note)}</p>` : '') + talk(i) +
-      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}${CK ? bmk(i.key, 'lt', later(i.key) ? '담아 뒀어요' : '나중에 읽기') : ''}</div>`;
+      `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}</div>`;
     cardOf = i => panel(i, 1); openOf = i => `<div class="hr"><h2>${title(i)}</h2><button class="x" type="button" aria-label="닫기">${svg(18, '<path d="M6 6l12 12M18 6L6 18"/>')}</button></div>${panel(i)}`;
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n);
       return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && seen(i.key) ? ' dn' : ''}${later(i.key) ? ' kp' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i></i></button>` + bmk(i.key, 'bk') : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a></div></div>` };
@@ -765,7 +771,7 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     const i = open && I.find(i => i.key === open), y = SH && SH.k === open ? SH.y : 0; if (!i) { SH = null; return }
     if (!SH || SH.k !== open) {
       const el = document.createElement('div'); el.className = 'bs_'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', i.line);
-      el.innerHTML = `<div class="gr"><i></i></div><div class="bd">${openOf(i)}</div>`; SH = {k: open, el, y: 0};
+      el.innerHTML = `<div class="gr"><i></i></div>${CK ? `<div class="ft">${out(i.url, '원문 읽기', 'og')}${bmk(i.key, 'lt', later(i.key) ? '담아 뒀어요' : '나중에 읽기')}</div>` : ''}<div class="bd">${openOf(i)}</div>`; SH = {k: open, el, y: 0};
       const shut = () => { const y = scrollY; open = null; draw(); scrollTo(0, y) }, g = el.firstChild, bd = el.lastChild; let y0 = null;
       el.querySelector('.x').onclick = shut; bd.onscroll = () => { if (el.isConnected) SH.y = bd.scrollTop };
       g.onpointerdown = e => { y0 = e.clientY; g.setPointerCapture(e.pointerId) };
@@ -786,14 +792,16 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
   });
   /* 올리면 뜨는 요약 — 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
   const MOUSE = matchMedia('(hover:hover) and (pointer:fine)');
-  let tm = 0, hc = null;
-  const hide = () => { clearTimeout(tm); if (hc) hc.remove(); hc = null };
+  let tm = 0, hc = null, hb = null;
+  const hide = () => { clearTimeout(tm); const e = [hc, hb]; hc = hb = null; e.forEach(x => x && x.remove()) };
   function pop(m, x) {
     hide();
     const i = I.find(i => i.key === m.firstElementChild.dataset.k), r = m.getBoundingClientRect();
     if (!i) return;  // 회사별 칸의 도구 노트는 카드가 없다
     hc = document.createElement('div'); hc.className = 'hc' + (i.all.length ? ' w' : ''); hc.innerHTML = cardOf(i); m.append(hc);
-    const w = hc.offsetWidth, end = document.documentElement.clientWidth - 12, l = x + 24 + w <= end ? x + 24 : Math.max(12, Math.min(x - 24, end) - w);
+    const end = document.documentElement.clientWidth - 12, lo = CK && m.closest('.nr') ? r.left : 12, g = CK ? 72 : 24; hc.style.maxWidth = end - lo + 'px'; const w = hc.offsetWidth, l = x + g + w <= end ? x + g : Math.max(lo, Math.min(x - 24, end) - w);
+    // 담는 단추는 마우스 바로 옆에 띄운다. 카드 안에 두면 멀리 가야 한다
+    if (CK) { m.insertAdjacentHTML('beforeend', bmk(i.key, 'hb', later(i.key) ? '빼기' : '나중에')); hb = m.lastChild; hb.style.left = (x + 70 <= end ? x + 14 : x - 70) - r.left + 'px'; hb.style.top = Math.max(4, Math.min(r.bottom - 36, innerHeight - 52)) - r.top + 'px' }
     hc.style.left = l - r.left + 'px'; hc.style.top = Math.max(12, Math.min(r.top - 4, innerHeight - 12 - hc.offsetHeight)) - r.top + 'px';
     poll(hc.querySelector('.fxw'));
   }
