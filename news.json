@@ -81,7 +81,9 @@
       "t": "풀 수 없게 암호화한 바이너리를 배포한 것은 의도와 무관하게 형편없다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Claude 계정 판별 테스트라 알아 두면 좋아요"
   },
   {
    "key": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -2789,7 +2791,9 @@
       "t": "open weight 진영은 AI 이용자의 권리만 말하고 책임은 말하지 않는다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주인이 쓰는 도구와 줄기에서 멀어요"
   },
   {
    "key": "crowdfundinsider.com/2026/12/331730-amazon-instinct-partnership-signals-measured-shift-in-ai-commerce-agents/",
