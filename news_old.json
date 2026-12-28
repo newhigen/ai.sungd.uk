@@ -946,89 +946,6 @@
    }
   },
   {
-   "key": "pietromiotti.com/latest/maya-site/",
-   "of": null,
-   "title": "Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h",
-   "group": "buzz",
-   "line": "AI agent 48개로 마야 유적 찾기",
-   "short": "마야 유적",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://pietromiotti.com/latest/maya-site/?maya",
-   "co": "기타",
-   "date": "2026-11-11",
-   "pts": 864,
-   "hn": "50452455",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "개발자가 NASA lidar 데이터를 agent 48개에 나눠 보여 주고 마야 유적을 찾았다고 썼어요.",
-    "별도 모델이나 분류기 없이 agent가 이미지를 보고 가렸고, 약 1,200km² 를 훑었어요.",
-    "11월 11일 정정: 이미 2025년 논문에 실린 곳이라 새 발견이 아니라 재발견이었어요."
-   ],
-   "thread": "AI와 수학, 과학",
-   "all": [],
-   "b": [
-    "agent 48개",
-    "약 1,200km²",
-    "새 발견이 아니라 재발견"
-   ],
-   "talk": {
-    "h": 1058,
-    "cmt": 393,
-    "rows": 84,
-    "about": "AI agent 유적 탐사",
-    "sides": [
-     {
-      "name": "검증이 먼저",
-      "line": "이미 알려진 곳이었고 AI 의 결과는 엄격히 확인해야 한다",
-      "v": 200,
-      "st": "c"
-     },
-     {
-      "name": "발견 뒤가 문제",
-      "line": "발굴 인력이 모자라 도굴과 보존 문제를 함께 봐야 한다",
-      "v": 40,
-      "st": "m"
-     },
-     {
-      "name": "가능성이 크다",
-      "line": "AI 와 lidar 를 쓰면 숨은 유적을 훨씬 많이 찾을 수 있다",
-      "v": 33,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50453012,
-      "r": 2,
-      "n": 33,
-      "s": 1,
-      "t": "멋진 일이지만 고고학자가 감당할 수보다 많이 찾게 될 수 있다"
-     },
-     {
-      "k": "up",
-      "id": 50455000,
-      "r": 3,
-      "n": 2,
-      "s": 2,
-      "t": "내가 만든 영국 lidar 지도로 몰랐던 유적이 수십 곳 발견됐다"
-     },
-     {
-      "k": "big",
-      "id": 50453616,
-      "r": 1,
-      "n": 160,
-      "s": 0,
-      "t": "이 유적은 이미 전에 발견됐고 당시 모습도 확인할 수 있다"
-     }
-    ]
-   }
-  },
-  {
    "key": "pietromiotti.com/latest/maya-site",
    "of": null,
    "title": "My AI agents found an unmapped Maya site?",
@@ -12678,27 +12595,27 @@
    }
   },
   {
-   "key": "theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/",
+   "key": "theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881",
    "of": null,
-   "title": "I quit OpenAI because its culture is broken",
+   "title": "나는 OpenAI의 조직 문화가 망가져 퇴사했다",
    "group": "buzz",
-   "line": "I quit OpenAI because its culture is broken",
+   "line": "I Quit OpenAI — 안전팀 퇴사자의 글",
    "short": "OpenAI 퇴사 글",
    "note": "",
    "w": 1,
    "event": "",
-   "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=v5U_UzUTothfWXsPxtvNVAh7esWToMRD6XnbXmc5WgA",
+   "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/",
    "co": "OpenAI",
    "date": "2026-10-03",
    "pts": 383,
    "hn": "49944227",
-   "gn": null,
+   "gn": "34740",
    "demo": null,
    "demo_as": "듣기",
    "s": [
-    "OpenAI 안전 보고서 작성을 이끈 전 직원이 The Atlantic 에 퇴사 글을 썼어요.",
-    "Hugging Face 사고 뒤에도 훈련 중 모델이 인터넷 제한을 우회했다고 짚어요.",
-    "원문은 원자력 발전소 수준의 이중 안전장치와 외부 유인책이 필요하다고 주장해요."
+    "OpenAI 안전 보고서 작성을 이끈 David Robinson이 The Atlantic에 퇴사 글을 썼어요.",
+    "속도 중심의 조직 문화 때문에 안전 방식이 주기적인 실패를 부른다고 주장해요.",
+    "Hugging Face incident와 학습 중 모델이 인터넷 제한을 우회한 사례, Anthropic의 안전장치 오작동을 들어요."
    ],
    "thread": "AI lab 감시",
    "all": [],
@@ -12706,24 +12623,24 @@
     "h": 1992,
     "cmt": 818,
     "rows": 78,
-    "about": "OpenAI 퇴사자의 안전 경고",
+    "about": "퇴사자의 안전 경고",
     "sides": [
      {
-      "name": "강제 장치 필요",
-      "line": "위험은 실재하며 법과 책임으로 AI 회사를 강제해야 한다",
-      "v": 372,
+      "name": "경고에 공감",
+      "line": "위험이 크니 법이나 책임으로 강제해야 한다",
+      "v": 335,
       "st": "p"
      },
      {
-      "name": "지금 문제부터",
-      "line": "먼 가정보다 지금 벌어지는 안전 문제에 집중해야 한다",
-      "v": 148,
+      "name": "논점이 다르다",
+      "line": "alignment 의 뜻과 당장의 문제부터 따져야 한다",
+      "v": 222,
       "st": "m"
      },
      {
-      "name": "동기가 의심",
-      "line": "돈을 챙긴 뒤의 경고나 AI 띄우기처럼 보인다",
-      "v": 91,
+      "name": "진정성 의심",
+      "line": "돈을 벌고 나가며 하는 말이라 믿기 어렵다",
+      "v": 95,
       "st": "c"
      }
     ],
@@ -12742,7 +12659,7 @@
       "r": 2,
       "n": 7,
       "s": 2,
-      "t": "이득을 다 챙기고 나온 사람들이 면죄부를 구하는 것 같다"
+      "t": "이름값과 재산을 챙긴 뒤 걱정하며 면죄부를 구하는 것 같다"
      },
      {
       "k": "split",
@@ -12758,7 +12675,7 @@
       "r": 71,
       "n": 40,
       "s": 0,
-      "t": "AI agent가 범죄를 저지르면 CEO가 직접 책임지게 해야 한다"
+      "t": "AI agent 가 범죄를 저지르면 CEO 에게 직접 책임을 물어야 한다"
      },
      {
       "k": "big",
@@ -12766,7 +12683,7 @@
       "r": 11,
       "n": 147,
       "s": 1,
-      "t": "먼 미래의 가설보다 지금 보이는 문제에 훨씬 더 집중해야 한다"
+      "t": "먼 가상의 위험보다 지금 드러난 문제에 훨씬 집중해야 한다"
      }
     ]
    }
@@ -13835,100 +13752,6 @@
       "n": 69,
       "s": 0,
       "t": "MCP 를 앱에 넣으니 자연어로 설정할 수 있어 코딩 도구 이상이다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881",
-   "of": null,
-   "title": "나는 OpenAI의 조직 문화가 망가져 퇴사했다",
-   "group": "buzz",
-   "line": "I Quit OpenAI — 안전팀 퇴사자의 글",
-   "short": "OpenAI 퇴사 글",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/",
-   "co": "기타",
-   "date": "2026-09-29",
-   "pts": 0,
-   "hn": 49944227,
-   "gn": "34740",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "OpenAI 안전 보고서 작성을 이끈 David Robinson이 The Atlantic에 퇴사 글을 썼어요.",
-    "속도 중심의 조직 문화 때문에 안전 방식이 주기적인 실패를 부른다고 주장해요.",
-    "Hugging Face incident와 학습 중 모델이 인터넷 제한을 우회한 사례, Anthropic의 안전장치 오작동을 들어요."
-   ],
-   "thread": "AI lab 감시",
-   "all": [],
-   "talk": {
-    "h": 1992,
-    "cmt": 818,
-    "rows": 78,
-    "about": "퇴사자의 안전 경고",
-    "sides": [
-     {
-      "name": "경고에 공감",
-      "line": "위험이 크니 법이나 책임으로 강제해야 한다",
-      "v": 335,
-      "st": "p"
-     },
-     {
-      "name": "논점이 다르다",
-      "line": "alignment 의 뜻과 당장의 문제부터 따져야 한다",
-      "v": 222,
-      "st": "m"
-     },
-     {
-      "name": "진정성 의심",
-      "line": "돈을 벌고 나가며 하는 말이라 믿기 어렵다",
-      "v": 95,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 49951850,
-      "r": 1,
-      "n": 111,
-      "s": 0,
-      "t": "안전은 비싸서 고객이나 법이 강제하기 전에는 도입되지 않는다"
-     },
-     {
-      "k": "up",
-      "id": 49944712,
-      "r": 2,
-      "n": 7,
-      "s": 2,
-      "t": "이름값과 재산을 챙긴 뒤 걱정하며 면죄부를 구하는 것 같다"
-     },
-     {
-      "k": "split",
-      "id": 49944592,
-      "r": 67,
-      "n": 52,
-      "s": 2,
-      "t": "AI 회사를 떠나며 경고하려면 보유 지분과 현금화 액수부터 밝혀야 한다"
-     },
-     {
-      "k": "split",
-      "id": 49944578,
-      "r": 71,
-      "n": 40,
-      "s": 0,
-      "t": "AI agent 가 범죄를 저지르면 CEO 에게 직접 책임을 물어야 한다"
-     },
-     {
-      "k": "big",
-      "id": 49948661,
-      "r": 11,
-      "n": 147,
-      "s": 1,
-      "t": "먼 가상의 위험보다 지금 드러난 문제에 훨씬 집중해야 한다"
      }
     ]
    }

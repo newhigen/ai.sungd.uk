@@ -5,7 +5,7 @@
 #
 # 1) index.html 의 인라인 <script> 전부 문법 검사 — 하나라도 깨지면 탭이 안 뜬다
 # 2) 구간 표식 — 갱신 스크립트가 경계로 쓰는 줄이 하나씩 있는지 (CLAUDE.md 「경고」)
-# 3) JSON — news.json, news_old.json, models.json
+# 3) JSON — news.json, news_old.json, models.json. 같은 소식이 두 번 실렸는지도 본다
 # 4) scripts/*.py — 문법, 그리고 ruff 가 있으면 정의 안 된 이름
 set -uo pipefail
 cd "$(dirname "$0")"
@@ -57,6 +57,19 @@ if jbad:
     for line in jbad: print('   ' + line)
 else:
     print('✓ JSON (news.json, news_old.json, models.json)')
+    # 같은 주소나 같은 HN 글이 두 번 실렸는지
+    seen, twice = {}, []
+    for name in ('news.json', 'news_old.json'):
+        for i in json.load(open(name, encoding='utf-8'))['items']:
+            if i['group'] == 'skip' or i.get('of'): continue
+            for k in {i['key'].rstrip('/'), 'hn' + str(i.get('hn') or i['key'])}:
+                if k in seen: twice.append(f"{seen[k]} = {i['line']}")
+                seen[k] = i['line']
+    if twice:
+        bad = 1
+        print('✗ 두 번 실린 소식')
+        for line in twice: print('   ' + line)
+    else: print('✓ 두 번 실린 소식 없음')
 sys.exit(bad)
 PY
 

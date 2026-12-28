@@ -26,7 +26,9 @@ T0 = NOW - int(os.environ.get('NEWS_DAYS', 8)) * 86400  # 처음 채울 때만 �
 
 def norm(u):
     u = re.sub(r'^https?://(www\.)?', '', u.strip()).rstrip('/')
-    return u if 'ycombinator.com' in u else u.split('?')[0].split('#')[0]
+    if 'ycombinator.com' in u: return u
+    q = re.search(r'[?&]((?:v|id|p)=[^&#]+)', u)   # 유튜브, Qwen 블로그처럼 ? 뒤가 글 번호인 곳은 남긴다. 떼면 다른 글이 겹침으로 빠진다
+    return u.split('?')[0].split('#')[0].rstrip('/') + ('?' + q.group(1) if q else '')   # 주소/?gift=… 는 / 까지 뗀다
 
 def kst(ts): return datetime.datetime.fromtimestamp(ts, KST).strftime('%Y-%m-%d')
 def dom(u): return re.sub(r'^www\.', '', u.split('/')[2]) if '://' in u else ''
@@ -49,13 +51,14 @@ def company(title, url):
     return '기타'
 
 state = json.load(open('news.json', encoding='utf-8')) if os.path.exists('news.json') else {'items': []}
-judged = {i['key'] for i in state['items']}
+judged = {k for i in state['items'] for k in (i['key'], i['key'].rstrip('/'))}   # 전에는 끝에 / 가 붙은 key 도 있었다
+hns = {str(i['hn']) for i in state['items'] if i.get('hn')}
 cand = {}
 
 titles = {re.sub(r'\W+', ' ', i.get('title', '')).strip().lower() for i in state['items']}
 
 def add(key, **kw):
-    if key in judged: return
+    if key in judged or str(kw.get('hn')) in hns: return   # HN 은 운영자가 글의 주소를 바꾸기도 한다
     tk = re.sub(r'\W+', ' ', kw.get('title', '')).strip().lower()
     if key not in cand and tk in titles: return  # 같은 글이 다른 주소로(blog.google 과 deepmind.google)
     if key in cand:  # 같은 글이 HN 과 공식 피드에 다 있으면 하나로 — HN 점수와 댓글을 붙인다
@@ -218,7 +221,7 @@ for k, g in gn.items():
     if (off or g['pts'] >= 20) and g['date'] >= kst(T0) and GNAI.search(g['title'] + ' ' + g['desc'][:80]):
         h = hn_item(g['url'])   # Ask HN 이 긱뉴스로 먼저 들어오면 점수와 댓글을 HN 에서 붙인다
         add(k, url=g['url'], title=g['title'], co=company(g['title'], g['url']) if off else '기타', official=off, date=g['date'], src='gn', **(dict(hn=str(h['id']), pts=h.get('score', 0), cmt=h.get('descendants', 0)) if h.get('id') else {}))
-        cand[k]['gn'] = g
+        if k in cand: cand[k]['gn'] = g
 
 # ── 본문을 받아 둔다 — 묶음 글은 안의 발표를 세고, 나머지는 3줄 요약을 쓴다 ──
 new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
