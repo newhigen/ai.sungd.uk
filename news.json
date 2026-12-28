@@ -246,7 +246,9 @@
       "t": "AI가 특히 신입 일자리에 큰 영향을 주는데도 시위나 분노가 거의 없어 의아하다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "일본 유행어라 주인 흐름과 멀어요"
   },
   {
    "key": "epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -4317,7 +4319,9 @@
    "thread": "",
    "all": [],
    "try_": 1,
-   "hnc": 1
+   "hnc": 1,
+   "imp": 2,
+   "why": "Agent 보안 줄기라 알아 둘 만해요"
   },
   {
    "key": "dealsite.co.kr/articles/175107",
@@ -4849,7 +4853,9 @@
    ],
    "thread": "",
    "all": [],
-   "hnc": -1
+   "hnc": -1,
+   "imp": 1,
+   "why": "Gemini 기본 팁 모음이라 급하지 않아요"
   },
   {
    "key": "biz.heraldcorp.com/article/10977536",
@@ -11570,7 +11576,9 @@
     "2027년 초"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "imp": 1,
+   "why": "Ultra 전용 영상 도구라 멀어요"
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
@@ -12862,7 +12870,9 @@
     "무료"
    ],
    "thread": "Always-on agent",
-   "all": []
+   "all": [],
+   "imp": 2,
+   "why": "폰에서 쓰는 always-on agent 흐름이에요"
   },
   {
    "key": "blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
