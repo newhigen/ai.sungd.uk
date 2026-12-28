@@ -1,6 +1,90 @@
 {
  "items": [
   {
+   "key": "x.com/paji_a/status/2134471282267959645",
+   "of": null,
+   "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
+   "group": "skip",
+   "line": "AI — 만들 수 있다는 마지막 핑계",
+   "short": "마지막 핑계",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://x.com/paji_a/status/2134471282267959645",
+   "co": "기타",
+   "date": "2026-12-28",
+   "pts": 0,
+   "hn": null,
+   "gn": "39851",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "twitter.com/nicodalporto/status/2137242152950452287",
+   "of": null,
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "group": "buzz",
+   "line": "Anthropic 엔지니어 — Claude 살상 허용 발언",
+   "short": "Claude 살상 허용 발언",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "co": "Anthropic",
+   "date": "2026-12-28",
+   "pts": 531,
+   "hn": "51079241",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 엔지니어가 Claude 는 일부 상황에서 죽이는 것이 허용되어야 한다고 말했다는 트윗이에요.",
+    "트윗 작성자는 이 말투가 우려스럽고 불편하다고 적었어요.",
+    "작성자는 Edwin 에게 이 발언이 괜찮은지 물었어요."
+   ],
+   "b": [
+    "죽이는 것이 허용",
+    "우려스럽고 불편"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
+   "key": "twitter.com/centendwiz/status/2137249654743941211",
+   "of": null,
+   "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+   "group": "buzz",
+   "line": "Anthropic — 연구자 계정 차단과 작업 유출 주장",
+   "short": "연구자 계정 차단",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "co": "Anthropic",
+   "date": "2026-12-28",
+   "pts": 596,
+   "hn": "51086611",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "X 글이 Anthropic 이 연구자들의 작업을 가져가고 계정을 막는다고 주장해요.",
+    "지난 한 주 동안 학계에서 #DeClaude 움직임이 번졌다고 해요.",
+    "Claude 로 연구하는 과학자들이 겪는 일 중 첫째는 유출 의심이에요."
+   ],
+   "b": [
+    "계정을 막는다고 주장",
+    "#DeClaude",
+    "유출 의심"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "twitter.com/addyosmani/status/2137276318526148657",
    "of": null,
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -84,6 +168,29 @@
    },
    "imp": 2,
    "why": "Claude 계정 판별 테스트라 알아 두면 좋아요"
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51080871",
+   "of": null,
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "group": "skip",
+   "line": "Anthropic — HN 글 숨김 의혹",
+   "short": "HN 글 숨김 의혹",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "co": "Anthropic",
+   "date": "2026-12-28",
+   "pts": 317,
+   "hn": "51080871",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -28572,450 +28679,7 @@
    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4",
    "hnc": -1,
    "vsec": 42
-  },
-  {
-   "key": "zchmael.substack.com/p/i-can-build-almost-anything-now-whats",
-   "of": null,
-   "title": "이제 거의 무엇이든 만들 수 있다. 무엇을 만들 가치가 있을까?",
-   "group": "skip",
-   "line": "무엇을 만들 가치가 있을까 — 에세이",
-   "short": "만들 가치",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://zchmael.substack.com/p/i-can-build-almost-anything-now-whats",
-   "co": "기타",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": null,
-   "gn": "37237",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis",
-   "of": null,
-   "title": "외력이 없는 Euler와 Navier-Stokes 방정식의 특이점과 일반화 리만 가설",
-   "group": "skip",
-   "line": "Euler와 Navier-Stokes 특이점 — 수학 증명 자료",
-   "short": "수학 증명",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
-   "co": "기타",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": 50578358,
-   "gn": "37546",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 246,
-    "rows": 21,
-    "sides": [
-     {
-      "name": "놀라움과 불안",
-      "line": "AI 가 난제를 풀기 시작해 설레면서도 두렵다",
-      "v": 128
-     },
-     {
-      "name": "수학 해설과 전망",
-      "line": "증명의 의미와 새 이론을 만드는 능력이 관건이다",
-      "v": 76
-     },
-     {
-      "name": "검증 신중 편",
-      "line": "Lean 증명이 정말 그 명제를 증명하는지 더 봐야 한다",
-      "v": 10
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50580358,
-      "r": 1,
-      "n": 59,
-      "t": "AI 는 기존 개념 위에서 진전하는데 새 추상 개념은 어떻게 만들까",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50581818,
-      "r": 2,
-      "n": 2,
-      "t": "독립 kernel 두 개가 통과시켜 kernel 버그 악용 가능성은 낮아 보인다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50579777,
-      "r": 3,
-      "n": 119,
-      "t": "설렘과 공포를 함께 느끼고 10년 만에 경력이 이렇게 불안하다",
-      "s": 0
-     }
-    ],
-    "about": ""
-   }
-  },
-  {
-   "key": "qwen.ai/blog",
-   "of": null,
-   "title": "Qwen4-Max",
-   "group": "know",
-   "line": "Qwen4-Max — 2.4T 파라미터 새 모델",
-   "short": "Qwen4-Max",
-   "note": "GLM, Kimi 와 겨루는 줄기를 이어요",
-   "w": 3,
-   "event": "",
-   "url": "https://qwen.ai/blog?id=qwen4-max",
-   "co": "기타",
-   "date": "2026-11-16",
-   "pts": 837,
-   "hn": "50513215",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Qwen이 Qwen4-Max를 냈어요. 2.4조 파라미터에 100만 토큰 컨텍스트예요.",
-    "Work360 점수가 Qwen3.8-Max의 47.74에서 52.69로 올랐어요.",
-    "API 가격을 낮췄고, 작업당 평균 비용이 4.43달러에서 1.67달러로 줄었어요."
-   ],
-   "thread": "Open weight 경쟁",
-   "all": [],
-   "b": [
-    "2.4조 파라미터",
-    "47.74에서 52.69로",
-    "4.43달러에서 1.67달러로"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 486,
-    "rows": 36,
-    "sides": [
-     {
-      "name": "frontier 격차 편",
-      "line": "점수와 비용에서 미국 최상위 모델에 아직 밀린다",
-      "v": 195,
-      "st": "c"
-     },
-     {
-      "name": "평가와 중립 논란",
-      "line": "benchmark 지표와 검열 여부는 따져 봐야 한다",
-      "v": 36,
-      "st": "m"
-     },
-     {
-      "name": "효율 기대 편",
-      "line": "작은 Qwen 모델들이 강해서 다음 공개가 기대된다",
-      "v": 34,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50513658,
-      "r": 1,
-      "n": 106,
-      "t": "AA 점수 43에 작업당 3.27달러, GPT-6.1 Sol 은 46에 0.36달러다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50513416,
-      "r": 2,
-      "n": 10,
-      "t": "Qwen 3.8 은 좋지만 너무 느렸으니 4는 더 빠르게 제공되길 바란다",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50513837,
-      "r": 5,
-      "n": 133,
-      "t": "reasoning effort 네 단계의 Qwen4-Max pelican 그림을 올린다",
-      "s": -1
-     }
-    ],
-    "about": "Qwen4-Max"
-   }
-  },
-  {
-   "key": "opencode.ai/product/browse",
-   "of": null,
-   "title": "OpenCode Browse - 쓰던 브라우저를 코딩 에이전트에 연결하는 도구",
-   "group": "try",
-   "line": "OpenCode Browse — 쓰던 브라우저를 agent에",
-   "short": "OpenCode Browse",
-   "note": "Claude Code 에 MCP 로 붙여 봐요",
-   "w": 2,
-   "event": "",
-   "url": "https://opencode.ai/product/browse",
-   "co": "기타",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": 50523459,
-   "gn": "37333",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "OpenCode 가 MCP 서버와 Chromium 확장 프로그램 Browse 를 냈어요.",
-    "Agent가 내 탭, 로그인, 확장 프로그램을 그대로 쓰고 스크린샷과 탭 녹화도 해요.",
-    "로그인이나 2FA 는 사람이 하고 Continue 를 누르면 이어가요. Claude Code, Codex 등 MCP 클라이언트면 돼요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "내 탭, 로그인, 확장 프로그램을 그대로",
-    "스크린샷과 탭 녹화",
-    "로그인이나 2FA 는 사람이"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 223,
-    "rows": 36,
-    "sides": [
-     {
-      "name": "보안 우려 편",
-      "line": "로그인된 브라우저를 agent 에 여는 건 위험하다",
-      "v": 147,
-      "st": "c"
-     },
-     {
-      "name": "기존 도구 편",
-      "line": "Playwright, CDP, shell 로 충분해 새 도구가 필요 없다",
-      "v": 31,
-      "st": "c"
-     },
-     {
-      "name": "써 볼 만하다 편",
-      "line": "쓰던 브라우저를 agent 에 붙이는 건 편하고 유용하다",
-      "v": 2,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50524242,
-      "r": 1,
-      "n": 3,
-      "t": "Playwright MCP 와 겹치며 이런 도구는 별도 profile 로 써야 한다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50529221,
-      "r": 2,
-      "n": 2,
-      "t": "prompt injection 이 안 풀렸는데 왜 브라우저와 메일을 맡기나",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50524532,
-      "r": 36,
-      "n": 139,
-      "t": "OpenCode 는 vibe coding 으로 찍어 내며 보안에 무모해 보인다",
-      "s": 0
-     }
-    ],
-    "about": "브라우저를 agent 에 연결"
-   }
-  },
-  {
-   "key": "openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "of": null,
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "group": "skip",
-   "line": "ChatGPT for Healthcare — 새 기능",
-   "short": "ChatGPT 헬스케어",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "co": "OpenAI",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "of": null,
-   "title": "Advancing computer-use agents for healthcare teams",
-   "group": "skip",
-   "line": "헬스케어 컴퓨터 사용 agent",
-   "short": "헬스케어 agent",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "co": "OpenAI",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "elevenlabs.io/blog/kotoba",
-   "of": null,
-   "title": "ElevenLabs acquires Kotoba to advance Japanese voice AI",
-   "group": "skip",
-   "line": "Kotoba 인수 — 일본어 음성 AI 연구소",
-   "short": "Kotoba 인수",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://elevenlabs.io/blog/kotoba",
-   "co": "ElevenLabs",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-   "of": null,
-   "title": "How the Claude Code team thinks about verification",
-   "group": "try",
-   "line": "Claude Code 팀의 검증 방식",
-   "short": "검증 방식",
-   "note": "verify 스킬을 repo 에 만들어 보기",
-   "w": 2,
-   "event": "",
-   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-   "co": "Anthropic",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": 50529612,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Claude Code 팀이 agent 작업을 증거로 검증하는 방법을 정리했어요.",
-    "E2E, 속성, 차등 테스트 세 가지에 투자하라고 하고, 코드의 약 90%를 Claude 가 쓰고 리뷰한다고 해요.",
-    ".claude/skills/ 에 verify 스킬을 두고, 훅이나 /goal 로 테스트 통과를 강제하는 방법도 나와요."
-   ],
-   "thread": "Agent 잘 쓰는 법",
-   "all": [],
-   "b": [
-    "증거로 검증",
-    "E2E, 속성, 차등 테스트",
-    "/goal"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 236,
-    "rows": 42,
-    "sides": [
-     {
-      "name": "비용 낭비 비판",
-      "line": "token 을 쓰지 않는 결정적 검사로 될 일을 비싸게 한다",
-      "v": 154,
-      "st": "c"
-     },
-     {
-      "name": "품질 불신 편",
-      "line": "Claude Code 자체가 버그투성이라 조언을 믿기 어렵다",
-      "v": 41,
-      "st": "c"
-     },
-     {
-      "name": "방식 수용 편",
-      "line": "검증 방식이 바뀌는 중이고 실제로 효과를 본다",
-      "v": 2,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50532733,
-      "r": 2,
-      "n": 4,
-      "t": "Anthropic 누구도 자기 소프트웨어가 어떻게 도는지 모른다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50529872,
-      "r": 3,
-      "n": 14,
-      "t": "agent 한둘로도 월 2천 달러인데 수백 개를 어떻게 돌리나",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50530087,
-      "r": 1,
-      "n": 127,
-      "t": "무제한 token 전제의 글이고 Playwright 면 같은 품질을 결정적으로 얻는다",
-      "s": 0
-     }
-    ],
-    "about": "Claude Code 팀의 검증 방식"
-   }
-  },
-  {
-   "key": "blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
-   "of": null,
-   "title": "X.com을 처음부터 다시 구축하기 - 서버 3개를 하나로",
-   "group": "buzz",
-   "line": "X.com 처음부터 다시 만들기",
-   "short": "X 재구축",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
-   "co": "기타",
-   "date": "2026-11-16",
-   "pts": 0,
-   "hn": null,
-   "gn": "37245",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "X가 기존 웹 애플리케이션을 처음부터 다시 만들었어요.",
-    "엔지니어 5명과 AI 코딩 agent로 6개월 안에 끝냈다고 해요."
-   ],
-   "thread": "AI와 개발자의 일",
-   "all": [],
-   "b": [
-    "처음부터 다시 만들었어요",
-    "엔지니어 5명",
-    "6개월"
-   ],
-   "hnc": 2
   }
  ],
- "judged_at": 1798437441
+ "judged_at": 1798474523
 }
