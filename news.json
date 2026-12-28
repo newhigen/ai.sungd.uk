@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "key": "twitter.com/addyosmani/status/2137276318526148657",
+   "of": null,
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "group": "buzz",
+   "line": "Claude Desktop — 계정 판별 테스트 해명",
+   "short": "Desktop 테스트",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "co": "Anthropic",
+   "date": "2026-12-28",
+   "pts": 729,
+   "hn": "51080837",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 엔지니어가 Claude Desktop 일부 계정에서 테스트를 했다고 밝혔어요.",
+    "계정 농장과 접근권 재판매를 잡는 테스트였고, 대화는 읽지 않았다고 해요.",
+    "테스트는 껐고, 정식으로 넣게 되면 작동 방식을 더 공유한다고 해요."
+   ],
+   "b": [
+    "일부 계정",
+    "대화는 읽지 않았다",
+    "테스트는 껐고"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
    "of": null,
    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
@@ -333,6 +364,29 @@
    },
    "imp": 2,
    "why": "open weight 경쟁 줄기의 새 데이터라 알아 둘 만해요"
+  },
+  {
+   "key": "dealsite.co.kr/articles/175388",
+   "of": null,
+   "title": "“예약은 제가 할게요”…AI 비서 피클, DSC인베도 담았다",
+   "group": "skip",
+   "line": "피클 — DSC인베 970억 투자 기사",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://dealsite.co.kr/articles/175388",
+   "co": "피클",
+   "date": "2026-12-27",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -2601,6 +2655,37 @@
    },
    "imp": 1,
    "why": "주니어 엔지니어 조언이라 주인과 멀어요"
+  },
+  {
+   "key": "docs.inference.coop",
+   "of": null,
+   "title": "Inference Cooperative - 회원들이 직접 운영하는 AI 추론 협동조합",
+   "group": "buzz",
+   "line": "Inference Cooperative — AI 추론 협동조합",
+   "short": "추론 협동조합",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://docs.inference.coop/",
+   "co": "기타",
+   "date": "2026-12-23",
+   "pts": 0,
+   "hn": null,
+   "gn": "39697",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "회원이 운영하는 AI 추론 협동조합 Inference Cooperative 문서예요.",
+    "회원은 sliding scale 로 회비를 내고 AI chat 과 API 접근을 받아요.",
+    "비영리 Metagov 의 재정 후원을 받고, 월 5달러부터 회비를 정해요."
+   ],
+   "b": [
+    "회원이 운영하는",
+    "sliding scale",
+    "월 5달러부터"
+   ],
+   "thread": "",
+   "all": []
   },
   {
    "key": "crowdfundinsider.com/2026/12/331730-amazon-instinct-partnership-signals-measured-shift-in-ai-commerce-agents/",
@@ -28783,5 +28868,5 @@
    "hnc": 2
   }
  ],
- "judged_at": 1798423822
+ "judged_at": 1798437441
 }
