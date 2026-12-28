@@ -757,14 +757,14 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
       sheet(); return;
     }
     const co = view === 'co', tl = co && !sel ? TL.filter(t => t.line && T - t.n < span && !hid(t)) : [], left = CK ? [...x, ...tl].filter(i => !seen(i.key) && !later(i.key)).length : 0;
-    const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>되돌리기</button>' : left ? '<button type="button" class="all" data-all>모두 체크</button>' : '';
-    const un = CK && (left || only) ? `<button type="button" class="un${only ? ' on' : ''}" data-un aria-pressed="${only}">안 본 글 ${left}${only ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>` : '';
+    const note = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>되돌리기</button>' : '';   // 「모두 체크」(data-all)는 2026-12-28 에 숨겼다. 누르기 처리는 남아 있다
+    const un = CK ? `<button type="button" class="un${only ? ' on' : ''}" data-un aria-pressed="${only}">안 본 글 ${left}${only ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>` : '';
     const seg = (k, v, o) => `<span class="sg">${o.map(([a, b]) => `<button type="button" data-${k}="${a}" class="${a === v ? 'on' : ''}">${b}</button>`).join('')}</span>`;
     // 제목 — 고른 대로 바뀌는 명령 한 줄
     const opt = (co ? ' --by company' : '') + ({7: ' --since 1w', 14: ' --since 2w', 42: ' --since 6w'}[span] || ' --all') + (old ? ' --reverse' : time ? '' : co ? '' : ' --sort score') + (only ? ' --unseen' : '') + (sel ? ` | grep "${esc(sel)}"` : '');
     box.innerHTML = `<div class="top"><h1 class="cmd"><i>$</i>tail <b>news</b>${opt}</h1>${seg('o', co && !old ? 'time' : ord, [['time', '최신순'], ['old', '오래된순'], ...(co ? [] : [['pts', '점수순']])])}${seg('s', span, [[7, '1주'], [14, '2주'], [42, '6주'], [ALLD, '전체']])}<span class="rt">${note}${un}</span></div>
       <div class="ths">${(sel && !ths.includes(sel) ? [sel, ...ths] : ths).map(t => `<button type="button" data-t="${esc(t)}" style="${col(t)}" ${t === sel ? 'class="on" title="전체 보기"' : `title="${esc(t)}만 보기"`}>${esc(t)}${t === sel ? V + '<path d="M5 5l14 14M19 5L5 19"/></svg>' : ''}</button>`).join('')}</div>
-      ${un && !left ? '<p class="none">안 본 글이 없어요</p>' : co ? grid(x, tl) : `<p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`}`;
+      ${CK && only && !left ? '<p class="none">안 본 글이 없어요</p>' : co ? grid(x, tl) : `<p class="sh" title="Hacker News 점수">점수</p><div style="--n:${L.length}">${x.map(row).join('')}</div>`}`;
     sheet();
   }
   /* 폰에서 줄을 누르면 뜨는 시트. 목록을 다시 그려도 같은 글이면 그대로 둔다 */
