@@ -345,7 +345,8 @@
       "t": "사람들은 사기 전에 조사하길 원해 자동 구매 수요는 업계 생각보다 작다"
      }
     ]
-   }
+   },
+   "vsec": 62
   },
   {
    "key": "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
@@ -519,7 +520,8 @@
       "t": "Claude Code 팀의 Boris, 요즘 내 코드 대부분을 Projects 로 작성한다"
      }
     ]
-   }
+   },
+   "vsec": 26
   },
   {
    "key": "claude.com/resources/articles/claude-meetings",
@@ -693,7 +695,8 @@
      }
     ],
     "about": "Gemini 4 Hydrogen"
-   }
+   },
+   "vsec": 90
   },
   {
    "key": "antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
@@ -776,7 +779,8 @@
      }
     ],
     "about": "Antigravity Orchestrator"
-   }
+   },
+   "vsec": 5
   },
   {
    "key": "blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
@@ -860,7 +864,8 @@
       "t": "쓸모 있는 기능인데 Jev 가 나오고서야 다들 깨달은 것이 놀랍다"
      }
     ]
-   }
+   },
+   "vsec": 13
   },
   {
    "key": "vulncheck.com/blog/anthropic-glasswing-november-update",
@@ -1142,7 +1147,8 @@
     "무료 얼리 액세스"
    ],
    "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xipaqiuaan-Mati-Staniszewski-on-Building-the-New-Interaction-Layer-for-AI-_-ElevenLabs-Summit-NYC--1-.mp4",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 2460
   },
   {
    "key": "claude.com/resources/articles/sheets-whiteboards-data",
@@ -1234,7 +1240,8 @@
       "t": "보여 주기는 좋아도 제대로 된 편집은 전용 도구로 하게 된다"
      }
     ]
-   }
+   },
+   "vsec": 58
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
@@ -1311,7 +1318,8 @@
       "t": "Ultra 에만 열린 듯하고 출시가 느려 Pro 구독을 끝내려 한다"
      }
     ]
-   }
+   },
+   "vsec": 59
   },
   {
    "key": "9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy",
@@ -1542,7 +1550,8 @@
     "미국의 이커머스와 온라인 서비스 기업부터"
    ],
    "video": "https://player.vimeo.com/video/1245272094?h=8cfae331f9",
-   "hnc": 13
+   "hnc": 13,
+   "vsec": 49
   },
   {
    "key": "github.com/thisisme6598/gemini_files",
@@ -1910,7 +1919,8 @@
     "Opus 5.5부터 쓰길 권해요"
    ],
    "video": "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm",
-   "hnc": 8
+   "hnc": 8,
+   "vsec": 0
   },
   {
    "key": "twitter.com/shanemelaugh/status/2119192075505893695",
@@ -3202,7 +3212,8 @@
       "t": "Google 은 AI 에서 크게 뒤처졌고, 돈을 내도 최신 모델을 써 볼 수가 없다"
      }
     ]
-   }
+   },
+   "vsec": 21
   },
   {
    "key": "openai.com/index/introducing-images-2-6",
@@ -3280,7 +3291,8 @@
       "t": "여전히 눈에 거슬리는 모습인데 만드는 엔지니어들은 모르는지 궁금하다"
      }
     ]
-   }
+   },
+   "vsec": 7
   },
   {
    "key": "openai.com/index/introducing-gpt-6-cyber",
@@ -3394,7 +3406,8 @@
       "t": "커널에 권한 상승 취약점이 천 개라니, 너무 복잡하거나 설계에 결함이 있는 것 아닌가"
      }
     ]
-   }
+   },
+   "vsec": 717
   },
   {
    "key": "anthropic.com/research/provable-inference",
@@ -4852,7 +4865,8 @@
    ],
    "b": [],
    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Oct_AI_Recap_hero.mp4",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 7
   },
   {
    "key": "twitter.com/jiahaoshao1/status/2116475922190922088",

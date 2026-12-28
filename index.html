@@ -184,7 +184,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .gc{padding:10px 0 12px;border-top:1px solid light-dark(#e8eae8,#1e2320);display:flex;flex-direction:column;gap:4px;min-width:0}
 #news .gi{display:flex;gap:8px;align-items:flex-start;padding:3px 6px;border-radius:3px;font-size:14px;line-height:20px}
 #news .gi .ck{flex:none;height:20px;padding:0}#news .gi .m{min-width:0;flex:1;padding:0}#news .gi .m>a{display:block;white-space:normal;overflow-wrap:anywhere;color:inherit;text-decoration:none}#news .gi .m>a:hover b{text-decoration:underline}
-#news .gi b{font-weight:600}#news .gi .m>a>span:not(.tt){color:var(--sub)}
+#news .gi b{font-weight:600}#news .gi .m>a>span:not(.tt,.vi){color:var(--sub)}
 #news .gi.v3{background:var(--sel)}#news .gi.v3 b{font-weight:800}#news .gi.v2{background:light-dark(#f0f2f1,#161b18)}#news .gi.v1{opacity:.55}
 #news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}#news .gi:has(.hc){opacity:1}
 #news .tt{display:inline-block;color:light-dark(#fafcfa,#0b0f0d);font-size:11px;font-weight:700;line-height:16px;padding:0 5px;border-radius:3px;margin-right:6px;vertical-align:1px}
@@ -195,7 +195,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:light-dark(#333433,#c5c8c6)}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
 #news .t b:only-child{margin-right:0}
 #news .sb{display:contents}
-#news .vi{flex:none;align-self:center;color:var(--sub)}#news .vi svg{display:block}#news .gi .vi{display:inline-block;margin-left:5px;vertical-align:-2px}
+#news .vi{display:inline-flex;flex:none;align-self:center;align-items:center;gap:4px;height:17px;padding:0 6px;border-radius:3px;font-size:11px;font-weight:700;line-height:17px;color:light-dark(#fff,#0b0f0d);background:light-dark(#333433,#d5d9d6);font-variant-numeric:tabular-nums;white-space:nowrap}#news .vi svg{display:block}#news .gi .vi{margin-left:6px;vertical-align:1px}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:3px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,light-dark(#fafcfa,#0b0f0d))}
 #news .nt{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:500;color:var(--good)}
 /* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 아래에서 올라오는 시트(.bs_) */
@@ -698,7 +698,9 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
       const v = all.filter(i => i.n === n && i.c === c).sort((a, b) => lv(b) - lv(a) || !!a.tool - !!b.tool);
       return `<div class="gc${v.length ? '' : ' em'}" data-co="${c}">${v.map(it).join('')}</div>` }).join('')).join('')}</div>`;
   }
-  const vi = i => i.video ? `<span class="vi" role="img" aria-label="영상 있음">${I_VD}</span>` : '';   // 요약 카드의 「데모 영상 보기」와 같은 그림
+  // 영상이 있는 글은 제목 옆에 길이를 적는다. 길이를 모르면 「영상」
+  const vi = i => { const s = i.vsec, h = s / 3600 | 0, m = s / 60 % 60 | 0, t = s ? (h ? h + ':' + String(m).padStart(2, 0) : m) + ':' + String(s % 60).padStart(2, 0) : '영상';
+    return i.video ? `<span class="vi" role="img" aria-label="영상${s ? ' ' + t : ''}"><svg width="7" height="8" viewBox="0 0 8 10" fill="currentColor"><path d="M0 0v10l8-5z"/></svg>${t}</span>` : '' };
   const BMK = '<path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>';
   // title 을 비워 두지 않고 빼면 회사별에서 줄의 title 이 대신 뜬다
   const bmk = (k, c, t) => `<button type="button" class="${c}" data-l="${esc(k)}" aria-pressed="${later(k)}" aria-label="나중에 읽기" title="">${svg(14, BMK)}${t || ''}</button>`;
