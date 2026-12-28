@@ -1256,7 +1256,8 @@
     ]
    },
    "imp": 2,
-   "why": "Codex 하네스가 변수였다니 알아 둘 만해요"
+   "why": "Codex 하네스가 변수였다니 알아 둘 만해요",
+   "vsec": 99
   },
   {
    "key": "news.ycombinator.com/item?id=51027707",
@@ -1815,7 +1816,8 @@
    "video": "https://player.vimeo.com/video/1255347020?h=94bb90f643",
    "imp": 1,
    "why": "금융기관용이라 주인과 거리가 멀어요",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 107
   },
   {
    "key": "notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
@@ -5204,7 +5206,8 @@
     "about": "Opus 5.6 안전장치 강화"
    },
    "imp": 3,
-   "why": "날마다 쓰는 기본 모델이 바뀌어요"
+   "why": "날마다 쓰는 기본 모델이 바뀌어요",
+   "vsec": 8
   },
   {
    "key": "a16z.news/p/big-ideas-2027-part-1",
@@ -5897,7 +5900,8 @@
     "about": "최고 모델의 두 단계 접근"
    },
    "imp": 1,
-   "why": "주인이 쓸 수 없는 프로그램이에요"
+   "why": "주인이 쓸 수 없는 프로그램이에요",
+   "vsec": 20
   },
   {
    "key": "openai.com/index/introducing-gpt-6-2-cyber",
@@ -5932,7 +5936,8 @@
    "video": "https://player.vimeo.com/video/1256285471",
    "imp": 1,
    "why": "전용 고객만 쓰는 보안 모델이에요",
-   "hnc": 0
+   "hnc": 0,
+   "vsec": 28
   },
   {
    "key": "openai.com/index/gpt-ada-physics",
@@ -6523,7 +6528,8 @@
    "video": "https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4",
    "imp": 1,
    "why": "주인 작업과 거리가 멀어요",
-   "hnc": 2
+   "hnc": 2,
+   "vsec": 28
   },
   {
    "key": "biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150299.html",
@@ -7341,7 +7347,8 @@
      }
     ],
     "about": "GPT-Live-1.2 영상 음성 모델"
-   }
+   },
+   "vsec": 76
   },
   {
    "key": "npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -7848,7 +7855,8 @@
      }
     ],
     "about": "Gemini Helium 모델"
-   }
+   },
+   "vsec": 118
   },
   {
    "key": "anthropic.com/news/expanding-safeguards-ai-research",
@@ -9093,7 +9101,8 @@
      }
     ],
     "about": "AI 가 만든 생물학 가설 공개"
-   }
+   },
+   "vsec": 30
   },
   {
    "key": "ajunews.com/view/20261218141731967",
@@ -10404,7 +10413,8 @@
      }
     ],
     "about": "Gemini Live 1 과 Duplex 1"
-   }
+   },
+   "vsec": 143
   },
   {
    "key": "allstate.com/serviceupdate",
@@ -11864,7 +11874,8 @@
     "about": "AI 음악 생성"
    },
    "imp": 1,
-   "why": "음악 모델은 하는 일과 멀어요"
+   "why": "음악 모델은 하는 일과 멀어요",
+   "vsec": 10
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
@@ -11949,7 +11960,8 @@
     "about": "Gemini Decision 2"
    },
    "imp": 2,
-   "why": "Decision model 줄기를 잇는 발표예요"
+   "why": "Decision model 줄기를 잇는 발표예요",
+   "vsec": 14
   },
   {
    "key": "blog.comma.ai/openpilot1.0",
@@ -12522,7 +12534,8 @@
     "about": "Skydive"
    },
    "imp": 1,
-   "why": "Plus 로는 못 쓰는 제품이에요"
+   "why": "Plus 로는 못 쓰는 제품이에요",
+   "vsec": 140
   },
   {
    "key": "newsclaim.co.kr/news/articleView.html?idxno=3086943",
@@ -12947,7 +12960,8 @@
    "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4",
    "imp": 1,
    "why": "더빙 모델이라 안 쓰는 영역이에요",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 61
   },
   {
    "key": "deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
@@ -13718,7 +13732,8 @@
    "video": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
    "imp": 3,
    "why": "갤럭시 위젯을 말로 바로 만들 수 있어요",
-   "hnc": 12
+   "hnc": 12,
+   "vsec": 44
   },
   {
    "key": "claude.com/resources/articles/introducing-reseller-program",
@@ -13798,7 +13813,8 @@
    "video": "https://assets.claude.com/b3977352721b77ba379c1408ab2f703472e89779.mp4",
    "imp": 1,
    "why": "Enterprise 전용이라 못 써요",
-   "hnc": 0
+   "hnc": 0,
+   "vsec": 15
   },
   {
    "key": "bloter.net/news/articleView.html?idxno=681310",
@@ -14759,7 +14775,8 @@
     "about": "GPT-6.3 Astra"
    },
    "imp": 2,
-   "why": "Codex 에서 쓸 새 플래그십이에요"
+   "why": "Codex 에서 쓸 새 플래그십이에요",
+   "vsec": 129
   },
   {
    "key": "news2day.co.kr/article/20261211500141",
@@ -16329,7 +16346,8 @@
      }
     ],
     "about": "Gemini Transcribe 1"
-   }
+   },
+   "vsec": 64
   },
   {
    "key": "anthropic.com/news/risk-report-updates",
@@ -16697,7 +16715,8 @@
       "t": "DeepMind 는 노벨상이 있는 유일한 lab 이며 Demis 가 이기길 바란다"
      }
     ]
-   }
+   },
+   "vsec": 11
   },
   {
    "key": "claude.com/resources/articles/explore-artifacts",
@@ -16782,7 +16801,8 @@
      }
     ],
     "about": "Claude Explore"
-   }
+   },
+   "vsec": 57
   },
   {
    "key": "claude.com/resources/articles/claude-duet-waitlist-lifted",
@@ -17546,7 +17566,8 @@
    "video": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4",
    "imp": 1,
    "why": "신청만 되는 데스크톱 앱이에요",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 118
   },
   {
    "key": "claude.com/resources/articles/microsoft-purview-sensitivity-labels",
@@ -17835,7 +17856,8 @@
      }
     ],
     "about": "Nano Banana 3 의 성능"
-   }
+   },
+   "vsec": 90
   },
   {
    "key": "news.ycombinator.com/item?id=50796504",
@@ -21422,7 +21444,8 @@
       "t": "Google 은 Assistant 로 앞서 출발하고도 ChatGPT 음성 기능에 못 미친다"
      }
     ]
-   }
+   },
+   "vsec": 28
   },
   {
    "key": "ai-killchain.airwars.org",
@@ -21723,7 +21746,8 @@
    "video": "https://player.vimeo.com/video/1251786339?h=13d33485d2",
    "imp": 2,
    "why": "Plus 로 지금 켜 볼 수 있는 비서예요",
-   "hnc": 0
+   "hnc": 0,
+   "vsec": 32
   },
   {
    "key": "ohadravid.github.io/posts/2026-11-list-of-slop",
@@ -22008,7 +22032,8 @@
       "t": "license, 크기, 접근 모두 훌륭하며 더 상위 단계까지 모델링할 수 있을지 궁금하다"
      }
     ]
-   }
+   },
+   "vsec": 8
   },
   {
    "key": "aboutamazon.com/amazon-ergo",
@@ -26868,7 +26893,8 @@
     "맡기자는 내용"
    ],
    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/butterfly_16x9_261116b_g7DrxbI.mp4",
-   "hnc": 0
+   "hnc": 0,
+   "vsec": 63
   },
   {
    "key": "architectlabs.com/blog/frostbite",
@@ -27177,7 +27203,8 @@
     "perf-forensics 스킬"
    ],
    "video": "https://player.vimeo.com/video/1246485623?h=0445ddf6d0",
-   "hnc": 2
+   "hnc": 2,
+   "vsec": 19
   },
   {
    "key": "openai.com/index/advancing-chip-design-with-our-models",
@@ -27561,7 +27588,8 @@
      }
     ],
     "about": "Genie 4 world model"
-   }
+   },
+   "vsec": 92
   },
   {
    "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -27644,7 +27672,8 @@
      }
     ],
     "about": "Gemini 4 Neon"
-   }
+   },
+   "vsec": 35
   },
   {
    "key": "anthropic.com/news/anthropic-prices-initial-public-offering",
@@ -27940,7 +27969,8 @@
      }
     ],
     "about": "GPT-6.2 Astra 와 Sol"
-   }
+   },
+   "vsec": 119
   },
   {
    "key": "openai.com/index/inside-the-codex-sandbox",
@@ -28366,7 +28396,8 @@
     "CRM 갱신"
    ],
    "video": "https://player.vimeo.com/video/1247771580?h=3cfadc246b",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 51
   },
   {
    "key": "developer.chrome.com/blog/modern-web-guidance-v1",
@@ -28398,7 +28429,8 @@
     "현대화할 곳을 찾는 워크플로"
    ],
    "video": "https://www.youtube.com/watch?v=PsrHq5F_BAc",
-   "hnc": 9
+   "hnc": 9,
+   "vsec": 412
   },
   {
    "key": "cs.cmu.edu/learn",
@@ -28538,7 +28570,8 @@
     "앱 전체에 적용"
    ],
    "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4",
-   "hnc": -1
+   "hnc": -1,
+   "vsec": 42
   },
   {
    "key": "zchmael.substack.com/p/i-can-build-almost-anything-now-whats",

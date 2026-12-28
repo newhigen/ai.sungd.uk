@@ -2,7 +2,7 @@
 """소식 쌓기 — news_judged.json(judge.py 가 가른 것)을 news.json 에 더하고 6주 지난 것을 news_old.json 으로 옮긴다(버린 소식은 지운다). 토큰 0.
 그리기는 index.html 이 여는 때 한다."""
 import json, os, re, datetime
-from find_video import find
+from find_video import find, length
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(KST).date()
@@ -48,9 +48,11 @@ if gone:
 # ── 데모 영상: 공식 글에서 한 번만 찾는다. 글을 못 받았으면 사흘 동안 다시 본다 ──
 new3 = (TODAY - datetime.timedelta(days=3)).isoformat()
 for i in state['items']:
+    if i.get('video') and not i.get('vsec') and i['date'] >= new3: i['vsec'] = length(i['video'])   # 길이(초). 0 이면 화면이 「영상」이라고 적는다
     if 'video' in i or i.get('of') or i['group'] not in ('try', 'know', 'event') or not (i['date'] >= new3 or os.environ.get('VIDEO_ALL')): continue
     v = find(i['url'])
     if v is not None: i['video'] = v
+    if v: i['vsec'] = length(v)
 if added: state['judged_at'] = int(datetime.datetime.now(KST).timestamp())
 json.dump(state, open('news.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f'소식 {added}개 쌓음 · 모두 {len(state["items"])}개')
