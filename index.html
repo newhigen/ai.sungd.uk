@@ -196,7 +196,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .t b:only-child{margin-right:0}
 #news .sb{display:contents}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:3px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,light-dark(#fafcfa,#0b0f0d))}
-#news .nt{flex:none;font-size:12px;font-weight:500;color:var(--good)}
+#news .nt{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:500;color:var(--good)}
 /* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 아래에서 올라오는 시트(.bs_) */
 #news .hc{position:absolute;z-index:5;width:460px;max-height:calc(100vh - 24px);overflow:auto;padding:14px 18px 16px;border-radius:3px;background:light-dark(#fafcfa,#0b0f0d);line-height:1.55;color:light-dark(#333433,#c5c8c6);box-shadow:0 1px 2px rgba(28,30,35,.08),0 10px 30px rgba(28,30,35,.16)}#news .hc.w{width:680px}
 #news .hc h2{font-size:15px;line-height:1.4;font-weight:400}#news .hc h2 b{font-weight:700;color:var(--ink);margin-right:7px}#news .hc .sa{min-height:28px}#news .hc .bs{columns:2}
@@ -672,7 +672,7 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
   const when = n => { const k = T - n, w = md(n).slice(-3); return k <= 0 ? '오늘' : k === 1 ? '어제 ' + w : k <= 7 ? `${k}일 전 ${w}` : md(n) };
   const ago = n => { const k = T - n, w = Math.floor(k / 7), d = k % 7; return k <= 0 ? '오늘' : k === 1 ? '어제' : w ? `${w}주${d ? ` ${d}일` : ''} 전` : `${k}일 전` };
   // 흐름 색은 이름에 붙여 둔다 — 순서로 주면 날마다 색이 바뀐다
-  const HUE = {'Always-on agent': 'light-dark(#2453c9,#90b3fc)', 'Open weight 경쟁': 'light-dark(#0a7ea4,#52b2da)', 'AI lab 감시': 'light-dark(#a85a0c,#e28f4f)', 'Voice model 경쟁': 'light-dark(#b0315f,#f981a4)', 'AI와 개발자의 일': 'light-dark(#6d3fd1,#b09ffb)', 'Decision model': 'light-dark(#7b6a00,#beac57)', 'Agent 보안 사고': 'light-dark(#5a5c5b,#9ea19f)'};
+  const HUE = {'Always-on agent': 'light-dark(#2453c9,#90b3fc)', 'Open weight 경쟁': 'light-dark(#0a7ea4,#52b2da)', 'AI lab 감시': 'light-dark(#a85a0c,#e28f4f)', 'Voice model 경쟁': 'light-dark(#b0315f,#f981a4)', 'AI와 개발자의 일': 'light-dark(#6d3fd1,#b09ffb)', 'Decision model': 'light-dark(#7b6a00,#beac57)', 'AI 보안': 'light-dark(#5a5c5b,#9ea19f)', '모델 안전장치': 'light-dark(#b8322a,#f08c80)', 'AI와 수학, 과학': 'light-dark(#2b7d5b,#6cc7a0)', 'Agent 잘 쓰는 법': 'light-dark(#855238,#c9a184)'};
   const col = t => `--c:${HUE[t] || 'light-dark(#141514,#e6e9e7)'}`;
   let I = null, SUB = {}, TH = {}, ALL = [], TL = [], LINK = {}, view = 'list', sel = null, ord = 'time', span = 14, old_ = 0, open = null, cardOf, openOf, CK = null, LT = new Map(), lost = false, undo = null, bad = false, only = false, lord = 'time';  // CK 는 본 것으로 체크한 글, LT 는 나중에 읽으려고 담은 글(key → 담은 때). 서버가 안 닿으면 CK 가 null 이고 체크 칸이 안 보인다
   // 정렬(time 최신순, old 오래된순, pts 점수순)과 「안 본 글만」은 기기마다 기억한다
