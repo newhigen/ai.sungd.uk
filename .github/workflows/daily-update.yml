@@ -10,6 +10,9 @@ on:
       talk_days:
         description: HN 반응을 며칠 전 글까지 채울지
         default: '7'
+      google_days:
+        description: Google 공식 블로그를 며칠 전 글까지 받을지
+        default: '8'
 
 permissions:
   contents: write
@@ -54,6 +57,8 @@ jobs:
       # save_news.py 가 news.json 에 쌓는다 — 판단이 페이지를 직접 고치지 않는다.
       - name: Collect news candidates
         id: news
+        env:
+          GOOGLE_DAYS: ${{ inputs.google_days || '8' }}
         run: python scripts/collect_news.py || echo "news_has_new=false" >> "$GITHUB_OUTPUT"
 
       - name: Install Claude SDK

@@ -6,7 +6,8 @@
   - Hacker News 300점 이상 (세 회사 이름이 제목이나 주소에 든 글)
   - 공식 도메인 글은 HN 100점 이상, 또는 공식 피드의 제품 글
   - 세 회사 밖 AI 글(Jev, DeepSeek, Mistral, Meta …)은 HN 500점 이상
-  - 긱뉴스에만 있는 AI 글은 20점 이상
+  - Google 공식 블로그(Gemini, DeepMind)는 다 받는다. 제목으로 거르면 새 기능과 사용 팁까지 빠졌다. 출시 글이 아니면 바로 판단을 부르지 않는다
+  - 긱뉴스에만 있는 AI 글은 20점 이상. 공식 도메인 글이면 점수를 안 본다
   - ElevenLabs 는 HN 점수가 안 나와 공식 블로그 글을 다 받는다(주인이 직접 고른 관심 회사).
     글 안 링크를 붙여 두면 판단이 그중 샘플 페이지를 demo 로 고른다
   - AI 비서 서비스(피클, Instinct, 뮤즈, 버드)는 공식 소식 창구가 없어 뉴스 검색에서 제목에 이름이 든 기사만, 한 번에 넷까지.
@@ -107,6 +108,7 @@ for it in re.findall(r'<item>(.*?)</item>', x, re.S):
     url = g(r'<link>(.*?)</link>')
     add(norm(url), url=url, title=title, co='OpenAI', official=True, date=kst(ts), src='rss', desc=desc[:300])
 
+G0 = NOW - int(os.environ.get('GOOGLE_DAYS') or 8) * 86400   # 빠진 글을 다시 채울 때만 넓힌다
 GOOG = re.compile(r'^(Introducing|Announcing|Gemini \d|Let |The Gemini app|A new wave|Advancing)|now available|rolling out|we announced', re.I)
 for f in ['https://deepmind.google/blog/rss.xml', 'https://blog.google/products/gemini/rss/']:
     for it in re.findall(r'<item>(.*?)</item>', fetch(f), re.S):
@@ -115,8 +117,8 @@ for f in ['https://deepmind.google/blog/rss.xml', 'https://blog.google/products/
         try: ts = int(parsedate_to_datetime(d.group(1)).timestamp())
         except Exception: continue
         title = html.unescape(t.group(1).strip())
-        if ts < T0 or not GOOG.search(title): continue
-        add(norm(l.group(1)), url=l.group(1).strip(), title=title, co='Google', official=True, date=kst(ts), src='rss')
+        if ts < min(T0, G0): continue
+        add(norm(l.group(1)), url=l.group(1).strip(), title=title, co='Google', official=True, date=kst(ts), src='rss' if GOOG.search(title) else 'goog')
 
 x = fetch('https://www.anthropic.com/news')
 for m in re.finditer(r'href="(/news/[a-z0-9-]+)".{0,1500}?([A-Z][a-z]{2} \d{1,2}, 20\d\d)', x, re.S):
@@ -212,15 +214,16 @@ GNAI = re.compile(AI.pattern + r'|에이전트|agent|llm|\bAI\b|AI', re.I)
 for k, g in gn.items():
     if k in judged: continue
     if k in cand: cand[k]['gn'] = g; continue
-    if g['pts'] >= 20 and g['date'] >= kst(T0) and GNAI.search(g['title'] + ' ' + g['desc'][:80]):
+    off = dom(g['url']) in OFFICIAL
+    if (off or g['pts'] >= 20) and g['date'] >= kst(T0) and GNAI.search(g['title'] + ' ' + g['desc'][:80]):
         h = hn_item(g['url'])   # Ask HN 이 긱뉴스로 먼저 들어오면 점수와 댓글을 HN 에서 붙인다
-        add(k, url=g['url'], title=g['title'], co='기타', official=False, date=g['date'], src='gn', **(dict(hn=str(h['id']), pts=h.get('score', 0), cmt=h.get('descendants', 0)) if h.get('id') else {}))
+        add(k, url=g['url'], title=g['title'], co=company(g['title'], g['url']) if off else '기타', official=off, date=g['date'], src='gn', **(dict(hn=str(h['id']), pts=h.get('score', 0), cmt=h.get('descendants', 0)) if h.get('id') else {}))
         cand[k]['gn'] = g
 
 # ── 본문을 받아 둔다 — 묶음 글은 안의 발표를 세고, 나머지는 3줄 요약을 쓴다 ──
 new = sorted(cand.values(), key=lambda c: (-c['pts'], c['date']))
 # 판단(judge.py)은 3시간에 한 번 — 공식 발표나 1000점 넘는 글이 오면 바로
-big = any((c['official'] and c['src'] != 'cc') or c['pts'] >= 1000 for c in new)
+big = any((c['official'] and c['src'] not in ('cc', 'goog', 'gn')) or c['pts'] >= 1000 for c in new)
 if new and not big and NOW - state.get('judged_at', 0) < 3 * 3600:
     print(f'소식 후보 {len(new)}개 — 3시간 안에 판단했으니 다음에'); new = []
 # 비서 서비스 기사만 있으면 하루에 한 번 — 다른 소식을 판단할 때 얹혀 간다
