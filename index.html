@@ -186,7 +186,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .gi .ck{flex:none;height:20px;padding:0}#news .gi .m{min-width:0;flex:1;padding:0}#news .gi .m>a{display:block;white-space:normal;overflow-wrap:anywhere;color:inherit;text-decoration:none}#news .gi .m>a:hover b{text-decoration:underline}
 #news .gi b{font-weight:600}#news .gi .m>a>span:not(.tt){color:var(--sub)}
 #news .gi.v3{background:var(--sel)}#news .gi.v3 b{font-weight:800}#news .gi.v2{background:light-dark(#f0f2f1,#161b18)}#news .gi.v1{opacity:.55}
-#news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}
+#news .gi.dn{background:none;opacity:.45}#news .gi.dn b{font-weight:500}#news .gi:has(.hc){opacity:1}
 #news .tt{display:inline-block;color:light-dark(#fafcfa,#0b0f0d);font-size:11px;font-weight:700;line-height:16px;padding:0 5px;border-radius:3px;margin-right:6px;vertical-align:1px}
 @media (max-width:700px){#news .cg{display:block}#news .cg>h3,#news .cg>span:first-child{display:none}#news .gd{display:block;font-weight:600;color:var(--ink)}
  #news .gc{border:0;padding:2px 0 8px}#news .gc.em{display:none}#news .gc::before{content:attr(data-co);font-size:12px;color:var(--sub)}}
@@ -204,7 +204,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .mt{font-size:12px;line-height:18px;color:var(--sub);margin-bottom:8px}
 /* HN 반응 — 찬성, 중립, 반대 세 칸(너비가 비율)과 그 아래 대표 댓글 말풍선. 자리가 편, 색이 반응이다 */
 #news .tk0{margin-top:12px;font-size:12.5px;line-height:18px;color:light-dark(#979997,#656a67)}
-#news .hc:has(.tk){width:min(780px,calc(100vw - 48px))}
+#news .hc:has(.tk){width:min(780px,calc(100vw - 48px))}#news .hc.n .tk{--mn:96px;font-size:12px;line-height:17px}
 #news .tk{--mn:150px;--no:64px;margin-top:14px;font-size:13.5px;line-height:19px;color:light-dark(#333433,#c5c8c6)}#news .tk em{font-style:normal}#news .tk svg{display:block;flex:none}
 #news .tkh{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:12.5px;line-height:18px;font-weight:600;color:var(--sub)}#news .tkh span+span{font-weight:400;color:light-dark(#979997,#656a67);white-space:nowrap}#news .tkh em{margin-left:8px;color:var(--ink)}
 #news .tkc{display:grid;gap:4px}#news .tkc>div{container-type:inline-size;min-width:0;padding:9px 12px 11px;border-radius:3px;overflow-wrap:anywhere}#news .tkc>.no{padding:9px 10px}
@@ -276,7 +276,6 @@ html.own #news .nr.la{grid-template-columns:66px 30px 24px minmax(0,1fr);--g:0px
   #news .swb{position:absolute;left:0;bottom:0;height:24px;z-index:2;display:flex;align-items:center;gap:6px;overflow:hidden;white-space:nowrap;font-weight:600;color:var(--acc);background:light-dark(#dcebe0,#1a2b20)}#news .gi .swb{top:0;height:auto}#news .swb.go{color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .swb svg{flex:none;margin-left:10px}}
 
 html.own #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 30px 36px minmax(0,1fr)}html.own #news .nr.la{grid-template-columns:66px 30px 36px minmax(0,1fr)}#news .nr .bk svg{width:15px;height:15px}#news .gi .bk{width:32px;margin:0 -6px 0 0}
-#news .hb{position:absolute;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;width:56px;height:48px;border-radius:3px;font-size:11px;line-height:14px;font-weight:600;color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .hb svg{width:17px;height:17px}
 #news .bs_ .ft{order:2;flex:none;display:grid;grid-auto-columns:1fr;grid-auto-flow:column;gap:8px;padding:8px 16px calc(10px + env(safe-area-inset-bottom))}#news .bs_ .ft>*{display:flex;align-items:center;justify-content:center;gap:7px;height:42px;border-radius:3px;font-size:13px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--fill)}#news .bs_ .ft .lt{color:light-dark(#fafcfa,#0b0f0d);background:var(--acc)}#news .bs_ .ft .lt svg{width:16px;height:16px}
 #news .bs_ .ft~.bd .sa .og{display:none}#news .bs_ .ft .lt[aria-pressed=true]{color:var(--acc);background:var(--tint)}
 @media(max-width:700px){html.own #news .nr{grid-template-columns:24px minmax(0,1fr) 34px 18px}html.own #news .nr.la{grid-template-columns:24px minmax(0,1fr) auto 34px}}
@@ -790,27 +789,33 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) { if (view === 'later') keep('news-later', lord = d.o); else keep('news-ord', ord = d.o) } else { span = +d.s; more() }
     undo = null; draw(); scrollTo(0, d.t ? 0 : y);
   });
-  /* 올리면 뜨는 요약 — 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
+  /* 올리면 뜨는 요약 — 제목이나 책갈피에 올리면 뜬다. 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
   const MOUSE = matchMedia('(hover:hover) and (pointer:fine)');
-  let tm = 0, hc = null, hb = null;
-  const hide = () => { clearTimeout(tm); const e = [hc, hb]; hc = hb = null; e.forEach(x => x && x.remove()) };
+  let tm = 0, hc = null, on_ = null, mx = 0;
+  const hide = () => { clearTimeout(tm); const e = hc; hc = null; if (e) e.remove() };
   function pop(m, x) {
     hide();
     const i = I.find(i => i.key === m.firstElementChild.dataset.k), r = m.getBoundingClientRect();
     if (!i) return;  // 회사별 칸의 도구 노트는 카드가 없다
     hc = document.createElement('div'); hc.className = 'hc' + (i.all.length ? ' w' : ''); hc.innerHTML = cardOf(i); m.append(hc);
-    const end = document.documentElement.clientWidth - 12, lo = CK && m.closest('.nr') ? r.left : 12, g = CK ? 72 : 24; hc.style.maxWidth = end - lo + 'px'; const w = hc.offsetWidth, l = x + g + w <= end ? x + g : Math.max(lo, Math.min(x - 24, end) - w);
-    // 담는 단추는 마우스 바로 옆에 띄운다. 카드 안에 두면 멀리 가야 한다
-    if (CK) { m.insertAdjacentHTML('beforeend', bmk(i.key, 'hb', later(i.key) ? '빼기' : '나중에')); hb = m.lastChild; hb.style.left = (x + 70 <= end ? x + 14 : x - 70) - r.left + 'px'; hb.style.top = Math.max(4, Math.min(r.bottom - 36, innerHeight - 52)) - r.top + 'px' }
-    hc.style.left = l - r.left + 'px'; hc.style.top = Math.max(12, Math.min(r.top - 4, innerHeight - 12 - hc.offsetHeight)) - r.top + 'px';
+    // 카드가 책갈피를 덮으면 제목에서 옮겨 가 누를 수 없다. 소식은 책갈피가 제목 왼쪽, 회사별은 오른쪽이다
+    const end = document.documentElement.clientWidth - 12, bk = CK && m.parentNode.querySelector('.bk'), q = bk && bk.getBoundingClientRect(), side = q && q.left > r.left;
+    const lo = q && !side ? r.left : 12, R = Math.max(x + 24, side ? q.right : lo), L = Math.min(x - 24, end), right = R + hc.offsetWidth <= end || (side && end - R > L - 12);
+    hc.style.maxWidth = (side ? (right ? end - R : L - 12) : end - lo) + 'px';
+    hc.classList.toggle('n', hc.offsetWidth < 520);   // 좁으면 HN 반응 세 칸도 폰만큼 좁힌다
+    const l = right ? R : Math.max(lo, L - hc.offsetWidth);
+    hc.style.left = l - r.left + 'px';
+    // 아래가 모자라면 바닥에 붙인다 — 뜬 뒤에 단추가 늘어 줄이 바뀌어도 위로 자란다
+    if (r.top + hc.offsetHeight + 40 > innerHeight) hc.style.bottom = r.bottom - innerHeight + 12 + 'px'; else hc.style.top = Math.max(12, r.top - 4) - r.top + 'px';
     poll(hc.querySelector('.fxw'));
   }
+  const row = t => { const b = t.closest('.bk'); return b || t.matches('.gi') ? (b ? b.parentNode : t).querySelector('.m') : t.closest('.m') };   // 회사별은 제목과 책갈피 사이에 틈이 있다
+  box.addEventListener('mousemove', e => { mx = e.clientX });
   box.addEventListener('mouseover', e => {
-    const m = e.target.closest('.m'); if (!MOUSE.matches || !m || m.contains(e.relatedTarget)) return;
-    let x = e.clientX; const mv = e => { x = e.clientX };
-    m.addEventListener('mousemove', mv); hide(); tm = setTimeout(() => { m.removeEventListener('mousemove', mv); pop(m, x) }, 120);
-    m.addEventListener('mouseleave', () => { m.removeEventListener('mousemove', mv); hide() }, {once: true});
+    const m = MOUSE.matches ? row(e.target) : null; if (m === on_) return;
+    hide(); on_ = m; mx = e.clientX; if (m) tm = setTimeout(() => pop(m, mx), 120);
   });
+  box.addEventListener('mouseleave', () => { on_ = null; hide() });
   // 키보드로 옮겨 다닐 때도 보인다
   box.addEventListener('focusin', e => { if (MOUSE.matches && e.target.matches('.m>a:focus-visible')) pop(e.target.parentNode, e.target.getBoundingClientRect().left + 200) });
   box.addEventListener('focusout', e => { const m = e.target.closest('.m'); if (hc && m && m.contains(hc) && !m.contains(e.relatedTarget) && !m.matches(':hover')) hide() });
