@@ -698,7 +698,8 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
       return `<div class="gc${v.length ? '' : ' em'}" data-co="${c}">${v.map(it).join('')}</div>` }).join('')).join('')}</div>`;
   }
   const BMK = '<path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>';
-  const bmk = (k, c, t) => `<button type="button" class="${c}" data-l="${esc(k)}" aria-pressed="${later(k)}" aria-label="나중에 읽기" title="${later(k) ? '「나중에」에서 빼기' : '나중에 읽기'}">${svg(14, BMK)}${t || ''}</button>`;
+  // title 을 비워 두지 않고 빼면 회사별에서 줄의 title 이 대신 뜬다
+  const bmk = (k, c, t) => `<button type="button" class="${c}" data-l="${esc(k)}" aria-pressed="${later(k)}" aria-label="나중에 읽기" title="">${svg(14, BMK)}${t || ''}</button>`;
   // 담은 글. 다른 소식에 묶인 글(of)과 도구 노트도 담을 수 있고, 같은 소식이 둘이면(LINK) 하나만 보인다
   const when_ = k => Math.max(...grp(k).map(x => LT.get(x) || 0)), find = k => I.find(i => i.key === k) || Object.values(SUB).flat().find(i => i.key === k) || TL.find(t => t.key === k && t.line);
   const kept = () => { const has = new Set(), v = [];
@@ -789,9 +790,9 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     if (d.k) open = open === d.k ? null : d.k; else if (d.t) sel = sel === d.t ? null : d.t; else if (d.o) { if (view === 'later') keep('news-later', lord = d.o); else keep('news-ord', ord = d.o) } else { span = +d.s; more() }
     undo = null; draw(); scrollTo(0, d.t ? 0 : y);
   });
-  /* 올리면 뜨는 요약 — 제목이나 책갈피에 올리면 뜬다. 카드는 그 줄 안에 넣어, 줄에서 카드로 옮겨 가도 안 닫힌다 */
+  /* 올리면 뜨는 요약 — 제목 링크에 올릴 때만 뜬다. 카드는 그 줄 안에 넣어, 링크에서 카드로 옮겨 가도 안 닫힌다 */
   const MOUSE = matchMedia('(hover:hover) and (pointer:fine)');
-  let tm = 0, hc = null, on_ = null, mx = 0;
+  let tm = 0, out_ = 0, hc = null, on_ = null, mx = 0;
   const hide = () => { clearTimeout(tm); const e = hc; hc = null; if (e) e.remove() };
   function pop(m, x) {
     hide();
@@ -809,13 +810,16 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     if (r.top + hc.offsetHeight + 40 > innerHeight) hc.style.bottom = r.bottom - innerHeight + 12 + 'px'; else hc.style.top = Math.max(12, r.top - 4) - r.top + 'px';
     poll(hc.querySelector('.fxw'));
   }
-  const row = t => { const b = t.closest('.bk'); return b || t.matches('.gi') ? (b ? b.parentNode : t).querySelector('.m') : t.closest('.m') };   // 회사별은 제목과 책갈피 사이에 틈이 있다
+  const leave = () => { clearTimeout(out_); out_ = 0; on_ = null; hide() };
   box.addEventListener('mousemove', e => { mx = e.clientX });
   box.addEventListener('mouseover', e => {
-    const m = MOUSE.matches ? row(e.target) : null; if (m === on_) return;
-    hide(); on_ = m; mx = e.clientX; if (m) tm = setTimeout(() => pop(m, mx), 120);
+    const a = MOUSE.matches && e.target.closest('.m>a,.hc'), m = a ? a.parentNode : null;
+    if (m === on_) { clearTimeout(out_); out_ = 0; return }
+    // 회사별은 링크와 카드 사이에 책갈피가 있다. 지나가는 동안은 닫지 않는다
+    if (!m && hc && on_.parentNode.contains(e.target)) { out_ = out_ || setTimeout(leave, 250); return }
+    leave(); on_ = m; mx = e.clientX; if (m) tm = setTimeout(() => pop(m, mx), 120);
   });
-  box.addEventListener('mouseleave', () => { on_ = null; hide() });
+  box.addEventListener('mouseleave', leave);
   // 키보드로 옮겨 다닐 때도 보인다
   box.addEventListener('focusin', e => { if (MOUSE.matches && e.target.matches('.m>a:focus-visible')) pop(e.target.parentNode, e.target.getBoundingClientRect().left + 200) });
   box.addEventListener('focusout', e => { const m = e.target.closest('.m'); if (hc && m && m.contains(hc) && !m.contains(e.relatedTarget) && !m.matches(':hover')) hide() });
