@@ -195,6 +195,7 @@ html:not(.own) #news .nr{grid-template-columns:78px 66px repeat(var(--n),17px) 1
 #news .t{flex:none;max-width:100%;overflow:hidden;text-overflow:ellipsis;color:light-dark(#333433,#c5c8c6)}#news .t b{font-weight:500;color:var(--ink);margin-right:7px}#news .try .t b,#news .know .t b{font-weight:600}
 #news .t b:only-child{margin-right:0}
 #news .sb{display:contents}
+#news .vi{flex:none;align-self:center;color:var(--sub)}#news .vi svg{display:block}#news .gi .vi{display:inline-block;margin-left:5px;vertical-align:-2px}
 #news .th{flex:none;align-self:center;font-size:11px;font-weight:500;line-height:18px;padding:0 6px;border-radius:3px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,light-dark(#fafcfa,#0b0f0d))}
 #news .nt{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:500;color:var(--good)}
 /* 요약 — 마우스면 올린 자리 옆에 뜨는 카드, 폰이면 아래에서 올라오는 시트(.bs_) */
@@ -689,7 +690,7 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
     const all = [...x.map(i => ({...i, c: COS.some(c => c[0] === i.co) ? i.co : '그 밖'})), ...tl.map(t => ({...t, c: TCO[t.tool]}))];
     const days = [...new Set(all.map(i => i.n))].sort((a, b) => ord === 'old' ? a - b : b - a), lv = i => i.imp || 2;
     const ck = i => CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line || i.en)} 해 봤어요" data-c="${esc(i.key)}"><i></i></button>` : '';
-    const name = i => { const [a, ...b] = (i.line || i.en || '').split(' — '); return `<b>${esc(a)}</b>${b.length ? ` <span>${esc(b.join(' — '))}</span>` : ''}` };
+    const name = i => { const [a, ...b] = (i.line || i.en || '').split(' — '); return `<b>${esc(a)}</b>${b.length ? ` <span>${esc(b.join(' — '))}</span>` : ''}${vi(i)}` };
     const it = i => `<div class="gi v${lv(i)}${CK && seen(i.key) ? ' dn' : ''}${later(i.key) ? ' kp' : ''}"${i.why ? ` title="${esc(i.why)}"` : ''}>${ck(i)}<div class="m">${i.tool
       ? `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer"><span class="tt" style="background:${TOOL[i.tool][1]}">${TOOL[i.tool][0]}</span>${name(i)}</a>`
       : `<a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}">${name(i)}</a>`}</div>${CK ? bmk(i.key, 'bk') : ''}</div>`;
@@ -697,6 +698,7 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
       const v = all.filter(i => i.n === n && i.c === c).sort((a, b) => lv(b) - lv(a) || !!a.tool - !!b.tool);
       return `<div class="gc${v.length ? '' : ' em'}" data-co="${c}">${v.map(it).join('')}</div>` }).join('')).join('')}</div>`;
   }
+  const vi = i => i.video ? `<span class="vi" role="img" aria-label="영상 있음">${I_VD}</span>` : '';   // 요약 카드의 「데모 영상 보기」와 같은 그림
   const BMK = '<path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>';
   // title 을 비워 두지 않고 빼면 회사별에서 줄의 title 이 대신 뜬다
   const bmk = (k, c, t) => `<button type="button" class="${c}" data-l="${esc(k)}" aria-pressed="${later(k)}" aria-label="나중에 읽기" title="">${svg(14, BMK)}${t || ''}</button>`;
@@ -745,12 +747,12 @@ if (/^#!(news|co|later)$/.test(location.hash)) goTab(location.hash === '#!later'
       `<div class="sa">${card ? '' : out(i.url, '원문 읽기', 'og')}${i.video ? out(i.video, I_VD + '데모 영상 보기', 'vd') : ''}${i.demo ? out(i.demo, '샘플 ' + i.demo_as) : ''}<button class="tr" type="button" data-try="${esc(i.key)}">${I_GO}<span>${NB ? '바로 써 보기' : '써 보기 프롬프트 복사'}</span></button><span class="fxw" data-k="${esc(i.key)}" data-u="${esc(i.url)}" data-t="${esc(i.line)}"></span>${i.hn ? out('https://news.ycombinator.com/item?id=' + i.hn, 'Hacker News 댓글') : ''}</div>`;
     cardOf = i => panel(i, 1); openOf = i => `<div class="hr"><h2>${title(i)}</h2><button class="x" type="button" aria-label="닫기">${svg(18, '<path d="M6 6l12 12M18 6L6 18"/>')}</button></div>${panel(i)}`;
     const row = (i, k) => { const nw = time && (!k || x[k - 1].n !== i.n);
-      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && seen(i.key) ? ' dn' : ''}${later(i.key) ? ' kp' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i></i></button>` + bmk(i.key, 'bk') : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span><span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a></div></div>` };
+      return `<div class="nr ${i.group}${nw ? ' nw' : ''}${CK && seen(i.key) ? ' dn' : ''}${later(i.key) ? ' kp' : ''}"><span class="dt">${nw ? when(i.n) : time ? '' : md(i.n)}</span><span class="sc${i.pts >= 1000 ? ' big' : ''}">${i.pts ? `<i style="width:${Math.max(2, Math.round(Math.min(1, i.pts / 1500) * 20))}px"></i><b>${i.pts}</b>` : ''}</span>${lanes(i, k)}${CK ? `<button type="button" class="ck" role="checkbox" aria-checked="${seen(i.key)}" aria-label="${esc(i.line)} 봤어요" data-c="${esc(i.key)}"><i></i></button>` + bmk(i.key, 'bk') : '<span class="ck"></span>'}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer" data-k="${esc(i.key)}"><span class="t">${title(i)}</span>${vi(i)}<span class="sb">${i.thread && !sel ? `<span class="th" style="${col(i.thread)}">${esc(i.thread)}</span>` : ''}${i.note && i.group === 'try' ? `<span class="nt">${esc(i.note)}</span>` : ''}</span></a></div></div>` };
     if (view === 'later') {
       const K = kept(), since = t => { const d = T - Math.floor(t / 864e5 + 9 / 24); return d > 13 ? Math.floor(d / 7) + '주 전' : d > 1 ? d + '일 전' : d === 1 ? '어제' : '오늘' };
       const back = bad ? '<span class="uc">저장하지 못했어요</span>' : undo ? '<button type="button" class="all" data-undo>되돌리기</button>' : '';
       box.innerHTML = `<div class="top"><h1 class="cmd"><i>$</i>cat <b>later</b>${lord === 'old' ? ' --reverse' : ''}</h1><span class="sg">${[['time', '최근 담은 순'], ['old', '오래 담은 순']].map(([a, b]) => `<button type="button" data-o="${a}" class="${a === lord ? 'on' : ''}">${b}</button>`).join('')}</span><span class="rt">${back}</span></div>
-        ${K.length ? `<div>${K.map(i => `<div class="nr la"><span class="dt" title="담은 날">${since(i.at)}</span><button type="button" class="ck" role="checkbox" aria-checked="false" aria-label="${esc(i.line)} 다 읽었어요" title="다 읽었어요" data-c="${esc(i.key)}"><i></i></button>${bmk(i.key, 'bk')}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer"${I.some(x => x.key === i.key) ? ` data-k="${esc(i.key)}"` : ''}><span class="t">${title({...i, all: []})}</span></a></div></div>`).join('')}</div>`
+        ${K.length ? `<div>${K.map(i => `<div class="nr la"><span class="dt" title="담은 날">${since(i.at)}</span><button type="button" class="ck" role="checkbox" aria-checked="false" aria-label="${esc(i.line)} 다 읽었어요" title="다 읽었어요" data-c="${esc(i.key)}"><i></i></button>${bmk(i.key, 'bk')}<div class="m"><a href="${href(i.url)}" target="_blank" rel="noopener noreferrer"${I.some(x => x.key === i.key) ? ` data-k="${esc(i.key)}"` : ''}><span class="t">${title({...i, all: []})}</span>${vi(i)}</a></div></div>`).join('')}</div>`
         : `<p class="none">${lost ? '담은 글을 못 불러왔어요. 새로 고침해 주세요.' : !CK ? '불러오는 중이에요' : LT.size ? '담은 글을 찾는 중이에요' : MOUSE.matches ? '담은 글이 없어요. 소식에서 책갈피를 누르면 여기 모여요' : '담은 글이 없어요. 소식에서 글을 오른쪽으로 밀면 여기 모여요'}</p>`}`;
       sheet(); return;
     }
