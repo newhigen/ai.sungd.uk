@@ -29,7 +29,7 @@ def past():
     rows = [f"{i['date'][5:]} {i['co']} {i['group']} {i['line']}" + (f" [{i['thread']}]" if i.get('thread') else '')
             + (' / 안의 발표: ' + ', '.join(a['name'] for a in i['all']) if i.get('all') else '')
             for i in items if i['date'] >= ago(8 if i['group'] == 'skip' else 21)]
-    return '줄기 이름: ' + ', '.join(names) + '\n' + '\n'.join(dict.fromkeys(rows))
+    return '줄기 이름: ' + ', '.join(f'「{n}」' for n in names) + '\n' + '\n'.join(dict.fromkeys(rows))
 
 
 def files(job):
