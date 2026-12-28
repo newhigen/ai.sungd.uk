@@ -4399,11 +4399,19 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "DeepMind가 agent 행동을 실행 전에 점검하는 보안 감독 agent를 소개했어요.",
+    "AI만 쓰는 감시보다 공격이 통과한 횟수가 4배 적었어요.",
+    "Antigravity Auto mode와 Gemini app 코드 실행에 적용하기 시작했어요."
+   ],
+   "b": [
+    "실행 전에",
+    "4배 적었어요",
+    "Auto mode",
+    "Gemini app 코드 실행"
+   ],
    "thread": "",
    "all": [],
-   "try_": 1,
    "hnc": 1,
    "imp": 2,
    "why": "Agent 보안 줄기라 알아 둘 만해요"
