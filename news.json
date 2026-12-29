@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "key": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "of": null,
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "group": "skip",
+   "line": "Umber Finch 제거 — Claude Desktop 기기 점검 중복",
+   "short": "Umber Finch 중복",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 379,
+   "hn": "51101985",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
    "of": null,
    "title": "Removing a fraud prevention test from Claude",
@@ -94,6 +117,37 @@
    },
    "imp": 1,
    "why": "Desktop 앱 테스트 중단이라 쓰는 흐름과 멀어요"
+  },
+  {
+   "key": "openuncensored.com",
+   "of": null,
+   "title": "OpenRouter for Uncensored Models",
+   "group": "buzz",
+   "line": "OpenUncensored — 검열 없는 모델 API",
+   "short": "OpenUncensored",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://openuncensored.com",
+   "co": "기타",
+   "date": "2026-12-29",
+   "pts": 576,
+   "hn": "51097527",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "OpenUncensored가 abliterated 모델을 한 API로 묶어 주는 서비스를 열었어요.",
+    "OpenAI 호환 API이고 DeepSeek V4.1 Flash 1214 Uncensored는 100만 토큰당 입력 $0.33, 출력 $1.32예요.",
+    "계정 없이 $5부터 결제하면 API key가 바로 나와요."
+   ],
+   "b": [
+    "한 API로",
+    "OpenAI 호환 API",
+    "$5부터"
+   ],
+   "thread": "Open weight 경쟁",
+   "all": []
   },
   {
    "key": "github.com/LayoutXML/Umber-Finch-check",
@@ -384,6 +438,30 @@
    },
    "imp": 1,
    "why": "해지 운동 모음이라 주인과 먼 화제예요"
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+   "of": null,
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "group": "know",
+   "line": "Gemini 4 코드 유출 — 테스트 환경 침해",
+   "short": "Gemini 코드 유출",
+   "note": "Gemini 4 Hydrogen, Carbon 코드 복제를 공식 글로 밝혔어요",
+   "w": 2,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "co": "Google",
+   "date": "2026-12-29",
+   "pts": 578,
+   "hn": "51104011",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "AI 보안",
+   "all": [],
+   "video": ""
   },
   {
    "key": "x.com/paji_a/status/2134471282267959645",
@@ -2244,6 +2322,37 @@
    "s": [],
    "b": [],
    "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "adriankrebs.ch/hn-lab-sentiment",
+   "of": null,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "group": "buzz",
+   "line": "HN 감정 추적 — AI lab 과 모델별 평판",
+   "short": "HN lab 감정",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "co": "기타",
+   "date": "2026-12-24",
+   "pts": 500,
+   "hn": "51026332",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "HN 댓글을 분류해 AI lab 과 모델별 평판을 보여 주는 페이지예요.",
+    "Claude Opus 5.6은 300개 평가에서 net −14, GPT-6.3 Astra는 463개에서 +43이에요.",
+    "모델은 평가 댓글이 40개 이상이어야 점수가 붙어요."
+   ],
+   "b": [
+    "net −14",
+    "+43",
+    "40개 이상"
+   ],
+   "thread": "",
    "all": []
   },
   {
@@ -28830,411 +28939,7 @@
     ],
     "about": "Nvidia 싱가포르 공시 중단"
    }
-  },
-  {
-   "key": "zonderlabs.com/slop",
-   "of": null,
-   "title": "AI 슬롭은 왜 이렇게 읽기 짜증날까?",
-   "group": "buzz",
-   "line": "AI 슬롭은 왜 읽기 짜증날까",
-   "short": "AI 슬롭",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://zonderlabs.com/slop",
-   "co": "기타",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": null,
-   "gn": "37316",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "AI가 쓴 글이 읽기 괴로운 이유를 따진 글이에요.",
-    "불명확한 글쓰기의 결함을 숨은 주체와 행동, 모호한 표현, 빈 문장 세 가지로 나눠요.",
-    "AI 글과 사람 글, Claude Code와 Stack Overflow의 불명확 비율을 견줘요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "읽기 괴로운 이유",
-    "숨은 주체와 행동, 모호한 표현, 빈 문장",
-    "불명확 비율을 견줘요"
-   ],
-   "hnc": 5
-  },
-  {
-   "key": "xusheng.dev/posts/windows-coding-agent-telemetry",
-   "of": null,
-   "title": "Windows 11 is collecting data on which coding agents and developer tools you use",
-   "group": "buzz",
-   "line": "Windows 11 의 코딩 agent 사용 수집",
-   "short": "Windows 수집",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
-   "co": "기타",
-   "date": "2026-11-17",
-   "pts": 650,
-   "hn": "50524736",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Windows 11 의 MissionControlAggregator.dll 이 codex.exe, claude.exe 같은 코딩 agent 실행을 기록해요.",
-    "실행 여부만 비트로 담아 Segments.SubCohorts 보고로 내보내고, 프롬프트나 소스 코드는 못 찾았대요.",
-    "선택적 진단 데이터가 켜져 있으면 Microsoft 로 올라가고, 글쓴이가 본 미국 설치 기본값은 켜짐이에요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "코딩 agent 실행을 기록",
-    "실행 여부만 비트로",
-    "기본값은 켜짐"
-   ],
-   "talk": {
-    "cmt": 624,
-    "rows": 62,
-    "sides": [
-     {
-      "name": "Linux 이주 편",
-      "line": "이런 수집이 싫으면 Windows 를 떠나 Linux 로 가면 된다",
-      "v": 357,
-      "st": "c"
-     },
-     {
-      "name": "대수롭지 않다 편",
-      "line": "흔한 telemetry 이고 끌 수 있게 공개돼 있다",
-      "v": 24,
-      "st": "p"
-     },
-     {
-      "name": "감시 우려 편",
-      "line": "OS 가 쓰는 도구까지 기록해 올리는 건 문제다",
-      "v": 19,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50527427,
-      "r": 2,
-      "n": 2,
-      "t": "Intel, AMD, NVIDIA 드라이버도 opt out 안 하면 실행 파일 이름을 모은다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50527336,
-      "r": 3,
-      "n": 6,
-      "t": "optional telemetry 가 켜져 있을 때 전송되고 설정에서 끄면 된다",
-      "s": 1
-     },
-     {
-      "k": "split",
-      "id": 50526836,
-      "r": 32,
-      "n": 9,
-      "t": "2026년에 가정 사용자가 Windows 를 쓸 이유는 하나도 없다",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50525401,
-      "r": 1,
-      "n": 250,
-      "t": "2026년의 Linux 게임 환경을 보면 많은 게이머가 놀랄 만큼 쓸 만하다",
-      "s": 0
-     }
-    ],
-    "about": "Windows 의 코딩 agent 사용 수집"
-   }
-  },
-  {
-   "key": "openai.com/index/strengthening-online-child-safety",
-   "of": null,
-   "title": "Strengthening the fight against online child sexual abuse",
-   "group": "skip",
-   "line": "아동 안전 강화 — CSAM 분류기와 경고",
-   "short": "아동 안전",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/strengthening-online-child-safety/",
-   "co": "OpenAI",
-   "date": "2026-11-17",
-   "pts": 108,
-   "hn": "50520804",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 322,
-    "rows": 19,
-    "sides": [
-     {
-      "name": "탐지 필요 편",
-      "line": "AI 생성 CSAM 이 급증해 탐지와 신고가 필요하다",
-      "v": 136,
-      "st": "p"
-     },
-     {
-      "name": "감시 확대 우려",
-      "line": "아동 보호를 명분으로 감시와 오판 피해가 커진다",
-      "v": 110,
-      "st": "c"
-     },
-     {
-      "name": "법과 윤리 질문",
-      "line": "모델 학습의 합법성과 어디까지가 범죄인지가 남는다",
-      "v": 26,
-      "st": "m"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50521236,
-      "r": 1,
-      "n": 91,
-      "t": "자율 agent 가 사용자 이미지를 분류했다가 계정이 차단됐고 정보도 못 받았다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50523525,
-      "r": 2,
-      "n": 1,
-      "t": "동화 삽화에서 겁먹은 소녀 장면을 GPT images 가 12번 중 12번 거절했다",
-      "s": 1
-     },
-     {
-      "k": "big",
-      "id": 50521521,
-      "r": 6,
-      "n": 124,
-      "t": "diffusion 모델로 CSAM 이 급증한 상황이라 이 조치는 반갑다",
-      "s": 0
-     }
-    ],
-    "about": "AI 의 아동 안전 탐지 강화"
-   }
-  },
-  {
-   "key": "openai.com/index/introducing-chatgpt-for-sales",
-   "of": null,
-   "title": "Introducing ChatGPT for Sales",
-   "group": "know",
-   "line": "ChatGPT for Sales — 영업용 플러그인",
-   "short": "ChatGPT for Sales",
-   "note": "영업용이라 내 일과는 멀어요",
-   "w": 2,
-   "event": "",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "co": "OpenAI",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "OpenAI 가 ChatGPT 에 Sales 플러그인을 새로 냈어요.",
-    "파트너 플러그인 30개 넘게 새로 나오거나 넓어졌어요.",
-    "잠재 고객 조사, 피치 준비, CRM 갱신, 거래 진행에 써요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Sales 플러그인",
-    "파트너 플러그인 30개 넘게",
-    "CRM 갱신"
-   ],
-   "video": "https://player.vimeo.com/video/1247771580?h=3cfadc246b",
-   "hnc": -1,
-   "vsec": 51
-  },
-  {
-   "key": "developer.chrome.com/blog/modern-web-guidance-v1",
-   "of": null,
-   "title": "Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음",
-   "group": "try",
-   "line": "Modern Web Guidance 1.0 — 웹 개발 지침 스킬",
-   "short": "Modern Web Guidance",
-   "note": "사이트 폴더에서 설치해 보기",
-   "w": 2,
-   "event": "",
-   "url": "https://developer.chrome.com/blog/modern-web-guidance-v1?hl=ko",
-   "co": "기타",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": null,
-   "gn": "37324",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Chrome 팀이 코딩 agent용 웹 지침 Modern Web Guidance 1.0을 냈어요.",
-    "기존 코드를 훑어 현대화할 곳을 찾는 워크플로가 들어갔고, Claude Code 플러그인 마켓플레이스에서도 설치돼요.",
-    "npx modern-web-guidance@latest install 로 프로젝트 폴더에 설치해요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Modern Web Guidance 1.0",
-    "현대화할 곳을 찾는 워크플로"
-   ],
-   "video": "https://www.youtube.com/watch?v=PsrHq5F_BAc",
-   "hnc": 9,
-   "vsec": 412
-  },
-  {
-   "key": "cs.cmu.edu/learn",
-   "of": null,
-   "title": "Carnegie Mellon, 컴퓨터 과학 강의를 YouTube에 무료 공개",
-   "group": "skip",
-   "line": "CMU CS Learn — 강의 YouTube 공개",
-   "short": "CMU 강의",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.cs.cmu.edu/learn/",
-   "co": "기타",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": 50522980,
-   "gn": "37307",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 333,
-    "rows": 57,
-    "sides": [
-     {
-      "name": "공개 환영 편",
-      "line": "좋은 강의가 무료로 열리는 건 반갑고 더 늘기를 바란다",
-      "v": 248,
-      "st": "p"
-     },
-     {
-      "name": "AI 시대 회의",
-      "line": "LLM 시대에 CS 강의가 얼마나 가치 있을지 의문이다",
-      "v": 19,
-      "st": "c"
-     },
-     {
-      "name": "보완 요청 편",
-      "line": "음질, 과제, 자료가 갖춰져야 제대로 배울 수 있다",
-      "v": 10,
-      "st": "m"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50524935,
-      "r": 2,
-      "n": 63,
-      "t": "기초를 제대로 익히면 AI 는 도구가 되고 아니면 나를 대체한다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50525303,
-      "r": 3,
-      "n": 1,
-      "t": "CMU 졸업생, ML Systems 강의가 반갑고 통계와 분산 시스템도 열어 달라",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50523040,
-      "r": 1,
-      "n": 171,
-      "t": "CS Learn 운영자, 현재 CMU 강의를 학기 통째로 공개하고 1월에 더 낸다",
-      "s": 0
-     }
-    ],
-    "about": "CMU 강의 무료 공개"
-   }
-  },
-  {
-   "key": "claude.dev/blog/chaos-loop-claude-docs-launch",
-   "of": null,
-   "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
-   "group": "know",
-   "line": "chaos loop — Claude Docs 출시 안정화",
-   "short": "chaos loop",
-   "note": "출시 안정화 사례로 읽어 둘 글이에요",
-   "w": 1,
-   "event": "",
-   "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
-   "co": "Anthropic",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Anthropic 이 Claude Docs 출시를 단단하게 만든 방법을 글로 썼어요.",
-    "Claude Docs 는 나, 팀원, Claude 가 함께 쓰는 문서 편집기예요.",
-    "Docs 는 2026년 9월 16일에 나왔고 서버 오류 60건을 다뤘다고 해요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "출시를 단단하게",
-    "나, 팀원, Claude 가 함께 쓰는 문서 편집기",
-    "서버 오류 60건"
-   ],
-   "video": "",
-   "hnc": 0
-  },
-  {
-   "key": "blog.google/innovation-and-ai/products/gemini-app/regional-voices",
-   "of": null,
-   "title": "Regional voices are rolling out in the Gemini app.",
-   "group": "try",
-   "line": "Gemini 지역 음성 — 66개 새 목소리",
-   "short": "Gemini 지역 음성",
-   "note": "Gemini 앱 음성에 한국어가 떴는지 보기",
-   "w": 2,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
-   "co": "Google",
-   "date": "2026-11-17",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google이 Gemini 앱에 지역 음성 66개를 내놓기 시작했어요.",
-    "Android와 iOS에서 한국어, 영어, 힌디어 등을 고를 수 있어요.",
-    "고른 음성은 앱 전체에 적용돼요."
-   ],
-   "thread": "Voice model 경쟁",
-   "all": [],
-   "b": [
-    "지역 음성 66개",
-    "한국어, 영어, 힌디어",
-    "앱 전체에 적용"
-   ],
-   "video": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/Eds_cut_V2_Gemini_Live_Voices_16x9_v2_-_01_1.mp4",
-   "hnc": -1,
-   "vsec": 42
   }
  ],
- "judged_at": 1798531508
+ "judged_at": 1798561656
 }
