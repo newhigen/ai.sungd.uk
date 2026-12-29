@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "key": "support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "of": null,
+   "title": "Removing a fraud prevention test from Claude",
+   "group": "know",
+   "line": "Claude Desktop — 사기 방지 테스트 중단",
+   "short": "Desktop 테스트 중단",
+   "note": "Desktop 앱을 최신 버전으로 업데이트해요",
+   "w": 2,
+   "event": "",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 464,
+   "hn": "51097445",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 이 Claude Desktop 의 사기 방지 테스트를 끄고 코드를 제거했어요.",
+    "12월 15~27일 Free, Pro, Max, Ultra 계정 10% 미만에 돌았고 채팅은 읽지 않았어요.",
+    "터미널 Claude Code 와 API, Team, Enterprise 에는 안 돌았고 수집 자료는 삭제해요."
+   ],
+   "b": [
+    "코드를 제거",
+    "10% 미만",
+    "터미널 Claude Code",
+    "수집 자료는 삭제"
+   ],
+   "thread": "AI lab 감시",
+   "all": [],
+   "video": ""
+  },
+  {
    "key": "github.com/LayoutXML/Umber-Finch-check",
    "of": null,
    "title": "Check if Claude's trojan ran on your device",
@@ -85,6 +118,37 @@
    },
    "imp": 1,
    "why": "Desktop 앱 전용 점검이라 CLI 쓰는 주인과 멀어요"
+  },
+  {
+   "key": "fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "of": null,
+   "title": "The Mind of a DeepSeek Engineer",
+   "group": "buzz",
+   "line": "DeepSeek 엔지니어 — 연말 회고 에세이",
+   "short": "DeepSeek 엔지니어",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "co": "기타",
+   "date": "2026-12-29",
+   "pts": 524,
+   "hn": "51093131",
+   "gn": "39896",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "DeepSeek 커널 엔지니어 Liu Shengyu 가 연말 회고 에세이를 썼어요.",
+    "DeepSeek V4.1 의 핵심 attention kernel 을 맡았고 closed-source 독점을 경계해요.",
+    "자기 전문성이 AI 로 쓸모없어져도 DeepSeek 에 남는 이유를 밝혀요."
+   ],
+   "b": [
+    "attention kernel",
+    "closed-source 독점",
+    "DeepSeek 에 남는 이유"
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": []
   },
   {
    "key": "edison-land.github.io/fraude",
@@ -503,6 +567,29 @@
    "s": [],
    "b": [],
    "thread": "",
+   "all": []
+  },
+  {
+   "key": "mt.co.kr/tech/2026/12/29/2026122911200019285",
+   "of": null,
+   "title": "피클 하루 이용자 200만명 돌파…'모두의 AI'는 하락세",
+   "group": "skip",
+   "line": "피클 — 하루 이용자 200만명 기사",
+   "short": "피클 이용자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.mt.co.kr/tech/2026/12/29/2026122911200019285",
+   "co": "피클",
+   "date": "2026-12-28",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
    "all": []
   },
   {
@@ -29017,5 +29104,5 @@
    "vsec": 42
   }
  ],
- "judged_at": 1798505811
+ "judged_at": 1798531508
 }
