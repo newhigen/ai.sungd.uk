@@ -1,6 +1,100 @@
 {
  "items": [
   {
+   "key": "github.com/LayoutXML/Umber-Finch-check",
+   "of": null,
+   "title": "Check if Claude's trojan ran on your device",
+   "group": "buzz",
+   "line": "Umber Finch 점검 — Claude Desktop 기기 확인",
+   "short": "Umber Finch 점검",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 611,
+   "hn": "51093851",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Claude Desktop의 숨은 기기 점검 Umber Finch가 내 컴퓨터에서 돌았는지 확인하는 스크립트예요.",
+    "12월 15일부터 28일 사이 배포된 네 버전 계열에 들어 있었고, 20.3155.2 에서 빠졌어요.",
+    "파일만 읽고 네트워크는 안 쓰며, Python 3.9 이상에서 돌려요."
+   ],
+   "b": [
+    "돌았는지 확인하는",
+    "15일부터 28일",
+    "20.3155.2",
+    "네트워크는 안 쓰며"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
+   "key": "edison-land.github.io/fraude",
+   "of": null,
+   "title": "Fraude – Anthropic Wall of Shame",
+   "group": "buzz",
+   "line": "Fraude — Anthropic Wall of Shame",
+   "short": "Fraude",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 346,
+   "hn": "51093899",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Anthropic 에 대한 불만 증거 52건을 모아 둔 Wall of Shame 아카이브예요.",
+    "공식 자료 26건과 커뮤니티 제보 26건이고 정책, 법, 안정성 같은 주제로 나눠요.",
+    "Agent SDK 와 claude -p 를 구독 한도 밖 크레딧으로 옮긴 건도 올라 있어요."
+   ],
+   "b": [
+    "증거 52건",
+    "공식 자료 26건",
+    "구독 한도 밖 크레딧"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
+   "key": "de-claude.net",
+   "of": null,
+   "title": "Time to DeClaude",
+   "group": "buzz",
+   "line": "DeClaude — Claude 해지 운동 모음",
+   "short": "DeClaude",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://de-claude.net/",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 1063,
+   "hn": "51093837",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "DeClaude는 Claude를 해지하고 다른 곳으로 옮기자는 커뮤니티 추적 사이트예요.",
+    "최신 소식과 사람들이 대신 쓰는 도구를 모아 보여 줘요.",
+    "계정 차단 도움말, 해지 안내, 데이터 백업 가이드도 있어요."
+   ],
+   "b": [
+    "해지하고 다른 곳으로",
+    "대신 쓰는 도구",
+    "데이터 백업 가이드"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
    "key": "x.com/paji_a/status/2134471282267959645",
    "of": null,
    "title": "AI가 빼앗은 것은 ‘기술만 있으면 나도 만들 수 있다’는 마지막 핑계",
@@ -3418,6 +3512,29 @@
    "w": 1,
    "event": "",
    "url": "https://www.techtimes.com/articles/332864/20261222/amazon-ai-shopping-joins-instinct-assistant-paid-listings-no-side-side-rivals.htm",
+   "co": "Instinct",
+   "date": "2026-12-22",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "techrepublic.com/article/news-amazon-instinct-ai-shopping-checkout/",
+   "of": null,
+   "title": "Amazon Lets Instinct AI Agent Recommend Products but Keeps Checkout to Itself",
+   "group": "skip",
+   "line": "Instinct — Amazon 상품 추천 중복",
+   "short": "Instinct Amazon",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.techrepublic.com/article/news-amazon-instinct-ai-shopping-checkout/",
    "co": "Instinct",
    "date": "2026-12-22",
    "pts": 0,
@@ -28789,5 +28906,5 @@
    "vsec": 42
   }
  ],
- "judged_at": 1798474523
+ "judged_at": 1798505811
 }
