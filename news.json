@@ -81,7 +81,9 @@
       "t": "Anthropic 은 AI 가 위험하다 믿으면서도 경쟁에 갇혀 제품을 만든다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Team 계정 정지 사례라 알아 둘 만해요"
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
@@ -476,7 +478,9 @@
     }
    ],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 1,
+   "why": "Google 연간 총정리라 주인과 거리가 멀어요"
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026#4",
@@ -722,7 +726,9 @@
     }
    ],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 1,
+   "why": "Antigravity 외엔 쓰는 곳에 안 닿아요"
   },
   {
    "key": "twitter.com/dennisivy11/status/2137618379943084101",
@@ -805,7 +811,9 @@
       "t": "앞으로 많은 제품에 감시 LLM 이 붙어 사용자 기능을 제한할 것 같다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "개인 푸념성 X 글이라 넘겨도 돼요"
   },
   {
    "key": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -1115,7 +1123,9 @@
       "t": "산 제품을 바꾸는 약관 변경에는 게임값까지 전액 환불해야 한다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "PlayStation 약관이라 주인과 거리가 멀어요"
   },
   {
    "key": "github.com/LayoutXML/Umber-Finch-check",
