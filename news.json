@@ -207,7 +207,9 @@
       "t": "abliterated DeepSeek 를 여기서 써 왔는데 경험이 아주 좋았다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "검열 없는 모델 API라 쓰는 흐름과 멀어요"
   },
   {
    "key": "github.com/LayoutXML/Umber-Finch-check",
@@ -574,7 +576,9 @@
    "all": [],
    "video": "",
    "try_": 1,
-   "hnc": 325
+   "hnc": 325,
+   "imp": 2,
+   "why": "AI 보안 줄기라 알아 둘 만한 발표예요"
   },
   {
    "key": "x.com/paji_a/status/2134471282267959645",
@@ -2539,7 +2543,9 @@
       "t": "OpenAI 가 Anthropic 보다 나쁘게 평가된 게 놀랍고 OpenAI 가 더 솔직해 보인다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "HN 평판 집계라 당장 쓸 일은 없어요"
   },
   {
    "key": "sentv.co.kr/article/view/sentv202612230148",
