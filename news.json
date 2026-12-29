@@ -1,6 +1,707 @@
 {
  "items": [
   {
+   "key": "osano.ai/words/anthropic-is-evil",
+   "of": null,
+   "title": "Why Anthropic is a bad company",
+   "group": "buzz",
+   "line": "Osano — Anthropic 을 해지하라는 글",
+   "short": "Anthropic 해지 글",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "co": "Anthropic",
+   "date": "2026-12-30",
+   "pts": 567,
+   "hn": "51107845",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Osano 대표가 Claude 를 해지했다며 Anthropic 이 나쁜 회사라는 글을 썼어요.",
+    "Team 계정이 직원을 추가한 뒤 10분쯤 만에 정지되고 이의는 같은 날 기각됐다고 해요.",
+    "Anthropic 도 12월 18일 글에서 응답을 몰래 약화한 safeguard 를 잘못이라 인정했다고 인용해요."
+   ],
+   "b": [
+    "Team 계정",
+    "같은 날 기각",
+    "몰래 약화한 safeguard"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+   "of": null,
+   "title": "60 of our biggest announcements in 2026",
+   "group": "event",
+   "line": "Google 2026 총정리 — 발표 60개",
+   "short": "Google 2026",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": [
+    {
+     "cat": "1월",
+     "name": "Gmail Gemini 시대",
+     "line": "Gmail 에 새 Gemini 기능이 들어옴",
+     "url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/"
+    },
+    {
+     "cat": "1월",
+     "name": "Chrome 의 Gemini",
+     "line": "Chrome 에서 Gemini 가 일을 대신하는 auto browse",
+     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/"
+    },
+    {
+     "cat": "1월",
+     "name": "Personal Intelligence",
+     "line": "Gemini 앱을 사용자의 구글 앱과 연결",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/"
+    },
+    {
+     "cat": "1월",
+     "name": "Project Genie",
+     "line": "끝없이 이어지는 상호작용 세계 실험",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/"
+    },
+    {
+     "cat": "1월",
+     "name": "소매업체용 agentic 도구",
+     "line": "agentic 쇼핑 시대를 위한 새 도구와 프로토콜",
+     "url": "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/"
+    },
+    {
+     "cat": "2월",
+     "name": "Gemini 3.1 Pro",
+     "line": "복잡한 작업을 위한 더 똑똑한 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+    },
+    {
+     "cat": "2월",
+     "name": "Gemini 3 Deep Think",
+     "line": "과학, 연구, 공학을 밀어 올리는 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/"
+    },
+    {
+     "cat": "2월",
+     "name": "Nano Banana 2",
+     "line": "Pro 기능에 번개 같은 속도를 합친 이미지 모델",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+    },
+    {
+     "cat": "2월",
+     "name": "Flow 새 기능",
+     "line": "Flow 에서 콘텐츠를 만들고 다듬는 새 방법",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026/"
+    },
+    {
+     "cat": "2월",
+     "name": "Lyria 3",
+     "line": "Gemini 가 음악을 만들 수 있게 됨",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/"
+    },
+    {
+     "cat": "3월",
+     "name": "Ask Maps",
+     "line": "Maps 에 Ask Maps 와 몰입형 길 안내",
+     "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/"
+    },
+    {
+     "cat": "3월",
+     "name": "Stitch",
+     "line": "vibe design 으로 아이디어를 디자인으로",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/"
+    },
+    {
+     "cat": "3월",
+     "name": "Gemini 로 옮기기",
+     "line": "AI 기억과 대화 기록을 Gemini 로 가져오기",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-to-gemini-app/"
+    },
+    {
+     "cat": "3월",
+     "name": "Personal Intelligence 확대",
+     "line": "더 많은 사람에게 Personal Intelligence 제공",
+     "url": "https://blog.google/products-and-platforms/products/search/personal-intelligence-expansion/"
+    },
+    {
+     "cat": "3월",
+     "name": "Workspace Gemini",
+     "line": "Docs, Sheets, Slides, Drive 의 새 Gemini 기능",
+     "url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026/"
+    },
+    {
+     "cat": "4월",
+     "name": "Gemma 4",
+     "line": "byte 당 가장 강력한 open models",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/",
+     "thread": "Open weight 경쟁"
+    },
+    {
+     "cat": "4월",
+     "name": "Cloud Next ’26",
+     "line": "조직이 agent 를 만들고 쓰는 새 방법",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/"
+    },
+    {
+     "cat": "4월",
+     "name": "8세대 TPU",
+     "line": "학습용 TPU 8t 와 추론용 TPU 8i",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/"
+    },
+    {
+     "cat": "4월",
+     "name": "Chrome 세로 탭",
+     "line": "세로 탭과 몰입형 읽기 모드",
+     "url": "https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/"
+    },
+    {
+     "cat": "4월",
+     "name": "Chrome AI Mode",
+     "line": "Chrome 에서 AI Mode 로 웹 탐색",
+     "url": "https://blog.google/products-and-platforms/products/search/ai-mode-chrome/"
+    },
+    {
+     "cat": "5월",
+     "name": "I/O 2026",
+     "line": "agentic Gemini 시대에 오신 걸 환영",
+     "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"
+    },
+    {
+     "cat": "5월",
+     "name": "AI Search",
+     "line": "AI Search 의 새 시대",
+     "url": "https://blog.google/products-and-platforms/products/search/search-io-2026/"
+    },
+    {
+     "cat": "5월",
+     "name": "Gemini Omni",
+     "line": "새 Gemini 모델 Omni 소개",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/"
+    },
+    {
+     "cat": "5월",
+     "name": "Gemini 3.5",
+     "line": "행동하는 frontier intelligence",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+    },
+    {
+     "cat": "5월",
+     "name": "Googlebook",
+     "line": "Gemini Intelligence 를 위해 설계한 노트북",
+     "url": "https://blog.google/products-and-platforms/platforms/android/meet-googlebook/"
+    },
+    {
+     "cat": "6월",
+     "name": "Gemini 3.5 Live Translate",
+     "line": "거의 실시간 자연스러운 음성 번역",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-3-5-translate/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "6월",
+     "name": "Nano Banana 2 Lite",
+     "line": "Nano Banana 2 Lite 와 Gemini Omni Flash",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/"
+    },
+    {
+     "cat": "6월",
+     "name": "Gemma 4 12B",
+     "line": "노트북에서 도는 encoder-free multimodal 모델",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/",
+     "thread": "Open weight 경쟁"
+    },
+    {
+     "cat": "6월",
+     "name": "Android 17",
+     "line": "Pixel 부터 배포가 시작된 Android 17",
+     "url": "https://blog.google/products-and-platforms/platforms/android/android-17-features/"
+    },
+    {
+     "cat": "6월",
+     "name": "Google Finance",
+     "line": "베타를 벗은 Google Finance 와 새 앱",
+     "url": "https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/"
+    },
+    {
+     "cat": "7월",
+     "name": "Gemini 3.6 Flash",
+     "line": "3.6 Flash, 3.5 Flash-Lite, 3.5 Flash Cyber",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/"
+    },
+    {
+     "cat": "7월",
+     "name": "Gemini Robotics ER 2",
+     "line": "로보틱스용 Gemini Robotics ER 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/"
+    },
+    {
+     "cat": "7월",
+     "name": "Gemini Notebook",
+     "line": "NotebookLM 이 Gemini Notebook 으로 바뀜",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
+    },
+    {
+     "cat": "7월",
+     "name": "셀피 로그인",
+     "line": "셀피로 구글 계정에 들어가는 새 방법",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/selfie-video-sign-in/"
+    },
+    {
+     "cat": "7월",
+     "name": "FireSat 위성",
+     "line": "산불과 싸우는 새 위성 세 대",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/"
+    },
+    {
+     "cat": "8월",
+     "name": "Gemini 3.7 Flash",
+     "line": "새 Gemini 3.7 Flash 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/"
+    },
+    {
+     "cat": "8월",
+     "name": "Gemini Live 생산성",
+     "line": "음성 일일 브리핑과 손 안 쓰는 메일함 관리",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/productivity-features-gemini-live/"
+    },
+    {
+     "cat": "8월",
+     "name": "Search 여행 도구",
+     "line": "Search 에서 여행을 계획하고 예약하는 3가지",
+     "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/"
+    },
+    {
+     "cat": "8월",
+     "name": "Pixel 11",
+     "line": "Tensor G6 칩을 단 Pixel 11 시리즈",
+     "url": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/"
+    },
+    {
+     "cat": "8월",
+     "name": "Gemini 3.5 Transcribe",
+     "line": "speech-to-text 용 Gemini 3.5 Transcribe",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "9월",
+     "name": "Gemini Argon",
+     "line": "Gemini 4 시리즈의 첫 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+    },
+    {
+     "cat": "9월",
+     "name": "Gemini 3.8 Flash",
+     "line": "Gemini 3.8 Flash 와 3.8 Flash Cyber",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+    },
+    {
+     "cat": "9월",
+     "name": "Gemini 3.8 Live",
+     "line": "3.8 Live 와 3.8 Live Extended Thinking",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "9월",
+     "name": "Project Suncatcher",
+     "line": "AI 를 우주에 올리는 moonshot 뒷이야기",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/"
+    },
+    {
+     "cat": "9월",
+     "name": "Google Health 안전 도구",
+     "line": "Google Health 앱에 들어온 건강 안전 기능",
+     "url": "https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live/"
+    },
+    {
+     "cat": "10월",
+     "name": "Gemini Carbon",
+     "line": "다음 frontier 모델 Gemini Carbon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+    },
+    {
+     "cat": "10월",
+     "name": "SynthID Detector",
+     "line": "AI 생성 콘텐츠를 가려내기 쉽게",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/"
+    },
+    {
+     "cat": "10월",
+     "name": "Fitbit Edge",
+     "line": "새 피트니스 트래커 Fitbit Edge",
+     "url": "https://blog.google/products-and-platforms/devices/fitbit/google-fitbit-edge/"
+    },
+    {
+     "cat": "10월",
+     "name": "EmbeddingGemma 2",
+     "line": "가벼운 open multimodal embedding 모델",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
+     "thread": "Open weight 경쟁"
+    },
+    {
+     "cat": "10월",
+     "name": "Playground",
+     "line": "맞춤 게임을 만들고 즐기는 Playground",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/"
+    },
+    {
+     "cat": "11월",
+     "name": "Gemini Neon",
+     "line": "Gemini 4 가족의 Neon",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+     "cat": "11월",
+     "name": "Gemini Hydrogen",
+     "line": "Gemini 4 가족의 Hydrogen",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    },
+    {
+     "cat": "11월",
+     "name": "Genie 4",
+     "line": "Google AI Ultra 구독자부터 Genie 4 배포",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+    },
+    {
+     "cat": "11월",
+     "name": "Gemini Carbon 공개",
+     "line": "개발자와 기업에 Gemini Carbon 공개",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+    },
+    {
+     "cat": "11월",
+     "name": "Tasks in Gemini",
+     "line": "일상 잡무를 맡기는 Tasks 의 무료 제공",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+    },
+    {
+     "cat": "12월",
+     "name": "Nano Banana 3",
+     "line": "이미지를 정밀하게 고치는 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "cat": "12월",
+     "name": "Gemini Titanium",
+     "line": "사이버 방어용 frontier 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "thread": "AI 보안"
+    },
+    {
+     "cat": "12월",
+     "name": "Gemini Helium",
+     "line": "속도와 효율을 갖춘 새 Gemini 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "cat": "12월",
+     "name": "Gemini 4 Live",
+     "line": "Gemini 4 Live 와 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "12월",
+     "name": "CellGemma",
+     "line": "세포가 치료제에 보이는 반응 예측",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "thread": "AI와 수학, 과학"
+    }
+   ],
+   "video": ""
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026#4",
+   "of": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+   "title": "",
+   "group": "know",
+   "line": "MedGemma 2 — 오프라인 보건 open 모델",
+   "short": "MedGemma 2",
+   "note": "Gemma 4 기반이고 오프라인도 돼요",
+   "w": 3,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Open weight 경쟁",
+   "all": []
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026#3",
+   "of": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+   "title": "",
+   "group": "know",
+   "line": "CellGemma — 세포 반응 예측 open 모델",
+   "short": "CellGemma",
+   "note": "연구용이라 흐름만 알아 둬요",
+   "w": 3,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "AI와 수학, 과학",
+   "all": []
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026#2",
+   "of": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+   "title": "",
+   "group": "know",
+   "line": "지능형 안경 — Gemini 가 든 안경",
+   "short": "지능형 안경",
+   "note": "온라인과 매장에서 이미 팔아요",
+   "w": 2,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026#1",
+   "of": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+   "title": "",
+   "group": "know",
+   "line": "Gemini Notebook — 환각 감소와 속도 개선",
+   "short": "Gemini Notebook",
+   "note": "환각 93% 감소, 직접 열어 보기",
+   "w": 2,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+   "of": null,
+   "title": "The latest AI news we announced in December 2026",
+   "group": "event",
+   "line": "Google 12월 AI 소식 — 발표 20개",
+   "short": "Google 12월",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "co": "Google",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": [
+    {
+     "cat": "모델",
+     "name": "Gemini Helium",
+     "line": "Hydrogen 보다 output token 40% 적게 쓰는 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "cat": "모델",
+     "name": "Gemini Titanium",
+     "line": "검증된 취약점을 5배 더 찾는 사이버 보안 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "thread": "AI 보안"
+    },
+    {
+     "cat": "창작",
+     "name": "Nano Banana 3",
+     "line": "객체 단위로 고치는 이미지 생성과 편집 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+     "cat": "창작",
+     "name": "Lyria 4",
+     "line": "타임스탬프 구간별로 만드는 스튜디오급 음악 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+     "cat": "음성",
+     "name": "Gemini Live Duplex 1",
+     "line": "보고 듣고 말하는 첫 full-duplex 모델과 Live 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "음성",
+     "name": "Gemini Transcribe 1",
+     "line": "실시간 Live 1 과 최대 8시간 녹음 받아쓰기 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+     "thread": "Voice model 경쟁"
+    },
+    {
+     "cat": "모델",
+     "name": "Gemini Decision 2",
+     "line": "확률 점수를 바로 돌려주는 frontier 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "thread": "Decision model"
+    },
+    {
+     "cat": "agent",
+     "name": "Gemini agent",
+     "line": "앱과 웹 일을 한 대화로 처리하는 agent",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "thread": "Always-on agent"
+    },
+    {
+     "cat": "agent",
+     "name": "Gemini Live 업그레이드",
+     "line": "70개 넘는 언어로 무료 배포되는 Gemini Live",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+     "thread": "Always-on agent"
+    },
+    {
+     "cat": "agent",
+     "name": "업무용 Gemini agent",
+     "line": "업무용 universal Gemini agent 의 전 세계 확대",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    },
+    {
+     "cat": "agent",
+     "name": "Chrome skills",
+     "line": "참고 파일과 자동 적용이 붙은 Chrome skills",
+     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    },
+    {
+     "cat": "agent",
+     "name": "Gemini Notebook",
+     "line": "환각 93% 감소, 질의 33% 빨라진 Notebook",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    },
+    {
+     "cat": "제품",
+     "name": "지능형 안경",
+     "line": "Gentle Monster 와 Warby Parker 의 Gemini 안경",
+     "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+    },
+    {
+     "cat": "제품",
+     "name": "Google Photos Recap",
+     "line": "올해의 추억을 돌아보는 3번째 Photos Recap",
+     "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/"
+    },
+    {
+     "cat": "창작",
+     "name": "Pillowfort",
+     "line": "2D 와 3D 게임을 만드는 Google Labs canvas",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    },
+    {
+     "cat": "창작",
+     "name": "Playground 확장",
+     "line": "30개 넘는 나라와 40개 넘는 언어로 확대",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+     "cat": "창작",
+     "name": "Flow agent",
+     "line": "60초 영상을 계획하고 고치는 Flow agent",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+     "cat": "연구",
+     "name": "CellGemma",
+     "line": "세포가 치료제에 보이는 반응을 예측하는 open 모델",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "thread": "AI와 수학, 과학"
+    },
+    {
+     "cat": "연구",
+     "name": "MedGemma 2",
+     "line": "오프라인으로 도는 보건 AI 용 open 모델",
+     "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+     "thread": "Open weight 경쟁"
+    },
+    {
+     "cat": "연구",
+     "name": "AI & Economy ATLAS",
+     "line": "AI 대화 6천만 건으로 본 일상과 일의 변화",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    }
+   ],
+   "video": ""
+  },
+  {
+   "key": "twitter.com/dennisivy11/status/2137618379943084101",
+   "of": null,
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "group": "buzz",
+   "line": "Claude — 변호사가 필요한 대화",
+   "short": "Claude 변호사",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "pts": 869,
+   "hn": "51104148",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Dennis Ivy가 Claude와 말할 때 변호사가 필요한 기분이라고 X에 썼어요.",
+    "지난밤 자기 YouTube 영상 하나를 받아 자막과 구성을 공부하려 했어요.",
+    "본문이 이 부분에서 끊겨 그 뒤 Claude의 반응은 글에서 확인되지 않아요."
+   ],
+   "b": [
+    "변호사가 필요한 기분",
+    "YouTube 영상",
+    "본문이 이 부분에서 끊겨"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
    "key": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
    "of": null,
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -210,6 +911,37 @@
    },
    "imp": 1,
    "why": "검열 없는 모델 API라 쓰는 흐름과 멀어요"
+  },
+  {
+   "key": "notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "of": null,
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "group": "buzz",
+   "line": "Sony PlayStation — AI 학습 약관 개정",
+   "short": "PlayStation AI 약관",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "co": "기타",
+   "date": "2026-12-29",
+   "pts": 682,
+   "hn": "51102198",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Sony가 PlayStation 개인정보 정책에 AI와 machine learning 모델 학습 조항을 넣었어요.",
+    "버전 10은 2026년 9월 29일 적용됐고 이메일 안내는 12월 말에야 갔어요.",
+    "AI 학습만 끄는 opt out 은 따로 없고 계속 쓰면 동의한 것으로 봐요."
+   ],
+   "b": [
+    "모델 학습 조항",
+    "12월 말에야",
+    "opt out 은 따로 없고"
+   ],
+   "thread": "",
+   "all": []
   },
   {
    "key": "github.com/LayoutXML/Umber-Finch-check",
@@ -29133,5 +29865,5 @@
    }
   }
  ],
- "judged_at": 1798561656
+ "judged_at": 1798584096
 }
