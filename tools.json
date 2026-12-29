@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "ag-1.6.5-1",
+   "tool": "AG",
+   "ver": "1.6.5",
+   "date": "2026-12-29",
+   "en": "Added model.quota_bucket to the JSON passed to custom status line and terminal title scripts, reporting the key in quota for the tightest enabled bucket with a remaining fraction that governs the selected model so scripts can look up its quota directly (ties break by soonest future reset, and local Orchestrator resolves its planner model when applicable). The field is omitted before quota or model",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5",
+   "imp": 1,
+   "why": "Antigravity 는 거의 안 쓰고 상태줄 잔손질이에요",
+   "line": "상태줄 스크립트에 model.quota_bucket 추가 — 선택 모델의 남은 한도 키"
+  },
+  {
    "key": "ag-1.6.4-1",
    "tool": "AG",
    "ver": "1.6.4",

@@ -91,7 +91,9 @@
       "t": "내 계정이 포함됐는지 스스로 묻고는 제대로 답하지 않는 해명이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Desktop 앱 테스트 중단이라 쓰는 흐름과 멀어요"
   },
   {
    "key": "github.com/LayoutXML/Umber-Finch-check",
@@ -260,7 +262,9 @@
       "t": "open model 이 로컬에서 쓸 만큼 좋아지면 대기업은 힘을 잃게 된다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "DeepSeek 엔지니어 개인 회고라 급하지 않아요"
   },
   {
    "key": "edison-land.github.io/fraude",
