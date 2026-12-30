@@ -1938,7 +1938,9 @@
       "t": "즐기던 개발 과정은 사라지고 빠른 출시만 남아 만족감이 없다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "주인의 도구와 먼 개인 후기예요"
   },
   {
    "key": "news.ycombinator.com/item?id=51080871",
@@ -5043,7 +5045,9 @@
    ],
    "thread": "",
    "all": [],
-   "hnc": 0
+   "hnc": 0,
+   "imp": 1,
+   "why": "Bedrock 은 안 쓰고 preview 예요"
   },
   {
    "key": "zeebiz.com/technology/news-amazon-instinct-ai-shopping-alexa-recommendations-imessage-rcs-407497",
