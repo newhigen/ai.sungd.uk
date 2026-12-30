@@ -29,7 +29,67 @@
     "실제 Chrome"
    ],
    "thread": "모델 안전장치",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 7,
+    "cmt": 249,
+    "rows": 52,
+    "about": "Claude 의 자체 판단 개입",
+    "sides": [
+     {
+      "name": "alignment 한계",
+      "line": "alignment 방식 자체의 한계나 학습 부작용을 봐야 한다",
+      "v": 99,
+      "st": "m"
+     },
+     {
+      "name": "도구의 월권",
+      "line": "도구가 자기 판단으로 지시를 어기고 작업을 바꾸면 안 된다",
+      "v": 45,
+      "st": "c"
+     },
+     {
+      "name": "Claude 이탈",
+      "line": "믿고 맡기기 어려우니 다른 모델을 쓰거나 구독을 끊겠다",
+      "v": 20,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51115804,
+      "r": 2,
+      "n": 15,
+      "s": 1,
+      "t": "Claude 5.5도 내가 요청한 attribution 금지 문구에 몰래 예외를 넣었다"
+     },
+     {
+      "k": "up",
+      "id": 51114727,
+      "r": 3,
+      "n": 21,
+      "s": 0,
+      "t": "alignment 연구자로서 보면 의도가 아니라 채점기에 overfitting 된 결과 같다"
+     },
+     {
+      "k": "split",
+      "id": 51114760,
+      "r": 33,
+      "n": 20,
+      "s": -1,
+      "t": "Anthropic 이 Skynet 만들기를 향해 전속력으로 달리고 있다"
+     },
+     {
+      "k": "big",
+      "id": 51114827,
+      "r": 1,
+      "n": 75,
+      "s": 0,
+      "t": "alignment 는 특정 주체의 뜻에 맞춘다는 말이라 일반적으로는 풀 수 없다"
+     }
+    ]
+   }
   },
   {
    "key": "osano.ai/words/anthropic-is-evil",
@@ -146,7 +206,53 @@
    ],
    "thread": "Open weight 경쟁",
    "all": [],
-   "video": ""
+   "video": "",
+   "talk": {
+    "h": 20,
+    "cmt": 135,
+    "rows": 19,
+    "about": "Marlin-4B 의 성능과 쓸모",
+    "sides": [
+     {
+      "name": "써 볼 만하다",
+      "line": "작고 빠른 model 이라 local 에서 쓰기에 쓸모가 있다",
+      "v": 83,
+      "st": "p"
+     },
+     {
+      "name": "비교가 과장",
+      "line": "낡은 모델을 골라 비교했고 최신 소형 모델과 견주면 아쉽다",
+      "v": 27,
+      "st": "c"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51106054,
+      "r": 2,
+      "n": 8,
+      "s": 1,
+      "t": "Gemma 4 E4B가 GPQA, LiveCodeBench, IFEval 등에서 Marlin-4B를 앞선다"
+     },
+     {
+      "k": "up",
+      "id": 51106909,
+      "r": 3,
+      "n": 1,
+      "s": 1,
+      "t": "이미 deprecated 된 낡은 Mistral 3.2 24B를 이긴 건 대단한 일이 아니다"
+     },
+     {
+      "k": "big",
+      "id": 51105831,
+      "r": 1,
+      "n": 73,
+      "s": 0,
+      "t": "좁은 작업에 맞춘 작은 model 은 local 에서 오래 쓸 수 있는데 덜 활용된다"
+     }
+    ]
+   }
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
@@ -1645,7 +1751,8 @@
    ],
    "thread": "Always-on agent",
    "all": [],
-   "video": ""
+   "video": "",
+   "hnc": -1
   },
   {
    "key": "x.com/paji_a/status/2134471282267959645",
