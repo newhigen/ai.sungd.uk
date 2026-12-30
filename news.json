@@ -1872,6 +1872,37 @@
    "why": "Claude 계정 판별 테스트라 알아 두면 좋아요"
   },
   {
+   "key": "news.ycombinator.com/item?id=51083345",
+   "of": null,
+   "title": "AI로 일은 빨라졌는데, 나는 완전히 지쳤다",
+   "group": "buzz",
+   "line": "AI 로 빨라진 일 — 오히려 더 지쳤다",
+   "short": "AI 피로감",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "co": "기타",
+   "date": "2026-12-28",
+   "pts": 2108,
+   "hn": "51083345",
+   "gn": "39865",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "개발자가 AI로 일은 빨라졌는데 더 지쳤다고 쓴 글이에요.",
+    "속도가 주는 쾌감에 전보다 더 많이 일하게 됐고, 동료와 머리를 맞대던 시간이 사라졌대요.",
+    "원인은 AI가 아니라 사람의 욕심과 쏠림이라고 정리해요."
+   ],
+   "b": [
+    "더 지쳤다",
+    "더 많이 일하게",
+    "사람의 욕심과 쏠림"
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": []
+  },
+  {
    "key": "news.ycombinator.com/item?id=51080871",
    "of": null,
    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
@@ -3530,6 +3561,29 @@
    "why": "HN 평판 집계라 당장 쓸 일은 없어요"
   },
   {
+   "key": "wikitree.co.kr/articles/1185888",
+   "of": null,
+   "title": "직원 6명 AI 에이전트 피클, 두 달 만에 사용자 25배…7,300만 달러 투자 유치",
+   "group": "skip",
+   "line": "피클 — 7,300만 달러 투자 유치",
+   "short": "피클 투자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.wikitree.co.kr/articles/1185888",
+   "co": "피클",
+   "date": "2026-12-23",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "sentv.co.kr/article/view/sentv202612230148",
    "of": null,
    "title": "통신사 등에 업은 ‘피클’…네카오와 AI 에이전트 시장 격돌",
@@ -4920,6 +4974,37 @@
     ],
     "about": "Google 이 frontier 로 복귀했다는 주장"
    }
+  },
+  {
+   "key": "aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+   "of": null,
+   "title": "OpenAI용 Amazon Bedrock 관리형 에이전트 (preview)",
+   "group": "know",
+   "line": "Bedrock Managed Agents for OpenAI — Codex harness 관리형",
+   "short": "Bedrock 관리형 agent",
+   "note": "AWS 에서 Codex harness 를 대신 돌려 줘요",
+   "w": 2,
+   "event": "",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "co": "기타",
+   "date": "2026-12-23",
+   "pts": 0,
+   "hn": null,
+   "gn": "39919",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "AWS가 OpenAI 모델용 Amazon Bedrock Managed Agents를 preview로 냈어요.",
+    "OpenAI의 Codex harness를 Amazon Bedrock에서 관리형으로 돌려 줘요.",
+    "추론과 session state는 Bedrock에 두고, 도구 실행은 직접 관리하는 환경에서 해요."
+   ],
+   "b": [
+    "preview",
+    "Codex harness",
+    "도구 실행"
+   ],
+   "thread": "",
+   "all": []
   },
   {
    "key": "zeebiz.com/technology/news-amazon-instinct-ai-shopping-alexa-recommendations-imessage-rcs-407497",
@@ -30115,5 +30200,5 @@
    }
   }
  ],
- "judged_at": 1798584096
+ "judged_at": 1798601152
 }
