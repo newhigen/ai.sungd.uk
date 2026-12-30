@@ -89,7 +89,9 @@
       "t": "alignment 는 특정 주체의 뜻에 맞춘다는 말이라 일반적으로는 풀 수 없다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "개인 사용 후기라 급히 볼 내용이 아니에요"
   },
   {
    "key": "osano.ai/words/anthropic-is-evil",
@@ -252,7 +254,9 @@
       "t": "좁은 작업에 맞춘 작은 model 은 local 에서 오래 쓸 수 있는데 덜 활용된다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Open weight 줄기라 알아 둘 만해요"
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
@@ -1752,7 +1756,9 @@
    "thread": "Always-on agent",
    "all": [],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 2,
+   "why": "Always-on agent 줄기의 새 발표예요"
   },
   {
    "key": "x.com/paji_a/status/2134471282267959645",
