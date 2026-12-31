@@ -54,7 +54,7 @@
    "b": [],
    "thread": "AI lab 감시",
    "all": [],
-   "try_": 1,
+   "try_": 2,
    "talk": {
     "h": 7,
     "cmt": 119,
@@ -233,11 +233,18 @@
    "gn": null,
    "demo": null,
    "demo_as": "듣기",
-   "s": [],
-   "b": [],
+   "s": [
+    "agent 에게 환각제를 먹이듯 새 맥락을 주는 SHROOMS.MD 프로젝트예요.",
+    "git clone 으로 skills 폴더에 받아 /shrooms 명령으로 써요.",
+    "세션 끝이나 영감이 떨어진 중간에 쓰라고 하고 라이선스는 MIT 예요."
+   ],
+   "b": [
+    "새 맥락",
+    "/shrooms 명령",
+    "MIT"
+   ],
    "thread": "",
    "all": [],
-   "try_": 1,
    "talk": {
     "h": 15,
     "cmt": 155,
