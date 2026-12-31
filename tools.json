@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "key": "ag-1.6.7-1",
+   "tool": "AG",
+   "ver": "1.6.7",
+   "date": "2026-12-31",
+   "en": "Added --hidden and --agent (comma-separated or repeatable) filters to agy conversations clean to delete root conversations hidden from the conversation list (such as workflow workers) or matching specific agent names, along with their subagents. Both combine with --older-than, --keep-recent, and --min-size (not explicit IDs), and skip subtrees that are pinned or starred or linked to a pinned or st",
+   "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7",
+   "imp": 1,
+   "why": "Antigravity 는 아주 가끔 쓰고 정리 명령이라 급하지 않아요",
+   "line": "대화 정리 필터 — agy conversations clean 에 --hidden, --agent 추가"
+  },
+  {
    "key": "ag-1.6.5-1",
    "tool": "AG",
    "ver": "1.6.5",

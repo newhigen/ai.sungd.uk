@@ -74,7 +74,9 @@
       "t": "둘 다 원래 있었으니 교체가 아니며 흔한 browser fingerprinting 이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "커뮤니티 잡담이라 쓰는 흐름과 거리가 멀어요"
   },
   {
    "key": "nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -255,7 +257,9 @@
       "t": "Inanna Malick 이 foundation model 을 jailbreak 하는 연구를 깊게 해 왔다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "재미 삼은 화제라 주인 작업과 상관없어요"
   },
   {
    "key": "fnnews.com/news/202612311403541310",
@@ -357,7 +361,9 @@
    "thread": "Always-on agent",
    "all": [],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 2,
+   "why": "Always-on agent 줄기라 알아 둘 만해요"
   },
   {
    "key": "twitter.com/GeorgeLubaretsi/status/2138044288638337072",
