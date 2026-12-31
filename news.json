@@ -101,7 +101,9 @@
       "t": "reasoning model 시대에는 지시를 끝에 반복해도 정확도가 오르지 않는 것 같다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "LLM 원리 입문 글이라 당장 쓸 일은 없어요"
   },
   {
    "key": "twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -442,7 +444,9 @@
       "t": "저자는 사람이 깨어 있는 시간 대부분을 임금노동에 쓰지 않는 사회는 생각하려 하지 않는다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "일자리 논평이라 쓰는 흐름과는 멀어요"
   },
   {
    "key": "blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
