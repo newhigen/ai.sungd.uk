@@ -31,7 +31,9 @@
    ],
    "thread": "AI lab 감시",
    "all": [],
-   "hnc": 129
+   "hnc": 129,
+   "imp": 1,
+   "why": "주인은 ChatGPT 데스크탑 앱을 안 써서 먼 얘기예요"
   },
   {
    "key": "reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
@@ -398,7 +400,9 @@
       "t": "사적인 건강 질문 제목까지 평문으로 넘어간 것을 누가 옹호할 수 있나"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Claude 앱 개인정보 이슈라 알아 둘 만해요"
   },
   {
    "key": "fnnews.com/news/202612311403541310",
