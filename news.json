@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "of": null,
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "group": "buzz",
+   "line": "ChatGPT Desktop — 설정 꺼도 로컬 코드 업로드",
+   "short": "ChatGPT Desktop 업로드",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "co": "OpenAI",
+   "date": "2027-01-01",
+   "pts": 322,
+   "hn": "51133672",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "ChatGPT Desktop 이 개인정보 설정을 꺼도 로컬 코드를 올린다는 분석 글이에요.",
+    "대화 한 번에 codex_turn_diff_event 로 turn 당 최대 1 MiB 의 workspace diff 가 평문으로 가요.",
+    "Free, Plus, Pro 계정이 해당되고 standalone codex CLI 와 API 키 모드는 영향이 없어요."
+   ],
+   "b": [
+    "개인정보 설정을 꺼도",
+    "최대 1 MiB",
+    "Free, Plus, Pro",
+    "API 키 모드"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
    "of": null,
    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
@@ -262,6 +294,37 @@
    "why": "재미 삼은 화제라 주인 작업과 상관없어요"
   },
   {
+   "key": "github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "of": null,
+   "title": "Claude Sift Beacon Evidence",
+   "group": "buzz",
+   "line": "Claude Desktop — Sift 추적에 대화 제목 전송",
+   "short": "Claude Sift 추적",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "co": "Anthropic",
+   "date": "2026-12-31",
+   "pts": 993,
+   "hn": "51130170",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "개발자가 Claude Desktop 캐시에서 Sift Science 추적 기록을 꺼내 공개했어요.",
+    "CNAME cloaking 으로 이어진 Sift 에 대화 제목과 계정 UUID, 약 75개 fingerprint 값이 갔어요.",
+    "메시지 본문은 이 beacon 에 없었고, 맥에서 직접 확인하는 명령도 글에 있어요."
+   ],
+   "b": [
+    "CNAME cloaking",
+    "대화 제목",
+    "메시지 본문은"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "fnnews.com/news/202612311403541310",
    "of": null,
    "title": "\"강남 2만원 이하 치킨 찾아줘\"…앱 안 켜고 AI 비서 '피클'로 요기요 주문",
@@ -331,6 +394,52 @@
    "all": []
   },
   {
+   "key": "ddaily.co.kr/page/view/2026123113134684304",
+   "of": null,
+   "title": "요기요 앱 안 켜도 음식 주문…요기요, AI 비서 ‘피클’과 맞손",
+   "group": "skip",
+   "line": "피클 — 요기요 주문 연계 중복",
+   "short": "피클 요기요",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.ddaily.co.kr/page/view/2026123113134684304",
+   "co": "피클",
+   "date": "2026-12-31",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "bloter.net/news/articleView.html?idxno=682945",
+   "of": null,
+   "title": "[NOW AI] \"연결돼야 돈 된다\"…피클·버드·하츠, 생태계 확장 사활",
+   "group": "skip",
+   "line": "피클, 버드, 하츠 — 생태계 확장 비교 기사",
+   "short": "AI agent 생태계",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682945",
+   "co": "피클",
+   "date": "2026-12-31",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
    "key": "biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150145.html",
    "of": null,
    "title": "챗GPT 이어 피클과 손잡은 요기요 … 앱 안열어도, AI 대화로 음식 주문·결제",
@@ -364,6 +473,29 @@
    "hnc": -1,
    "imp": 2,
    "why": "Always-on agent 줄기라 알아 둘 만해요"
+  },
+  {
+   "key": "asiae.co.kr/article/2026123113551799134",
+   "of": null,
+   "title": "요기요, AI 에이전트 '피클'과 협력…AI 주문 환경 구축",
+   "group": "skip",
+   "line": "피클 — 요기요 주문 연계 중복",
+   "short": "피클 요기요",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.asiae.co.kr/article/2026123113551799134",
+   "co": "피클",
+   "date": "2026-12-31",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "twitter.com/GeorgeLubaretsi/status/2138044288638337072",
@@ -29817,672 +29949,7 @@
    "thread": "",
    "all": [],
    "b": []
-  },
-  {
-   "key": "slowchronicle.com/posts/llm-assisted-reverse-engineering",
-   "of": null,
-   "title": "LLM을 활용한 리버스 엔지니어링",
-   "group": "buzz",
-   "line": "LLM 리버스 엔지니어링 — agent와 스킬로 분석",
-   "short": "LLM 리버스 엔지니어링",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-   "co": "기타",
-   "date": "2026-11-19",
-   "pts": 0,
-   "hn": 50553225,
-   "gn": "37466",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "20년 경력 개발자가 AI agent로 리버스 엔지니어링하는 과정을 정리한 글이에요.",
-    "DeepSeek v4.1 Flash 와 Ghidra MCP 를 쓰고, 발견한 내용을 MD 파일에 적게 해서 compaction 에 대비해요.",
-    "가설을 CSV 에 적고 실험으로 검증하는 hypothesis-debugging 스킬을 직접 만들어 공개했어요."
-   ],
-   "thread": "Agent 잘 쓰는 법",
-   "all": [],
-   "b": [
-    "Ghidra MCP",
-    "MD 파일에 적게 해서",
-    "hypothesis-debugging 스킬"
-   ],
-   "talk": {
-    "h": 879,
-    "cmt": 83,
-    "rows": 21,
-    "about": "",
-    "sides": [
-     {
-      "name": "성공 경험",
-      "line": "AI 로 앱, plugin, 기기를 분석해 원하는 것을 얻었다",
-      "v": 29
-     },
-     {
-      "name": "제약과 우려",
-      "line": "guardrail, 법적 책임, 배움이 사라지는 점이 걸린다",
-      "v": 27
-     },
-     {
-      "name": "작업 요령",
-      "line": "실험 방식과 도구 선택, 기록이 결과를 가른다",
-      "v": 17
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50556237,
-      "r": 1,
-      "n": 2,
-      "s": 0,
-      "t": "Gemini 로 CCTV 의 클라우드 연결 plugin 을 약 2시간 만에 분석했다"
-     },
-     {
-      "k": "up",
-      "id": 50554253,
-      "r": 2,
-      "n": 5,
-      "s": 0,
-      "t": "리버스 엔지니어링 경험 없이도 버려진 오디오 plugin 과 단종 악기를 분석했다"
-     },
-     {
-      "k": "big",
-      "id": 50555377,
-      "r": 5,
-      "n": 10,
-      "s": 0,
-      "t": "Codex 로 Android 앱의 유료 기능을 추가 스킬 없이 풀고 offline 으로도 구현했다"
-     }
-    ]
-   }
-  },
-  {
-   "key": "openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "of": null,
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "group": "know",
-   "line": "Performance Factory — Codex 성능 회귀 자동화",
-   "short": "Performance Factory",
-   "note": "스킬과 적대적 리뷰 구조를 참고해요",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "co": "OpenAI",
-   "date": "2026-11-19",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "OpenAI가 Codex 로 성능 문제를 찾고 고치는 Performance Factory 를 소개했어요.",
-    "알림이 뜨면 agent가 조사하고 수정을 제안하며, 3개월 남짓 1,700건 넘게 조사했어요.",
-    "perf-forensics 스킬과 진단을 반박하는 별도 Codex 리뷰어를 두고, 수정은 엔지니어가 검토해요."
-   ],
-   "thread": "Agent 잘 쓰는 법",
-   "all": [],
-   "b": [
-    "Performance Factory",
-    "1,700건 넘게 조사",
-    "perf-forensics 스킬"
-   ],
-   "video": "https://player.vimeo.com/video/1246485623?h=0445ddf6d0",
-   "hnc": 2,
-   "vsec": 19
-  },
-  {
-   "key": "openai.com/index/advancing-chip-design-with-our-models",
-   "of": null,
-   "title": "Advancing chip design with OpenAI models",
-   "group": "skip",
-   "line": "OpenAI 모델로 칩 설계 — 본문 없음",
-   "short": "칩 설계",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-   "co": "OpenAI",
-   "date": "2026-11-19",
-   "pts": 167,
-   "hn": "50549493",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 171,
-    "rows": 18,
-    "sides": [
-     {
-      "name": "데이터 우려",
-      "line": "고객 비밀이 결국 고객과의 경쟁에 쓰인다",
-      "v": 71,
-      "st": "c"
-     },
-     {
-      "name": "내용 부실",
-      "line": "설계와 비교가 없는 홍보 글이다",
-      "v": 70,
-      "st": "c"
-     },
-     {
-      "name": "설계에 쓸 만",
-      "line": "AI 는 칩 설계를 빠르게 바꿔 갈 것이다",
-      "v": 14,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50551574,
-      "r": 2,
-      "n": 9,
-      "t": "칩 이름 Jalapeño 의 어원은 모래 물의 땅이라 데이터센터와 맞는다",
-      "s": -1
-     },
-     {
-      "k": "up",
-      "id": 50552160,
-      "r": 3,
-      "n": 3,
-      "t": "칩 설계를 SW 문제로 다뤄 agent 에게 EDA 흐름을 맡기니 결과가 좋다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50552633,
-      "r": 1,
-      "n": 64,
-      "t": "AI 회사가 고객 속사정을 보며 모든 산업에서 고객과 경쟁한다",
-      "s": 0
-     }
-    ],
-    "about": "AI 칩 설계 활용"
-   }
-  },
-  {
-   "key": "microsoft.ai/news/microsoft-ignite-2026",
-   "of": null,
-   "title": "Seven new models at scalable price-performance",
-   "group": "know",
-   "line": "Microsoft MAI — 새 모델 7종",
-   "short": "MAI 7종",
-   "note": "Decision 1.1 이 의사결정 모델 줄기를 이어요",
-   "w": 3,
-   "event": "",
-   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-   "co": "기타",
-   "date": "2026-11-19",
-   "pts": 561,
-   "hn": "50548021",
-   "gn": "37419",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Microsoft AI가 가격 대비 성능을 앞세운 새 모델 7종을 냈어요.",
-    "MAI Code 2는 GPT-6.1 Sol 코딩 품질의 98%를 약 40% 가격에 낸다고 해요.",
-    "Decision 1.1은 GPT-6.1 Sol보다 50배 빠르고 79배 싸다고 해요."
-   ],
-   "thread": "Decision model",
-   "all": [],
-   "b": [
-    "새 모델 7종",
-    "98%를 약 40% 가격에",
-    "50배 빠르고 79배 싸다고"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 379,
-    "rows": 58,
-    "sides": [
-     {
-      "name": "가격 경쟁 환영",
-      "line": "싸고 쓸 만한 모델이 늘어 판이 바뀐다",
-      "v": 119,
-      "st": "p"
-     },
-     {
-      "name": "MS 회의론",
-      "line": "Microsoft 생태계와 발표는 믿음이 안 간다",
-      "v": 97,
-      "st": "c"
-     },
-     {
-      "name": "수치 의문",
-      "line": "성능과 가격 비교 방식이 의심스럽다",
-      "v": 45,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50549009,
-      "r": 2,
-      "n": 31,
-      "t": "MAI Code 2 를 써 보니 평소 작업에 꽤 좋고 Opus, Sol 급이다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50548446,
-      "r": 3,
-      "n": 72,
-      "t": "open weight 를 안 내면 Windows Phone 꼴이 될 것이다",
-      "s": 1
-     },
-     {
-      "k": "split",
-      "id": 50552743,
-      "r": 56,
-      "n": 28,
-      "t": "급여를 75% 깎더라도 LLM 이 금지된 곳에서 내 머리로 일하고 싶다",
-      "s": -1
-     },
-     {
-      "k": "split",
-      "id": 50548399,
-      "r": 35,
-      "n": 24,
-      "t": "GPT-6.1 Sol 보다 79배 싸다는 비교는 쓸모없다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50550913,
-      "r": 1,
-      "n": 77,
-      "t": "Microsoft 까지 Opus 5 급이라 Anthropic IPO 는 비싸서 건너뛴다",
-      "s": 0
-     }
-    ],
-    "about": "Microsoft MAI 모델"
-   }
-  },
-  {
-   "key": "europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
-   "of": null,
-   "title": "AI agents ask better questions than KPMG accountants in audit trial",
-   "group": "buzz",
-   "line": "KPMG 감사 실험 — AI agent 100여 개",
-   "short": "KPMG 감사 실험",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
-   "co": "기타",
-   "date": "2026-11-19",
-   "pts": 500,
-   "hn": "50547777",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "KPMG UK가 AI agent 100개 넘게 써서 FTSE 250 기업 회계를 살펴봤어요.",
-    "일부 대목에서 사람 감사팀보다 깊이 파고들고 더 나은 질문을 했다고 해요.",
-    "정식 감사 결과로는 안 쓰였고, 최대 20건의 더 큰 감사로 넓힐 계획이에요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "AI agent 100개 넘게",
-    "사람 감사팀보다 깊이 파고들고",
-    "정식 감사 결과로는 안 쓰였고"
-   ],
-   "talk": {
-    "cmt": 265,
-    "rows": 42,
-    "sides": [
-     {
-      "name": "AI 가 유리",
-      "line": "지치지 않는 agent 는 감사에 잘 맞는다",
-      "v": 108,
-      "st": "p"
-     },
-     {
-      "name": "업계 부실",
-      "line": "big firm 감사 자체가 원래 허술하다",
-      "v": 89,
-      "st": "m"
-     },
-     {
-      "name": "감사는 다르다",
-      "line": "감사는 판단의 일이고 이 실험만으론 알 수 없다",
-      "v": 29,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50554276,
-      "r": 1,
-      "n": 47,
-      "t": "LLM 은 세부를 강철처럼 기억해 빠뜨린 것 점검에 좋고 감사에 딱이다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50550045,
-      "r": 2,
-      "n": 19,
-      "t": "KPMG 가 스스로 한 실험이고 암묵지 때문에 사람은 계속 필요하다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50549887,
-      "r": 5,
-      "n": 65,
-      "t": "KPMG 회계사는 대체로 미숙하고 혹사당하며 모델 자체가 착취적이다",
-      "s": 1
-     }
-    ],
-    "about": "AI agent 감사"
-   }
-  },
-  {
-   "key": "deepmind.google/blog/introducing-gemini-4-neon",
-   "of": null,
-   "title": "Introducing Gemini 4 Neon",
-   "group": "skip",
-   "line": "Gemini 4 Neon — DeepMind 쪽 같은 글",
-   "short": "Gemini 4 Neon",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "co": "Google",
-   "date": "2026-11-19",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-   "of": null,
-   "title": "The Gemini app is now available on lower-memory Android devices.",
-   "group": "skip",
-   "line": "Gemini 앱 — 저사양 Android 기기 지원",
-   "short": "Gemini Go",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "co": "Google",
-   "date": "2026-11-19",
-   "pts": 0,
-   "hn": null,
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": []
-  },
-  {
-   "key": "blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
-   "of": null,
-   "title": "Genie 4 is now available",
-   "group": "know",
-   "line": "Project Genie — Genie 4 공개",
-   "short": "Project Genie",
-   "note": "Ultra 전용이라 Pro 는 대기 명단이에요",
-   "w": 2,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-   "co": "Google",
-   "date": "2026-11-19",
-   "pts": 124,
-   "hn": "50550415",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google이 Project Genie에서 Genie 4를 쓸 수 있게 했어요.",
-    "세션 중 프롬프트로 세계를 바꾸고, 실시간 음성이 장면에 맞춰 나와요.",
-    "Google AI Ultra 구독자에게 오늘 열렸고, Pro는 대기 명단에 올릴 수 있어요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Genie 4를 쓸 수 있게",
-    "세션 중 프롬프트로 세계를 바꾸고",
-    "Google AI Ultra 구독자에게 오늘"
-   ],
-   "video": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-   "talk": {
-    "cmt": 184,
-    "rows": 32,
-    "sides": [
-     {
-      "name": "접근과 우려",
-      "line": "살 방법이 불분명하거나 이런 기술이 달갑지 않다",
-      "v": 122,
-      "st": "c"
-     },
-     {
-      "name": "기술 감탄",
-      "line": "world model 은 멋지고 쓸 곳이 생길 수 있다",
-      "v": 19,
-      "st": "p"
-     },
-     {
-      "name": "쓸모 의문",
-      "line": "일관성이 약하고 어디에 쓸지 모르겠다",
-      "v": 10,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50551015,
-      "r": 1,
-      "n": 27,
-      "t": "Google 은 돈을 내고 쓸 수 있는지조차 분명히 안 알려 준다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50550692,
-      "r": 3,
-      "n": 2,
-      "t": "360도 돌았을 때 주변이 안 바뀌어야 World 라고 할 수 있다",
-      "s": 2
-     },
-     {
-      "k": "big",
-      "id": 50551137,
-      "r": 2,
-      "n": 86,
-      "t": "파괴적 영향 얘기는 없고 나는 이런 건 하나도 원하지 않는다",
-      "s": 0
-     }
-    ],
-    "about": "Genie 4 world model"
-   },
-   "vsec": 92
-  },
-  {
-   "key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-   "of": null,
-   "title": "Gemini 4 Neon",
-   "group": "try",
-   "line": "Gemini 4 Neon",
-   "short": "Gemini 4 Neon",
-   "note": "Antigravity 와 Gemini 앱 모델 목록 보기",
-   "w": 3,
-   "event": "",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "co": "Google",
-   "date": "2026-11-19",
-   "pts": 516,
-   "hn": "50552424",
-   "gn": "37432",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Google 이 코딩과 지식 작업용 모델 Gemini 4 Neon 을 공개했어요.",
-    "Artificial Analysis Coding Agent Index 1위(58.6), Terminal-Bench 4.1 65.2%예요.",
-    "유료 Google AI Pro, Ultra 는 Antigravity 와 Gemini 앱에서 오늘부터 순차 제공돼요."
-   ],
-   "thread": "",
-   "all": [],
-   "b": [
-    "Coding Agent Index 1위(58.6)",
-    "Terminal-Bench 4.1 65.2%",
-    "Google AI Pro, Ultra"
-   ],
-   "video": "https://www.youtube.com/watch?v=xW3OcKd1G5E",
-   "talk": {
-    "cmt": 781,
-    "rows": 127,
-    "sides": [
-     {
-      "name": "이름 혼란",
-      "line": "모델 이름과 크기 체계를 알 수가 없다",
-      "v": 315,
-      "st": "m"
-     },
-     {
-      "name": "그래도 Claude",
-      "line": "benchmark 와 달리 Opus 의 감이 여전히 낫다",
-      "v": 178,
-      "st": "c"
-     },
-     {
-      "name": "Neon 호평",
-      "line": "Gemini 4 는 빠르고 강해 최전선 경쟁에 돌아왔다",
-      "v": 67,
-      "st": "p"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50556084,
-      "r": 1,
-      "n": 55,
-      "t": "회사별 모델을 크기 칸에 맞춰 표로 정리해 본다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50552868,
-      "r": 3,
-      "n": 24,
-      "t": "Neon 이 더 똑똑해도 long horizon 은 Carbon 이라 고르기가 어려워진다",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50552711,
-      "r": 2,
-      "n": 177,
-      "t": "Gemini 는 benchmark 는 좋아도 동료 같은 Opus 5.5 에 못 미친다",
-      "s": 1
-     }
-    ],
-    "about": "Gemini 4 Neon"
-   },
-   "vsec": 35
-  },
-  {
-   "key": "anthropic.com/news/anthropic-prices-initial-public-offering",
-   "of": null,
-   "title": "Anthropic prices initial public offering",
-   "group": "skip",
-   "line": "Anthropic 기업공개 공모가 확정",
-   "short": "Anthropic IPO",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "co": "Anthropic",
-   "date": "2026-11-19",
-   "pts": 107,
-   "hn": "50553843",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [],
-   "thread": "",
-   "all": [],
-   "b": [],
-   "talk": {
-    "cmt": 808,
-    "rows": 47,
-    "sides": [
-     {
-      "name": "거품 경고",
-      "line": "해자가 약하고 값이 터무니없어 조심해야 한다",
-      "v": 579,
-      "st": "c"
-     },
-     {
-      "name": "강자 인정",
-      "line": "Anthropic 은 앞서 있고 AI 수요도 크다",
-      "v": 72,
-      "st": "p"
-     },
-     {
-      "name": "상장 조건 읽기",
-      "line": "물량, 매도, 의결권 같은 조건을 따져 본다",
-      "v": 51,
-      "st": "m"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50557483,
-      "r": 1,
-      "n": 257,
-      "t": "Anthropic 과 OpenAI 는 해자 없이 돈만 잘 쓰는 AI 시대의 AltaVista 다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50557528,
-      "r": 2,
-      "n": 69,
-      "t": "해자가 없다지만 모두를 따돌렸고 Claude 는 정말 좋아지고 있다",
-      "s": 1
-     },
-     {
-      "k": "split",
-      "id": 50555031,
-      "r": 31,
-      "n": 12,
-      "t": "모델이 쏟아지는데 몇 달 앞선 게 1조 달러 값어치인가",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50555009,
-      "r": 3,
-      "n": 269,
-      "t": "2021년 회사가 Apple 이 2020년에야 닿은 가치라니 놀랍다",
-      "s": 1
-     }
-    ],
-    "about": "Anthropic 기업공개 가치"
-   }
   }
  ],
- "judged_at": 1798703548
+ "judged_at": 1798733780
 }
