@@ -433,7 +433,9 @@
       "t": "Claude 만 버리기보다 여러 모델을 갖춰 한 회사에 묶이지 않아야 한다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "주 도구 Claude 모델 불만이라 알아 둘 만해요"
   },
   {
    "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -615,7 +617,9 @@
       "t": "OpenAI 해명, 버그 때문에 analytics 를 꺼도 코드 변경이 서버로 전송됐다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "Codex Desktop 이슈라 주인이 안 쓰는 곳이에요"
   },
   {
    "key": "github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
@@ -4154,7 +4158,9 @@
    ],
    "thread": "",
    "all": [],
-   "hnc": -1
+   "hnc": -1,
+   "imp": 1,
+   "why": "PostgreSQL GUI라 주인 흐름과 멀어요"
   },
   {
    "key": "fnnews.com/news/202612260901387589",
