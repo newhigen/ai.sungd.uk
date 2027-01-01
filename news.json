@@ -113,7 +113,9 @@
    "thread": "AI lab 감시",
    "all": [],
    "video": "",
-   "hnc": 5
+   "hnc": 5,
+   "imp": 2,
+   "why": "Claude 앱 제목이 샜지만 터미널은 무관해요"
   },
   {
    "key": "spacexsi.com/news/grok-5",
@@ -400,7 +402,9 @@
       "t": "magic link 방식이라 이메일이 사용자 데이터를 찾는 key 일 것이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "계정 이메일 변경 불가, 쓰는 흐름과 멀어요"
   },
   {
    "key": "news.ycombinator.com/item?id=51139671",
@@ -1005,7 +1009,9 @@
    "thread": "Always-on agent",
    "all": [],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 2,
+   "why": "Always-on agent 줄기의 피클 약관 변화예요"
   },
   {
    "key": "jonathanlhuang.com/llms",
