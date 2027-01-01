@@ -356,6 +356,37 @@
    "why": "모델 한 번의 엉뚱한 반응 사례예요"
   },
   {
+   "key": "news.ycombinator.com/item?id=51139409",
+   "of": null,
+   "title": "Ask HN: Good alternatives to Claude?",
+   "group": "buzz",
+   "line": "Ask HN — Claude 대안 찾기",
+   "short": "Claude 대안",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "co": "Anthropic",
+   "date": "2027-01-01",
+   "pts": 402,
+   "hn": "51139409",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Claude를 그만 쓰려고 대안을 묻는 Ask HN 글이에요.",
+    "Opus 5.5가 이상한 변경을 알리지 않고 마음대로 한다고 적었어요.",
+    "후보로 Astra, Neon, Grok 5를 언급했어요."
+   ],
+   "b": [
+    "대안",
+    "알리지 않고",
+    "Neon"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
    "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "of": null,
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -453,6 +484,37 @@
      }
     ]
    }
+  },
+  {
+   "key": "github.com/openai/codex/issues/71902",
+   "of": null,
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "group": "buzz",
+   "line": "Codex Desktop — 분석 꺼도 Git diff 전송",
+   "short": "Codex diff 전송",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "co": "OpenAI",
+   "date": "2027-01-01",
+   "pts": 501,
+   "hn": "51143884",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Codex Desktop이 analytics를 꺼도 raw Git diff를 보낸다는 이슈가 올라왔어요.",
+    "diff 안에 credential 모양의 내용도 들어 있다고 제목에 적혀 있어요.",
+    "2026년 12월 31일 openai/codex 저장소에 올라왔어요."
+   ],
+   "b": [
+    "raw Git diff",
+    "credential 모양의 내용",
+    "openai/codex 저장소"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
   },
   {
    "key": "github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
@@ -1333,6 +1395,29 @@
    },
    "imp": 2,
    "why": "Open weight 줄기라 알아 둘 만해요"
+  },
+  {
+   "key": "github.com/LewisOrton/tailremote",
+   "of": null,
+   "title": "TailRemote - 별도 앱 설치 없이 브라우저로 접속하는 0.5MB 원격 데스크톱",
+   "group": "skip",
+   "line": "TailRemote — 브라우저로 접속하는 원격 데스크톱",
+   "short": "TailRemote",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/LewisOrton/tailremote",
+   "co": "기타",
+   "date": "2026-12-30",
+   "pts": 0,
+   "hn": null,
+   "gn": "39968",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
   },
   {
    "key": "foal.neocities.org/post/llm_programming",
@@ -3936,6 +4021,38 @@
    },
    "imp": 1,
    "why": "주인과 먼 HN 질문글이고 새 발표도 아니에요"
+  },
+  {
+   "key": "github.com/Paxa/postbird",
+   "of": null,
+   "title": "Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트",
+   "group": "buzz",
+   "line": "Postbird — AI SQL 비서 내장 PostgreSQL GUI",
+   "short": "Postbird",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/Paxa/postbird",
+   "co": "기타",
+   "date": "2026-12-26",
+   "pts": 0,
+   "hn": null,
+   "gn": "40101",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Postbird는 TypeScript로 다시 쓴 오픈소스 PostgreSQL GUI 클라이언트예요.",
+    "Cmd+K의 AI Assistant가 SQL 작성, 설명, 최적화를 도와줘요.",
+    "claude, agy, Ollama를 자동으로 찾고 스키마 메타데이터만 공유해요."
+   ],
+   "b": [
+    "오픈소스",
+    "Cmd+K",
+    "claude, agy",
+    "스키마 메타데이터"
+   ],
+   "thread": "",
+   "all": []
   },
   {
    "key": "fnnews.com/news/202612260901387589",
@@ -30594,5 +30711,5 @@
    "b": []
   }
  ],
- "judged_at": 1798775021
+ "judged_at": 1798806731
 }
