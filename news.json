@@ -1,6 +1,132 @@
 {
  "items": [
   {
+   "key": "twitter.com/thdxr/status/2138493207973376212",
+   "of": null,
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "group": "buzz",
+   "line": "Opus 5.6 — Anthropic 농담 저장 거부",
+   "short": "Opus 농담 거부",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "co": "Anthropic",
+   "date": "2027-01-01",
+   "pts": 361,
+   "hn": "51138850",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "dax 가 slack 대화에서 마케팅 영상용 농담을 찾는 일일 작업을 돌렸어요.",
+    "Opus 가 Dario 나 Anthropic 농담 저장을 거부하고 있었다고 해요.",
+    "트윗은 2026년 12월 31일에 올라왔고 HN 에서 화제가 됐어요."
+   ],
+   "b": [
+    "slack 대화",
+    "Dario 나 Anthropic 농담",
+    "저장을 거부"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
+   "key": "spacexsi.com/news/grok-5",
+   "of": null,
+   "title": "Grok 5",
+   "group": "buzz",
+   "line": "Grok 5 — SpaceX 의 frontier 모델",
+   "short": "Grok 5",
+   "note": "",
+   "w": 3,
+   "event": "",
+   "url": "https://spacexsi.com/news/grok-5",
+   "co": "기타",
+   "date": "2027-01-01",
+   "pts": 777,
+   "hn": "51138528",
+   "gn": "40096",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "SpaceX 가 코딩과 엔지니어링용 frontier 모델 Grok 5 를 beta 로 냈어요.",
+    "1.8 trillion parameter looped transformer 이고 100 trillion tokens 로 학습했어요.",
+    "beta 동안 API 가격이 50% 할인이고 사용 한도도 더 높아요."
+   ],
+   "b": [
+    "frontier 모델",
+    "1.8 trillion parameter",
+    "API 가격이 50% 할인"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "river.ai/river-1-base",
+   "of": null,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "group": "know",
+   "line": "River-1-Base — 2.66T open weight 모델",
+   "short": "River-1-Base",
+   "note": "Hugging Face 에 가중치가 공개됐어요",
+   "w": 3,
+   "event": "",
+   "url": "https://river.ai/river-1-base",
+   "co": "기타",
+   "date": "2027-01-01",
+   "pts": 658,
+   "hn": "51136885",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "River 가 2.66T parameter open weight 모델 River-1-Base 를 냈어요.",
+    "routed expert 1,536개 중 16개만 쓰고 토큰당 52.8B 가 active 예요.",
+    "Hugging Face 에 공개했고 하위 모델 이름에 River 를 넣어야 해요."
+   ],
+   "b": [
+    "2.66T parameter",
+    "1,536개 중 16개",
+    "Hugging Face",
+    "River 를 넣어야"
+   ],
+   "thread": "Open weight 경쟁",
+   "all": [],
+   "video": ""
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51139671",
+   "of": null,
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "group": "buzz",
+   "line": "Opus 5.5 — 라이선스를 과하게 확인",
+   "short": "Opus 라이선스",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "co": "기타",
+   "date": "2027-01-01",
+   "pts": 337,
+   "hn": "51139671",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Opus 5.5 가 갑자기 라이선스를 강하게 확인하고 위반을 거부한다는 글이에요.",
+    "minimax h3 는 라이선스가 미국 사용을 금지한다며 손대기를 거부했대요.",
+    "AGENTS.md 와 CLAUDE.md 에 요청하지 않은 steering 이 써진다고 해요."
+   ],
+   "b": [
+    "라이선스를 강하게 확인",
+    "minimax h3",
+    "요청하지 않은 steering"
+   ],
+   "thread": "모델 안전장치",
+   "all": []
+  },
+  {
    "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "of": null,
    "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -98,6 +224,98 @@
      }
     ]
    }
+  },
+  {
+   "key": "github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "of": null,
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "group": "skip",
+   "line": "Anthropic 직원 — 신규 민주당 의원 정치 후원",
+   "short": "Anthropic 정치 후원",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "co": "Anthropic",
+   "date": "2027-01-01",
+   "pts": 313,
+   "hn": "51137223",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "bloter.net/news/articleView.html?idxno=682875",
+   "of": null,
+   "title": "모두의 AI·버드 등판에도…'피클' 이용자, 2주 새 90% 늘었다",
+   "group": "skip",
+   "line": "피클 — 이용자 2주 새 90% 증가 기사",
+   "short": "피클 이용자",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682875",
+   "co": "피클",
+   "date": "2027-01-01",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
+   "key": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "of": null,
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "group": "skip",
+   "line": "스리랑카 academy — AI 혐오 영상 수익화",
+   "short": "AI 혐오 영상",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "co": "기타",
+   "date": "2026-12-31",
+   "pts": 501,
+   "hn": "51130327",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "sedaily.com/article/20133183",
+   "of": null,
+   "title": "플랫폼 빗장에 우군 넓히는 피클…AI 에이전트 생태계 확장",
+   "group": "skip",
+   "line": "피클 — 제휴처 확대 기사 중복",
+   "short": "피클 제휴",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.sedaily.com/article/20133183",
+   "co": "피클",
+   "date": "2026-12-31",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
   },
   {
    "key": "reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
@@ -1624,6 +1842,29 @@
    "why": "Antigravity 외엔 쓰는 곳에 안 닿아요"
   },
   {
+   "key": "zdnet.co.kr/view/?no=20261229175737",
+   "of": null,
+   "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
+   "group": "skip",
+   "line": "피클 — 아임웹 연동 중복",
+   "short": "피클 아임웹",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://zdnet.co.kr/view/?no=20261229175737",
+   "co": "피클",
+   "date": "2026-12-29",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [],
+   "b": [],
+   "thread": "Always-on agent",
+   "all": []
+  },
+  {
    "key": "twitter.com/dennisivy11/status/2137618379943084101",
    "of": null,
    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
@@ -2266,6 +2507,38 @@
      }
     ]
    }
+  },
+  {
+   "key": "ebn.co.kr/news/articleView.html?idxno=1735393",
+   "of": null,
+   "title": "피클·뮤즈 서비스 이용 제한…공정위, AI 비서 진입장벽 우려",
+   "group": "know",
+   "line": "피클 — 공정위, 접속 제한 우려",
+   "short": "피클 접속 제한",
+   "note": "KTX 예매와 네이버 로그인이 막혀 있어요",
+   "w": 2,
+   "event": "",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735393",
+   "co": "피클",
+   "date": "2026-12-29",
+   "pts": 0,
+   "hn": null,
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "코레일과 네이버가 일부 외부 AI 에이전트의 서비스 접근을 제한하고 있어요.",
+    "피클과 메타 뮤즈로는 KTX 승차권 예매와 네이버 로그인이 안 돼요.",
+    "공정위는 경쟁 AI 접근 제한이 신규 사업자의 진입과 성장을 어렵게 할 수 있다고 우려해요."
+   ],
+   "b": [
+    "KTX 승차권 예매",
+    "네이버 로그인",
+    "신규 사업자의 진입"
+   ],
+   "thread": "Always-on agent",
+   "all": [],
+   "video": ""
   },
   {
    "key": "de-claude.net",
@@ -30095,5 +30368,5 @@
    "b": []
   }
  ],
- "judged_at": 1798733780
+ "judged_at": 1798775021
 }
