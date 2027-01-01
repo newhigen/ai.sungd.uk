@@ -384,7 +384,56 @@
     "Neon"
    ],
    "thread": "모델 안전장치",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 14,
+    "cmt": 255,
+    "rows": 93,
+    "about": "",
+    "sides": [
+     {
+      "name": "여러 모델 병행",
+      "line": "한 회사에 묶이지 말고 언제든 모델을 바꿀 수 있게 해 둬야 한다",
+      "v": 100
+     },
+     {
+      "name": "다른 회사 모델",
+      "line": "Gemini, Mistral, Grok 같은 다른 모델도 충분히 쓸 만하다",
+      "v": 38
+     },
+     {
+      "name": "로컬과 비검열",
+      "line": "직접 돌리는 모델이나 거부 없는 모델로 회사 정책에서 벗어난다",
+      "v": 12
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51141209,
+      "r": 2,
+      "n": 8,
+      "s": 0,
+      "t": "OpenRouter 와 opencode 조합으로 바꾸니 Opus 보다 훨씬 싸고 품질은 비슷하다"
+     },
+     {
+      "k": "up",
+      "id": 51141593,
+      "r": 3,
+      "n": 1,
+      "s": 1,
+      "t": "Opus 와 비슷하게 움직이는 Gemini Neon 을 써 보면 마음에 들 것이다"
+     },
+     {
+      "k": "big",
+      "id": 51141534,
+      "r": 1,
+      "n": 82,
+      "s": 0,
+      "t": "Claude 만 버리기보다 여러 모델을 갖춰 한 회사에 묶이지 않아야 한다"
+     }
+    ]
+   }
   },
   {
    "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -514,7 +563,59 @@
     "openai/codex 저장소"
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 5,
+    "cmt": 128,
+    "rows": 29,
+    "about": "버그였다는 OpenAI 해명",
+    "sides": [
+     {
+      "name": "해명 수긍",
+      "line": "실수를 인정하고 수정과 재발 방지책을 밝힌 것은 합당한 대응이다",
+      "v": 73,
+      "st": "p"
+     },
+     {
+      "name": "못 믿겠다",
+      "line": "회사에 유리한 버그가 반복되고 서버에서 지켰다는 말은 확인할 수 없다",
+      "v": 18,
+      "st": "c"
+     },
+     {
+      "name": "글 출처 의심",
+      "line": "새로 만든 계정이 올린 글이라 bot 이나 경쟁사의 작업일 수 있다",
+      "v": 9,
+      "st": "m"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51145880,
+      "r": 1,
+      "n": 1,
+      "s": 1,
+      "t": "Cursor, Claude, ChatGPT 가 고객 프로젝트를 자체 저장소에 두고 학습하는 것 같다"
+     },
+     {
+      "k": "up",
+      "id": 51144629,
+      "r": 2,
+      "n": 6,
+      "s": 1,
+      "t": "회사에 유리한 버그가 도착했으니 $2,000,000 를 받으라며 비꼰다"
+     },
+     {
+      "k": "big",
+      "id": 51144102,
+      "r": 3,
+      "n": 72,
+      "s": 0,
+      "t": "OpenAI 해명, 버그 때문에 analytics 를 꺼도 코드 변경이 서버로 전송됐다"
+     }
+    ]
+   }
   },
   {
    "key": "github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
@@ -4052,7 +4153,8 @@
     "스키마 메타데이터"
    ],
    "thread": "",
-   "all": []
+   "all": [],
+   "hnc": -1
   },
   {
    "key": "fnnews.com/news/202612260901387589",
