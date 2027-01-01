@@ -78,7 +78,9 @@
       "t": "Anthropic 은 AI safety 를 내세우던 모습에서 완전히 돌아서며 추락했다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "농담 저장 거부 일화라 주인 작업과 멀어요"
   },
   {
    "key": "spacexsi.com/news/grok-5",
@@ -169,7 +171,9 @@
       "t": "사용자를 어린애 취급하지 않는 것이 유일한 moat 이고 옳은 방향이다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "큰 frontier 모델 발표라 알아 둘 만해요"
   },
   {
    "key": "river.ai/river-1-base",
@@ -254,7 +258,9 @@
       "t": "River AI 의 CEO, 무엇이든 물어보라며 질문을 받는다"
      }
     ]
-   }
+   },
+   "imp": 2,
+   "why": "Open weight 경쟁 줄기의 새 대형 모델이에요"
   },
   {
    "key": "news.ycombinator.com/item?id=51139671",
@@ -345,7 +351,9 @@
       "t": "요즘 HN 에 이어지는 Anthropic 비판이 조직적인 것인지 의문이다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "모델 한 번의 엉뚱한 반응 사례예요"
   },
   {
    "key": "mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -2754,7 +2762,9 @@
    "thread": "Always-on agent",
    "all": [],
    "video": "",
-   "hnc": -1
+   "hnc": -1,
+   "imp": 2,
+   "why": "Always-on agent 줄기에서 접근 제한 이슈예요"
   },
   {
    "key": "de-claude.net",
