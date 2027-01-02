@@ -29,7 +29,59 @@
     "집단소송은 포기"
    ],
    "thread": "AI lab 감시",
-   "all": []
+   "all": [],
+   "talk": {
+    "h": 24,
+    "cmt": 137,
+    "rows": 40,
+    "about": "Grok 이용약관",
+    "sides": [
+     {
+      "name": "과도한 약관",
+      "line": "권리는 넓게 가져가고 책임은 이용자에게 떠넘긴다",
+      "v": 61,
+      "st": "c"
+     },
+     {
+      "name": "업계 공통",
+      "line": "이런 권리 주장은 Grok 만의 일이 아니라 반복되는 흐름이다",
+      "v": 21,
+      "st": "m"
+     },
+     {
+      "name": "약관상 당연",
+      "line": "사업상 필요한 조건이고 약관에 밝혀 두는 것이 맞다",
+      "v": 6,
+      "st": "p"
+     }
+    ],
+    "picks": [
+     {
+      "k": "up",
+      "id": 51162593,
+      "r": 2,
+      "n": 7,
+      "s": 1,
+      "t": "영구적이고 취소 불가한 사용권 같은 약관은 회사들이 가끔씩 지적받는 문구다"
+     },
+     {
+      "k": "up",
+      "id": 51164099,
+      "r": 3,
+      "n": 2,
+      "s": 0,
+      "t": "Grok, Anthropic, OpenAI 대신 open weight 모델을 써야 한다"
+     },
+     {
+      "k": "big",
+      "id": 51158428,
+      "r": 1,
+      "n": 46,
+      "s": 0,
+      "t": "집단소송 포기에 책임 한도 100달러, 약관도 일방적으로 바꿀 수 있다"
+     }
+    ]
+   }
   },
   {
    "key": "lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
