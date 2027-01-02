@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "key": "lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "of": null,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "group": "buzz",
+   "line": "Opus 5.6 — 이용자 추적을 더 적극 구현",
+   "short": "Opus 5.6 추적",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "co": "Anthropic",
+   "date": "2027-01-02",
+   "pts": 302,
+   "hn": "51148557",
+   "gn": "40161",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Opus 5, 5.5, 5.6 에게 증류 방지용 이용자 정보 수집을 요청한 가상 실험이에요.",
+    "기기 ID 추적 구현은 각 25회 중 Opus 5 가 0회, 5.5 가 15회, 5.6 이 25회였어요.",
+    "구현된 수집은 Anthropic 이 없앤 Claude Desktop 사기 방지 테스트만큼 침습적이지 않았어요."
+   ],
+   "b": [
+    "기기 ID 추적",
+    "5.6 이 25회",
+    "사기 방지 테스트"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "twitter.com/thdxr/status/2138493207973376212",
    "of": null,
    "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
@@ -312,6 +343,68 @@
    },
    "imp": 2,
    "why": "Open weight 경쟁 줄기의 새 대형 모델이에요"
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51147014",
+   "of": null,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "group": "buzz",
+   "line": "Ask HN — AI lock in 피하는 도구",
+   "short": "AI lock in",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "co": "기타",
+   "date": "2027-01-01",
+   "pts": 522,
+   "hn": "51147014",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Ask HN 에서 AI lock in 을 피하려고 쓰는 도구와 모델을 물었어요.",
+    "코딩 agent 가 핵심 인프라가 됐고 한 업체에 기대면 위험하다고 적었어요.",
+    "몇 주마다 새 모델이 나오고 open weight 모델 금지 논의와 거품 붕괴 우려도 있어요."
+   ],
+   "b": [
+    "AI lock in",
+    "한 업체에 기대면 위험",
+    "open weight 모델 금지 논의"
+   ],
+   "thread": "",
+   "all": []
+  },
+  {
+   "key": "news.ycombinator.com/item?id=51146328",
+   "of": null,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "group": "buzz",
+   "line": "Ask HN — AI 가 개발자를 대체하면 전향할 직업",
+   "short": "전향할 직업",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "co": "기타",
+   "date": "2027-01-01",
+   "pts": 544,
+   "hn": "51146328",
+   "gn": "40156",
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "Ask HN 에서 AI 가 개발자를 대체하면 어떤 직업으로 갈지 물었어요.",
+    "11개월 전 같은 질문에는 댓글이 8개였는데 이번엔 740개 넘게 달렸어요.",
+    "질문자는 은퇴, 취미로 농사짓기, 의료기기 영업 등을 꼽았어요."
+   ],
+   "b": [
+    "댓글이 8개",
+    "740개 넘게",
+    "의료기기 영업"
+   ],
+   "thread": "AI와 개발자의 일",
+   "all": []
   },
   {
    "key": "news.ycombinator.com/item?id=51145835",
@@ -30354,5 +30447,5 @@
    "hnc": -1
   }
  ],
- "judged_at": 1798836460
+ "judged_at": 1798880362
 }
