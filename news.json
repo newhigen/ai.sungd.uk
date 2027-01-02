@@ -81,7 +81,9 @@
       "t": "집단소송 포기에 책임 한도 100달러, 약관도 일방적으로 바꿀 수 있다"
      }
     ]
-   }
+   },
+   "imp": 1,
+   "why": "안 쓰는 Grok 약관 논란이라 급하지 않아요"
   },
   {
    "key": "lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
