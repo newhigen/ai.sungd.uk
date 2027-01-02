@@ -1,6 +1,37 @@
 {
  "items": [
   {
+   "key": "spacexsi.com/legal/terms-of-service",
+   "of": null,
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "group": "buzz",
+   "line": "Grok 약관 — 작업물 영구 사용권 주장",
+   "short": "Grok 약관",
+   "note": "",
+   "w": 1,
+   "event": "",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "co": "기타",
+   "date": "2027-01-02",
+   "pts": 568,
+   "hn": "51152617",
+   "gn": null,
+   "demo": null,
+   "demo_as": "듣기",
+   "s": [
+    "HN에서 SpaceXSI의 Grok 이용약관이 이용자 작업물에 대한 권리를 주장한다는 글이 화제가 됐어요.",
+    "약관은 Grok와 Grokipedia 같은 개인용 서비스에 적용되고 2026년 10월 27일에 개정됐어요.",
+    "분쟁은 텍사스 법원에서 다루고 집단소송은 포기해야 해요."
+   ],
+   "b": [
+    "이용자 작업물",
+    "2026년 10월 27일",
+    "집단소송은 포기"
+   ],
+   "thread": "AI lab 감시",
+   "all": []
+  },
+  {
    "key": "lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "of": null,
    "title": "Newer Claude seems more willing to implement user tracking",
@@ -30411,213 +30442,7 @@
     ],
     "about": "AI 데이터센터의 가스 전력 사용"
    }
-  },
-  {
-   "key": "thinkingmachines.ai/news/inkling-2-mini",
-   "of": null,
-   "title": "Inkling 2 Mini",
-   "group": "know",
-   "line": "Inkling 2 Mini — 노트북에서 도는 open weight",
-   "short": "Inkling 2 Mini",
-   "note": "작은 open weight 모델 경쟁을 이어요",
-   "w": 3,
-   "event": "",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-   "co": "기타",
-   "date": "2026-11-21",
-   "pts": 640,
-   "hn": "50581260",
-   "gn": null,
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Thinking Machines가 노트북에서 돌릴 만한 모델 Inkling 2 Mini를 냈어요.",
-    "전체 26.4B, 활성 3.4B인 MoE이고 DeepSWE v1.1 48.2%를 기록했어요.",
-    "메모리 약 20GB이고 Tinker에서 추론과 커스터마이징을 바로 쓸 수 있어요."
-   ],
-   "thread": "Open weight 경쟁",
-   "all": [],
-   "b": [
-    "노트북에서 돌릴 만한",
-    "전체 26.4B, 활성 3.4B",
-    "메모리 약 20GB"
-   ],
-   "video": "",
-   "talk": {
-    "cmt": 298,
-    "rows": 76,
-    "sides": [
-     {
-      "name": "성능에 감탄",
-      "line": "작은 looped MoE 가 local 에서 놀라운 성능을 낸다",
-      "v": 132,
-      "st": "p"
-     },
-     {
-      "name": "파장 걱정",
-      "line": "looped open weight 의 확산은 안전 면에서 걱정된다",
-      "v": 31,
-      "st": "c"
-     },
-     {
-      "name": "한계 확인",
-      "line": "써 보면 지식이 얕거나 끝없이 도는 문제가 있다",
-      "v": 21,
-      "st": "c"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50584949,
-      "r": 2,
-      "n": 12,
-      "t": "빠른 코딩 test 에서 유망하고 작은 patch 로 30% 빨라진다",
-      "s": 0
-     },
-     {
-      "k": "up",
-      "id": 50582638,
-      "r": 3,
-      "n": 23,
-      "t": "looped open weight 가 널리 퍼지면 안전과 해석은 어떻게 되나",
-      "s": 1
-     },
-     {
-      "k": "big",
-      "id": 50581726,
-      "r": 1,
-      "n": 68,
-      "t": "benchmark 가 실제로도 맞다면 looped 로 Qwen 27B 급은 대단하다",
-      "s": 0
-     }
-    ],
-    "about": "Inkling 2 Mini"
-   }
-  },
-  {
-   "key": "manidoraisamy.com/developer-to-architect.html",
-   "of": null,
-   "title": "우리는 개발자들에게 알리지도 않고 아키텍트로 승진시켰다",
-   "group": "buzz",
-   "line": "개발자가 아키텍트로 승진했다 — AI 코딩 글",
-   "short": "개발자의 아키텍트화",
-   "note": "",
-   "w": 1,
-   "event": "",
-   "url": "https://manidoraisamy.com/developer-to-architect.html",
-   "co": "기타",
-   "date": "2026-11-21",
-   "pts": 0,
-   "hn": 50579331,
-   "gn": "37548",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "요구사항만 주면 AI가 아키텍처 결정까지 대신 내린다는 개발자 글이에요.",
-    "AI가 이메일 로깅을 try/catch로 겹쳐 짜서 환영 화면이 15초 걸렸다는 사례를 들어요.",
-    "개발자가 데이터 모델과 구조를 정해 AI를 제약하고 검토해야 한다고 주장해요."
-   ],
-   "thread": "AI와 개발자의 일",
-   "all": [],
-   "b": [
-    "아키텍처 결정까지 대신",
-    "환영 화면이 15초",
-    "데이터 모델과 구조를 정해"
-   ],
-   "talk": {
-    "cmt": 332,
-    "rows": 66,
-    "sides": [
-     {
-      "name": "승진 아닌 강등",
-      "line": "일은 늘고 값은 떨어지는데 승진이라 부를 수 없다",
-      "v": 123,
-      "st": "c"
-     },
-     {
-      "name": "원래 하던 일",
-      "line": "설계와 요구사항 따지기는 원래 개발자 일이었다",
-      "v": 120,
-      "st": "m"
-     },
-     {
-      "name": "AI 다루기",
-      "line": "AI 의 버릇을 알고 잘 잡아 주면 된다",
-      "v": 15,
-      "st": "m"
-     }
-    ],
-    "picks": [
-     {
-      "k": "up",
-      "id": 50581038,
-      "r": 2,
-      "n": 5,
-      "t": "좋은 팀은 원래 PM, architect 등 여러 역할을 나눠 맡는다",
-      "s": 1
-     },
-     {
-      "k": "up",
-      "id": 50580376,
-      "r": 3,
-      "n": 6,
-      "t": "AI 쓰기는 결국 과한 logging 같은 버릇을 관리하는 일이다",
-      "s": 2
-     },
-     {
-      "k": "split",
-      "id": 50579916,
-      "r": 40,
-      "n": 9,
-      "t": "이제 PM, architect, QA 를 다 하는데 급여는 그대로다",
-      "s": 0
-     },
-     {
-      "k": "big",
-      "id": 50580253,
-      "r": 1,
-      "n": 109,
-      "t": "내가 다닌 곳은 모두 개발자가 요구를 되묻고 data model 을 설계했다",
-      "s": 1
-     }
-    ],
-    "about": "개발자의 아키텍트 승진"
-   }
-  },
-  {
-   "key": "claude.com/ko/resources/articles/building-always-on-agents",
-   "of": null,
-   "title": "항상 작동하는 에이전트 구축하기",
-   "group": "know",
-   "line": "항상 작동하는 agent 구축하기",
-   "short": "상시 agent 설계",
-   "note": "하네스 만들 때 참고할 구조예요",
-   "w": 1,
-   "event": "",
-   "url": "https://claude.com/ko/resources/articles/building-always-on-agents",
-   "co": "기타",
-   "date": "2026-11-21",
-   "pts": 0,
-   "hn": null,
-   "gn": "37550",
-   "demo": null,
-   "demo_as": "듣기",
-   "s": [
-    "Anthropic이 항상 작동하는 agent의 구성 요소를 정리한 글이에요.",
-    "이벤트 인박스, 타이머, 메모리, 권한, 아웃박스 다섯 가지 primitive로 나눠요.",
-    "실제로는 대부분 잠들어 있다가 이벤트가 오면 한 번씩 run을 도는 구조로 설명해요."
-   ],
-   "thread": "Always-on agent",
-   "all": [],
-   "b": [
-    "항상 작동하는 agent",
-    "다섯 가지 primitive",
-    "대부분 잠들어 있다가"
-   ],
-   "video": "",
-   "hnc": -1
   }
  ],
- "judged_at": 1798880362
+ "judged_at": 1798925510
 }
